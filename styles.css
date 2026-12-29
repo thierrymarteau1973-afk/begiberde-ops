@@ -395,7 +395,7 @@ select:focus, input:focus, textarea:focus {
   outline: 2px solid var(--cyan);
   outline-offset: 1px;
 }
-select { cursor: pointer; }
+select { cursor: pointer; height: 32px; white-space: nowrap; }
 select:disabled { opacity: 0.7; cursor: pointer; }
 
 .filter-actions {
@@ -502,9 +502,9 @@ select:disabled { opacity: 0.7; cursor: pointer; }
   z-index: 1;
 }
 
-/* Repli sombre automatique si bascule sur les tuiles OpenStreetMap standard */
+/* Mode sombre haute lisibilité sur tuiles OpenStreetMap gratuites (sans clé API) */
 .map-canvas.osm-dark-fallback .leaflet-tile-pane {
-  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%);
+  filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(98%) saturate(85%);
 }
 
 .map-overlay-top {

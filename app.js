@@ -631,30 +631,30 @@ window.BegiApp = (() => {
     });
     leafletMap.scrollWheelZoom.enable();
 
-    const cartoLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
-      attribution: "&copy; OpenStreetMap &copy; CARTO",
-      subdomains: "abcd",
-      maxZoom: 19,
-      crossOrigin: true
+    // Tuiles OpenStreetMap 100 % gratuites sans clé API (CARTO exige désormais une clé API payante)
+    mapEl.classList.add("osm-dark-fallback");
+    const primaryOsmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "&copy; OpenStreetMap contributors",
+      maxZoom: 19
     }).addTo(leafletMap);
 
-    // Bascule automatique vers OpenStreetMap en mode sombre si les tuiles CARTO échouent
-    let cartoLoaded = 0;
-    let cartoErrors = 0;
-    let switchedToOsmFallback = false;
-    cartoLayer.on("tileload", () => { cartoLoaded += 1; });
-    cartoLayer.on("tileerror", () => {
-      cartoErrors += 1;
-      if (!switchedToOsmFallback && cartoLoaded === 0 && cartoErrors >= 4) {
-        switchedToOsmFallback = true;
-        leafletMap.removeLayer(cartoLayer);
-        mapEl.classList.add("osm-dark-fallback");
-        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-          attribution: "&copy; OpenStreetMap contributors",
+    // Bascule automatique vers le miroir OpenStreetMap France si le serveur OSM principal échoue
+    let osmLoaded = 0;
+    let osmErrors = 0;
+    let switchedToOsmFr = false;
+    primaryOsmLayer.on("tileload", () => { osmLoaded += 1; });
+    primaryOsmLayer.on("tileerror", () => {
+      osmErrors += 1;
+      if (!switchedToOsmFr && osmLoaded === 0 && osmErrors >= 4) {
+        switchedToOsmFr = true;
+        leafletMap.removeLayer(primaryOsmLayer);
+        L.tileLayer("https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
+          attribution: "&copy; OpenStreetMap France",
+          subdomains: "abc",
           maxZoom: 19
         }).addTo(leafletMap);
         const badge = document.getElementById("mapEngineBadge");
-        if (badge) badge.textContent = "Moteur : OpenStreetMap Sombre (Secours)";
+        if (badge) badge.textContent = "Moteur : OpenStreetMap France Sombre";
       }
     });
 
@@ -664,7 +664,7 @@ window.BegiApp = (() => {
       : L.layerGroup().addTo(leafletMap);
     heatmapLayer = L.layerGroup().addTo(leafletMap);
     maskLayer = L.layerGroup().addTo(leafletMap);
-    document.getElementById("mapEngineBadge").textContent = "Moteur : Leaflet / OSM Sombre (Gratuit)";
+    document.getElementById("mapEngineBadge").textContent = "Moteur : OpenStreetMap Sombre (Gratuit)";
 
     if (typeof ResizeObserver === "function" && !mapResizeObserver) {
       mapResizeObserver = new ResizeObserver(() => {
