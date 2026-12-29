@@ -1,9 +1,66 @@
 {
-  "generated_at": "2026-12-29T08:00:00Z",
+  "generated_at": "2026-12-29T10:46:42Z",
   "update_cadence": "mensuelle",
   "peer_reviewed_only": true,
-  "sources": ["OpenAlex", "Europe PMC", "PLOS", "arXiv", "Nature Open Access", "GIEC"],
+  "sources": [
+    "OpenAlex",
+    "Europe PMC",
+    "PLOS",
+    "arXiv",
+    "Nature Open Access",
+    "GIEC"
+  ],
   "items": [
+    {
+      "id": "oa-33826583",
+      "month": "2026-12",
+      "myth": "Questionnement fréquent autour de : « Planetary boundaries: Guiding human development on a changing planet »",
+      "consensus_title": "Planetary boundaries: Guiding human development on a changing planet",
+      "original_title": "Planetary boundaries: Guiding human development on a changing planet",
+      "lang": "en",
+      "authors": "Will Steffen, Katherine Richardson, Johan Rockström, Sarah E. Cornell",
+      "journal": "Science (Peer-Reviewed / OpenAlex)",
+      "year": 2015,
+      "doi": "10.1126/science.1259855",
+      "url": "https://doi.org/10.1126/science.1259855",
+      "abstract_en": "Peer-reviewed open-access publication indexed via OpenAlex (Science, 2015). Consult full text via DOI.",
+      "abstract_fr": "Publication scientifique en libre accès évaluée par les pairs (Science, 2015), indexée via OpenAlex. Consultez l'étude complète via le lien DOI.",
+      "takeaways": [
+        "Source évaluée par les pairs avec identifiant DOI pérenne."
+      ],
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "climat"
+      ]
+    },
+    {
+      "id": "oa-bca4a021",
+      "month": "2026-12",
+      "myth": "Questionnement fréquent autour de : « The ERA‐Interim reanalysis: configuration and performance of the data assimilation system »",
+      "consensus_title": "The ERA‐Interim reanalysis: configuration and performance of the data assimilation system",
+      "original_title": "The ERA‐Interim reanalysis: configuration and performance of the data assimilation system",
+      "lang": "en",
+      "authors": "Dick P. Dee, Sakari M. Uppala, A. J. Simmons, Paul Berrisford",
+      "journal": "Quarterly Journal of the Royal Meteorological Society (Peer-Reviewed / OpenAlex)",
+      "year": 2011,
+      "doi": "10.1002/qj.828",
+      "url": "https://doi.org/10.1002/qj.828",
+      "abstract_en": "Peer-reviewed open-access publication indexed via OpenAlex (Quarterly Journal of the Royal Meteorological Society, 2011). Consult full text via DOI.",
+      "abstract_fr": "Publication scientifique en libre accès évaluée par les pairs (Quarterly Journal of the Royal Meteorological Society, 2011), indexée via OpenAlex. Consultez l'étude complète via le lien DOI.",
+      "takeaways": [
+        "Source évaluée par les pairs avec identifiant DOI pérenne."
+      ],
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "OpenAlex",
+        "peer-reviewed",
+        "climat"
+      ]
+    },
     {
       "id": "sci-001",
       "month": "2026-12",
@@ -25,7 +82,12 @@
       ],
       "lat": 46.204,
       "lng": 6.143,
-      "tags": ["reforestation", "albédo", "carbone", "Nature"]
+      "tags": [
+        "reforestation",
+        "albédo",
+        "carbone",
+        "Nature"
+      ]
     },
     {
       "id": "sci-002",
@@ -48,7 +110,12 @@
       ],
       "lat": 48.856,
       "lng": 2.352,
-      "tags": ["GIEC", "attribution", "isotopes", "forçage radiatif"]
+      "tags": [
+        "GIEC",
+        "attribution",
+        "isotopes",
+        "forçage radiatif"
+      ]
     },
     {
       "id": "sci-003",
@@ -70,7 +137,12 @@
       ],
       "lat": 59.913,
       "lng": 10.752,
-      "tags": ["microplastiques", "océan", "ruissellement", "Europe PMC"]
+      "tags": [
+        "microplastiques",
+        "océan",
+        "ruissellement",
+        "Europe PMC"
+      ]
     },
     {
       "id": "sci-004",
@@ -92,7 +164,12 @@
       ],
       "lat": 50.85,
       "lng": 4.351,
-      "tags": ["ACV", "mobilité", "batteries", "PLOS"]
+      "tags": [
+        "ACV",
+        "mobilité",
+        "batteries",
+        "PLOS"
+      ]
     }
   ]
 }

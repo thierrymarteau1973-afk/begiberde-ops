@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:00:00Z",
+  "generated_at": "2026-12-29T10:46:41Z",
   "edition": "operationnel",
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
   "source_policy": "Sources ouvertes uniquement (presse, communiqués préfectoraux et judiciaires). Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
@@ -34,7 +34,12 @@
         "recurrence": "Élevée (3 cas similaires sur 6 mois)",
         "criticite": 4
       },
-      "tags": ["sabotage", "hydraulique", "infrastructure", "modus-operandi"]
+      "tags": [
+        "sabotage",
+        "hydraulique",
+        "infrastructure",
+        "modus-operandi"
+      ]
     },
     {
       "id": "ops-zad-002",
@@ -66,7 +71,12 @@
         "recurrence": "Moyenne",
         "criticite": 3
       },
-      "tags": ["ZAD", "occupation", "chantier", "prévention"]
+      "tags": [
+        "ZAD",
+        "occupation",
+        "chantier",
+        "prévention"
+      ]
     },
     {
       "id": "ops-eco-003",
@@ -98,7 +108,12 @@
         "recurrence": "Modérée (signaux faibles européens)",
         "criticite": 5
       },
-      "tags": ["écoterrorisme", "incendiaire", "infrastructure critique", "sûreté"]
+      "tags": [
+        "écoterrorisme",
+        "incendiaire",
+        "infrastructure critique",
+        "sûreté"
+      ]
     },
     {
       "id": "ops-act-004",
@@ -130,7 +145,12 @@
         "recurrence": "Élevée",
         "criticite": 3
       },
-      "tags": ["action directe", "port", "escalade", "sécurité"]
+      "tags": [
+        "action directe",
+        "port",
+        "escalade",
+        "sécurité"
+      ]
     }
   ]
 }

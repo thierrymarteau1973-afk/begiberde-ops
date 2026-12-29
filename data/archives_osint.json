@@ -1,53 +1,63 @@
 {
-  "generated_at": "2026-12-29T08:00:00Z",
+  "generated_at": "2026-12-29T10:46:41Z",
   "records": [
     {
-      "id": "arch-2026-11-01",
+      "id": "att-64-001",
       "category": "atteintes",
       "visibility": "citoyen",
-      "date": "2026-11-18",
-      "title": "Épisode de mortalité piscicole localisé après ruissellement urbain post-orage dans l'Adour",
-      "summary": "Les analyses de l'OFB pointent une chute brutale d'oxygène dissous liée au débordement d'un bassin d'orage lors de précipitations intenses.",
-      "source": "OFB / Bassin Adour-Garonne",
-      "url": "https://www.ofb.gouv.fr/",
+      "date": "2026-12-29",
+      "title": "Érosion côtière accélérée et recul du trait de côte sur la corniche basque",
+      "summary": "Les fortes houles hivernales fragilisent les falaises de flysch entre Urrugne et Hendaye, nécessitant un suivi géotechnique renforcé et la sécurisation du sentier littoral.",
+      "source": "Observatoire de la Côte de Nouvelle-Aquitaine",
+      "url": "https://www.observatoire-cote-aquitaine.fr/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "Nouvelle-Aquitaine",
         "departement": "Pyrénées-Atlantiques (64)"
       },
-      "lat": 43.493,
-      "lng": -1.474,
-      "tags": ["Adour", "piscicole", "orage", "qualité eau"]
+      "lat": 43.379,
+      "lng": -1.732,
+      "tags": [
+        "littoral",
+        "érosion",
+        "corniche",
+        "flysch"
+      ]
     },
     {
-      "id": "arch-2026-11-02",
+      "id": "ini-64-001",
       "category": "initiatives",
       "visibility": "citoyen",
-      "date": "2026-11-29",
-      "title": "Création d'un atlas participatif des haies bocagères et corridors à chauves-souris en Béarn",
-      "summary": "Plus de 420 km de haies fonctionnelles cartographiés avec les agriculteurs et les associations naturalistes locales.",
-      "source": "CEN Nouvelle-Aquitaine",
-      "url": "https://cen-nouvelle-aquitaine.org/",
+      "date": "2026-12-29",
+      "title": "Restauration de zones humides et continuité piscicole dans le bassin de la Nive",
+      "summary": "Un programme collectif mené avec les communes riveraines et l'Agence de l'eau Adour-Garonne réhabilite 18 hectares de prairies humides favorables au saumon atlantique et aux amphibiens.",
+      "source": "Agence de l'eau Adour-Garonne",
+      "url": "https://eau-grandsudouest.fr/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "Nouvelle-Aquitaine",
         "departement": "Pyrénées-Atlantiques (64)"
       },
-      "lat": 43.295,
-      "lng": -0.371,
-      "tags": ["haies", "bocage", "chiroptères", "Béarn"]
+      "lat": 43.397,
+      "lng": -1.454,
+      "tags": [
+        "zones humides",
+        "Nive",
+        "saumon",
+        "restauration"
+      ]
     },
     {
-      "id": "arch-2026-12-03",
+      "id": "fak-fr-001",
       "category": "fakenews",
       "visibility": "citoyen",
-      "date": "2026-12-10",
-      "title": "Démenti : les compteurs d'eau communicants ne coupent pas l'alimentation à distance sur critère climatique",
-      "summary": "La réglementation française et les fiches techniques des syndicats d'eau confirment que les modules de télérelève servent uniquement à détecter les fuites et mesurer les consommations.",
-      "source": "Eaufrance / Collectivités",
-      "url": "https://www.eaufrance.fr/",
+      "date": "2026-12-29",
+      "title": "Intox : « Les éoliennes consommeraient plus d'électricité qu'elles n'en produisent en hiver »",
+      "summary": "Vérification factuelle : l'autoconsommation auxiliaire d'une éolienne représente moins de 1 % de sa production annuelle ; le temps de retour énergétique complet est de 6 à 12 mois selon l'ADEME et RTE.",
+      "source": "Science Feedback / Climate Feedback",
+      "url": "https://science.feedback.org/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -56,7 +66,719 @@
       },
       "lat": 48.856,
       "lng": 2.352,
-      "tags": ["eau", "télérelève", "intox", "vérification"]
+      "tags": [
+        "fact-checking",
+        "éolien",
+        "énergie",
+        "RTE"
+      ]
+    },
+    {
+      "id": "osint-aea32deacf6d",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Décembre 2026",
+      "summary": "L’article Décembre 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/lettre-recherche-decembre-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-e40533f637e4",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Novembre 2026",
+      "summary": "L’article Novembre 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/lettre-strategie-novembre-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-f7288bb3c7b9",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Octobre 2026",
+      "summary": "L’article Octobre 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/lettre-recherche-octobre-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-b25e373025ab",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Octobre 2026",
+      "summary": "L’article Octobre 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/magazine-octobre-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-64205843a71c",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Juillet 2026",
+      "summary": "L’article Juillet 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/magazine-juillet-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-cc9842c3465a",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Juillet 2026",
+      "summary": "L’article Juillet 2026 est apparu en premier sur ADEME Infos .",
+      "source": "ADEME Actualités",
+      "url": "https://infos.ademe.fr/lettre-strategie-juillet-2026/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "ademe",
+        "initiatives"
+      ]
+    },
+    {
+      "id": "osint-1eaf3f6cfc7c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "6th C3S NCP Forum",
+      "summary": "6th C3S NCP Forum Eva 4th November 2026 Image credit: Image by Magnific About the Forum The 6 th Copernicus Climate Change Service (C3S) National Collaboration Programme (NCP) Forum will take place online on the morning of 9 December 2026. The 6 th C3S NCP Forum will focus on the progress, results and impact of national NCP projects, with project coordinator",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/6th-c3s-ncp-forum",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-bee5bb1ff0c8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "ECMWF and the Copernicus Climate and Atmosphere services at COP31 in Antalya",
+      "summary": "ECMWF and the Copernicus Climate and Atmosphere services at COP31 in Antalya Sonia 2nd November 2026 The European Centre for Medium-Range Weather Forecasts (ECMWF) and the Copernicus services it operates on behalf of the European Commission will be present at COP31 in Antalya, Türkiye. The world comes together on 9 – 20 November 2026 to discuss climate chang",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/ecmwf-and-copernicus-climate-and-atmosphere-services-cop31-antalya",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-c3610ffc4f90",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Processionary caterpillar outbreaks: how Sustax leverages C3S data to assess climate risk",
+      "summary": "Processionary caterpillar outbreaks: how Sustax leverages C3S data to assess climate risk Sonia 11th August 2026 Overview Sustax, the flagship climate platform from Geoskop, is built on a proprietary, peer-reviewed algorithm that transforms data from the Copernicus Climate Change Service (C3S) into standardised, validated, decision-ready climate-intelligence",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/processionary-caterpillar-outbreaks-how-sustax-leverages-c3s-data-assess-climate-risk",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-c22c499a1ae6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Linking landslide activity and ERA-5 hydroclimatic models to pro-active infrastructure management",
+      "summary": "Linking landslide activity and ERA-5 hydroclimatic models to pro-active infrastructure management Sonia 18th June 2026 Overview Communities and industries across the globe require safe and reliable ways to transport resources and waste products. Pipelines are a common transportation mechanism for such products, which include liquids, gases and slurries. As t",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/linking-landslide-activity-and-era-5-hydroclimatic-models-pro-active-infrastructure-management",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-b5a72186fbc7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "3rd C3S NCP Expert Workshop",
+      "summary": "3rd C3S NCP Expert Workshop Eva 10th June 2026 About the workshop The 3 rd C3S National Collaboration Programme (NCP) Expert Workshop took place online on 18 June 2026, from 15:00 to 17:00 CEST. The workshop provided an overview of upcoming Copernicus Climate Change Service (C3S) data and products relevant to agriculture. It also featured an interactive sess",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/3rd-c3s-ncp-expert-workshop",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-2af067138046",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "5th C3S NCP Forum",
+      "summary": "5th C3S NCP Forum Eva 9th April 2026 About the Forum The 5 th Copernicus Climate Change Service (C3S) National Collaboration Programme (NCP) Forum took place on the morning of 3 June 2026, alongside the 9th C3S General Assembly in Budapest, Hungary. Now in its fifth edition, the C3S NCP Forum continued to grow as a key platform for collaboration across the C",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/5th-c3s-ncp-forum",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 50.85,
+      "lng": 4.35,
+      "tags": [
+        "copernicus",
+        "atteintes"
+      ]
+    },
+    {
+      "id": "osint-afff0d1083be",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "The reality of solar geoengineering: science against the conspiracy theories",
+      "summary": "Online claims about controlling the weather and blocking the sun have little to do with reality. Geoengineering today cannot change the climate on a large scale.",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/the-reality-of-solar-geoengineering/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "osint-d95e293f983e",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "YouTube and TikTok rarely act on climate misinformation, even when it breaks their own rules",
+      "summary": "A joint investigation by Science Feedback and Fundación Maldita.es reported more than 300 climate misinformation videos in French and Spanish. YouTube never answered, and TikTok restricted only a small minority of them and overturned none of its decisions on appeal.",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/youtube-tiktok-rarely-act-climate-misinformation-breaks-their-own-rules/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "osint-d16af2199974",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Shedding light on sunscreen myths",
+      "summary": "Sunscreen protects us from the Sun’s harmful UV radiation. But it’s often vilified on social media through false claims that it’s unnecessary or harmful to humans. We debunk some of the most prevalent misinformation narratives in this Insight article.",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/shedding-light-on-sunscreen-myths/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "osint-da207b5fa85d",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "2026’s El Niño may bring storms, heatwaves – and misinformation",
+      "summary": "El Niño doesn’t cause climate change, so why do people claim it does?",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/el-nino-misinformation/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "osint-ee25034e5ef1",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "Wellness influencers claim mainstream medicine ignores natural remedies. They’re wrong",
+      "summary": "Social media posts promoting natural health products propagate the narrative that mainstream medicine disregards natural cures for the sake of profit. But this narrative is flawed and can lead to an incorrect assessment of the risks and benefits of natural health products. We explain in this Insight article.",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/wellness-influencers-wrongly-claim-mainstream-medicine-ignores-natural-remedies/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "osint-09d5f2583b77",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-29",
+      "title": "What is RCP8.5? Unpacking misleading claims about climate scenarios",
+      "summary": "The United Nations and climate scientists haven’t admitted their climate change projections are wrong, contrary to claims from Trump and others",
+      "source": "Science Feedback (Fact-Check Climat)",
+      "url": "https://science.feedback.org/what-is-rcp8-5/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "science-feedback",
+        "fakenews"
+      ]
+    },
+    {
+      "id": "att-33-002",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-28",
+      "title": "Dépassement ponctuel de résidus agricoles détecté dans un affluent de la Garonne",
+      "summary": "Les relevés publics de qualité des eaux de surface signalent une hausse hivernale de nitrates après les pluies soutenues, affectant la microfaune aquatique locale.",
+      "source": "Eaufrance / Naïades",
+      "url": "https://naiades.eaufrance.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.837,
+      "lng": -0.579,
+      "tags": [
+        "eau",
+        "nitrates",
+        "biodiversité aquatique"
+      ]
+    },
+    {
+      "id": "att-br-005",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-28",
+      "title": "Les alertes satellites mettent en évidence des foyers de dégradation forestière dans le sud de l'Amazonie",
+      "summary": "Les données satellites ouvertes de Global Forest Watch montrent une fragmentation accrue de la canopée le long des pistes forestières secondaires, nécessitant un suivi renforcé des aires protégées.",
+      "source": "Global Forest Watch",
+      "url": "https://www.globalforestwatch.org/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "Rondônia",
+        "departement": "Porto Velho"
+      },
+      "lat": -8.761,
+      "lng": -63.903,
+      "tags": [
+        "déforestation",
+        "satellite",
+        "Amazonie",
+        "canopée"
+      ]
+    },
+    {
+      "id": "ini-es-002",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-28",
+      "title": "Le corridor transfrontalier pyrénéen étend la reforestation en chênes et hêtres indigènes",
+      "summary": "Des communes du Guipuscoa et des Pyrénées-Atlantiques coordonnent des parcelles forestières mélangées plus résilientes aux incendies et aux sécheresses prolongées.",
+      "source": "Observatoire Pyrénéen du Changement Climatique (OPCC)",
+      "url": "https://www.opcc-ctp.org/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Espagne",
+        "region": "Pays Basque (Euskadi)",
+        "departement": "Gipuzkoa"
+      },
+      "lat": 43.185,
+      "lng": -2.012,
+      "tags": [
+        "Pyrénées",
+        "reforestation",
+        "corridor écologique"
+      ]
+    },
+    {
+      "id": "ops-sab-001",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "tactical_type": "sabotage",
+      "date": "2026-12-28",
+      "title": "Dégradation nocturne d'une station de pompage et d'armoires électriques agricoles (communiqué presse)",
+      "summary": "Synthèse OSINT de presse régionale : sectionnement de câbles d'alimentation et mise hors service de capteurs hydrauliques sur un ouvrage d'irrigation. Enquête ouverte par le parquet territorialement compétent.",
+      "source": "Veille presse régionale / Communiqué parquet",
+      "url": "https://www.interieur.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Deux-Sèvres (79)"
+      },
+      "lat": 46.232,
+      "lng": -0.456,
+      "tags": [
+        "sabotage",
+        "hydraulique",
+        "infrastructure",
+        "modus-operandi"
+      ]
+    },
+    {
+      "id": "att-40-003",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-27",
+      "title": "Dépérissement parasitaire sur des parcelles de pins maritimes fragilisées par les sécheresses",
+      "summary": "Le Département de la Santé des Forêts observe une vulnérabilité accrue des peuplements monospécifiques landais face aux scolytes après plusieurs étés déficitaires en eau.",
+      "source": "Ministère de l'Agriculture — DSF",
+      "url": "https://agriculture.gouv.fr/la-sante-des-forets",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Landes (40)"
+      },
+      "lat": 44.015,
+      "lng": -0.896,
+      "tags": [
+        "forêt",
+        "scolytes",
+        "pin maritime",
+        "sécheresse"
+      ]
+    },
+    {
+      "id": "ini-31-003",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-27",
+      "title": "Déploiement d'ombrières photovoltaïques couplées à la désimperméabilisation urbaine à Toulouse",
+      "summary": "Le projet associe production électrique renouvelable locale, infiltration directe des eaux pluviales et îlots de fraîcheur végétalisés sur d'anciennes friches bitumées.",
+      "source": "ADEME Occitanie",
+      "url": "https://occitanie.ademe.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Haute-Garonne (31)"
+      },
+      "lat": 43.604,
+      "lng": 1.444,
+      "tags": [
+        "solaire",
+        "désimperméabilisation",
+        "îlots de fraîcheur"
+      ]
+    },
+    {
+      "id": "fak-us-002",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-27",
+      "title": "Vérification : Un graphique viral tronque la série satellitaire pour nier la tendance au réchauffement",
+      "summary": "En recadrant une fenêtre de 8 ans centrée sur un pic El Niño et en omettant la période 1979-2026, la publication virale masque la tendance statistiquement significative confirmée par la NOAA, la NASA et Copernicus.",
+      "source": "AFP Factuel / Copernicus C3S",
+      "url": "https://climate.copernicus.eu/",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "District of Columbia",
+        "departement": "Washington"
+      },
+      "lat": 38.907,
+      "lng": -77.036,
+      "tags": [
+        "désinformation",
+        "graphique tronqué",
+        "Copernicus",
+        "température"
+      ]
+    },
+    {
+      "id": "ops-zad-002",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "tactical_type": "zad",
+      "date": "2026-12-27",
+      "title": "Appel public à rassemblement prolongé contre un tracé d'infrastructure routière",
+      "summary": "Recensement OSINT d'appels ouverts sur des agendas militants évoquant l'installation de structures temporaires et le blocage symbolique d'engins de chantier. Vigilance incendie et sécurité des riverains signalée.",
+      "source": "Veille OSINT presse & arrêtés préfectoraux",
+      "url": "https://www.prefectures-regions.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Tarn (81)"
+      },
+      "lat": 43.651,
+      "lng": 2.084,
+      "tags": [
+        "ZAD",
+        "occupation",
+        "chantier",
+        "prévention"
+      ]
+    },
+    {
+      "id": "att-29-004",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-12-26",
+      "title": "Échouages hivernaux de cétacés suivis le long de la façade atlantique",
+      "summary": "Le réseau national d'échouages (Pelagis) renforce le suivi des captures accidentelles et de l'état sanitaire des dauphins communs en mer d'Iroise et dans le golfe de Gascogne.",
+      "source": "Observatoire Pelagis — La Rochelle Université / CNRS",
+      "url": "https://www.observatoire-pelagis.cnrs.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Finistère (29)"
+      },
+      "lat": 48.204,
+      "lng": -4.486,
+      "tags": [
+        "cétacés",
+        "golfe de Gascogne",
+        "faune marine"
+      ]
+    },
+    {
+      "id": "fak-64-003",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-26",
+      "title": "Rumeur infondée sur une prétendue fermeture permanente de toutes les réserves naturelles du Sud-Ouest",
+      "summary": "Une publication virale confond un arrêté préfectoral temporaire de protection de nidification sur un secteur balisé avec une interdiction générale d'accès au littoral et aux sentiers.",
+      "source": "Préfecture / OFB Nouvelle-Aquitaine",
+      "url": "https://www.ofb.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.483,
+      "lng": -1.558,
+      "tags": [
+        "rumeur",
+        "arrêté",
+        "nidification",
+        "OFB"
+      ]
+    },
+    {
+      "id": "ini-ke-004",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-12-25",
+      "title": "Des pépinières communautaires de mangroves restaurent les puits de carbone côtiers à Lamu",
+      "summary": "Les coopératives côtières locales ont planté plus de 150 000 propagules de mangroves tout en suivant la reprise des nurseries de poissons juvéniles via des carnets ouverts de biodiversité.",
+      "source": "UNEP — UN Decade on Ecosystem Restoration",
+      "url": "https://www.decadeonrestoration.org/",
+      "geo": {
+        "continent": "Afrique",
+        "pays": "Kenya",
+        "region": "Côte",
+        "departement": "Lamu"
+      },
+      "lat": -2.271,
+      "lng": 40.902,
+      "tags": [
+        "mangroves",
+        "carbone bleu",
+        "restauration côtière"
+      ]
+    },
+    {
+      "id": "ops-eco-003",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "tactical_type": "ecoterrorisme",
+      "date": "2026-12-24",
+      "title": "Alerte OSINT européenne : dégradation coordonnée de transformateurs sur un site industriel",
+      "summary": "Synthèse issue d'un bulletin ouvert européen sur la sûreté des infrastructures critiques : utilisation d'engins incendiaires artisanaux sur des coffrets de raccordement en périphérie d'un site cimentier.",
+      "source": "Synthèse OSINT sûreté infrastructures (sources presse UE)",
+      "url": "https://www.europol.europa.eu/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.764,
+      "lng": 4.835,
+      "tags": [
+        "écoterrorisme",
+        "incendiaire",
+        "infrastructure critique",
+        "sûreté"
+      ]
+    },
+    {
+      "id": "ops-act-004",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "tactical_type": "action_directe",
+      "date": "2026-12-22",
+      "title": "Intrusion revendiquée sur un terminal portuaire de vrac — risque chute et sécurité maritime",
+      "summary": "Action directe médiatisée avec escalade de portiques et déploiement de banderoles, entraînant l'arrêt préventif de la manutention par mesure de sécurité pour les personnes.",
+      "source": "Presse maritime ouverte",
+      "url": "https://www.mer.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.519,
+      "lng": -1.517,
+      "tags": [
+        "action directe",
+        "port",
+        "escalade",
+        "sécurité"
+      ]
     },
     {
       "id": "arch-2026-12-04",
@@ -75,7 +797,36 @@
       },
       "lat": 46.204,
       "lng": 6.143,
-      "tags": ["albédo", "forêts", "GIEC", "peer-reviewed"]
+      "tags": [
+        "albédo",
+        "forêts",
+        "GIEC",
+        "peer-reviewed"
+      ]
+    },
+    {
+      "id": "arch-2026-12-03",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-10",
+      "title": "Démenti : les compteurs d'eau communicants ne coupent pas l'alimentation à distance sur critère climatique",
+      "summary": "La réglementation française et les fiches techniques des syndicats d'eau confirment que les modules de télérelève servent uniquement à détecter les fuites et mesurer les consommations.",
+      "source": "Eaufrance / Collectivités",
+      "url": "https://www.eaufrance.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": [
+        "eau",
+        "télérelève",
+        "intox",
+        "vérification"
+      ]
     },
     {
       "id": "arch-2026-12-05",
@@ -95,7 +846,60 @@
       },
       "lat": 44.658,
       "lng": -0.785,
-      "tags": ["sabotage", "pylône", "capteur", "archive-ops"]
+      "tags": [
+        "sabotage",
+        "pylône",
+        "capteur",
+        "archive-ops"
+      ]
+    },
+    {
+      "id": "arch-2026-11-02",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-11-29",
+      "title": "Création d'un atlas participatif des haies bocagères et corridors à chauves-souris en Béarn",
+      "summary": "Plus de 420 km de haies fonctionnelles cartographiés avec les agriculteurs et les associations naturalistes locales.",
+      "source": "CEN Nouvelle-Aquitaine",
+      "url": "https://cen-nouvelle-aquitaine.org/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.295,
+      "lng": -0.371,
+      "tags": [
+        "haies",
+        "bocage",
+        "chiroptères",
+        "Béarn"
+      ]
+    },
+    {
+      "id": "arch-2026-11-01",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-11-18",
+      "title": "Épisode de mortalité piscicole localisé après ruissellement urbain post-orage dans l'Adour",
+      "summary": "Les analyses de l'OFB pointent une chute brutale d'oxygène dissous liée au débordement d'un bassin d'orage lors de précipitations intenses.",
+      "source": "OFB / Bassin Adour-Garonne",
+      "url": "https://www.ofb.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.493,
+      "lng": -1.474,
+      "tags": [
+        "Adour",
+        "piscicole",
+        "orage",
+        "qualité eau"
+      ]
     }
   ]
 }
