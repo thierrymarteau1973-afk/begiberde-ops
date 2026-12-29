@@ -86,11 +86,12 @@ kbd {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
-  padding: 8px 14px;
+  gap: 8px;
+  padding: 6px 12px;
   background: var(--bg-deep);
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
+  flex-wrap: wrap;
 }
 
 .brand-cluster {
@@ -104,16 +105,23 @@ kbd {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 42px;
-  height: 42px;
+  gap: 6px;
+  min-width: 42px;
+  height: 38px;
+  padding: 0 10px;
   border-radius: 10px;
   background: var(--surface);
   border: 2px solid var(--sky);
   color: var(--text);
-  font-size: 20px;
+  font-size: 18px;
   cursor: pointer;
   flex-shrink: 0;
   transition: background 0.15s, box-shadow 0.15s, transform 0.08s;
+}
+.a11y-speaker-label {
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
 }
 .btn-a11y-speaker:hover {
   background: #162B47;
@@ -122,6 +130,7 @@ kbd {
 .btn-a11y-speaker.speaking {
   background: rgba(16, 185, 129, 0.25);
   border-color: var(--emerald);
+  color: #A7F3D0;
   box-shadow: 0 0 16px rgba(16, 185, 129, 0.6);
 }
 .auth-a11y-speaker {
@@ -297,8 +306,8 @@ kbd {
 .controls-bar {
   display: flex;
   align-items: center;
-  gap: 12px;
-  padding: 8px 14px;
+  gap: 8px;
+  padding: 6px 12px;
   background: var(--bg-deep);
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
@@ -308,8 +317,8 @@ kbd {
 .alerts-stack {
   display: flex;
   flex-direction: column;
-  gap: 5px;
-  min-width: 215px;
+  gap: 4px;
+  min-width: 195px;
 }
 
 .btn-alert-absolute {
@@ -350,7 +359,7 @@ kbd {
 .filters-grid {
   display: flex;
   align-items: flex-end;
-  gap: 8px;
+  gap: 6px;
   flex: 1;
   flex-wrap: wrap;
 }
@@ -359,7 +368,7 @@ kbd {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  min-width: 126px;
+  min-width: 102px;
   flex: 1;
 }
 .filter-field label {
@@ -386,7 +395,8 @@ select:focus, input:focus, textarea:focus {
   outline: 2px solid var(--cyan);
   outline-offset: 1px;
 }
-select:disabled { opacity: 0.5; cursor: not-allowed; }
+select { cursor: pointer; }
+select:disabled { opacity: 0.7; cursor: pointer; }
 
 .filter-actions {
   display: flex;
@@ -477,15 +487,24 @@ select:disabled { opacity: 0.5; cursor: not-allowed; }
 
 .map-pane {
   position: relative;
+  width: 100%;
   height: 100%;
+  min-height: 400px;
   background: #060B16;
   border-right: 1px solid var(--border);
+  overflow: hidden;
 }
 
 .map-canvas {
   width: 100%;
   height: 100%;
+  min-height: 400px;
   z-index: 1;
+}
+
+/* Repli sombre automatique si bascule sur les tuiles OpenStreetMap standard */
+.map-canvas.osm-dark-fallback .leaflet-tile-pane {
+  filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%);
 }
 
 .map-overlay-top {
@@ -936,8 +955,24 @@ select:disabled { opacity: 0.5; cursor: not-allowed; }
   border: 1px solid #334155;
 }
 
-/* Responsive mobile / tablette */
-@media (max-width: 1024px) {
+/* Écrans zoomés / faible hauteur : garantit une carte toujours grande et visible */
+@media (max-height: 700px) {
+  html, body { overflow-y: auto; height: auto; min-height: 100%; }
+  .workspace-split { min-height: 520px; }
+  .map-pane, .map-canvas { min-height: 520px; }
+}
+
+/* Écrans desktop compacts ou zoom accessibilité (125-150 %) : conserver le Split View côte à côte */
+@media (max-width: 1180px) and (min-width: 761px) {
+  .workspace-split {
+    grid-template-columns: 64% 6px calc(36% - 6px);
+  }
+  .btn { padding: 5px 8px; font-size: 11.5px; }
+  .filter-field { min-width: 92px; }
+}
+
+/* Responsive mobile / tablette étroite uniquement */
+@media (max-width: 760px) {
   html, body { overflow: auto; height: auto; }
   .workspace-split {
     grid-template-columns: 1fr !important;
@@ -945,7 +980,7 @@ select:disabled { opacity: 0.5; cursor: not-allowed; }
     overflow: visible;
   }
   .split-resizer { display: none; }
-  .map-pane { height: 460px; border-right: none; border-bottom: 1px solid var(--border); }
+  .map-pane, .map-canvas { height: 460px; min-height: 460px; border-right: none; border-bottom: 1px solid var(--border); }
   .tabs-pane { height: auto; }
   .search-grid, .form-row { grid-template-columns: 1fr; }
 }

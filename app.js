@@ -79,7 +79,133 @@ window.BegiApp = (() => {
               center: [45.5, 4.8],
               zoom: 7,
               departements: {
-                "Rhône (69)": { bounds: [[45.45, 4.24], [46.31, 5.16]], center: [45.76, 4.83], zoom: 10 }
+                "Rhône (69)": { bounds: [[45.45, 4.24], [46.31, 5.16]], center: [45.76, 4.83], zoom: 10 },
+                "Isère (38)": { bounds: [[44.70, 4.74], [45.88, 6.36]], center: [45.26, 5.58], zoom: 9 }
+              }
+            },
+            "Provence-Alpes-Côte d'Azur": {
+              bounds: [[42.98, 4.23], [45.13, 7.72]],
+              center: [43.95, 6.0],
+              zoom: 7,
+              departements: {
+                "Bouches-du-Rhône (13)": { bounds: [[43.16, 4.23], [43.92, 5.82]], center: [43.53, 5.09], zoom: 9 },
+                "Var (83)": { bounds: [[42.98, 5.65], [43.80, 6.94]], center: [43.40, 6.24], zoom: 9 },
+                "Alpes-Maritimes (06)": { bounds: [[43.48, 6.63], [44.36, 7.72]], center: [43.93, 7.12], zoom: 9 }
+              }
+            },
+            "Pays de la Loire": {
+              bounds: [[46.27, -2.56], [48.57, 0.92]],
+              center: [47.48, -0.82],
+              zoom: 7,
+              departements: {
+                "Loire-Atlantique (44)": { bounds: [[46.86, -2.56], [47.84, -0.92]], center: [47.35, -1.70], zoom: 9 },
+                "Vendée (85)": { bounds: [[46.27, -2.40], [47.09, -0.54]], center: [46.67, -1.43], zoom: 9 }
+              }
+            },
+            "Normandie": {
+              bounds: [[48.18, -1.95], [50.07, 1.80]],
+              center: [49.18, 0.0],
+              zoom: 7,
+              departements: {
+                "Seine-Maritime (76)": { bounds: [[49.24, 0.07], [50.07, 1.79]], center: [49.65, 1.03], zoom: 9 },
+                "Calvados (14)": { bounds: [[48.75, -1.16], [49.43, 0.45]], center: [49.10, -0.37], zoom: 9 }
+              }
+            },
+            "Hauts-de-France": {
+              bounds: [[48.84, 1.38], [51.09, 4.26]],
+              center: [49.97, 2.82],
+              zoom: 7,
+              departements: {
+                "Nord (59)": { bounds: [[49.97, 2.07], [51.09, 4.23]], center: [50.53, 3.15], zoom: 9 },
+                "Pas-de-Calais (62)": { bounds: [[50.02, 1.55], [51.01, 3.19]], center: [50.50, 2.35], zoom: 9 }
+              }
+            },
+            "Grand Est": {
+              bounds: [[47.42, 3.38], [49.61, 8.23]],
+              center: [48.68, 5.80],
+              zoom: 7,
+              departements: {
+                "Bas-Rhin (67)": { bounds: [[48.12, 6.94], [49.08, 8.23]], center: [48.60, 7.60], zoom: 9 },
+                "Moselle (57)": { bounds: [[48.53, 5.89], [49.52, 7.64]], center: [49.04, 6.66], zoom: 9 }
+              }
+            },
+            "Bourgogne-Franche-Comté": {
+              bounds: [[46.16, 2.84], [48.40, 7.14]],
+              center: [47.28, 4.99],
+              zoom: 7,
+              departements: {
+                "Côte-d'Or (21)": { bounds: [[46.90, 4.06], [48.03, 5.52]], center: [47.42, 4.78], zoom: 9 }
+              }
+            },
+            "Centre-Val de Loire": {
+              bounds: [[46.35, 0.05], [48.94, 3.13]],
+              center: [47.65, 1.65],
+              zoom: 7,
+              departements: {
+                "Loiret (45)": { bounds: [[47.48, 1.51], [48.34, 3.13]], center: [47.91, 2.32], zoom: 9 }
+              }
+            },
+            "Corse": {
+              bounds: [[41.33, 8.54], [43.03, 9.56]],
+              center: [42.15, 9.05],
+              zoom: 8,
+              departements: {
+                "Corse-du-Sud (2A)": { bounds: [[41.33, 8.54], [42.38, 9.41]], center: [41.86, 8.98], zoom: 9 },
+                "Haute-Corse (2B)": { bounds: [[41.85, 8.57], [43.03, 9.56]], center: [42.44, 9.21], zoom: 9 }
+              }
+            },
+            "Guadeloupe (DOM)": {
+              bounds: [[15.80, -61.85], [16.52, -61.00]],
+              center: [16.25, -61.55],
+              zoom: 9,
+              departements: {
+                "Guadeloupe (971)": { bounds: [[15.80, -61.85], [16.52, -61.00]], center: [16.25, -61.55], zoom: 10 }
+              }
+            },
+            "Martinique (DOM)": {
+              bounds: [[14.38, -61.24], [14.89, -60.80]],
+              center: [14.64, -61.02],
+              zoom: 10,
+              departements: {
+                "Martinique (972)": { bounds: [[14.38, -61.24], [14.89, -60.80]], center: [14.64, -61.02], zoom: 10 }
+              }
+            },
+            "Guyane (DOM)": {
+              bounds: [[2.10, -54.62], [5.76, -51.60]],
+              center: [3.93, -53.13],
+              zoom: 7,
+              departements: {
+                "Guyane (973)": { bounds: [[2.10, -54.62], [5.76, -51.60]], center: [3.93, -53.13], zoom: 7 }
+              }
+            },
+            "La Réunion (DOM)": {
+              bounds: [[-21.40, 55.20], [-20.86, 55.85]],
+              center: [-21.11, 55.53],
+              zoom: 10,
+              departements: {
+                "La Réunion (974)": { bounds: [[-21.40, 55.20], [-20.86, 55.85]], center: [-21.11, 55.53], zoom: 10 }
+              }
+            },
+            "Mayotte (DOM)": {
+              bounds: [[-13.02, 45.01], [-12.63, 45.32]],
+              center: [-12.83, 45.17],
+              zoom: 11,
+              departements: {
+                "Mayotte (976)": { bounds: [[-13.02, 45.01], [-12.63, 45.32]], center: [-12.83, 45.17], zoom: 11 }
+              }
+            },
+            "Outre-mer — Collectivités (COM / TOM)": {
+              bounds: [[-27.90, -178.20], [47.15, 168.20]],
+              center: [-17.68, -149.41],
+              zoom: 3,
+              departements: {
+                "Saint-Pierre-et-Miquelon (975)": { bounds: [[46.74, -56.42], [47.15, -56.12]], center: [46.89, -56.32], zoom: 10 },
+                "Saint-Barthélemy (977)": { bounds: [[17.87, -62.88], [17.93, -62.78]], center: [17.90, -62.83], zoom: 12 },
+                "Saint-Martin (978)": { bounds: [[18.04, -63.16], [18.13, -63.00]], center: [18.08, -63.06], zoom: 12 },
+                "Wallis-et-Futuna (986)": { bounds: [[-14.37, -178.20], [-13.18, -176.10]], center: [-13.77, -177.15], zoom: 8 },
+                "Polynésie française (987)": { bounds: [[-27.90, -154.80], [-7.80, -134.90]], center: [-17.68, -149.41], zoom: 6 },
+                "Nouvelle-Calédonie (988)": { bounds: [[-22.75, 163.50], [-19.50, 168.20]], center: [-21.25, 165.45], zoom: 7 },
+                "Terres australes et antarctiques françaises (984)": { bounds: [[-50.10, 50.00], [-37.70, 77.70]], center: [-49.35, 69.35], zoom: 5 }
               }
             }
           }
@@ -323,7 +449,13 @@ window.BegiApp = (() => {
         state.activeTab = "atteintes";
       }
       state.filters = Object.assign(state.filters, snap.filters || {});
-      state.mapView = snap.mapView || state.mapView;
+      const mv = snap.mapView;
+      if (mv && Number.isFinite(mv.lat) && Number.isFinite(mv.lng) && Number.isFinite(mv.zoom) &&
+          mv.lat >= -80 && mv.lat <= 80 && mv.lng >= -180 && mv.lng <= 180 && mv.zoom >= 2 && mv.zoom <= 18) {
+        state.mapView = mv;
+      } else {
+        state.mapView = { lat: 46.6, lng: 2.2, zoom: 6 };
+      }
       state.publicItems = snap.publicItems;
       state.opsItems = state.edition === "operationnel" ? (snap.opsItems || []) : [];
       state.rssHealth = state.user.isModerator ? snap.rssHealth : null;
@@ -431,16 +563,62 @@ window.BegiApp = (() => {
     renderMapMarkers();
   }
 
+  let leafletFallbackLoading = false;
+  let mapResizeObserver = null;
+
+  function loadLeafletFallbackFromJsDelivr() {
+    if (leafletFallbackLoading) return;
+    leafletFallbackLoading = true;
+    const css = document.createElement("link");
+    css.rel = "stylesheet";
+    css.href = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css";
+    document.head.appendChild(css);
+
+    const script = document.createElement("script");
+    script.src = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";
+    script.crossOrigin = "";
+    script.onload = () => {
+      leafletFallbackLoading = false;
+      initLeafletMap();
+    };
+    script.onerror = () => {
+      leafletFallbackLoading = false;
+      const el = document.getElementById("mapCanvas");
+      if (el) {
+        el.innerHTML = `<div style="padding:20px;color:#F8FAFC;font-size:14px;">⚠️ Impossible de charger la librairie cartographique (mode hors-ligne ou réseau bloqué). Vérifiez votre connexion puis appuyez sur <strong>F5</strong>.</div>`;
+      }
+    };
+    document.head.appendChild(script);
+  }
+
+  function scheduleMapSizeRefresh() {
+    if (!leafletMap) return;
+    requestAnimationFrame(() => leafletMap?.invalidateSize({ animate: false }));
+    setTimeout(() => leafletMap?.invalidateSize({ animate: false }), 160);
+    setTimeout(() => leafletMap?.invalidateSize({ animate: false }), 600);
+  }
+
   function initLeafletMap() {
     useGoogleMaps = false;
-    if (leafletMap) return;
-    if (!window.L) {
-      document.getElementById("mapCanvas").innerHTML = `<div style="padding:20px;color:#94A3B8;">Carte hors-ligne en attente de tuiles réseau.</div>`;
+    if (leafletMap) {
+      scheduleMapSizeRefresh();
       return;
     }
+    const mapEl = document.getElementById("mapCanvas");
+    if (!mapEl) return;
+    if (!window.L) {
+      mapEl.innerHTML = `<div style="padding:20px;color:#94A3B8;">Chargement de la carte de France (miroir de secours)...</div>`;
+      loadLeafletFallbackFromJsDelivr();
+      return;
+    }
+    mapEl.innerHTML = "";
+    const lat = Number.isFinite(state.mapView?.lat) ? state.mapView.lat : 46.6;
+    const lng = Number.isFinite(state.mapView?.lng) ? state.mapView.lng : 2.2;
+    const zoom = Number.isFinite(state.mapView?.zoom) ? state.mapView.zoom : 6;
+
     leafletMap = L.map("mapCanvas", {
-      center: [state.mapView.lat, state.mapView.lng],
-      zoom: state.mapView.zoom,
+      center: [lat, lng],
+      zoom,
       minZoom: 2,
       maxZoom: 18,
       zoomControl: true,
@@ -452,12 +630,33 @@ window.BegiApp = (() => {
       worldCopyJump: true
     });
     leafletMap.scrollWheelZoom.enable();
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+
+    const cartoLayer = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
       attribution: "&copy; OpenStreetMap &copy; CARTO",
       subdomains: "abcd",
       maxZoom: 19,
       crossOrigin: true
     }).addTo(leafletMap);
+
+    // Bascule automatique vers OpenStreetMap en mode sombre si les tuiles CARTO échouent
+    let cartoLoaded = 0;
+    let cartoErrors = 0;
+    let switchedToOsmFallback = false;
+    cartoLayer.on("tileload", () => { cartoLoaded += 1; });
+    cartoLayer.on("tileerror", () => {
+      cartoErrors += 1;
+      if (!switchedToOsmFallback && cartoLoaded === 0 && cartoErrors >= 4) {
+        switchedToOsmFallback = true;
+        leafletMap.removeLayer(cartoLayer);
+        mapEl.classList.add("osm-dark-fallback");
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+          attribution: "&copy; OpenStreetMap contributors",
+          maxZoom: 19
+        }).addTo(leafletMap);
+        const badge = document.getElementById("mapEngineBadge");
+        if (badge) badge.textContent = "Moteur : OpenStreetMap Sombre (Secours)";
+      }
+    });
 
     // Clustering intelligent si Leaflet.markercluster est chargé, sinon LayerGroup standard
     markersLayer = (typeof L.markerClusterGroup === "function")
@@ -466,8 +665,18 @@ window.BegiApp = (() => {
     heatmapLayer = L.layerGroup().addTo(leafletMap);
     maskLayer = L.layerGroup().addTo(leafletMap);
     document.getElementById("mapEngineBadge").textContent = "Moteur : Leaflet / OSM Sombre (Gratuit)";
+
+    if (typeof ResizeObserver === "function" && !mapResizeObserver) {
+      mapResizeObserver = new ResizeObserver(() => {
+        leafletMap?.invalidateSize({ animate: false });
+      });
+      mapResizeObserver.observe(mapEl);
+    }
+    window.addEventListener("resize", () => leafletMap?.invalidateSize({ animate: false }));
+
     renderMapMarkers();
     updateGeoJsonMask();
+    scheduleMapSizeRefresh();
   }
 
   function getMapCenterZoom() {
@@ -643,11 +852,33 @@ window.BegiApp = (() => {
     `;
   }
 
-  // ---------- FILTRES GÉOGRAPHIQUES EN CASCADE ----------
+  // ---------- FILTRES GÉOGRAPHIQUES EN CASCADE (TOUJOURS ACCESSIBLES, SANS VERROUILLAGE) ----------
+  function findGeoParents({ pays = "", region = "", departement = "" }) {
+    for (const [cName, cNode] of Object.entries(GEO_TREE)) {
+      for (const [pName, pNode] of Object.entries(cNode.pays || {})) {
+        if (pays && pName === pays) {
+          return { continent: cName, pays: pName };
+        }
+        for (const [rName, rNode] of Object.entries(pNode.regions || {})) {
+          if (region && rName === region) {
+            return { continent: cName, pays: pName, region: rName };
+          }
+          for (const dName of Object.keys(rNode.departements || {})) {
+            if (departement && dName === departement) {
+              return { continent: cName, pays: pName, region: rName, departement: dName };
+            }
+          }
+        }
+      }
+    }
+    return {};
+  }
+
   function populateGeoDropdowns() {
     const contSel = document.getElementById("geoContinent");
     contSel.innerHTML = `<option value="">Tous continents</option>` +
       Object.keys(GEO_TREE).map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+    syncFilterControlsFromState();
   }
 
   function syncFilterControlsFromState() {
@@ -673,41 +904,66 @@ window.BegiApp = (() => {
 
   function updateCascadePays() {
     const paysSel = document.getElementById("geoPays");
-    const node = GEO_TREE[state.filters.continent];
-    if (!node) {
-      paysSel.innerHTML = `<option value="">Tous pays</option>`;
-      paysSel.disabled = true;
-      return;
-    }
     paysSel.disabled = false;
+    const list = [];
+    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
+    continents.forEach((cName) => {
+      const cNode = GEO_TREE[cName];
+      if (!cNode?.pays) return;
+      Object.keys(cNode.pays).forEach((p) => {
+        if (!list.includes(p)) list.push(p);
+      });
+    });
     paysSel.innerHTML = `<option value="">Tous pays</option>` +
-      Object.keys(node.pays).map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
+      list.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
   }
 
   function updateCascadeRegion() {
     const regSel = document.getElementById("geoRegion");
-    const node = GEO_TREE[state.filters.continent]?.pays?.[state.filters.pays];
-    if (!node) {
-      regSel.innerHTML = `<option value="">Toutes régions</option>`;
-      regSel.disabled = true;
-      return;
-    }
     regSel.disabled = false;
+    const list = [];
+    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
+    continents.forEach((cName) => {
+      const cNode = GEO_TREE[cName];
+      const paysList = state.filters.pays
+        ? (cNode?.pays?.[state.filters.pays] ? [state.filters.pays] : [])
+        : Object.keys(cNode?.pays || {});
+      paysList.forEach((pName) => {
+        const pNode = cNode.pays[pName];
+        Object.keys(pNode?.regions || {}).forEach((r) => {
+          if (!list.includes(r)) list.push(r);
+        });
+      });
+    });
     regSel.innerHTML = `<option value="">Toutes régions</option>` +
-      Object.keys(node.regions).map((r) => `<option value="${escapeHtml(r)}">${escapeHtml(r)}</option>`).join("");
+      list.map((r) => `<option value="${escapeHtml(r)}">${escapeHtml(r)}</option>`).join("");
   }
 
   function updateCascadeDepartement() {
     const depSel = document.getElementById("geoDepartement");
-    const node = GEO_TREE[state.filters.continent]?.pays?.[state.filters.pays]?.regions?.[state.filters.region];
-    if (!node) {
-      depSel.innerHTML = `<option value="">Tous départements</option>`;
-      depSel.disabled = true;
-      return;
-    }
     depSel.disabled = false;
+    const list = [];
+    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
+    continents.forEach((cName) => {
+      const cNode = GEO_TREE[cName];
+      const paysList = state.filters.pays
+        ? (cNode?.pays?.[state.filters.pays] ? [state.filters.pays] : [])
+        : Object.keys(cNode?.pays || {});
+      paysList.forEach((pName) => {
+        const pNode = cNode.pays[pName];
+        const regList = state.filters.region
+          ? (pNode?.regions?.[state.filters.region] ? [state.filters.region] : [])
+          : Object.keys(pNode?.regions || {});
+        regList.forEach((rName) => {
+          const rNode = pNode.regions[rName];
+          Object.keys(rNode?.departements || {}).forEach((d) => {
+            if (!list.includes(d)) list.push(d);
+          });
+        });
+      });
+    });
     depSel.innerHTML = `<option value="">Tous départements</option>` +
-      Object.keys(node.departements).map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
+      list.map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
   }
 
   function getSelectedGeoNode() {
@@ -833,6 +1089,7 @@ window.BegiApp = (() => {
     renderTicker(items);
     renderMapMarkers();
     updateGeoJsonMask();
+    scheduleMapSizeRefresh();
   }
 
   function renderTicker(items) {
@@ -1325,7 +1582,7 @@ window.BegiApp = (() => {
               <tr><td><kbd>F</kbd></td><td>Ouvrir « Alerte faune / divagation » (au niveau départemental)</td></tr>
               <tr><td><kbd>Z</kbd></td><td>Centrer / zoomer sur la sélection géographique et le masque GeoJSON</td></tr>
               <tr><td><kbd>M</kbd></td><td>Basculer l'affichage étendu de la carte</td></tr>
-              <tr><td><kbd>S</kbd></td><td>Lancer ou arrêter la synthèse vocale (Web Speech API)</td></tr>
+              <tr><td><kbd>S</kbd></td><td>Activer / désactiver l'annonce vocale au survol de la souris</td></tr>
               <tr><td><kbd>D</kbd></td><td>Basculer le contraste sombre renforcé</td></tr>
               <tr><td><kbd>R</kbd></td><td>Réinitialiser tous les filtres géographiques et thématiques</td></tr>
               <tr><td><kbd>Espace</kbd></td><td>Mettre en pause / reprendre le News Ticker</td></tr>
@@ -1347,46 +1604,77 @@ window.BegiApp = (() => {
   }
 
   // ---------- SYNTHÈSE VOCALE NATURELLE & ACCESSIBILITÉ HAUT-PARLEUR (Web Speech API) ----------
+  const A11Y_HOVER_STORAGE_KEY = "begiberde_a11y_hover_v1";
   let a11yHoverMode = false;
+  try {
+    a11yHoverMode = localStorage.getItem(A11Y_HOVER_STORAGE_KEY) === "1";
+  } catch { /* ignore */ }
   let lastHoveredEl = null;
   let hoverSpeakTimer = null;
   let preferredFrVoice = null;
+  let preferredLocalFrVoice = null;
+  const activeUtterances = new Set();
 
-  function pickNaturalFrenchVoice() {
+  function pickNaturalFrenchVoice(preferLocal = false) {
     if (!("speechSynthesis" in window)) return null;
     const voices = window.speechSynthesis.getVoices() || [];
     const frVoices = voices.filter((v) => /^fr(-|_)?/i.test(v.lang));
     if (!frVoices.length) return null;
-    // Priorité aux voix neuronales / naturelles (Edge/Chrome Natural, Google français, Denise/Henri/Vivienne)
-    const priorityPatterns = [
-      /natural|neural/i,
-      /google\s+fran[cç]ais/i,
-      /denise|henri|vivienne|remy|eloise|brigitte/i,
-      /thomas|am[eé]lie|audrey|julie/i
-    ];
-    for (const pat of priorityPatterns) {
-      const found = frVoices.find((v) => pat.test(v.name));
-      if (found) {
-        preferredFrVoice = found;
-        return found;
+
+    const localFrVoices = frVoices.filter((v) => v.localService);
+    const searchPools = preferLocal && localFrVoices.length ? [localFrVoices, frVoices] : [frVoices];
+
+    const priorityPatterns = preferLocal
+      ? [
+          /natural|neural/i,
+          /denise|henri|vivienne|remy|eloise|brigitte/i,
+          /hortense|paul|julie|claude|thomas|am[eé]lie|audrey/i
+        ]
+      : [
+          /natural|neural/i,
+          /denise|henri|vivienne|remy|eloise|brigitte/i,
+          /hortense|paul|julie|claude|thomas|am[eé]lie|audrey/i,
+          /google\s+fran[cç]ais/i
+        ];
+
+    for (const pool of searchPools) {
+      for (const pat of priorityPatterns) {
+        const found = pool.find((v) => pat.test(v.name));
+        if (found) {
+          if (preferLocal) preferredLocalFrVoice = found;
+          else preferredFrVoice = found;
+          return found;
+        }
+      }
+      if (pool.length) {
+        if (preferLocal) preferredLocalFrVoice = pool[0];
+        else preferredFrVoice = pool[0];
+        return pool[0];
       }
     }
-    preferredFrVoice = frVoices[0];
-    return preferredFrVoice;
+    return frVoices[0];
   }
 
   if ("speechSynthesis" in window) {
-    pickNaturalFrenchVoice();
-    window.speechSynthesis.onvoiceschanged = () => pickNaturalFrenchVoice();
+    pickNaturalFrenchVoice(true);
+    pickNaturalFrenchVoice(false);
+    window.speechSynthesis.onvoiceschanged = () => {
+      preferredLocalFrVoice = null;
+      preferredFrVoice = null;
+      pickNaturalFrenchVoice(true);
+      pickNaturalFrenchVoice(false);
+    };
   }
 
   function updateSpeakerButtonUi(isActive) {
     const btn = document.getElementById("btnA11ySpeaker");
     const ico = document.getElementById("a11ySpeakerIcon");
+    const lbl = document.getElementById("a11ySpeakerLabel");
     if (!btn || !ico) return;
-    btn.classList.toggle("speaking", isActive);
+    btn.classList.toggle("speaking", Boolean(isActive));
     btn.setAttribute("aria-pressed", String(Boolean(isActive)));
     ico.textContent = isActive ? "🔊" : "🔇";
+    if (lbl) lbl.textContent = isActive ? "Survol actif" : "Survol";
   }
 
   function splitIntoFluentChunks(text) {
@@ -1409,15 +1697,17 @@ window.BegiApp = (() => {
 
   let speakDelayTimer = null;
 
-  function speakText(text, quiet = false) {
+  function speakText(text, quiet = false, options = {}) {
     if (!("speechSynthesis" in window)) {
       if (!quiet) window.BegiUI.toast("Synthèse vocale non prise en charge par ce navigateur.", "warning");
       return;
     }
     clearTimeout(speakDelayTimer);
-    const wasSpeaking = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+    const synth = window.speechSynthesis;
+    const wasSpeaking = synth.speaking || synth.pending;
     if (wasSpeaking) {
-      window.speechSynthesis.cancel();
+      try { synth.cancel(); } catch { /* ignore */ }
+      activeUtterances.clear();
       if (!text) {
         updateSpeakerButtonUi(a11yHoverMode);
         if (!quiet) window.BegiUI.toast("Lecture audio interrompue.", "info");
@@ -1426,10 +1716,19 @@ window.BegiApp = (() => {
     }
     if (!text) return;
 
-    // Correctif Chrome Windows : attendre un court tick après cancel() et appeler resume()
-    const startSpeak = () => {
-      try { window.speechSynthesis.resume(); } catch { /* ignore */ }
-      const voice = preferredFrVoice || pickNaturalFrenchVoice();
+    const preferLocal = Boolean(options.preferLocal);
+
+    const startSpeak = (allowVoice = true) => {
+      try {
+        if (synth.paused) synth.resume();
+      } catch { /* ignore */ }
+
+      const voice = allowVoice
+        ? (preferLocal
+          ? (preferredLocalFrVoice || pickNaturalFrenchVoice(true))
+          : (preferredFrVoice || pickNaturalFrenchVoice(false)))
+        : null;
+
       const chunks = splitIntoFluentChunks(text);
       for (const chunk of chunks) {
         const utter = new SpeechSynthesisUtterance(chunk);
@@ -1439,37 +1738,77 @@ window.BegiApp = (() => {
         utter.volume = 0.65;
         utter.rate = 0.98;
         utter.pitch = 1.0;
-        window.speechSynthesis.speak(utter);
+
+        // Maintenir une référence forte évite le garbage collection prématuré sous Chrome Windows
+        activeUtterances.add(utter);
+        utter.onend = () => { activeUtterances.delete(utter); };
+        utter.onerror = (ev) => {
+          activeUtterances.delete(utter);
+          const err = ev?.error || "";
+          if (allowVoice && err && err !== "interrupted" && err !== "canceled") {
+            // Repli immédiat sur la voix système par défaut si la voix choisie échoue
+            startSpeak(false);
+          }
+        };
+        synth.speak(utter);
       }
     };
-    speakDelayTimer = setTimeout(startSpeak, wasSpeaking ? 50 : 0);
+
+    speakDelayTimer = setTimeout(() => startSpeak(true), wasSpeaking ? 35 : 0);
+  }
+
+  function cleanLabelText(raw) {
+    return String(raw || "")
+      .replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]/gu, " ")
+      .replace(/\s+/g, " ")
+      .trim();
   }
 
   function getAccessibleHoverLabel(el) {
     if (!el) return "";
-    if (el.id === "btnA11ySpeaker") return "Bouton accessibilité : annonce vocale au survol";
+    if (el.id === "btnA11ySpeaker") {
+      return a11yHoverMode
+        ? "Bouton accessibilité : annonce vocale au survol active. Cliquez pour désactiver."
+        : "Bouton accessibilité : annonce vocale au survol désactivée. Cliquez pour activer.";
+    }
     if (el.classList.contains("tab-btn")) {
-      return "Onglet " + (el.textContent || "").replace(/\s+/g, " ").trim();
+      const clone = el.cloneNode(true);
+      const countEl = clone.querySelector(".tab-count");
+      const countTxt = countEl ? countEl.textContent.trim() : "";
+      if (countEl) countEl.remove();
+      const baseName = cleanLabelText(clone.textContent);
+      return countTxt ? `Onglet ${baseName}, ${countTxt} fiches` : `Onglet ${baseName}`;
     }
     if (el.tagName === "SELECT") {
       const lbl = el.id ? document.querySelector(`label[for="${el.id}"]`)?.textContent : "";
       const selTxt = el.options?.[el.selectedIndex]?.text || "";
+      if (el.disabled) {
+        return `Menu ${lbl || "filtre"}, désactivé. Choisissez d'abord le niveau supérieur.`;
+      }
       return `Menu ${lbl || "filtre"} : ${selTxt}`;
     }
-    const aria = el.getAttribute("aria-label") || el.getAttribute("title");
-    const txt = (el.textContent || "").replace(/\s+/g, " ").trim();
-    return aria || txt;
+    const clone = el.cloneNode(true);
+    clone.querySelectorAll?.("kbd").forEach((k) => k.remove());
+    const txt = cleanLabelText(clone.textContent);
+    const aria = cleanLabelText(el.getAttribute("aria-label") || el.getAttribute("title"));
+    return txt || aria;
   }
 
   function toggleAccessibilitySpeaker() {
     a11yHoverMode = !a11yHoverMode;
+    try {
+      localStorage.setItem(A11Y_HOVER_STORAGE_KEY, a11yHoverMode ? "1" : "0");
+    } catch { /* ignore */ }
     updateSpeakerButtonUi(a11yHoverMode);
     if (a11yHoverMode) {
-      speakText("Annonce vocale au survol activée. Passez la souris sur les onglets, les boutons ou ouvrez n'importe quel menu déroulant pour entendre chaque choix au survol.", true);
-      window.BegiUI.toast("🔊 Annonce vocale au survol activée (onglets, boutons et tous les menus déroulants).", "success");
+      speakText("Annonce vocale au survol activée. Passez la souris sur les onglets, les boutons ou ouvrez un menu déroulant pour les entendre.", true, { preferLocal: true });
+      window.BegiUI.toast("🔊 Annonce vocale au survol activée (onglets, boutons et menus déroulants).", "success");
     } else {
       closeA11ySelectPopup();
-      if (window.speechSynthesis?.speaking) window.speechSynthesis.cancel();
+      if (window.speechSynthesis?.speaking || window.speechSynthesis?.pending) {
+        window.speechSynthesis.cancel();
+      }
+      activeUtterances.clear();
       window.BegiUI.toast("🔇 Annonce vocale au survol désactivée.", "info");
     }
   }
@@ -1508,7 +1847,7 @@ window.BegiApp = (() => {
       btn.textContent = opt.textContent;
       const announceOpt = () => {
         clearTimeout(hoverSpeakTimer);
-        hoverSpeakTimer = setTimeout(() => speakText(opt.textContent, true), 90);
+        hoverSpeakTimer = setTimeout(() => speakText(opt.textContent, true, { preferLocal: true }), 80);
       };
       btn.addEventListener("mouseenter", announceOpt);
       btn.addEventListener("focus", announceOpt);
@@ -1516,14 +1855,14 @@ window.BegiApp = (() => {
         selectEl.value = opt.value;
         selectEl.dispatchEvent(new Event("change", { bubbles: true }));
         closeA11ySelectPopup();
-        speakText(`Sélectionné : ${opt.textContent}`, true);
+        speakText(`Sélectionné : ${opt.textContent}`, true, { preferLocal: true });
       });
       popup.appendChild(btn);
     });
 
     document.body.appendChild(popup);
     activeA11yPopup = popup;
-    speakText(`Menu ${lbl || "déroulant"} ouvert. Survolez les choix avec la souris.`, true);
+    speakText(`Menu ${lbl || "déroulant"} ouvert. Survolez les choix avec la souris.`, true, { preferLocal: true });
   }
 
   // ---------- NAVIGATION ONGLETS & ÉVÉNEMENTS ----------
@@ -1550,20 +1889,22 @@ window.BegiApp = (() => {
 
     document.getElementById("manualF5Btn").addEventListener("click", () => fetchAllData(true));
     document.getElementById("btnA11ySpeaker")?.addEventListener("click", toggleAccessibilitySpeaker);
-    updateSpeakerButtonUi(false);
+    updateSpeakerButtonUi(a11yHoverMode);
 
-    // Annonce vocale au survol de la souris (onglets, boutons, menus, zones favorites, alertes)
-    document.addEventListener("mouseover", (e) => {
+    // Annonce vocale au survol de la souris ET au focus clavier (onglets, boutons, menus, zones favorites, alertes)
+    const triggerHoverSpeak = (rawTarget) => {
       if (!a11yHoverMode) return;
-      const target = e.target.closest?.("button, a, select, .tab-btn, .fav-chip, .pill");
+      const target = rawTarget?.closest?.(".tab-btn, button, a, select, .fav-chip, .pill, .map-pill-btn");
       if (!target || target === lastHoveredEl || target.classList.contains("a11y-select-opt")) return;
       lastHoveredEl = target;
       clearTimeout(hoverSpeakTimer);
       hoverSpeakTimer = setTimeout(() => {
         const label = getAccessibleHoverLabel(target);
-        if (label) speakText(label, true);
-      }, 150);
-    });
+        if (label) speakText(label, true, { preferLocal: true });
+      }, 110);
+    };
+    document.addEventListener("mouseover", (e) => triggerHoverSpeak(e.target));
+    document.addEventListener("focusin", (e) => triggerHoverSpeak(e.target));
     document.addEventListener("mouseout", (e) => {
       if (lastHoveredEl && !lastHoveredEl.contains(e.relatedTarget)) {
         lastHoveredEl = null;
@@ -1587,7 +1928,7 @@ window.BegiApp = (() => {
       const sel = e.target.closest?.("select");
       if (sel && !activeA11yPopup) {
         const txt = sel.options?.[sel.selectedIndex]?.text || "";
-        if (txt) speakText(`Sélectionné : ${txt}`, true);
+        if (txt) speakText(`Sélectionné : ${txt}`, true, { preferLocal: true });
       }
     });
     document.getElementById("btnSpotlightSearch")?.addEventListener("click", () => {
@@ -1664,7 +2005,12 @@ window.BegiApp = (() => {
       renderAll();
     });
     document.getElementById("geoPays").addEventListener("change", (e) => {
-      state.filters.pays = e.target.value;
+      const val = e.target.value;
+      if (val) {
+        const parents = findGeoParents({ pays: val });
+        if (parents.continent) state.filters.continent = parents.continent;
+      }
+      state.filters.pays = val;
       state.filters.region = "";
       state.filters.departement = "";
       syncFilterControlsFromState();
@@ -1672,15 +2018,28 @@ window.BegiApp = (() => {
       renderAll();
     });
     document.getElementById("geoRegion").addEventListener("change", (e) => {
-      state.filters.region = e.target.value;
+      const val = e.target.value;
+      if (val) {
+        const parents = findGeoParents({ region: val });
+        if (parents.continent) state.filters.continent = parents.continent;
+        if (parents.pays) state.filters.pays = parents.pays;
+      }
+      state.filters.region = val;
       state.filters.departement = "";
       syncFilterControlsFromState();
       focusSelectedGeo();
       renderAll();
     });
     document.getElementById("geoDepartement").addEventListener("change", (e) => {
-      state.filters.departement = e.target.value;
-      updateFauneAlertButtonVisibility();
+      const val = e.target.value;
+      if (val) {
+        const parents = findGeoParents({ departement: val });
+        if (parents.continent) state.filters.continent = parents.continent;
+        if (parents.pays) state.filters.pays = parents.pays;
+        if (parents.region) state.filters.region = parents.region;
+      }
+      state.filters.departement = val;
+      syncFilterControlsFromState();
       focusSelectedGeo();
       renderAll();
     });
@@ -1736,13 +2095,7 @@ window.BegiApp = (() => {
       } else if (key === "m") {
         toggleMapExpanded();
       } else if (key === "s") {
-        if (window.speechSynthesis?.speaking) {
-          speakText("");
-        } else {
-          const items = getFilteredItems();
-          const summary = items.slice(0, 3).map((i) => i.title_fr || i.title).join(". ");
-          speakText("Synthèse BegiBerde. " + (summary || "Aucune fiche sélectionnée."));
-        }
+        toggleAccessibilitySpeaker();
       } else if (key === "d") {
         document.body.classList.toggle("high-contrast");
         window.BegiUI.toast("Contraste d'affichage ajusté.", "info");
@@ -1752,6 +2105,7 @@ window.BegiApp = (() => {
         e.preventDefault();
         toggleTicker();
       } else if (e.key === "Escape") {
+        closeA11ySelectPopup();
         document.getElementById("dynamicModalRoot").innerHTML = "";
       }
     });
@@ -1782,7 +2136,9 @@ window.BegiApp = (() => {
   // ---------- PWA & SERVICE WORKER ----------
   function registerServiceWorker() {
     if ("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")) {
-      navigator.serviceWorker.register("sw.js").catch(() => {});
+      navigator.serviceWorker.register("sw.js").then((reg) => {
+        reg.update().catch(() => {});
+      }).catch(() => {});
     }
   }
 

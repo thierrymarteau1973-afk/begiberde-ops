@@ -4,7 +4,7 @@
  * avec une durée de conservation maximale de 7 jours (604 800 000 ms).
  */
 
-const CACHE_VERSION = "begiberde-v1.1.0";
+const CACHE_VERSION = "begiberde-v1.3.0";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // 7 jours
@@ -106,27 +106,22 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // Stratégie Cache-First + mise à jour en arrière-plan (7 jours) pour l'interface
+  // Stratégie Network-First + repli cache 7 jours pour l'interface (évite tout mélange d'anciens/nouveaux fichiers)
+  if (url.origin !== self.location.origin) {
+    return;
+  }
+
   event.respondWith(
-    caches.match(request).then(async (cached) => {
-      if (cached && isFresh(cached)) {
-        // Rafraîchissement discret en arrière-plan si en ligne
-        fetch(request)
-          .then((resp) => {
-            if (resp && resp.ok && url.origin === self.location.origin) {
-              putWithTimestamp(STATIC_CACHE, request, resp);
-            }
-          })
-          .catch(() => {});
-        return cached;
-      }
-      try {
-        const resp = await fetch(request);
-        if (resp && resp.ok && url.origin === self.location.origin) {
-          await putWithTimestamp(STATIC_CACHE, request, resp);
+    fetch(request, { cache: "no-cache" })
+      .then((resp) => {
+        if (resp && resp.ok) {
+          putWithTimestamp(STATIC_CACHE, request, resp.clone()).catch(() => {});
         }
         return resp;
-      } catch (_err) {
+      })
+      .catch(async () => {
+        const cached = await caches.match(request);
+        if (cached && isFresh(cached)) return cached;
         if (cached) return cached;
         if (request.mode === "navigate") {
           return caches.match("./index.html");
@@ -135,8 +130,7 @@ self.addEventListener("fetch", (event) => {
           status: 503,
           headers: { "Content-Type": "text/plain; charset=utf-8" }
         });
-      }
-    })
+      })
   );
 });
 

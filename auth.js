@@ -342,6 +342,7 @@ window.BegiAuth = (() => {
     const cfg = getConfig();
     overlay.hidden = false;
     overlay.innerHTML = `
+      <button type="button" id="authA11ySpeakerBtn" class="btn-a11y-speaker auth-a11y-speaker" aria-label="Lire les instructions de connexion à voix haute" title="Accessibilité : lecture vocale">🔊</button>
       <div class="auth-card">
         <div class="auth-brand">
           <img src="assets/icon.svg" alt="Logo BegiBerde" class="auth-logo">
@@ -462,6 +463,22 @@ window.BegiAuth = (() => {
     `;
 
     const feedback = overlay.querySelector("#authFeedback");
+    overlay.querySelector("#authA11ySpeakerBtn")?.addEventListener("click", () => {
+      if (!("speechSynthesis" in window)) return;
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        return;
+      }
+      const msg = new SpeechSynthesisUtterance(
+        `Bienvenue sur BegiBerde, ${cfg.edition === "operationnel" ? "Édition Opérationnelle" : "Édition Citoyen"}. ` +
+        `Connectez-vous avec votre adresse e-mail et votre mot de passe, ou cliquez sur Inscription pour créer un compte et accepter la Charte éthique.`
+      );
+      msg.lang = "fr-FR";
+      msg.volume = 0.65;
+      msg.rate = 0.98;
+      window.speechSynthesis.resume();
+      window.speechSynthesis.speak(msg);
+    });
     function showFeedback(msg, type = "danger") {
       feedback.className = `alert-box alert-${type}`;
       feedback.innerHTML = msg;

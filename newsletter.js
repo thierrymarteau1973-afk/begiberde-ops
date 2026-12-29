@@ -63,11 +63,16 @@ window.BegiNewsletter = (() => {
   body { font-family: Segoe UI, Arial, sans-serif; max-width: 840px; margin: 24px auto; padding: 0 18px; color: #0F172A; line-height: 1.5; }
   .eco-header { background: #ECFDF5; border-left: 5px solid #10B981; padding: 12px 15px; font-size: 13px; color: #065F46; margin-bottom: 20px; }
   .brand-head { display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #0B1120; padding-bottom:10px; margin-bottom:20px; }
-  @media print { a::after { content: " (" attr(href) ")"; font-size: 11px; color: #475569; } }
+  .speak-bar { margin: 0 0 14px; }
+  .speak-btn { background: #0F172A; color: #F8FAFC; border: 1px solid #38BDF8; padding: 7px 12px; border-radius: 7px; cursor: pointer; font-weight: 600; }
+  @media print { .speak-bar { display: none; } a::after { content: " (" attr(href) ")"; font-size: 11px; color: #475569; } }
 </style>
 </head>
 <body>
   <div class="eco-header">${escapeHtml(eco)}</div>
+  <div class="speak-bar">
+    <button type="button" class="speak-btn" onclick="if(speechSynthesis.speaking){speechSynthesis.cancel();}else{speechSynthesis.resume();const u=new SpeechSynthesisUtterance(document.body.innerText);u.lang='fr-FR';u.volume=0.65;u.rate=0.98;speechSynthesis.speak(u);}">🔊 Écouter / Arrêter la lecture vocale de la newsletter</button>
+  </div>
   <div class="brand-head">
     <div>
       <h1 style="margin:0;color:#0B1120;">BegiBerde — Revue de presse quotidienne</h1>
@@ -94,7 +99,8 @@ window.BegiNewsletter = (() => {
 
         <div class="btn-row" style="margin:10px 0;">
           <button type="button" id="nlPreviewPdfBtn" class="btn btn-sm btn-primary">📄 Générer Newsletter PDF</button>
-          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-secondary">🔊 Écouter la revue</button>
+          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-cyan" title="Lire toute la revue de presse à voix haute">🔊 Lire la revue / Newsletter</button>
+          <button type="button" id="nlStopSpeakBtn" class="btn btn-sm btn-secondary" title="Arrêter la lecture vocale">⏹ Stop</button>
         </div>
 
         <div class="card" style="margin-bottom:12px;">
@@ -146,9 +152,12 @@ window.BegiNewsletter = (() => {
     });
 
     container.querySelector("#nlSpeakBriefBtn").addEventListener("click", () => {
-      const text = "Revue de presse BegiBerde. " +
-        visibleItems.slice(0, 5).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
+      const text = "Revue de presse et Newsletter BegiBerde. " +
+        visibleItems.slice(0, 8).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
       window.BegiApp?.speakText(text);
+    });
+    container.querySelector("#nlStopSpeakBtn")?.addEventListener("click", () => {
+      window.BegiApp?.speakText("");
     });
 
     container.querySelector("#bccAddForm").addEventListener("submit", async (e) => {

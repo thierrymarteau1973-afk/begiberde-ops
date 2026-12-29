@@ -13,11 +13,11 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
 
-  <!-- Leaflet CSS + MarkerCluster (fallback cartographique sombre sans clé API) -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="">
-  <link rel="stylesheet" href="styles.css">
+  <!-- Leaflet CSS + MarkerCluster (fallback cartographique sombre sans clé API + miroir jsDelivr) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
+  <link rel="stylesheet" href="styles.css?v=1.3.0">
 </head>
 <body>
   <!-- Écran de connexion / inscription / récupération -->
@@ -32,8 +32,9 @@
   <!-- Bandeau supérieur -->
   <header class="topbar">
     <div class="brand-cluster">
-      <button type="button" id="btnA11ySpeaker" class="btn-a11y-speaker" aria-pressed="false" aria-label="Accessibilité : énoncer les onglets et boutons survolés à la souris" title="Accessibilité : activer l'annonce vocale au survol de la souris (Raccourci S)">
-        <span id="a11ySpeakerIcon" aria-hidden="true">🔊</span>
+      <button type="button" id="btnA11ySpeaker" class="btn-a11y-speaker" aria-pressed="false" aria-label="Accessibilité : activer ou désactiver l'annonce vocale au survol de la souris" title="Accessibilité : activer l'annonce vocale au survol de la souris (Raccourci S)">
+        <span id="a11ySpeakerIcon" aria-hidden="true">🔇</span>
+        <span id="a11ySpeakerLabel" class="a11y-speaker-label">Survol</span>
       </button>
       <img src="assets/icon.svg" alt="Icône BegiBerde" class="brand-icon">
       <div>
@@ -116,19 +117,19 @@
       </div>
       <div class="filter-field">
         <label for="geoPays">Pays</label>
-        <select id="geoPays" disabled>
+        <select id="geoPays">
           <option value="">Tous pays</option>
         </select>
       </div>
       <div class="filter-field">
         <label for="geoRegion">Région / Province</label>
-        <select id="geoRegion" disabled>
+        <select id="geoRegion">
           <option value="">Toutes régions</option>
         </select>
       </div>
       <div class="filter-field">
         <label for="geoDepartement">Département</label>
-        <select id="geoDepartement" disabled>
+        <select id="geoDepartement">
           <option value="">Tous départements</option>
         </select>
       </div>
@@ -260,14 +261,14 @@
   <!-- Scripts Leaflet + MarkerCluster + modules BegiBerde -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
-  <script src="config.js"></script>
-  <script src="safety_guard.js"></script>
-  <script src="auth.js"></script>
-  <script src="ops_tools.js"></script>
-  <script src="dossiers.js"></script>
-  <script src="newsletter.js"></script>
-  <script src="search.js"></script>
-  <script src="idees_recues.js"></script>
-  <script src="app.js"></script>
+  <script src="config.js?v=1.3.0"></script>
+  <script src="safety_guard.js?v=1.3.0"></script>
+  <script src="auth.js?v=1.3.0"></script>
+  <script src="ops_tools.js?v=1.3.0"></script>
+  <script src="dossiers.js?v=1.3.0"></script>
+  <script src="newsletter.js?v=1.3.0"></script>
+  <script src="search.js?v=1.3.0"></script>
+  <script src="idees_recues.js?v=1.3.0"></script>
+  <script src="app.js?v=1.3.0"></script>
 </body>
 </html>
