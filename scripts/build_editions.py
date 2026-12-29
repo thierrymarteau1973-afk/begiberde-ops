@@ -19,6 +19,7 @@ COMMON_FILES = [
     "config.js",
     "safety_guard.js",
     "auth.js",
+    "ops_tools.js",
     "dossiers.js",
     "newsletter.js",
     "search.js",

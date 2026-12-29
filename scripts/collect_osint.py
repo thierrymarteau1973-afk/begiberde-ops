@@ -127,6 +127,37 @@ OPS_KEYWORDS_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Mots-clés sensibles prioritaires (signaux faibles locaux et bassins suivis)
+WATCH_KEYWORDS_RE = re.compile(
+    r"\b(nive|adour|corniche\s+basque|pyrénées-atlantiques|bayonne|pau|hendaye|pompage|barrage\s+hydraulique|transformateur)\b",
+    re.IGNORECASE,
+)
+
+
+def load_custom_ops_feeds() -> list[dict[str, Any]]:
+    """Charge automatiquement les URL personnalisées ajoutées par l'utilisateur Ops (data/custom_sources.json)."""
+    p = DATA_DIR / "custom_sources.json"
+    if not p.exists():
+        return []
+    raw = load_json(p, {"sources": []})
+    feeds: list[dict[str, Any]] = []
+    for src in raw.get("sources", []):
+        url = (src.get("url") or "").strip()
+        if not url.startswith(("http://", "https://")):
+            continue
+        feeds.append({
+            "id": src.get("id") or f"custom-{hashlib.sha256(url.encode()).hexdigest()[:8]}",
+            "name": src.get("name") or url,
+            "category": src.get("category") or "activisme",
+            "domain": "ecosystemes",
+            "lang": "fr",
+            "geo": {"continent": "Europe", "pays": "France", "region": "Nouvelle-Aquitaine", "departement": "Pyrénées-Atlantiques (64)"},
+            "coords": (43.483, -1.558),
+            "urls": [url],
+            "custom_grade": src.get("grade") or "B",
+        })
+    return feeds
+
 
 def utc_now_iso() -> str:
     return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -236,6 +267,8 @@ def parse_rss_items(raw_xml: bytes, feed: dict[str, Any], limit: int = 6) -> lis
             "geo": feed["geo"],
             "domain": feed.get("domain", "ecosystemes"),
             "severity": "positif" if category == "initiatives" else "moyenne",
+            "priority_watch": bool(WATCH_KEYWORDS_RE.search(f"{title} {desc}")),
+            "source_reliability": {"grade": feed.get("custom_grade", "A" if feed["id"] in ("rss-ademe", "rss-ofb", "rss-copernicus", "rss-unep") else "B"), "label": "OSINT qualifié"},
             "tags": [feed["id"].replace("rss-", ""), category],
         }
         if tactical_type:
@@ -261,8 +294,9 @@ def collect_rss_with_self_healing() -> tuple[list[dict[str, Any]], list[dict[str
     health_entries: list[dict[str, Any]] = []
 
     now = dt.datetime.now(dt.timezone.utc)
+    all_feeds = list(RSS_FEEDS) + load_custom_ops_feeds()
 
-    for feed in RSS_FEEDS:
+    for feed in all_feeds:
         fid = feed["id"]
         prev = prev_by_id.get(fid, {})
         cooldown_until = prev.get("cooldown_until")
