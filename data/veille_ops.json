@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-29T08:00:00Z",
+  "edition": "operationnel",
+  "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
+  "source_policy": "Sources ouvertes uniquement (presse, communiqués préfectoraux et judiciaires). Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
+  "items": [
+    {
+      "id": "ops-sab-001",
+      "category": "activisme",
+      "tactical_type": "sabotage",
+      "title": "Dégradation nocturne d'une station de pompage et d'armoires électriques agricoles (communiqué presse)",
+      "title_fr": "Dégradation nocturne d'une station de pompage et d'armoires électriques agricoles (communiqué presse)",
+      "summary": "Synthèse OSINT de presse régionale : sectionnement de câbles d'alimentation et mise hors service de capteurs hydrauliques sur un ouvrage d'irrigation. Enquête ouverte par le parquet territorialement compétent.",
+      "summary_fr": "Synthèse OSINT de presse régionale : sectionnement de câbles d'alimentation et mise hors service de capteurs hydrauliques sur un ouvrage d'irrigation. Enquête ouverte par le parquet territorialement compétent.",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Veille presse régionale / Communiqué parquet",
+      "url": "https://www.interieur.gouv.fr/",
+      "lat": 46.232,
+      "lng": -0.456,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Deux-Sèvres (79)"
+      },
+      "domain": "ecosystemes",
+      "severity": "critique",
+      "modus_operandi": {
+        "vecteur": "Sectionnement de câbles / neutralisation armoire électrique",
+        "cible": "Infrastructure hydraulique / pompage",
+        "creneau": "Nocturne (01h-04h)",
+        "revendication": "Anonyme en ligne",
+        "recurrence": "Élevée (3 cas similaires sur 6 mois)",
+        "criticite": 4
+      },
+      "tags": ["sabotage", "hydraulique", "infrastructure", "modus-operandi"]
+    },
+    {
+      "id": "ops-zad-002",
+      "category": "activisme",
+      "tactical_type": "zad",
+      "title": "Appel public à rassemblement prolongé contre un tracé d'infrastructure routière",
+      "title_fr": "Appel public à rassemblement prolongé contre un tracé d'infrastructure routière",
+      "summary": "Recensement OSINT d'appels ouverts sur des agendas militants évoquant l'installation de structures temporaires et le blocage symbolique d'engins de chantier. Vigilance incendie et sécurité des riverains signalée.",
+      "summary_fr": "Recensement OSINT d'appels ouverts sur des agendas militants évoquant l'installation de structures temporaires et le blocage symbolique d'engins de chantier. Vigilance incendie et sécurité des riverains signalée.",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "Veille OSINT presse & arrêtés préfectoraux",
+      "url": "https://www.prefectures-regions.gouv.fr/",
+      "lat": 43.651,
+      "lng": 2.084,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Tarn (81)"
+      },
+      "domain": "flore",
+      "severity": "elevee",
+      "modus_operandi": {
+        "vecteur": "Occupation de parcelle / entrave chantier",
+        "cible": "Chantier d'infrastructure de transport",
+        "creneau": "Week-end / appel coordonné",
+        "revendication": "Collectif déclaré en sources ouvertes",
+        "recurrence": "Moyenne",
+        "criticite": 3
+      },
+      "tags": ["ZAD", "occupation", "chantier", "prévention"]
+    },
+    {
+      "id": "ops-eco-003",
+      "category": "activisme",
+      "tactical_type": "ecoterrorisme",
+      "title": "Alerte OSINT européenne : dégradation coordonnée de transformateurs sur un site industriel",
+      "title_fr": "Alerte OSINT européenne : dégradation coordonnée de transformateurs sur un site industriel",
+      "summary": "Synthèse issue d'un bulletin ouvert européen sur la sûreté des infrastructures critiques : utilisation d'engins incendiaires artisanaux sur des coffrets de raccordement en périphérie d'un site cimentier.",
+      "summary_fr": "Synthèse issue d'un bulletin ouvert européen sur la sûreté des infrastructures critiques : utilisation d'engins incendiaires artisanaux sur des coffrets de raccordement en périphérie d'un site cimentier.",
+      "lang": "fr",
+      "date": "2026-12-24",
+      "source": "Synthèse OSINT sûreté infrastructures (sources presse UE)",
+      "url": "https://www.europol.europa.eu/",
+      "lat": 45.764,
+      "lng": 4.835,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "critique",
+      "modus_operandi": {
+        "vecteur": "Dispositif incendiaire artisanal sur coffret électrique",
+        "cible": "Site industriel / cimenterie / réseau énergie",
+        "creneau": "Nocturne",
+        "revendication": "Texte publié sur plateforme internationale",
+        "recurrence": "Modérée (signaux faibles européens)",
+        "criticite": 5
+      },
+      "tags": ["écoterrorisme", "incendiaire", "infrastructure critique", "sûreté"]
+    },
+    {
+      "id": "ops-act-004",
+      "category": "activisme",
+      "tactical_type": "action_directe",
+      "title": "Intrusion revendiquée sur un terminal portuaire de vrac — risque chute et sécurité maritime",
+      "title_fr": "Intrusion revendiquée sur un terminal portuaire de vrac — risque chute et sécurité maritime",
+      "summary": "Action directe médiatisée avec escalade de portiques et déploiement de banderoles, entraînant l'arrêt préventif de la manutention par mesure de sécurité pour les personnes.",
+      "summary_fr": "Action directe médiatisée avec escalade de portiques et déploiement de banderoles, entraînant l'arrêt préventif de la manutention par mesure de sécurité pour les personnes.",
+      "lang": "fr",
+      "date": "2026-12-22",
+      "source": "Presse maritime ouverte",
+      "url": "https://www.mer.gouv.fr/",
+      "lat": 43.519,
+      "lng": -1.517,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "modus_operandi": {
+        "vecteur": "Intrusion diurne / escalade de structure",
+        "cible": "Terminal portuaire / logistique",
+        "creneau": "Matinée (06h-09h)",
+        "revendication": "Communiqué presse immédiat",
+        "recurrence": "Élevée",
+        "criticite": 3
+      },
+      "tags": ["action directe", "port", "escalade", "sécurité"]
+    }
+  ]
+}

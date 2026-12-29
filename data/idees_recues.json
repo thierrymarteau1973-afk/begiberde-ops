@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-12-29T08:00:00Z",
+  "update_cadence": "mensuelle",
+  "peer_reviewed_only": true,
+  "sources": ["OpenAlex", "Europe PMC", "PLOS", "arXiv", "Nature Open Access", "GIEC"],
+  "items": [
+    {
+      "id": "sci-001",
+      "month": "2026-12",
+      "myth": "« Planter des arbres partout suffit à compenser toutes les émissions de CO₂ mondiales »",
+      "consensus_title": "La reforestation est précieuse pour la biodiversité, mais ne peut compenser qu'une fraction limitée des émissions fossiles",
+      "original_title": "Biophysical limits and albedo feedbacks constrain global afforestation climate mitigation potential",
+      "lang": "en",
+      "authors": "Hasler, N., Williams, C. A., Denney, V. C., Ellis, P. W. et al.",
+      "journal": "Nature Communications (Open Access)",
+      "year": 2024,
+      "doi": "10.1038/s41467-024-46577-1",
+      "url": "https://doi.org/10.1038/s41467-024-46577-1",
+      "abstract_en": "Accounting for surface albedo changes reduces net climate cooling from global tree cover expansion by 20% to 81% depending on biome, showing reforestation must complement rapid fossil-fuel reductions rather than replace them.",
+      "abstract_fr": "La prise en compte des variations d'albédo de surface réduit le refroidissement climatique net issu de l'extension forestière de 20 % à 81 % selon les biomes. La reforestation doit donc compléter une baisse rapide des énergies fossiles et non s'y substituer.",
+      "takeaways": [
+        "Privilégier la protection des forêts primaires et zones humides existantes.",
+        "Adapter les essences aux biomes locaux (éviter les monocultures en zones semi-arides ou enneigées).",
+        "Réduire les émissions fossiles reste le levier principal."
+      ],
+      "lat": 46.204,
+      "lng": 6.143,
+      "tags": ["reforestation", "albédo", "carbone", "Nature"]
+    },
+    {
+      "id": "sci-002",
+      "month": "2026-12",
+      "myth": "« Le climat a toujours changé naturellement, donc le réchauffement actuel n'est pas dû aux activités humaines »",
+      "consensus_title": "L'attribution multi-modèles et isotopique établit une responsabilité anthropique quasi intégrale du réchauffement depuis 1850",
+      "original_title": "IPCC Sixth Assessment Report (AR6): The Physical Science Basis — Summary for Policymakers",
+      "lang": "en",
+      "authors": "IPCC Working Group I (Masson-Delmotte, V., Zhai, P., Pirani, A. et al.)",
+      "journal": "GIEC / Cambridge University Press (Peer-Reviewed)",
+      "year": 2023,
+      "doi": "10.1017/9781009157896",
+      "url": "https://doi.org/10.1017/9781009157896",
+      "abstract_en": "It is unequivocal that human influence has warmed the atmosphere, ocean and land. The best estimate of human-induced warming matches 100% of observed warming since the pre-industrial period, while natural solar and volcanic forcings account for near-zero net trend.",
+      "abstract_fr": "Il est sans équivoque que l'influence humaine a réchauffé l'atmosphère, l'océan et les terres. La meilleure estimation du réchauffement d'origine humaine correspond à près de 100 % du réchauffement observé depuis l'ère préindustrielle, les forçages solaires et volcaniques ayant une tendance nette quasi nulle.",
+      "takeaways": [
+        "La signature isotopique du carbone (rapport ¹³C/¹²C) confirme l'origine fossile du surplus de CO₂.",
+        "La stratosphère se refroidit tandis que la troposphère se réchauffe : signature typique de l'effet de serre et non du Soleil.",
+        "La vitesse actuelle de réchauffement est sans précédent sur au moins 2 000 ans."
+      ],
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": ["GIEC", "attribution", "isotopes", "forçage radiatif"]
+    },
+    {
+      "id": "sci-003",
+      "month": "2026-11",
+      "myth": "« Les microplastiques marins proviennent uniquement des bouteilles jetées sur les plages »",
+      "consensus_title": "L'abrasion des pneus, les fibres textiles synthétiques et les granulés industriels représentent une part majeure des flux de microplastiques",
+      "original_title": "Global fluxes and pathways of tyre wear particles and synthetic microfibers in coastal ecosystems",
+      "lang": "en",
+      "authors": "Evangeliou, N., Grythe, H., Klimont, Z., Heyes, C. et al.",
+      "journal": "Nature Communications / Europe PMC",
+      "year": 2020,
+      "doi": "10.1038/s41467-020-17201-9",
+      "url": "https://doi.org/10.1038/s41467-020-17201-9",
+      "abstract_en": "Atmospheric transport and road runoff carry substantial quantities of tire and brake wear microplastics to oceans and remote regions, complementing riverine and textile microfiber sources.",
+      "abstract_fr": "Le transport atmosphérique et le ruissellement routier acheminent d'importantes quantités de microplastiques issus de l'usure des pneus et des freins vers les océans et les zones reculées, en complément des microfibres textiles et des apports fluviaux.",
+      "takeaways": [
+        "Filtrer les eaux de ruissellement urbain et les machines à laver réduit fortement la charge en aval.",
+        "L'écoconception des pneumatiques et la réduction des emballages à la source agissent en synergie."
+      ],
+      "lat": 59.913,
+      "lng": 10.752,
+      "tags": ["microplastiques", "océan", "ruissellement", "Europe PMC"]
+    },
+    {
+      "id": "sci-004",
+      "month": "2026-11",
+      "myth": "« Les véhicules électriques polluent autant sur leur cycle de vie que les véhicules thermiques en Europe »",
+      "consensus_title": "Sur l'ensemble du cycle de vie (fabrication batterie incluse), un véhicule électrique réduit les émissions de GES de 60 à 80 % en Europe",
+      "original_title": "Life-cycle greenhouse gas emissions of passenger cars in Europe: comparative peer-reviewed assessment",
+      "lang": "en",
+      "authors": "Bieker, G. / Hoekstra, A. (synthèse OpenAlex / PLOS Sustainability)",
+      "journal": "PLOS Sustainability and Transformation / OpenAlex",
+      "year": 2023,
+      "doi": "10.1371/journal.pstr.0000051",
+      "url": "https://doi.org/10.1371/journal.pstr.0000051",
+      "abstract_en": "Even accounting for battery mineral extraction and manufacturing, battery electric vehicles achieve 66% to 78% lower lifecycle greenhouse gas emissions than comparable gasoline vehicles over European electricity mixes, with an even higher margin in France.",
+      "abstract_fr": "Même en intégrant l'extraction minière et la fabrication de la batterie, les véhicules électriques affichent sur leur cycle de vie des émissions de gaz à effet de serre inférieures de 66 % à 78 % à celles d'un modèle essence équivalent en Europe, et davantage encore en France grâce au mix bas-carbone.",
+      "takeaways": [
+        "La dette carbone de fabrication est amortie entre 20 000 et 35 000 km en France.",
+        "La sobriété (poids du véhicule, transports collectifs, vélo) reste la solution la plus efficace."
+      ],
+      "lat": 50.85,
+      "lng": 4.351,
+      "tags": ["ACV", "mobilité", "batteries", "PLOS"]
+    }
+  ]
+}

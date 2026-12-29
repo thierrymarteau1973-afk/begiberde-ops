@@ -1,0 +1,101 @@
+{
+  "generated_at": "2026-12-29T08:00:00Z",
+  "records": [
+    {
+      "id": "arch-2026-11-01",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "date": "2026-11-18",
+      "title": "Épisode de mortalité piscicole localisé après ruissellement urbain post-orage dans l'Adour",
+      "summary": "Les analyses de l'OFB pointent une chute brutale d'oxygène dissous liée au débordement d'un bassin d'orage lors de précipitations intenses.",
+      "source": "OFB / Bassin Adour-Garonne",
+      "url": "https://www.ofb.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.493,
+      "lng": -1.474,
+      "tags": ["Adour", "piscicole", "orage", "qualité eau"]
+    },
+    {
+      "id": "arch-2026-11-02",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "date": "2026-11-29",
+      "title": "Création d'un atlas participatif des haies bocagères et corridors à chauves-souris en Béarn",
+      "summary": "Plus de 420 km de haies fonctionnelles cartographiés avec les agriculteurs et les associations naturalistes locales.",
+      "source": "CEN Nouvelle-Aquitaine",
+      "url": "https://cen-nouvelle-aquitaine.org/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Pyrénées-Atlantiques (64)"
+      },
+      "lat": 43.295,
+      "lng": -0.371,
+      "tags": ["haies", "bocage", "chiroptères", "Béarn"]
+    },
+    {
+      "id": "arch-2026-12-03",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "date": "2026-12-10",
+      "title": "Démenti : les compteurs d'eau communicants ne coupent pas l'alimentation à distance sur critère climatique",
+      "summary": "La réglementation française et les fiches techniques des syndicats d'eau confirment que les modules de télérelève servent uniquement à détecter les fuites et mesurer les consommations.",
+      "source": "Eaufrance / Collectivités",
+      "url": "https://www.eaufrance.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.352,
+      "tags": ["eau", "télérelève", "intox", "vérification"]
+    },
+    {
+      "id": "arch-2026-12-04",
+      "category": "idees_recues",
+      "visibility": "citoyen",
+      "date": "2026-12-15",
+      "title": "Synthèse GIEC AR6 : rôle réel des forêts boréales et albédo hivernal dans le bilan radiatif",
+      "summary": "Les études évaluées par les pairs montrent que la reforestation mal localisée aux hautes latitudes peut réduire l'albédo neigeux, d'où l'importance du choix des essences et latitudes.",
+      "source": "GIEC / Nature Communications",
+      "url": "https://www.ipcc.ch/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Suisse",
+        "region": "Genève",
+        "departement": "Genève"
+      },
+      "lat": 46.204,
+      "lng": 6.143,
+      "tags": ["albédo", "forêts", "GIEC", "peer-reviewed"]
+    },
+    {
+      "id": "arch-2026-12-05",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "tactical_type": "sabotage",
+      "date": "2026-12-05",
+      "title": "Archive Opérationnelle : dégradation de sondes piézométriques et d'un pylône de télémesure",
+      "summary": "Fait issu de presse locale archivée : neutralisation nocturne de capteurs environnementaux confondus avec un dispositif industriel. Mode opératoire répertorié pour criblage.",
+      "source": "Presse régionale archivée",
+      "url": "https://www.interieur.gouv.fr/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.658,
+      "lng": -0.785,
+      "tags": ["sabotage", "pylône", "capteur", "archive-ops"]
+    }
+  ]
+}

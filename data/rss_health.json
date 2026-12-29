@@ -1,0 +1,84 @@
+{
+  "generated_at": "2026-12-29T08:00:00Z",
+  "summary": {
+    "total_feeds": 6,
+    "healthy": 5,
+    "fallback_active": 1,
+    "paused_cooldown": 0
+  },
+  "feeds": [
+    {
+      "id": "rss-ademe",
+      "name": "ADEME Actualités",
+      "primary_url": "https://infos.ademe.fr/feed/",
+      "active_url": "https://infos.ademe.fr/feed/",
+      "status": "ok",
+      "consecutive_failures": 0,
+      "latency_ms": 214,
+      "last_success": "2026-12-29T07:58:11Z",
+      "cooldown_until": null,
+      "items_fetched": 12
+    },
+    {
+      "id": "rss-ofb",
+      "name": "Office Français de la Biodiversité",
+      "primary_url": "https://www.ofb.gouv.fr/actualites/rss.xml",
+      "active_url": "https://www.ofb.gouv.fr/actualites/rss.xml",
+      "status": "ok",
+      "consecutive_failures": 0,
+      "latency_ms": 308,
+      "last_success": "2026-12-29T07:58:14Z",
+      "cooldown_until": null,
+      "items_fetched": 9
+    },
+    {
+      "id": "rss-copernicus",
+      "name": "Copernicus Climate Change Service",
+      "primary_url": "https://climate.copernicus.eu/rss.xml",
+      "active_url": "https://climate.copernicus.eu/rss.xml",
+      "status": "ok",
+      "consecutive_failures": 0,
+      "latency_ms": 420,
+      "last_success": "2026-12-29T07:58:16Z",
+      "cooldown_until": null,
+      "items_fetched": 7
+    },
+    {
+      "id": "rss-science-feedback",
+      "name": "Science Feedback (Fact-Check Climat)",
+      "primary_url": "https://science.feedback.org/feed/",
+      "active_url": "https://climatefeedback.org/feed/",
+      "status": "fallback",
+      "consecutive_failures": 1,
+      "latency_ms": 589,
+      "last_success": "2026-12-29T07:58:20Z",
+      "cooldown_until": null,
+      "items_fetched": 5,
+      "note": "Bascule automatique réussie vers le flux miroir après timeout HTTP sur l'URL primaire."
+    },
+    {
+      "id": "rss-openalex",
+      "name": "OpenAlex Peer-Reviewed Climat & Biodiversité",
+      "primary_url": "https://api.openalex.org/works",
+      "active_url": "https://api.openalex.org/works",
+      "status": "ok",
+      "consecutive_failures": 0,
+      "latency_ms": 345,
+      "last_success": "2026-12-29T07:58:23Z",
+      "cooldown_until": null,
+      "items_fetched": 6
+    },
+    {
+      "id": "rss-unep",
+      "name": "UNEP Environment News",
+      "primary_url": "https://www.unep.org/news-and-stories/rss.xml",
+      "active_url": "https://www.unep.org/news-and-stories/rss.xml",
+      "status": "ok",
+      "consecutive_failures": 0,
+      "latency_ms": 472,
+      "last_success": "2026-12-29T07:58:26Z",
+      "cooldown_until": null,
+      "items_fetched": 10
+    }
+  ]
+}
