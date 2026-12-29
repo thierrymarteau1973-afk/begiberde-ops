@@ -192,13 +192,16 @@ window.BegiApp = (() => {
       region: "",
       departement: "",
       domain: "all",
-      tactical: "all"
+      tactical: "all",
+      periodDays: "all"
     },
-    mapView: { lat: 44.6, lng: 0.5, zoom: 5 },
+    mapView: { lat: 46.6, lng: 2.2, zoom: 6 },
     publicItems: [],
     opsItems: [],
     rssHealth: null,
     tickerPaused: false,
+    heatmapActive: false,
+    highlightedItemId: null,
     translatedCards: {},
     deferredInstallPrompt: null
   };
@@ -206,7 +209,9 @@ window.BegiApp = (() => {
   // Moteur carte (Leaflet par défaut, Google Maps si clé fournie)
   let leafletMap = null;
   let markersLayer = null;
+  let heatmapLayer = null;
   let maskLayer = null;
+  let markerById = new Map();
   let googleMap = null;
   let googleMarkers = [];
   let useGoogleMaps = false;
@@ -436,17 +441,31 @@ window.BegiApp = (() => {
     leafletMap = L.map("mapCanvas", {
       center: [state.mapView.lat, state.mapView.lng],
       zoom: state.mapView.zoom,
-      zoomControl: true
+      minZoom: 2,
+      maxZoom: 18,
+      zoomControl: true,
+      scrollWheelZoom: true,
+      wheelDebounceTime: 25,
+      wheelPxPerZoomLevel: 40,
+      zoomDelta: 1,
+      zoomSnap: 0.5,
+      worldCopyJump: true
     });
+    leafletMap.scrollWheelZoom.enable();
     L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
       attribution: "&copy; OpenStreetMap &copy; CARTO",
       subdomains: "abcd",
-      maxZoom: 19
+      maxZoom: 19,
+      crossOrigin: true
     }).addTo(leafletMap);
 
-    markersLayer = L.layerGroup().addTo(leafletMap);
+    // Clustering intelligent si Leaflet.markercluster est chargé, sinon LayerGroup standard
+    markersLayer = (typeof L.markerClusterGroup === "function")
+      ? L.markerClusterGroup({ maxClusterRadius: 42, spiderfyOnMaxZoom: true }).addTo(leafletMap)
+      : L.layerGroup().addTo(leafletMap);
+    heatmapLayer = L.layerGroup().addTo(leafletMap);
     maskLayer = L.layerGroup().addTo(leafletMap);
-    document.getElementById("mapEngineBadge").textContent = "Moteur : Leaflet / OSM Sombre";
+    document.getElementById("mapEngineBadge").textContent = "Moteur : Leaflet / OSM Sombre (Gratuit)";
     renderMapMarkers();
     updateGeoJsonMask();
   }
@@ -546,6 +565,8 @@ window.BegiApp = (() => {
 
     if (!leafletMap || !markersLayer) return;
     markersLayer.clearLayers();
+    if (heatmapLayer) heatmapLayer.clearLayers();
+    markerById.clear();
 
     items.forEach((item) => {
       if (typeof item.lat !== "number" || typeof item.lng !== "number") return;
@@ -556,7 +577,6 @@ window.BegiApp = (() => {
 
       let marker;
       if (isSabotage) {
-        // Triangle rouge #DC2626 réservé à l'édition Opérationnelle
         const triIcon = L.divIcon({
           className: "sabotage-triangle-marker",
           html: `<svg width="24" height="24" viewBox="0 0 24 24"><polygon points="12,2 22,20 2,20" fill="#DC2626" stroke="#FACC15" stroke-width="2"/></svg>`,
@@ -575,8 +595,41 @@ window.BegiApp = (() => {
         });
       }
       marker.bindPopup(buildPopupHtml(item));
+      // Lien bidirectionnel Carte -> Panneau de droite
+      marker.on("click", () => highlightItemInPanel(item));
       marker.addTo(markersLayer);
+      markerById.set(item.id, marker);
+
+      // Couche Carte de chaleur (Heatmap Ops)
+      if (state.heatmapActive && state.edition === "operationnel" && heatmapLayer) {
+        const radMeters = item.category === "activisme" ? 28000 : 16000;
+        L.circle([item.lat, item.lng], {
+          radius: radMeters,
+          color: "transparent",
+          fillColor: item.category === "activisme" ? "#DC2626" : "#F97316",
+          fillOpacity: item.category === "activisme" ? 0.34 : 0.2,
+          interactive: false
+        }).addTo(heatmapLayer);
+      }
     });
+  }
+
+  function highlightItemInPanel(item) {
+    if (!item) return;
+    const targetTab = item.category === "activisme" ? "activisme"
+      : item.category === "initiatives" ? "initiatives"
+      : item.category === "fakenews" ? "fakenews" : "atteintes";
+    if (targetTab === "activisme" && state.edition !== "operationnel") return;
+    state.highlightedItemId = item.id;
+    switchTab(targetTab);
+    setTimeout(() => {
+      document.querySelectorAll(".card-highlight").forEach((c) => c.classList.remove("card-highlight"));
+      const card = document.querySelector(`[data-card-id="${CSS.escape(item.id)}"]`);
+      if (card) {
+        card.classList.add("card-highlight");
+        card.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+    }, 60);
   }
 
   function buildPopupHtml(item) {
@@ -679,17 +732,22 @@ window.BegiApp = (() => {
     if (node && node.center) {
       focusCoordinates(node.center[0], node.center[1], node.zoom || 7);
     } else {
-      focusCoordinates(44.6, 0.5, 4);
+      // Cadrage par défaut sur la France entière
+      focusCoordinates(46.6, 2.2, 6);
     }
     updateGeoJsonMask();
   }
 
   function getFilteredItems() {
-    const combined = state.edition === "operationnel"
+    const rawCombined = state.edition === "operationnel"
       ? [...state.publicItems, ...state.opsItems]
       : [...state.publicItems];
+    const combined = window.BegiOpsTools ? window.BegiOpsTools.deduplicateItems(rawCombined) : rawCombined;
 
     const f = state.filters;
+    const nowMs = Date.now();
+    const maxDays = f.periodDays && f.periodDays !== "all" ? Number(f.periodDays) : null;
+
     return combined.filter((it) => {
       if (f.continent && it.geo?.continent !== f.continent) return false;
       if (f.pays && it.geo?.pays !== f.pays) return false;
@@ -699,14 +757,70 @@ window.BegiApp = (() => {
       if (state.edition === "operationnel" && f.tactical !== "all" && it.category === "activisme") {
         if (it.tactical_type !== f.tactical) return false;
       }
+      if (maxDays && it.date) {
+        const dMs = Date.parse(it.date);
+        if (!Number.isNaN(dMs) && (nowMs - dMs) > maxDays * 86400000) return false;
+      }
       return true;
+    });
+  }
+
+  function getCurrentZoneLabel() {
+    const f = state.filters;
+    return f.departement || f.region || f.pays || f.continent || "Monde entier";
+  }
+
+  function renderFavoriteZonesBar() {
+    const bar = document.getElementById("favZonesBar");
+    if (!bar || !window.BegiOpsTools) return;
+    const zones = window.BegiOpsTools.getFavoriteZones();
+    bar.innerHTML = `<span class="fav-label">ZONES FAVORITES :</span>` +
+      zones.map((z, idx) => `<button type="button" class="fav-chip" data-fav-idx="${idx}">${escapeHtml(z.label)}</button>`).join("");
+    bar.querySelectorAll("[data-fav-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const z = zones[Number(btn.dataset.favIdx)];
+        if (z) applyGeoShortcut(z.filters);
+      });
+    });
+  }
+
+  function applyGeoShortcut(geoFilters) {
+    state.filters.continent = geoFilters.continent || "";
+    state.filters.pays = geoFilters.pays || "";
+    state.filters.region = geoFilters.region || "";
+    state.filters.departement = geoFilters.departement || "";
+    syncFilterControlsFromState();
+    focusSelectedGeo();
+    renderAll();
+  }
+
+  function updateTabBadges(items) {
+    const counts = {
+      atteintes: items.filter((i) => i.category === "atteintes").length,
+      initiatives: items.filter((i) => i.category === "initiatives").length,
+      fakenews: items.filter((i) => i.category === "fakenews").length,
+      activisme: items.filter((i) => i.category === "activisme").length
+    };
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      const tab = btn.dataset.tab;
+      let badge = btn.querySelector(".tab-count");
+      if (counts[tab] !== undefined) {
+        if (!badge) {
+          badge = document.createElement("span");
+          badge.className = "tab-count";
+          btn.appendChild(badge);
+        }
+        badge.textContent = String(counts[tab]);
+      }
     });
   }
 
   // ---------- RENDU GLOBAL ----------
   function renderAll() {
     switchTab(state.activeTab, false);
+    renderFavoriteZonesBar();
     const items = getFilteredItems();
+    updateTabBadges(items);
     renderCategoryTab("tab-atteintes", items.filter((i) => i.category === "atteintes"), "Atteintes au climat", "atteintes");
     renderCategoryTab("tab-initiatives", items.filter((i) => i.category === "initiatives"), "Initiatives pour le climat", "initiatives");
     renderCategoryTab("tab-fakenews", items.filter((i) => i.category === "fakenews"), "Fake news & Désinformation", "fakenews");
@@ -754,14 +868,19 @@ window.BegiApp = (() => {
   function renderOpsTab(items) {
     const el = document.getElementById("tab-activisme");
     if (!el) return;
+    const customCount = window.BegiOpsTools?.getCustomSources()?.length || 0;
     el.innerHTML = `
       <div class="panel-section">
         <div class="section-header-row">
           <h3>Activisme, Sabotages & Risques</h3>
-          <button type="button" id="btnCriblageOps" class="btn btn-xs btn-danger">🎯 Criblage modes opératoires</button>
+        </div>
+        <div class="btn-row" style="margin:0 0 10px;">
+          <button type="button" id="btnCriblageOps" class="btn btn-xs btn-danger">🎯 Criblage & Frise</button>
+          <button type="button" id="btnCustomUrlsOps" class="btn btn-xs btn-cyan">➕ Sources URL (${customCount})</button>
+          <button type="button" id="btnTabExportMapOps" class="btn btn-xs btn-secondary">🗺️ Exporter carte / SIG</button>
         </div>
         <div class="alert-box alert-danger small">
-          <strong>Accès restreint (Forces de l'ordre & Modérateur)</strong> — Synthèses OSINT uniquement. Aucune géolocalisation temps réel des dispositifs policiers ou de secours.
+          <strong>Accès restreint (Forces de l'ordre & Modérateur)</strong> — Veille OSINT uniquement. Aucune géolocalisation temps réel des forces de l'ordre ou des secours.
         </div>
         <div class="cards-stack">
           ${items.length ? items.map((it) => renderItemCard(it, true)).join("") : `<p class="muted">Aucun signalement OSINT opérationnel sur la zone sélectionnée.</p>`}
@@ -769,6 +888,8 @@ window.BegiApp = (() => {
       </div>
     `;
     el.querySelector("#btnCriblageOps")?.addEventListener("click", () => openCriblageModal(items));
+    el.querySelector("#btnCustomUrlsOps")?.addEventListener("click", () => window.BegiOpsTools?.openCustomSourcesModal());
+    el.querySelector("#btnTabExportMapOps")?.addEventListener("click", openMapExport);
     bindCardActions(el, items);
   }
 
@@ -777,13 +898,17 @@ window.BegiApp = (() => {
     const title = showOrig ? it.title : (it.title_fr || it.title);
     const summary = showOrig ? it.summary : (it.summary_fr || it.summary);
     const isForeign = it.lang && it.lang !== "fr";
+    const rel = window.BegiOpsTools?.getSourceReliability(it) || { grade: "B", label: "OSINT" };
 
     return `
-      <article class="card border-${it.category}">
+      <article class="card border-${it.category} ${state.highlightedItemId === it.id ? "card-highlight" : ""}" data-card-id="${escapeHtml(it.id)}">
         <div class="card-meta">
-          <span class="badge badge-${it.category}">
-            ${isOps && it.tactical_type ? escapeHtml(it.tactical_type.toUpperCase()) : escapeHtml(it.domain || it.category)}
-          </span>
+          <div style="display:flex;gap:4px;align-items:center;">
+            <span class="badge badge-${it.category}">
+              ${isOps && it.tactical_type ? escapeHtml(it.tactical_type.toUpperCase()) : escapeHtml(it.domain || it.category)}
+            </span>
+            <span class="badge badge-cyan" title="${escapeHtml(rel.label)}">Fiab. ${escapeHtml(rel.grade)}</span>
+          </div>
           <span>${escapeHtml(it.date)} • ${escapeHtml(it.geo?.departement || it.geo?.pays || "")}</span>
         </div>
         <h4>${escapeHtml(title)}</h4>
@@ -810,7 +935,11 @@ window.BegiApp = (() => {
     container.querySelectorAll("[data-card-map]").forEach((b) => {
       b.addEventListener("click", () => {
         const it = items.find((x) => x.id === b.dataset.cardMap);
-        if (it && typeof it.lat === "number") focusCoordinates(it.lat, it.lng, 10);
+        if (it && typeof it.lat === "number") {
+          focusCoordinates(it.lat, it.lng, 10);
+          const mk = markerById.get(it.id);
+          if (mk && mk.openPopup) setTimeout(() => mk.openPopup(), 400);
+        }
       });
     });
     container.querySelectorAll("[data-card-speak]").forEach((b) => {
@@ -931,45 +1060,128 @@ window.BegiApp = (() => {
   function openCriblageModal(opsItems) {
     if (state.edition !== "operationnel") return;
     openDynamicModal(`
-      <div class="modal-card modal-danger" style="max-width:860px;">
+      <div class="modal-card modal-danger" style="max-width:880px;">
         <div class="modal-header danger-header">
           <div>
             <span class="badge badge-danger">ÉDITION OPÉRATIONNELLE UNIQUEMENT</span>
-            <h2>Criblage de modes opératoires (OSINT)</h2>
+            <h2>Criblage de modes opératoires & Frise chronologique (OSINT)</h2>
           </div>
           <button type="button" class="btn-icon" data-close-modal>✕</button>
         </div>
         <div class="modal-body">
-          <p class="small muted">Matrice comparative des vecteurs, cibles, créneaux et niveaux de criticité issus exclusivement de sources ouvertes (presse, communiqués préfectoraux et judiciaires).</p>
-          <table class="criblage-table">
-            <thead>
-              <tr>
-                <th>Typologie</th>
-                <th>Zone</th>
-                <th>Vecteur / Mode opératoire</th>
-                <th>Cible</th>
-                <th>Créneau</th>
-                <th>Récurrence</th>
-                <th>Criticité</th>
-              </tr>
-            </thead>
-            <tbody>
-              ${opsItems.map((it) => `
-                <tr>
-                  <td><span class="badge badge-danger">${escapeHtml((it.tactical_type || "").toUpperCase())}</span></td>
-                  <td>${escapeHtml(it.geo?.departement || it.geo?.pays || "")}</td>
-                  <td>${escapeHtml(it.modus_operandi?.vecteur || "—")}</td>
-                  <td>${escapeHtml(it.modus_operandi?.cible || "—")}</td>
-                  <td>${escapeHtml(it.modus_operandi?.creneau || "—")}</td>
-                  <td>${escapeHtml(it.modus_operandi?.recurrence || "—")}</td>
-                  <td><strong>${it.modus_operandi?.criticite || "-"}/5</strong></td>
-                </tr>
-              `).join("")}
-            </tbody>
-          </table>
+          <div class="section-header-row" style="flex-wrap:wrap;">
+            <p class="small muted" style="margin:0;">Matrice comparative des vecteurs, cibles, créneaux et niveaux de criticité (sources ouvertes uniquement).</p>
+            <div class="btn-row" style="margin:0;">
+              <select id="criblageWindowSel" style="font-size:12px;">
+                <option value="all">Frise : Toute période</option>
+                <option value="30">30 derniers jours</option>
+                <option value="90">90 derniers jours</option>
+                <option value="365">12 derniers mois</option>
+              </select>
+              <button type="button" id="criblageHeatBtn" class="btn btn-xs btn-secondary">🔥 Basculer Heatmap</button>
+              <button type="button" id="criblageExportBtn" class="btn btn-xs btn-primary">🗺️ Exporter Carte / SIG</button>
+            </div>
+          </div>
+          <div id="criblageTableWrap"></div>
         </div>
       </div>
     `);
+
+    const root = document.getElementById("dynamicModalRoot");
+    const renderTable = () => {
+      const win = root.querySelector("#criblageWindowSel").value;
+      const nowMs = Date.now();
+      const rows = opsItems.filter((it) => {
+        if (win === "all" || !it.date) return true;
+        const dMs = Date.parse(it.date);
+        return Number.isNaN(dMs) || (nowMs - dMs) <= Number(win) * 86400000;
+      });
+      root.querySelector("#criblageTableWrap").innerHTML = `
+        <table class="criblage-table">
+          <thead>
+            <tr>
+              <th>Date</th><th>Typologie</th><th>Fiab.</th><th>Zone</th>
+              <th>Vecteur / Mode opératoire</th><th>Cible</th><th>Créneau</th><th>Criticité</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${rows.map((it) => {
+              const rel = window.BegiOpsTools?.getSourceReliability(it) || { grade: "B" };
+              return `<tr>
+                <td>${escapeHtml(it.date || "")}</td>
+                <td><span class="badge badge-danger">${escapeHtml((it.tactical_type || "").toUpperCase())}</span></td>
+                <td><span class="badge badge-cyan">${escapeHtml(rel.grade)}</span></td>
+                <td>${escapeHtml(it.geo?.departement || it.geo?.pays || "")}</td>
+                <td>${escapeHtml(it.modus_operandi?.vecteur || "—")}</td>
+                <td>${escapeHtml(it.modus_operandi?.cible || "—")}</td>
+                <td>${escapeHtml(it.modus_operandi?.creneau || "—")}</td>
+                <td><strong>${it.modus_operandi?.criticite || "-"}/5</strong></td>
+              </tr>`;
+            }).join("")}
+          </tbody>
+        </table>
+      `;
+    };
+    root.querySelector("#criblageWindowSel").addEventListener("change", renderTable);
+    root.querySelector("#criblageHeatBtn").addEventListener("click", () => toggleHeatmap());
+    root.querySelector("#criblageExportBtn").addEventListener("click", () => {
+      root.innerHTML = "";
+      openMapExport();
+    });
+    renderTable();
+  }
+
+  function openMapExport() {
+    if (state.edition !== "operationnel") return;
+    const centerZoom = getMapCenterZoom();
+    let bounds = null;
+    if (leafletMap) {
+      const b = leafletMap.getBounds();
+      bounds = { south: b.getSouth(), north: b.getNorth(), west: b.getWest(), east: b.getEast() };
+    }
+    window.BegiOpsTools?.openMapExportModal({
+      items: getFilteredItems(),
+      bounds,
+      center: { lat: centerZoom.lat, lng: centerZoom.lng },
+      zoom: centerZoom.zoom,
+      zoneLabel: getCurrentZoneLabel(),
+      edition: state.edition,
+      showHeatmap: state.heatmapActive
+    });
+  }
+
+  function toggleHeatmap() {
+    if (state.edition !== "operationnel") return;
+    state.heatmapActive = !state.heatmapActive;
+    const btn = document.getElementById("btnToggleHeatmap");
+    btn?.classList.toggle("active-heat", state.heatmapActive);
+    renderMapMarkers();
+    window.BegiUI.toast(state.heatmapActive ? "Carte de chaleur (Heatmap Ops) activée." : "Carte de chaleur désactivée.", "info");
+  }
+
+  function initSplitResizer() {
+    const resizer = document.getElementById("splitResizer");
+    const grid = document.getElementById("workspaceSplit");
+    if (!resizer || !grid) return;
+    let dragging = false;
+    resizer.addEventListener("mousedown", () => {
+      dragging = true;
+      resizer.classList.add("dragging");
+      document.body.style.cursor = "col-resize";
+    });
+    window.addEventListener("mousemove", (e) => {
+      if (!dragging) return;
+      const pct = Math.min(82, Math.max(38, (e.clientX / window.innerWidth) * 100));
+      grid.style.gridTemplateColumns = `${pct.toFixed(1)}% 6px calc(${(100 - pct).toFixed(1)}% - 6px)`;
+      leafletMap?.invalidateSize();
+    });
+    window.addEventListener("mouseup", () => {
+      if (!dragging) return;
+      dragging = false;
+      resizer.classList.remove("dragging");
+      document.body.style.cursor = "";
+      leafletMap?.invalidateSize();
+    });
   }
 
   function openShareModal() {
@@ -1134,25 +1346,184 @@ window.BegiApp = (() => {
     backdrop.addEventListener("click", (e) => { if (e.target === backdrop) close(); });
   }
 
-  // ---------- SYNTHÈSE VOCALE (Web Speech API) ----------
-  function speakText(text) {
+  // ---------- SYNTHÈSE VOCALE NATURELLE & ACCESSIBILITÉ HAUT-PARLEUR (Web Speech API) ----------
+  let a11yHoverMode = false;
+  let lastHoveredEl = null;
+  let hoverSpeakTimer = null;
+  let preferredFrVoice = null;
+
+  function pickNaturalFrenchVoice() {
+    if (!("speechSynthesis" in window)) return null;
+    const voices = window.speechSynthesis.getVoices() || [];
+    const frVoices = voices.filter((v) => /^fr(-|_)?/i.test(v.lang));
+    if (!frVoices.length) return null;
+    // Priorité aux voix neuronales / naturelles (Edge/Chrome Natural, Google français, Denise/Henri/Vivienne)
+    const priorityPatterns = [
+      /natural|neural/i,
+      /google\s+fran[cç]ais/i,
+      /denise|henri|vivienne|remy|eloise|brigitte/i,
+      /thomas|am[eé]lie|audrey|julie/i
+    ];
+    for (const pat of priorityPatterns) {
+      const found = frVoices.find((v) => pat.test(v.name));
+      if (found) {
+        preferredFrVoice = found;
+        return found;
+      }
+    }
+    preferredFrVoice = frVoices[0];
+    return preferredFrVoice;
+  }
+
+  if ("speechSynthesis" in window) {
+    pickNaturalFrenchVoice();
+    window.speechSynthesis.onvoiceschanged = () => pickNaturalFrenchVoice();
+  }
+
+  function updateSpeakerButtonUi(isActive) {
+    const btn = document.getElementById("btnA11ySpeaker");
+    const ico = document.getElementById("a11ySpeakerIcon");
+    if (!btn || !ico) return;
+    btn.classList.toggle("speaking", isActive);
+    btn.setAttribute("aria-pressed", String(Boolean(isActive)));
+    ico.textContent = isActive ? "🔊" : "🔇";
+  }
+
+  function splitIntoFluentChunks(text) {
+    const clean = String(text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return [];
+    const sentences = clean.match(/[^.!?]+[.!?]*|[^.!?]+$/g) || [clean];
+    const chunks = [];
+    let current = "";
+    for (const s of sentences) {
+      if ((current + " " + s).length > 210 && current) {
+        chunks.push(current.trim());
+        current = s;
+      } else {
+        current = current ? `${current} ${s}` : s;
+      }
+    }
+    if (current.trim()) chunks.push(current.trim());
+    return chunks;
+  }
+
+  let speakDelayTimer = null;
+
+  function speakText(text, quiet = false) {
     if (!("speechSynthesis" in window)) {
-      window.BegiUI.toast("Synthèse vocale non prise en charge par ce navigateur.", "warning");
+      if (!quiet) window.BegiUI.toast("Synthèse vocale non prise en charge par ce navigateur.", "warning");
       return;
     }
-    if (window.speechSynthesis.speaking) {
+    clearTimeout(speakDelayTimer);
+    const wasSpeaking = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+    if (wasSpeaking) {
       window.speechSynthesis.cancel();
       if (!text) {
-        window.BegiUI.toast("Lecture audio interrompue.", "info");
+        updateSpeakerButtonUi(a11yHoverMode);
+        if (!quiet) window.BegiUI.toast("Lecture audio interrompue.", "info");
         return;
       }
     }
     if (!text) return;
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = "fr-FR";
-    utter.rate = 1.0;
-    window.speechSynthesis.speak(utter);
-    window.BegiUI.toast("Lecture audio en cours (appuyez sur S pour arrêter).", "info");
+
+    // Correctif Chrome Windows : attendre un court tick après cancel() et appeler resume()
+    const startSpeak = () => {
+      try { window.speechSynthesis.resume(); } catch { /* ignore */ }
+      const voice = preferredFrVoice || pickNaturalFrenchVoice();
+      const chunks = splitIntoFluentChunks(text);
+      for (const chunk of chunks) {
+        const utter = new SpeechSynthesisUtterance(chunk);
+        utter.lang = "fr-FR";
+        if (voice) utter.voice = voice;
+        // Volume moyen confortable par défaut (65 %) + débit naturel fluide
+        utter.volume = 0.65;
+        utter.rate = 0.98;
+        utter.pitch = 1.0;
+        window.speechSynthesis.speak(utter);
+      }
+    };
+    speakDelayTimer = setTimeout(startSpeak, wasSpeaking ? 50 : 0);
+  }
+
+  function getAccessibleHoverLabel(el) {
+    if (!el) return "";
+    if (el.id === "btnA11ySpeaker") return "Bouton accessibilité : annonce vocale au survol";
+    if (el.classList.contains("tab-btn")) {
+      return "Onglet " + (el.textContent || "").replace(/\s+/g, " ").trim();
+    }
+    if (el.tagName === "SELECT") {
+      const lbl = el.id ? document.querySelector(`label[for="${el.id}"]`)?.textContent : "";
+      const selTxt = el.options?.[el.selectedIndex]?.text || "";
+      return `Menu ${lbl || "filtre"} : ${selTxt}`;
+    }
+    const aria = el.getAttribute("aria-label") || el.getAttribute("title");
+    const txt = (el.textContent || "").replace(/\s+/g, " ").trim();
+    return aria || txt;
+  }
+
+  function toggleAccessibilitySpeaker() {
+    a11yHoverMode = !a11yHoverMode;
+    updateSpeakerButtonUi(a11yHoverMode);
+    if (a11yHoverMode) {
+      speakText("Annonce vocale au survol activée. Passez la souris sur les onglets, les boutons ou ouvrez n'importe quel menu déroulant pour entendre chaque choix au survol.", true);
+      window.BegiUI.toast("🔊 Annonce vocale au survol activée (onglets, boutons et tous les menus déroulants).", "success");
+    } else {
+      closeA11ySelectPopup();
+      if (window.speechSynthesis?.speaking) window.speechSynthesis.cancel();
+      window.BegiUI.toast("🔇 Annonce vocale au survol désactivée.", "info");
+    }
+  }
+
+  // Menu déroulant accessible dédié pour que le survol de CHAQUE option (départements, régions, filtres...) parle réellement sous Chrome
+  let activeA11yPopup = null;
+  function closeA11ySelectPopup() {
+    if (activeA11yPopup) {
+      activeA11yPopup.remove();
+      activeA11yPopup = null;
+    }
+  }
+
+  function openA11ySelectPopup(selectEl) {
+    closeA11ySelectPopup();
+    if (!selectEl || selectEl.disabled) return;
+    const rect = selectEl.getBoundingClientRect();
+    const popup = document.createElement("div");
+    popup.className = "a11y-select-popup";
+    popup.setAttribute("role", "listbox");
+    const lbl = selectEl.id ? document.querySelector(`label[for="${selectEl.id}"]`)?.textContent : "Liste";
+    popup.setAttribute("aria-label", lbl || "Options");
+
+    const topPos = Math.min(window.innerHeight - 260, rect.bottom + 4);
+    const leftPos = Math.min(window.innerWidth - Math.max(rect.width, 240) - 10, Math.max(8, rect.left));
+    popup.style.top = `${Math.max(8, topPos)}px`;
+    popup.style.left = `${leftPos}px`;
+    popup.style.minWidth = `${Math.max(rect.width, 240)}px`;
+
+    Array.from(selectEl.options).forEach((opt) => {
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "a11y-select-opt";
+      btn.setAttribute("role", "option");
+      btn.setAttribute("aria-selected", String(opt.selected));
+      btn.textContent = opt.textContent;
+      const announceOpt = () => {
+        clearTimeout(hoverSpeakTimer);
+        hoverSpeakTimer = setTimeout(() => speakText(opt.textContent, true), 90);
+      };
+      btn.addEventListener("mouseenter", announceOpt);
+      btn.addEventListener("focus", announceOpt);
+      btn.addEventListener("click", () => {
+        selectEl.value = opt.value;
+        selectEl.dispatchEvent(new Event("change", { bubbles: true }));
+        closeA11ySelectPopup();
+        speakText(`Sélectionné : ${opt.textContent}`, true);
+      });
+      popup.appendChild(btn);
+    });
+
+    document.body.appendChild(popup);
+    activeA11yPopup = popup;
+    speakText(`Menu ${lbl || "déroulant"} ouvert. Survolez les choix avec la souris.`, true);
   }
 
   // ---------- NAVIGATION ONGLETS & ÉVÉNEMENTS ----------
@@ -1178,6 +1549,79 @@ window.BegiApp = (() => {
     });
 
     document.getElementById("manualF5Btn").addEventListener("click", () => fetchAllData(true));
+    document.getElementById("btnA11ySpeaker")?.addEventListener("click", toggleAccessibilitySpeaker);
+    updateSpeakerButtonUi(false);
+
+    // Annonce vocale au survol de la souris (onglets, boutons, menus, zones favorites, alertes)
+    document.addEventListener("mouseover", (e) => {
+      if (!a11yHoverMode) return;
+      const target = e.target.closest?.("button, a, select, .tab-btn, .fav-chip, .pill");
+      if (!target || target === lastHoveredEl || target.classList.contains("a11y-select-opt")) return;
+      lastHoveredEl = target;
+      clearTimeout(hoverSpeakTimer);
+      hoverSpeakTimer = setTimeout(() => {
+        const label = getAccessibleHoverLabel(target);
+        if (label) speakText(label, true);
+      }, 150);
+    });
+    document.addEventListener("mouseout", (e) => {
+      if (lastHoveredEl && !lastHoveredEl.contains(e.relatedTarget)) {
+        lastHoveredEl = null;
+      }
+    });
+    // Interception de tous les menus déroulants (<select>) en mode survol vocal pour annoncer chaque option (départements, régions, filtres...)
+    document.addEventListener("mousedown", (e) => {
+      if (!a11yHoverMode) return;
+      const sel = e.target.closest?.("select");
+      if (sel && !sel.disabled) {
+        e.preventDefault();
+        openA11ySelectPopup(sel);
+        return;
+      }
+      if (activeA11yPopup && !activeA11yPopup.contains(e.target)) {
+        closeA11ySelectPopup();
+      }
+    });
+    document.addEventListener("change", (e) => {
+      if (!a11yHoverMode) return;
+      const sel = e.target.closest?.("select");
+      if (sel && !activeA11yPopup) {
+        const txt = sel.options?.[sel.selectedIndex]?.text || "";
+        if (txt) speakText(`Sélectionné : ${txt}`, true);
+      }
+    });
+    document.getElementById("btnSpotlightSearch")?.addEventListener("click", () => {
+      window.BegiOpsTools?.openSpotlightModal(getFilteredItems(), (it) => {
+        if (typeof it.lat === "number") focusCoordinates(it.lat, it.lng, 10);
+        highlightItemInPanel(it);
+      }, applyGeoShortcut);
+    });
+    document.getElementById("btnMorningBrief")?.addEventListener("click", () => {
+      window.BegiOpsTools?.openMorningBriefingModal(getFilteredItems(), getCurrentZoneLabel(), state.edition);
+    });
+    document.getElementById("btnPinFavZone")?.addEventListener("click", () => {
+      window.BegiOpsTools?.pinCurrentZone(state.filters);
+      renderFavoriteZonesBar();
+    });
+    document.getElementById("btnToggleHeatmap")?.addEventListener("click", toggleHeatmap);
+    document.getElementById("btnExportMapOps")?.addEventListener("click", openMapExport);
+    document.getElementById("btnZoomOutMap")?.addEventListener("click", () => {
+      if (leafletMap) leafletMap.zoomOut(1);
+      else if (googleMap) googleMap.setZoom(googleMap.getZoom() - 1);
+    });
+    document.getElementById("btnZoomInMap")?.addEventListener("click", () => {
+      if (leafletMap) leafletMap.zoomIn(1);
+      else if (googleMap) googleMap.setZoom(googleMap.getZoom() + 1);
+    });
+    document.getElementById("btnCenterFrance")?.addEventListener("click", () => {
+      focusCoordinates(46.6, 2.2, 6);
+    });
+    document.getElementById("filterPeriod")?.addEventListener("change", (e) => {
+      state.filters.periodDays = e.target.value;
+      renderAll();
+    });
+    initSplitResizer();
+
     document.getElementById("btnSearchArchives").addEventListener("click", () => window.BegiSearch.openModal(state.edition));
     document.getElementById("btnShareApp").addEventListener("click", openShareModal);
     document.getElementById("btnSyncJson").addEventListener("click", openSyncModal);
@@ -1252,8 +1696,13 @@ window.BegiApp = (() => {
     document.getElementById("btnZoomGeo").addEventListener("click", focusSelectedGeo);
     document.getElementById("btnResetFilters").addEventListener("click", resetFilters);
 
-    // Raccourcis clavier globaux (1-7, H, A, F, Z, M, S, D, R, Espace, F5)
+    // Raccourcis clavier globaux (Ctrl+K, 1-7, H, A, F, Z, M, S, D, R, Espace, F5)
     window.addEventListener("keydown", (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        document.getElementById("btnSpotlightSearch")?.click();
+        return;
+      }
       if (e.key === "F5") {
         e.preventDefault();
         fetchAllData(true);
@@ -1278,6 +1727,12 @@ window.BegiApp = (() => {
         openAlerteFauneModal();
       } else if (key === "z") {
         focusSelectedGeo();
+      } else if (key === "+" || key === "=") {
+        if (leafletMap) leafletMap.zoomIn(1);
+        else if (googleMap) googleMap.setZoom(googleMap.getZoom() + 1);
+      } else if (key === "-") {
+        if (leafletMap) leafletMap.zoomOut(1);
+        else if (googleMap) googleMap.setZoom(googleMap.getZoom() - 1);
       } else if (key === "m") {
         toggleMapExpanded();
       } else if (key === "s") {
@@ -1303,7 +1758,9 @@ window.BegiApp = (() => {
   }
 
   function resetFilters() {
-    state.filters = { continent: "", pays: "", region: "", departement: "", domain: "all", tactical: "all" };
+    state.filters = { continent: "", pays: "", region: "", departement: "", domain: "all", tactical: "all", periodDays: "all" };
+    const pSel = document.getElementById("filterPeriod");
+    if (pSel) pSel.value = "all";
     syncFilterControlsFromState();
     focusSelectedGeo();
     renderAll();
@@ -1355,6 +1812,7 @@ window.BegiApp = (() => {
     onAuthReady,
     focusCoordinates,
     speakText,
-    fetchAllData
+    fetchAllData,
+    openMapExport
   };
 })();

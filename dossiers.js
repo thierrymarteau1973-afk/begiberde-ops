@@ -121,12 +121,18 @@ window.BegiDossiers = (() => {
   h1 { margin: 0 0 6px; color: #0B1120; }
   .meta { color: #475569; font-size: 13px; margin-bottom: 18px; }
   .notes { background: #F8FAFC; border: 1px solid #CBD5E1; padding: 14px; border-radius: 8px; white-space: pre-wrap; }
+  .speak-bar { margin: 10px 0 16px; }
+  .speak-btn { background: #0F172A; color: #F8FAFC; border: 1px solid #38BDF8; padding: 7px 12px; border-radius: 7px; cursor: pointer; font-weight: 600; }
   a { color: #0284C7; word-break: break-all; }
   li { margin-bottom: 12px; }
+  @media print { .speak-bar { display: none; } }
 </style>
 </head>
 <body>
   <div class="eco-banner">${escapeHtml(eco)}</div>
+  <div class="speak-bar">
+    <button type="button" class="speak-btn" onclick="if(speechSynthesis.speaking){speechSynthesis.cancel();}else{speechSynthesis.resume();const u=new SpeechSynthesisUtterance(document.body.innerText);u.lang='fr-FR';u.volume=0.65;u.rate=0.98;speechSynthesis.speak(u);}">🔊 Écouter / Arrêter la lecture vocale de ce rapport</button>
+  </div>
   <h1>BegiBerde — ${escapeHtml(dossier.title)}</h1>
   <div class="meta">Généré le ${new Date().toLocaleString("fr-FR")} • Sources ouvertes (OSINT)</div>
   <h2>Notes de synthèse</h2>
@@ -178,6 +184,8 @@ window.BegiDossiers = (() => {
             <textarea id="dossierNotesInput" rows="4">${escapeHtml(active.notes || "")}</textarea>
             <div class="btn-row">
               <button type="button" id="saveDossierNotesBtn" class="btn btn-sm btn-primary">Enregistrer les notes</button>
+              <button type="button" id="speakDossierReportBtn" class="btn btn-sm btn-cyan" title="Lire ce dossier et ses fiches à voix haute">🔊 Lire le rapport</button>
+              <button type="button" id="dictateDossierNotesBtn" class="btn btn-sm btn-secondary" title="Dicter une note à la voix">🎙️ Dicter</button>
               <button type="button" id="exportDossierHtmlBtn" class="btn btn-sm btn-secondary">Exporter Rapport (.html / PDF)</button>
               <button type="button" id="printDossierPdfBtn" class="btn btn-sm btn-secondary">🖨️ Imprimer / PDF</button>
             </div>
@@ -228,6 +236,20 @@ window.BegiDossiers = (() => {
     });
 
     if (active) {
+      container.querySelector("#speakDossierReportBtn")?.addEventListener("click", () => {
+        const itemsText = active.items.length
+          ? " Fiches rattachées : " + active.items.map((it, idx) => `Fiche ${idx + 1} : ${it.title}.`).join(" ")
+          : "";
+        window.BegiApp?.speakText(`Rapport BegiBerde, dossier ${active.title}. Notes : ${active.notes || "Aucune note."}.${itemsText}`);
+      });
+
+      container.querySelector("#dictateDossierNotesBtn")?.addEventListener("click", () => {
+        window.BegiOpsTools?.startVoiceDictation((txt) => {
+          const ta = container.querySelector("#dossierNotesInput");
+          ta.value = (ta.value ? ta.value + "\n" : "") + txt;
+        });
+      });
+
       container.querySelector("#saveDossierNotesBtn").addEventListener("click", async () => {
         const rawNotes = container.querySelector("#dossierNotesInput").value;
         const check = await window.SafetyGuard.inspectAndEnforce(rawNotes, "notes de dossier");

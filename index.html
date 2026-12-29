@@ -13,8 +13,10 @@
   <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
   <link rel="apple-touch-icon" href="assets/icon-192.png">
 
-  <!-- Leaflet CSS (fallback cartographique sombre sans clé API) -->
+  <!-- Leaflet CSS + MarkerCluster (fallback cartographique sombre sans clé API) -->
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -30,6 +32,9 @@
   <!-- Bandeau supérieur -->
   <header class="topbar">
     <div class="brand-cluster">
+      <button type="button" id="btnA11ySpeaker" class="btn-a11y-speaker" aria-pressed="false" aria-label="Accessibilité : énoncer les onglets et boutons survolés à la souris" title="Accessibilité : activer l'annonce vocale au survol de la souris (Raccourci S)">
+        <span id="a11ySpeakerIcon" aria-hidden="true">🔊</span>
+      </button>
       <img src="assets/icon.svg" alt="Icône BegiBerde" class="brand-icon">
       <div>
         <div class="brand-title-row">
@@ -44,11 +49,17 @@
     </div>
 
     <div class="topbar-actions">
+      <button type="button" id="btnSpotlightSearch" class="btn btn-cyan" title="Recherche instantanée (Ctrl+K)">
+        ⚡ Recherche rapide <kbd>Ctrl+K</kbd>
+      </button>
+      <button type="button" id="btnMorningBrief" class="btn btn-emerald" title="Briefing express du matin">
+        ☀️ Briefing
+      </button>
       <button type="button" id="btnSearchArchives" class="btn btn-secondary" title="Recherche et Archives (Raccourci H)">
-        🔎 Recherche & Archives <kbd>H</kbd>
+        🔎 Archives <kbd>H</kbd>
       </button>
       <button type="button" id="btnShareApp" class="btn btn-secondary" title="Partager BegiBerde (Édition Citoyen)">
-        🔗 Partager l'application
+        🔗 Partager
       </button>
       <button type="button" id="btnSyncJson" class="btn btn-secondary" title="Exporter / Importer préférences et favoris (.json)">
         ⇄ Sync .json
@@ -140,15 +151,28 @@
           <option value="action_directe">Actions directes</option>
         </select>
       </div>
+      <div class="filter-field" style="min-width:105px;max-width:130px;">
+        <label for="filterPeriod">Période</label>
+        <select id="filterPeriod">
+          <option value="all">Toute période</option>
+          <option value="1">Dernières 24h</option>
+          <option value="7">7 derniers jours</option>
+          <option value="30">30 derniers jours</option>
+        </select>
+      </div>
       <div class="filter-actions">
         <button type="button" id="btnZoomGeo" class="btn btn-xs btn-cyan" title="Centrer la carte (Z)">🎯 Focus <kbd>Z</kbd></button>
+        <button type="button" id="btnPinFavZone" class="btn btn-xs btn-secondary" title="Épingler cette zone en favori">⭐ Épingler</button>
         <button type="button" id="btnResetFilters" class="btn btn-xs btn-secondary" title="Réinitialiser les filtres (R)">↺ Reset <kbd>R</kbd></button>
       </div>
     </div>
   </section>
 
-  <!-- Corps principal Split View 70% Carte / 30% Panneau à onglets -->
-  <main class="workspace-split">
+  <!-- Barre des zones favorites en 1 clic -->
+  <div class="fav-zones-bar" id="favZonesBar" aria-label="Zones favorites en 1 clic"></div>
+
+  <!-- Corps principal Split View 70% Carte / 30% Panneau à onglets (redimensionnable) -->
+  <main class="workspace-split" id="workspaceSplit">
     <!-- Gauche (70%) : Cartographie interactive -->
     <section class="map-pane" aria-label="Cartographie interactive BegiBerde">
       <div id="mapCanvas" class="map-canvas"></div>
@@ -157,7 +181,12 @@
       <div class="map-overlay-top">
         <span id="mapEngineBadge" class="map-pill">Moteur : Leaflet Dark OSM</span>
         <span id="mapCounterBadge" class="map-pill">0 événement affiché</span>
+        <button type="button" id="btnZoomOutMap" class="map-pill map-pill-btn" title="Dézoomer / Réduire la carte (Touche -)">➖ Réduire</button>
+        <button type="button" id="btnZoomInMap" class="map-pill map-pill-btn" title="Zoomer / Agrandir la carte (Touche +)">➕ Agrandir</button>
+        <button type="button" id="btnCenterFrance" class="map-pill map-pill-btn" title="Recentrer sur la France entière">🇫🇷 France</button>
         <button type="button" id="btnToggleMapFocus" class="map-pill map-pill-btn" title="Basculer taille carte (M)">⇄ Mode carte (M)</button>
+        <button type="button" id="btnToggleHeatmap" class="map-pill map-pill-btn ops-only" hidden title="Carte de chaleur des risques (Ops)">🔥 Heatmap</button>
+        <button type="button" id="btnExportMapOps" class="map-pill map-pill-btn map-pill-ops ops-only" hidden title="Exporter la carte vers un document au choix (PNG, PDF, Word, GeoJSON, CSV)">🗺️ Exporter la carte</button>
       </div>
 
       <!-- Garantie éthique carte -->
@@ -179,6 +208,9 @@
         </div>
       </aside>
     </section>
+
+    <!-- Poignée redimensionnable carte / onglets -->
+    <div id="splitResizer" class="split-resizer" title="Glisser pour redimensionner la carte et le panneau"></div>
 
     <!-- Droite (30%) : Panneau à 7 onglets -->
     <aside class="tabs-pane" aria-label="Panneaux de veille BegiBerde">
@@ -225,11 +257,13 @@
   <!-- Input caché pour import JSON synchronisation -->
   <input type="file" id="hiddenSyncFileInput" accept=".json,application/json" hidden>
 
-  <!-- Scripts Leaflet + modules BegiBerde -->
+  <!-- Scripts Leaflet + MarkerCluster + modules BegiBerde -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
   <script src="config.js"></script>
   <script src="safety_guard.js"></script>
   <script src="auth.js"></script>
+  <script src="ops_tools.js"></script>
   <script src="dossiers.js"></script>
   <script src="newsletter.js"></script>
   <script src="search.js"></script>
