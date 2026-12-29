@@ -1,0 +1,287 @@
+/**
+ * BegiBerde — Dossiers locaux & Rapports numériques (Onglet 6)
+ * - Intégration File System Access API (showDirectoryPicker) + fallback téléchargement / localStorage
+ * - Contrôle systématique des notes et titres par safety_guard.js
+ * - Export rapport numérique HTML imprimable PDF avec mention écoresponsable obligatoire et liens cliquables
+ */
+
+window.BegiDossiers = (() => {
+  let directoryHandle = null;
+  let activeDossierId = null;
+
+  function storageKey() {
+    const email = (window.BegiAuth?.getCurrentUser()?.email || "guest").toLowerCase();
+    return `begiberde_dossiers_${email}`;
+  }
+
+  function getAllDossiers() {
+    try {
+      const list = JSON.parse(localStorage.getItem(storageKey()) || "[]");
+      if (list.length === 0) {
+        return [
+          {
+            id: "dos-default-64",
+            title: "Veille Littoral & Bassin de la Nive (64)",
+            createdAt: new Date().toISOString().slice(0, 10),
+            notes: "Suivi mensuel de l'érosion de la corniche basque et des zones humides restaurées.",
+            items: []
+          }
+        ];
+      }
+      return list;
+    } catch {
+      return [];
+    }
+  }
+
+  function saveAllDossiers(list) {
+    localStorage.setItem(storageKey(), JSON.stringify(list));
+  }
+
+  function importDossiers(list) {
+    if (Array.isArray(list)) saveAllDossiers(list);
+  }
+
+  async function pickLocalFolder() {
+    if (!window.showDirectoryPicker) {
+      window.BegiUI?.toast("File System Access API non disponible sur ce navigateur — bascule sur téléchargement local.", "info");
+      return;
+    }
+    try {
+      directoryHandle = await window.showDirectoryPicker({ mode: "readwrite" });
+      window.BegiUI?.toast(`Dossier local connecté : ${directoryHandle.name}`, "success");
+      render();
+    } catch (err) {
+      if (err.name !== "AbortError") {
+        window.BegiUI?.toast("Impossible d'ouvrir le répertoire local : " + err.message, "danger");
+      }
+    }
+  }
+
+  async function saveTextToLocalFolder(filename, content) {
+    if (directoryHandle) {
+      const fileHandle = await directoryHandle.getFileHandle(filename, { create: true });
+      const writable = await fileHandle.createWritable();
+      await writable.write(content);
+      await writable.close();
+      window.BegiUI?.toast(`Fichier enregistré dans ${directoryHandle.name}/${filename}`, "success");
+      return true;
+    }
+    const blob = new Blob([content], { type: "text/html;charset=utf-8" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = filename;
+    a.click();
+    URL.revokeObjectURL(a.href);
+    window.BegiUI?.toast(`Rapport téléchargé (${filename})`, "success");
+    return true;
+  }
+
+  function addItemToActiveDossier(item) {
+    const dossiers = getAllDossiers();
+    const target = dossiers.find((d) => d.id === activeDossierId) || dossiers[0];
+    if (!target) return;
+    if (!target.items.some((i) => i.id === item.id)) {
+      target.items.push({
+        id: item.id,
+        title: item.title_fr || item.title,
+        date: item.date,
+        source: item.source,
+        url: item.url,
+        category: item.category
+      });
+      saveAllDossiers(dossiers);
+      window.BegiUI?.toast(`Fiche ajoutée au dossier « ${target.title} ».`, "success");
+      render();
+    } else {
+      window.BegiUI?.toast("Cette fiche figure déjà dans le dossier actif.", "info");
+    }
+  }
+
+  function buildReportHtml(dossier) {
+    const eco = window.BEGIBERDE_CONFIG?.ecoNotice ||
+      "🌿 Mention écoresponsable : Limitez l'impression de ce document à l'absolue nécessité.";
+    const itemsHtml = dossier.items.length
+      ? dossier.items.map((it) => `
+          <li>
+            <strong>${escapeHtml(it.title)}</strong> (${escapeHtml(it.date || "")} — ${escapeHtml(it.source || "OSINT")})<br>
+            <a href="${escapeHtml(it.url || "#")}" target="_blank" rel="noopener">${escapeHtml(it.url || "")}</a>
+          </li>
+        `).join("")
+      : "<li>Aucune fiche OSINT rattachée pour le moment.</li>";
+
+    return `<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Rapport BegiBerde — ${escapeHtml(dossier.title)}</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; color: #0F172A; max-width: 820px; margin: 28px auto; padding: 0 20px; line-height: 1.55; }
+  .eco-banner { background: #ECFDF5; border-left: 5px solid #10B981; padding: 12px 16px; margin-bottom: 22px; font-size: 13px; color: #065F46; }
+  h1 { margin: 0 0 6px; color: #0B1120; }
+  .meta { color: #475569; font-size: 13px; margin-bottom: 18px; }
+  .notes { background: #F8FAFC; border: 1px solid #CBD5E1; padding: 14px; border-radius: 8px; white-space: pre-wrap; }
+  a { color: #0284C7; word-break: break-all; }
+  li { margin-bottom: 12px; }
+</style>
+</head>
+<body>
+  <div class="eco-banner">${escapeHtml(eco)}</div>
+  <h1>BegiBerde — ${escapeHtml(dossier.title)}</h1>
+  <div class="meta">Généré le ${new Date().toLocaleString("fr-FR")} • Sources ouvertes (OSINT)</div>
+  <h2>Notes de synthèse</h2>
+  <div class="notes">${escapeHtml(dossier.notes || "Aucune note.")}</div>
+  <h2>Fiches et sources cliquables (${dossier.items.length})</h2>
+  <ul>${itemsHtml}</ul>
+</body>
+</html>`;
+  }
+
+  function render() {
+    const container = document.getElementById("tab-dossiers");
+    if (!container) return;
+    const dossiers = getAllDossiers();
+    if (!activeDossierId || !dossiers.some((d) => d.id === activeDossierId)) {
+      activeDossierId = dossiers[0]?.id || null;
+    }
+    const active = dossiers.find((d) => d.id === activeDossierId);
+
+    container.innerHTML = `
+      <div class="panel-section">
+        <div class="section-header-row">
+          <h3>Dossiers locaux & Rapports</h3>
+          <button type="button" id="fsPickDirBtn" class="btn btn-sm btn-secondary">
+            ${directoryHandle ? "📁 " + escapeHtml(directoryHandle.name) : "📁 Connecter dossier local"}
+          </button>
+        </div>
+
+        <form id="newDossierForm" class="inline-form">
+          <input type="text" id="newDossierTitle" placeholder="Nouveau dossier local..." required>
+          <button type="submit" class="btn btn-sm btn-emerald">+ Créer</button>
+        </form>
+
+        <div class="dossier-pills">
+          ${dossiers.map((d) => `
+            <button type="button" class="pill ${d.id === activeDossierId ? "active" : ""}" data-dos-id="${d.id}">
+              ${escapeHtml(d.title)} (${d.items.length})
+            </button>
+          `).join("")}
+        </div>
+
+        ${active ? `
+          <div class="dossier-editor card">
+            <div class="section-header-row">
+              <h4>${escapeHtml(active.title)}</h4>
+              <span class="muted small">Créé le ${escapeHtml(active.createdAt)}</span>
+            </div>
+            <label for="dossierNotesInput" class="small muted">Notes privées (contrôlées par safety_guard.js) :</label>
+            <textarea id="dossierNotesInput" rows="4">${escapeHtml(active.notes || "")}</textarea>
+            <div class="btn-row">
+              <button type="button" id="saveDossierNotesBtn" class="btn btn-sm btn-primary">Enregistrer les notes</button>
+              <button type="button" id="exportDossierHtmlBtn" class="btn btn-sm btn-secondary">Exporter Rapport (.html / PDF)</button>
+              <button type="button" id="printDossierPdfBtn" class="btn btn-sm btn-secondary">🖨️ Imprimer / PDF</button>
+            </div>
+
+            <h5 style="margin-top:12px;">Fiches rattachées (${active.items.length})</h5>
+            <ul class="compact-list">
+              ${active.items.length ? active.items.map((it) => `
+                <li>
+                  <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title)}</a>
+                  <span class="muted small">(${escapeHtml(it.date)})</span>
+                  <button type="button" class="btn-link danger-text" data-rm-item="${it.id}">Retirer</button>
+                </li>
+              `).join("") : '<li class="muted small">Cliquez sur « + Dossier » sur n\'importe quelle fiche OSINT pour l\'ajouter ici.</li>'}
+            </ul>
+          </div>
+        ` : ""}
+      </div>
+    `;
+
+    container.querySelector("#fsPickDirBtn").addEventListener("click", pickLocalFolder);
+
+    container.querySelectorAll("[data-dos-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeDossierId = btn.dataset.dosId;
+        render();
+      });
+    });
+
+    container.querySelector("#newDossierForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const input = container.querySelector("#newDossierTitle");
+      const rawTitle = input.value.trim();
+      if (!rawTitle) return;
+      const check = await window.SafetyGuard.inspectAndEnforce(rawTitle, "création de dossier");
+      if (!check.approved) return;
+      const list = getAllDossiers();
+      const created = {
+        id: "dos-" + Date.now(),
+        title: check.text,
+        createdAt: new Date().toISOString().slice(0, 10),
+        notes: "",
+        items: []
+      };
+      list.unshift(created);
+      saveAllDossiers(list);
+      activeDossierId = created.id;
+      render();
+    });
+
+    if (active) {
+      container.querySelector("#saveDossierNotesBtn").addEventListener("click", async () => {
+        const rawNotes = container.querySelector("#dossierNotesInput").value;
+        const check = await window.SafetyGuard.inspectAndEnforce(rawNotes, "notes de dossier");
+        if (!check.approved) return;
+        const list = getAllDossiers();
+        const found = list.find((d) => d.id === active.id);
+        if (found) {
+          found.notes = check.text;
+          saveAllDossiers(list);
+          window.BegiUI?.toast("Notes du dossier sauvegardées.", "success");
+          render();
+        }
+      });
+
+      container.querySelector("#exportDossierHtmlBtn").addEventListener("click", async () => {
+        const check = await window.SafetyGuard.inspectAndEnforce(active.notes || "", "export de rapport");
+        if (!check.approved) return;
+        const slug = active.title.toLowerCase().replace(/[^a-z0-9]+/g, "_").slice(0, 32);
+        await saveTextToLocalFolder(`BegiBerde_Rapport_${slug}.html`, buildReportHtml(active));
+      });
+
+      container.querySelector("#printDossierPdfBtn").addEventListener("click", async () => {
+        const check = await window.SafetyGuard.inspectAndEnforce(active.notes || "", "impression PDF");
+        if (!check.approved) return;
+        const w = window.open("", "_blank");
+        if (!w) return window.BegiUI?.toast("Autorisez les fenêtres pop-up pour générer le PDF.", "warning");
+        w.document.write(buildReportHtml(active));
+        w.document.close();
+        w.focus();
+        setTimeout(() => w.print(), 300);
+      });
+
+      container.querySelectorAll("[data-rm-item]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const list = getAllDossiers();
+          const found = list.find((d) => d.id === active.id);
+          if (found) {
+            found.items = found.items.filter((i) => i.id !== btn.dataset.rmItem);
+            saveAllDossiers(list);
+            render();
+          }
+        });
+      });
+    }
+  }
+
+  function escapeHtml(str) {
+    return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  return {
+    render,
+    addItemToActiveDossier,
+    getAllDossiers,
+    importDossiers
+  };
+})();

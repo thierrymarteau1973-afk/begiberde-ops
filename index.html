@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BegiBerde — Veille écologique, réglementaire et anticipative (OSINT)</title>
+  <meta name="description" content="BegiBerde : plateforme PWA de veille écologique, réglementaire et anticipative en sources ouvertes.">
+  <meta name="theme-color" content="#0B1120">
+  <meta id="metaRobots" name="robots" content="noindex, nofollow">
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icon-192.png">
+
+  <!-- Leaflet CSS (fallback cartographique sombre sans clé API) -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Écran de connexion / inscription / récupération -->
+  <div id="authOverlay" class="auth-overlay" hidden></div>
+
+  <!-- Bandeau de reprise de session figée (F5 pour rafraîchir) -->
+  <div id="frozenSessionBanner" class="frozen-banner" role="status" hidden>
+    <span>⏸️ Vous êtes sur la page de votre dernière session. Pour rafraîchir la page, appuyez sur <strong>F5</strong>.</span>
+    <button type="button" id="manualF5Btn" class="btn btn-xs btn-cyan">Rafraîchir maintenant (F5)</button>
+  </div>
+
+  <!-- Bandeau supérieur -->
+  <header class="topbar">
+    <div class="brand-cluster">
+      <img src="assets/icon.svg" alt="Icône BegiBerde" class="brand-icon">
+      <div>
+        <div class="brand-title-row">
+          <h1 class="brand-title">BegiBerde</h1>
+          <span id="editionBadge" class="badge badge-emerald">Édition Citoyen</span>
+          <button type="button" id="moderatorHealthBtn" class="badge badge-cyan badge-btn" hidden title="Journal technique RSS (Modérateur)">
+            Modérateur • Santé RSS
+          </button>
+        </div>
+        <div id="userStatusLine" class="brand-sub">Veille écologique & anticipative 100 % OSINT</div>
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" id="btnSearchArchives" class="btn btn-secondary" title="Recherche et Archives (Raccourci H)">
+        🔎 Recherche & Archives <kbd>H</kbd>
+      </button>
+      <button type="button" id="btnShareApp" class="btn btn-secondary" title="Partager BegiBerde (Édition Citoyen)">
+        🔗 Partager l'application
+      </button>
+      <button type="button" id="btnSyncJson" class="btn btn-secondary" title="Exporter / Importer préférences et favoris (.json)">
+        ⇄ Sync .json
+      </button>
+      <button type="button" id="btnPwaInstall" class="btn btn-emerald" hidden>
+        ⬇ Installer PWA
+      </button>
+      <button type="button" id="btnShortcutsHelp" class="btn btn-secondary btn-icon-text" title="Raccourcis clavier">
+        ⌨️
+      </button>
+      <button type="button" id="btnFullscreen" class="btn btn-secondary btn-icon-text" title="Mode Plein Écran">
+        ⛶
+      </button>
+      <button type="button" id="btnLogout" class="btn btn-secondary" title="Déconnexion">
+        Déconnexion
+      </button>
+    </div>
+  </header>
+
+  <!-- News Ticker défilant (Espace pour pause/reprise) -->
+  <div class="ticker-bar" aria-label="Fil d'actualités OSINT">
+    <span class="ticker-label">VEILLE LIVE</span>
+    <div class="ticker-viewport">
+      <div id="newsTickerTrack" class="ticker-track">Initialisation du fil de veille BegiBerde...</div>
+    </div>
+    <button type="button" id="btnTickerToggle" class="btn btn-xs btn-secondary" title="Pause / Reprise (Espace)">⏸ Espace</button>
+  </div>
+
+  <!-- Barre de contrôle : Boutons d'alerte officiels + 5 menus géographiques en cascade + Faune/Flore + Filtres tactiques -->
+  <section class="controls-bar" aria-label="Alertes officielles et filtres géographiques">
+    <!-- Bloc de deux boutons d'alerte superposés -->
+    <div class="alerts-stack">
+      <button type="button" id="btnUrgenceAbsolue" class="btn-alert-absolute" title="Urgence absolue — Numéros et portails officiels (Raccourci A)">
+        🚨 Lancer une alerte <kbd>A</kbd>
+      </button>
+      <button type="button" id="btnAlerteFaune" class="btn-alert-faune" hidden title="Urgence relative faune / animaux / divagation (Raccourci F)">
+        🐾 Alerte faune / divagation <kbd>F</kbd>
+      </button>
+    </div>
+
+    <!-- Filtres géographiques en cascade (5 niveaux) + Faune/Flore + Tactiques -->
+    <div class="filters-grid">
+      <div class="filter-field">
+        <label for="geoMonde">Monde</label>
+        <select id="geoMonde">
+          <option value="Monde">Monde entier</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="geoContinent">Continent</label>
+        <select id="geoContinent">
+          <option value="">Tous continents</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="geoPays">Pays</label>
+        <select id="geoPays" disabled>
+          <option value="">Tous pays</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="geoRegion">Région / Province</label>
+        <select id="geoRegion" disabled>
+          <option value="">Toutes régions</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="geoDepartement">Département</label>
+        <select id="geoDepartement" disabled>
+          <option value="">Tous départements</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label for="filterDomain">Faune / Flore</label>
+        <select id="filterDomain">
+          <option value="all">Tous domaines</option>
+          <option value="faune">Faune</option>
+          <option value="flore">Flore</option>
+          <option value="ecosystemes">Climat & Écosystèmes</option>
+        </select>
+      </div>
+      <div class="filter-field" id="tacticalFilterWrap" hidden>
+        <label for="filterTactical">Filtre tactique (Ops)</label>
+        <select id="filterTactical">
+          <option value="all">Tous risques</option>
+          <option value="zad">ZAD / Occupations</option>
+          <option value="sabotage">Sabotages</option>
+          <option value="ecoterrorisme">Écoterrorisme</option>
+          <option value="action_directe">Actions directes</option>
+        </select>
+      </div>
+      <div class="filter-actions">
+        <button type="button" id="btnZoomGeo" class="btn btn-xs btn-cyan" title="Centrer la carte (Z)">🎯 Focus <kbd>Z</kbd></button>
+        <button type="button" id="btnResetFilters" class="btn btn-xs btn-secondary" title="Réinitialiser les filtres (R)">↺ Reset <kbd>R</kbd></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Corps principal Split View 70% Carte / 30% Panneau à onglets -->
+  <main class="workspace-split">
+    <!-- Gauche (70%) : Cartographie interactive -->
+    <section class="map-pane" aria-label="Cartographie interactive BegiBerde">
+      <div id="mapCanvas" class="map-canvas"></div>
+
+      <!-- Barre flottante carte -->
+      <div class="map-overlay-top">
+        <span id="mapEngineBadge" class="map-pill">Moteur : Leaflet Dark OSM</span>
+        <span id="mapCounterBadge" class="map-pill">0 événement affiché</span>
+        <button type="button" id="btnToggleMapFocus" class="map-pill map-pill-btn" title="Basculer taille carte (M)">⇄ Mode carte (M)</button>
+      </div>
+
+      <!-- Garantie éthique carte -->
+      <div class="map-ethics-note">
+        🛡️ Sources ouvertes uniquement — Aucune position temps réel des forces de l'ordre ou des secours n'est collectée ni affichée.
+      </div>
+
+      <!-- Légende repliable -->
+      <aside id="mapLegend" class="map-legend">
+        <button type="button" id="toggleLegendBtn" class="legend-toggle">Légende ▾</button>
+        <div id="legendBody" class="legend-body">
+          <div class="legend-row"><span class="swatch swatch-orange"></span> Atteintes au climat</div>
+          <div class="legend-row"><span class="swatch swatch-emerald"></span> Initiatives positives</div>
+          <div class="legend-row"><span class="swatch swatch-violet"></span> Fake news / Désinfo</div>
+          <div class="legend-row"><span class="swatch swatch-sky"></span> Études scientifiques</div>
+          <div class="legend-row ops-only" hidden><span class="swatch swatch-red"></span> Activisme / Risques (Ops)</div>
+          <div class="legend-row ops-only" hidden><span class="swatch-triangle"></span> Sabotage / Écoterrorisme (Ops)</div>
+          <div class="legend-row"><span class="swatch swatch-cyan"></span> Focus géographique GeoJSON</div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- Droite (30%) : Panneau à 7 onglets -->
+    <aside class="tabs-pane" aria-label="Panneaux de veille BegiBerde">
+      <nav class="tabs-nav" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="atteintes" data-key="1" role="tab">
+          <span class="tab-dot dot-atteintes"></span>1. Atteintes
+        </button>
+        <button type="button" class="tab-btn" data-tab="initiatives" data-key="2" role="tab">
+          <span class="tab-dot dot-initiatives"></span>2. Initiatives
+        </button>
+        <button type="button" class="tab-btn" data-tab="fakenews" data-key="3" role="tab">
+          <span class="tab-dot dot-fakenews"></span>3. Fake news
+        </button>
+        <button type="button" class="tab-btn ops-only" id="tabBtnActivisme" data-tab="activisme" data-key="4" role="tab" hidden>
+          <span class="tab-dot dot-activisme"></span>4. Risques & Sabotages
+        </button>
+        <button type="button" class="tab-btn" data-tab="newsletter" data-key="5" role="tab">
+          <span class="tab-dot dot-cyan"></span>5. Revue & PDF
+        </button>
+        <button type="button" class="tab-btn" data-tab="dossiers" data-key="6" role="tab">
+          <span class="tab-dot dot-slate"></span>6. Dossiers
+        </button>
+        <button type="button" class="tab-btn" data-tab="idees" data-key="7" role="tab">
+          <span class="tab-dot dot-idees"></span>7. Idées reçues
+        </button>
+      </nav>
+
+      <div class="tabs-content">
+        <div id="tab-atteintes" class="tab-panel active"></div>
+        <div id="tab-initiatives" class="tab-panel"></div>
+        <div id="tab-fakenews" class="tab-panel"></div>
+        <div id="tab-activisme" class="tab-panel ops-only" hidden></div>
+        <div id="tab-newsletter" class="tab-panel"></div>
+        <div id="tab-dossiers" class="tab-panel"></div>
+        <div id="tab-idees" class="tab-panel"></div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Conteneur de modales génériques & notifications toast -->
+  <div id="dynamicModalRoot"></div>
+  <div id="toastContainer" class="toast-container" aria-live="polite"></div>
+
+  <!-- Input caché pour import JSON synchronisation -->
+  <input type="file" id="hiddenSyncFileInput" accept=".json,application/json" hidden>
+
+  <!-- Scripts Leaflet + modules BegiBerde -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="config.js"></script>
+  <script src="safety_guard.js"></script>
+  <script src="auth.js"></script>
+  <script src="dossiers.js"></script>
+  <script src="newsletter.js"></script>
+  <script src="search.js"></script>
+  <script src="idees_recues.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

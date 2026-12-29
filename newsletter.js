@@ -1,0 +1,199 @@
+/**
+ * BegiBerde — Revue de presse quotidienne & Newsletter PDF avec listes BCC/Cci (Onglet 5)
+ * - Mention écoresponsable obligatoire en en-tête
+ * - Liens URL strictement cliquables
+ * - Séparation stricte : les fiches opérationnelles ne sont jamais incluses dans une newsletter Citoyen
+ */
+
+window.BegiNewsletter = (() => {
+  function getBccLists() {
+    const prefs = window.BegiAuth?.getUserPrefs() || { bccLists: [] };
+    if (!Array.isArray(prefs.bccLists) || prefs.bccLists.length === 0) {
+      return [
+        { id: "bcc-citoyen", name: "Diffusion Veille Citoyenne (Cci)", emails: ["contact@exemple.fr"] }
+      ];
+    }
+    return prefs.bccLists;
+  }
+
+  function saveBccLists(lists) {
+    const prefs = window.BegiAuth?.getUserPrefs() || {};
+    prefs.bccLists = lists;
+    window.BegiAuth?.saveUserPrefs(prefs);
+  }
+
+  function buildNewsletterHtml(items, edition) {
+    const eco = window.BEGIBERDE_CONFIG?.ecoNotice ||
+      "🌿 Engagement écoresponsable BegiBerde : Limitez l'impression à l'absolue nécessité.";
+    const today = new Date().toLocaleDateString("fr-FR", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+
+    const sections = [
+      { key: "atteintes", label: "Atteintes au climat & à la biodiversité", color: "#EA580C" },
+      { key: "initiatives", label: "Initiatives positives & solutions", color: "#059669" },
+      { key: "fakenews", label: "Fake news & Désinformation décryptées", color: "#7E22CE" }
+    ];
+    if (edition === "operationnel") {
+      sections.push({ key: "activisme", label: "Veille Opérationnelle — Activisme, Sabotages & Risques (Restreint)", color: "#DC2626" });
+    }
+
+    const bodySections = sections.map((sec) => {
+      const list = items.filter((i) => i.category === sec.key);
+      if (list.length === 0) return "";
+      return `
+        <section style="margin-bottom:22px;">
+          <h2 style="color:${sec.color};border-bottom:2px solid ${sec.color};padding-bottom:4px;">${sec.label} (${list.length})</h2>
+          ${list.map((it) => `
+            <article style="margin:12px 0;padding:10px 12px;background:#F8FAFC;border-radius:6px;border:1px solid #E2E8F0;">
+              <div style="font-weight:700;color:#0F172A;">${escapeHtml(it.title_fr || it.title)}</div>
+              <div style="font-size:12px;color:#475569;margin:3px 0;">${escapeHtml(it.date || "")} • ${escapeHtml(it.source || "")} • ${escapeHtml(it.geo?.departement || it.geo?.pays || "")}</div>
+              <p style="margin:6px 0;font-size:14px;">${escapeHtml(it.summary_fr || it.summary || "")}</p>
+              <a href="${escapeHtml(it.url || "#")}" target="_blank" rel="noopener" style="color:#0284C7;font-size:13px;word-break:break-all;">${escapeHtml(it.url || "")}</a>
+            </article>
+          `).join("")}
+        </section>
+      `;
+    }).join("");
+
+    return `<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>BegiBerde — Revue de presse & Newsletter (${today})</title>
+<style>
+  body { font-family: Segoe UI, Arial, sans-serif; max-width: 840px; margin: 24px auto; padding: 0 18px; color: #0F172A; line-height: 1.5; }
+  .eco-header { background: #ECFDF5; border-left: 5px solid #10B981; padding: 12px 15px; font-size: 13px; color: #065F46; margin-bottom: 20px; }
+  .brand-head { display:flex; justify-content:space-between; align-items:center; border-bottom:2px solid #0B1120; padding-bottom:10px; margin-bottom:20px; }
+  @media print { a::after { content: " (" attr(href) ")"; font-size: 11px; color: #475569; } }
+</style>
+</head>
+<body>
+  <div class="eco-header">${escapeHtml(eco)}</div>
+  <div class="brand-head">
+    <div>
+      <h1 style="margin:0;color:#0B1120;">BegiBerde — Revue de presse quotidienne</h1>
+      <div style="color:#475569;font-size:13px;">${escapeHtml(today)} • Édition ${edition === "operationnel" ? "Opérationnelle" : "Citoyen"}</div>
+    </div>
+  </div>
+  ${bodySections || "<p>Aucun article sélectionné pour la zone courante.</p>"}
+</body>
+</html>`;
+  }
+
+  function render(items, edition) {
+    const container = document.getElementById("tab-newsletter");
+    if (!container) return;
+    const bccLists = getBccLists();
+    const visibleItems = edition === "operationnel"
+      ? items
+      : items.filter((i) => i.category !== "activisme");
+
+    container.innerHTML = `
+      <div class="panel-section">
+        <h3>Revue de presse quotidienne & Newsletter PDF</h3>
+        <div class="eco-callout">${escapeHtml(window.BEGIBERDE_CONFIG?.ecoNotice || "")}</div>
+
+        <div class="btn-row" style="margin:10px 0;">
+          <button type="button" id="nlPreviewPdfBtn" class="btn btn-sm btn-primary">📄 Générer Newsletter PDF</button>
+          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-secondary">🔊 Écouter la revue</button>
+        </div>
+
+        <div class="card" style="margin-bottom:12px;">
+          <h4>Listes de diffusion BCC / Cci</h4>
+          <form id="bccAddForm" class="stack-form">
+            <input type="text" id="bccListName" placeholder="Nom de la liste (ex: Élues littoral)" required>
+            <input type="text" id="bccListEmails" placeholder="E-mails séparés par des virgules (Cci uniquement)" required>
+            <button type="submit" class="btn btn-sm btn-emerald">Ajouter la liste Cci</button>
+          </form>
+
+          <ul class="compact-list" style="margin-top:10px;">
+            ${bccLists.map((l) => `
+              <li>
+                <div>
+                  <strong>${escapeHtml(l.name)}</strong>
+                  <span class="muted small">(${l.emails.length} destinataire(s))</span>
+                </div>
+                <div class="btn-row">
+                  <button type="button" class="btn btn-xs btn-secondary" data-bcc-send="${l.id}">✉️ Envoyer Cci</button>
+                  <button type="button" class="btn-link danger-text" data-bcc-del="${l.id}">Suppr.</button>
+                </div>
+              </li>
+            `).join("")}
+          </ul>
+        </div>
+
+        <h4>Synthèse du jour (${visibleItems.length} fiches)</h4>
+        <div class="digest-list">
+          ${visibleItems.slice(0, 10).map((it) => `
+            <div class="digest-item">
+              <span class="dot dot-${it.category}"></span>
+              <div>
+                <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.title_fr || it.title)}</a>
+                <div class="muted small">${escapeHtml(it.date)} • ${escapeHtml(it.source)}</div>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      </div>
+    `;
+
+    container.querySelector("#nlPreviewPdfBtn").addEventListener("click", () => {
+      const w = window.open("", "_blank");
+      if (!w) return window.BegiUI?.toast("Autorisez les fenêtres pop-up pour ouvrir la newsletter PDF.", "warning");
+      w.document.write(buildNewsletterHtml(visibleItems, edition));
+      w.document.close();
+      w.focus();
+      setTimeout(() => w.print(), 300);
+    });
+
+    container.querySelector("#nlSpeakBriefBtn").addEventListener("click", () => {
+      const text = "Revue de presse BegiBerde. " +
+        visibleItems.slice(0, 5).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
+      window.BegiApp?.speakText(text);
+    });
+
+    container.querySelector("#bccAddForm").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = container.querySelector("#bccListName").value.trim();
+      const rawEmails = container.querySelector("#bccListEmails").value;
+      const check = await window.SafetyGuard.inspectAndEnforce(name + " " + rawEmails, "liste BCC newsletter");
+      if (!check.approved) return;
+      const emails = rawEmails.split(/[,;\s]+/).map((s) => s.trim()).filter((s) => s.includes("@"));
+      if (!emails.length) return window.BegiUI?.toast("Indiquez au moins une adresse e-mail valide.", "warning");
+      const lists = getBccLists();
+      lists.push({ id: "bcc-" + Date.now(), name, emails });
+      saveBccLists(lists);
+      window.BegiUI?.toast("Liste BCC/Cci enregistrée.", "success");
+      render(items, edition);
+    });
+
+    container.querySelectorAll("[data-bcc-send]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const list = getBccLists().find((l) => l.id === btn.dataset.bccSend);
+        if (!list) return;
+        const bcc = encodeURIComponent(list.emails.join(","));
+        const subject = encodeURIComponent(`BegiBerde — Revue de presse écologique du ${new Date().toLocaleDateString("fr-FR")}`);
+        const lines = visibleItems.slice(0, 8).map((it) => `• ${it.title_fr || it.title} (${it.source})\n  ${it.url}`).join("\n\n");
+        const body = encodeURIComponent(
+          `${window.BEGIBERDE_CONFIG?.ecoNotice || ""}\n\n` +
+          `Voici la revue de presse BegiBerde :\n\n${lines}\n\n` +
+          `Plateforme publique BegiBerde Citoyen : ${window.BEGIBERDE_CONFIG?.urls?.citoyen || ""}`
+        );
+        window.location.href = `mailto:?bcc=${bcc}&subject=${subject}&body=${body}`;
+      });
+    });
+
+    container.querySelectorAll("[data-bcc-del]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const lists = getBccLists().filter((l) => l.id !== btn.dataset.bccDel);
+        saveBccLists(lists);
+        render(items, edition);
+      });
+    });
+  }
+
+  function escapeHtml(str) {
+    return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  return { render };
+})();
