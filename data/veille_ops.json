@@ -1,23 +1,146 @@
 {
-  "generated_at": "2026-12-30T14:47:54Z",
+  "generated_at": "2026-12-30T12:03:12Z",
   "edition": "operationnel",
+  "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
-  "source_policy": "Sources ouvertes uniquement (presse, communiqués préfectoraux et judiciaires). Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
+  "source_policy": "Sources ouvertes uniquement (presse, communiqués). Purge automatique des cartes > 15 jours. Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
   "items": [
     {
-      "id": "ops-sab-001",
+      "id": "osint-b56c75f6a029",
       "category": "activisme",
-      "tactical_type": "sabotage",
-      "title": "Dégradation nocturne d'une station de pompage et d'armoires électriques agricoles (communiqué presse)",
-      "title_fr": "Dégradation nocturne d'une station de pompage et d'armoires électriques agricoles (communiqué presse)",
-      "summary": "Synthèse OSINT de presse régionale : sectionnement de câbles d'alimentation et mise hors service de capteurs hydrauliques sur un ouvrage d'irrigation. Enquête ouverte par le parquet territorialement compétent.",
-      "summary_fr": "Synthèse OSINT de presse régionale : sectionnement de câbles d'alimentation et mise hors service de capteurs hydrauliques sur un ouvrage d'irrigation. Enquête ouverte par le parquet territorialement compétent.",
+      "title": "Rétrospective de l’année 2026 (4/4). A412 : une fin d’année rythmée par les tensions autour du chantier",
+      "title_fr": "Rétrospective de l’année 2026 (4/4). A412 : une fin d’année rythmée par les tensions autour du chantier",
+      "summary": "Depuis le lancement du chantier début septembre, la future autoroute A412 entre Machilly et Thonon cristallise les oppositions. Démantèlement de la ZAD de Mésinges, recours judiciaires, nouvelles mobilisations et prises de position des élus : le chantier avance dans un climat toujours aussi tendu.",
+      "summary_fr": "Depuis le lancement du chantier début septembre, la future autoroute A412 entre Machilly et Thonon cristallise les oppositions. Démantèlement de la ZAD de Mésinges, recours judiciaires, nouvelles mobilisations et prises de position des élus : le chantier avance dans un climat toujours aussi tendu.",
       "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Veille presse régionale / Communiqué parquet",
-      "url": "https://www.interieur.gouv.fr/",
-      "lat": 46.232,
-      "lng": -0.456,
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/economie/2026/12/30/a412-une-fin-d-annee-rythmee-par-les-tensions-autour-du-chantier",
+      "lat": 46.0484,
+      "lng": 6.446,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Savoie (74)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b929be4bf293",
+      "category": "activisme",
+      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
+      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
+      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
+      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
+      "lat": 44.814,
+      "lng": -0.555,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-42e4dcc067d7",
+      "category": "activisme",
+      "title": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot - Head Topics",
+      "title_fr": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot - Head Topics",
+      "summary": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot Head Topics",
+      "summary_fr": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot Head Topics",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "Head Topics (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWENnaVBwSHo0TEkyQ2hSdHNzNjhESE9WWHhWVXZCT3N2RXJTLWYxb0tIbjlnSkdFY1RLaktIWjU1aGlRdEVfRG1ZOExNS0QyNmNkY0pybjF3MXEteEhlVEdTWkIxaUpGTzJ0Tk5WQ05aRXRKNWdUXzhZMWg2RS1qMGlpS2VNaFdYczVTb2tub2NaRUNXNF9pWnZB?oc=5",
+      "lat": 46.539,
+      "lng": 1.858,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-activisme",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-4eb180184aff",
+      "category": "activisme",
+      "title": "Le préfet des Deux-Sèvres autorise le remplissage de la mégabassine de Sainte-Soline",
+      "title_fr": "Le préfet des Deux-Sèvres autorise le remplissage de la mégabassine de Sainte-Soline",
+      "summary": "La préfecture des Deux-Sèvres a ouvert la voie au remplissage de la retenue d’irrigation contestée de Sainte-Soline, en accordant aux exploitants une dérogation à la protection d’espèces",
+      "summary_fr": "La préfecture des Deux-Sèvres a ouvert la voie au remplissage de la retenue d’irrigation contestée de Sainte-Soline, en accordant aux exploitants une dérogation à la protection d’espèces",
+      "lang": "fr",
+      "date": "2026-12-24",
+      "source": "20 Minutes — Planète",
+      "url": "https://www.20minutes.fr/planete/secheresse/4272004-20261224-prefet-deux-sevres-autorise-remplissage-megabassine-sainte-soline?at_medium=display&at_campaign=149",
+      "lat": 46.5658,
+      "lng": -0.3245,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -25,132 +148,67 @@
         "departement": "Deux-Sèvres (79)"
       },
       "domain": "ecosystemes",
-      "severity": "critique",
-      "modus_operandi": {
-        "vecteur": "Sectionnement de câbles / neutralisation armoire électrique",
-        "cible": "Infrastructure hydraulique / pompage",
-        "creneau": "Nocturne (01h-04h)",
-        "revendication": "Anonyme en ligne",
-        "recurrence": "Élevée (3 cas similaires sur 6 mois)",
-        "criticite": 4
+      "severity": "moyenne",
+      "priority_watch": true,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "sabotage",
-        "hydraulique",
-        "infrastructure",
-        "modus-operandi"
-      ]
+        "20min-planete",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
     },
     {
-      "id": "ops-zad-002",
+      "id": "osint-204c66deeb48",
       "category": "activisme",
-      "tactical_type": "zad",
-      "title": "Appel public à rassemblement prolongé contre un tracé d'infrastructure routière",
-      "title_fr": "Appel public à rassemblement prolongé contre un tracé d'infrastructure routière",
-      "summary": "Recensement OSINT d'appels ouverts sur des agendas militants évoquant l'installation de structures temporaires et le blocage symbolique d'engins de chantier. Vigilance incendie et sécurité des riverains signalée.",
-      "summary_fr": "Recensement OSINT d'appels ouverts sur des agendas militants évoquant l'installation de structures temporaires et le blocage symbolique d'engins de chantier. Vigilance incendie et sécurité des riverains signalée.",
+      "title": "L'organisation professionnelle Phyteis dénonce une intrusion violente sur le site industriel de Syngenta dans le Gard - Les Echos",
+      "title_fr": "L'organisation professionnelle Phyteis dénonce une intrusion violente sur le site industriel de Syngenta dans le Gard - Les Echos",
+      "summary": "L'organisation professionnelle Phyteis dénonce une intrusion violente sur le site industriel de Syngenta dans le Gard Les Echos",
+      "summary_fr": "L'organisation professionnelle Phyteis dénonce une intrusion violente sur le site industriel de Syngenta dans le Gard Les Echos",
       "lang": "fr",
-      "date": "2026-12-27",
-      "source": "Veille OSINT presse & arrêtés préfectoraux",
-      "url": "https://www.prefectures-regions.gouv.fr/",
-      "lat": 43.651,
-      "lng": 2.084,
+      "date": "2026-12-23",
+      "source": "Les Echos (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOUlQtZ1lHdDY2VG45TWNCM3h3NGphd3BYWnNLMVNIbTd3c0xwc0l3eC1HTHhOY0RpMkVIY0tkWm1WUlA5Qkg4WWdHY2ZvTUxLd3NJTW5iZ2EzV0R1YWUxMjNWdV9LMFlBNzNzN0FOZkNwVDBmdTNUOGtXajRqaFdRQXp2VGFJT1lQU0ZiaGc2eURqSW1KRVJpcXVBXzFUUXJDMjdVR0RnTWtfUVpreDk3TzFibVlTbVNVeTlrNHFQN191UkJEN3d2NWpfNUcyaXlSaEF2S3QwUnFtYW1CZmdDSzdrRFREMGMwemEzVUJscUtTY2VkamUtdVd2anc4ZVU?oc=5",
+      "lat": 43.9978,
+      "lng": 4.1755,
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "Occitanie",
-        "departement": "Tarn (81)"
-      },
-      "domain": "flore",
-      "severity": "elevee",
-      "modus_operandi": {
-        "vecteur": "Occupation de parcelle / entrave chantier",
-        "cible": "Chantier d'infrastructure de transport",
-        "creneau": "Week-end / appel coordonné",
-        "revendication": "Collectif déclaré en sources ouvertes",
-        "recurrence": "Moyenne",
-        "criticite": 3
-      },
-      "tags": [
-        "ZAD",
-        "occupation",
-        "chantier",
-        "prévention"
-      ]
-    },
-    {
-      "id": "ops-eco-003",
-      "category": "activisme",
-      "tactical_type": "ecoterrorisme",
-      "title": "Alerte OSINT européenne : dégradation coordonnée de transformateurs sur un site industriel",
-      "title_fr": "Alerte OSINT européenne : dégradation coordonnée de transformateurs sur un site industriel",
-      "summary": "Synthèse issue d'un bulletin ouvert européen sur la sûreté des infrastructures critiques : utilisation d'engins incendiaires artisanaux sur des coffrets de raccordement en périphérie d'un site cimentier.",
-      "summary_fr": "Synthèse issue d'un bulletin ouvert européen sur la sûreté des infrastructures critiques : utilisation d'engins incendiaires artisanaux sur des coffrets de raccordement en périphérie d'un site cimentier.",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "Synthèse OSINT sûreté infrastructures (sources presse UE)",
-      "url": "https://www.europol.europa.eu/",
-      "lat": 45.764,
-      "lng": 4.835,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "critique",
-      "modus_operandi": {
-        "vecteur": "Dispositif incendiaire artisanal sur coffret électrique",
-        "cible": "Site industriel / cimenterie / réseau énergie",
-        "creneau": "Nocturne",
-        "revendication": "Texte publié sur plateforme internationale",
-        "recurrence": "Modérée (signaux faibles européens)",
-        "criticite": 5
-      },
-      "tags": [
-        "écoterrorisme",
-        "incendiaire",
-        "infrastructure critique",
-        "sûreté"
-      ]
-    },
-    {
-      "id": "ops-act-004",
-      "category": "activisme",
-      "tactical_type": "action_directe",
-      "title": "Intrusion revendiquée sur un terminal portuaire de vrac — risque chute et sécurité maritime",
-      "title_fr": "Intrusion revendiquée sur un terminal portuaire de vrac — risque chute et sécurité maritime",
-      "summary": "Action directe médiatisée avec escalade de portiques et déploiement de banderoles, entraînant l'arrêt préventif de la manutention par mesure de sécurité pour les personnes.",
-      "summary_fr": "Action directe médiatisée avec escalade de portiques et déploiement de banderoles, entraînant l'arrêt préventif de la manutention par mesure de sécurité pour les personnes.",
-      "lang": "fr",
-      "date": "2026-12-22",
-      "source": "Presse maritime ouverte",
-      "url": "https://www.mer.gouv.fr/",
-      "lat": 43.519,
-      "lng": -1.517,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Pyrénées-Atlantiques (64)"
+        "departement": "Gard (30)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
-      "modus_operandi": {
-        "vecteur": "Intrusion diurne / escalade de structure",
-        "cible": "Terminal portuaire / logistique",
-        "creneau": "Matinée (06h-09h)",
-        "revendication": "Communiqué presse immédiat",
-        "recurrence": "Élevée",
-        "criticite": 3
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "action directe",
-        "port",
-        "escalade",
-        "sécurité"
-      ]
+        "gnews-ops-activisme",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
     }
   ]
 }
