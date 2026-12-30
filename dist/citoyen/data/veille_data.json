@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:34:38Z",
+  "generated_at": "2026-12-30T23:30:11Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -4679,13 +4679,13 @@
     {
       "id": "osint-71b9fb5fc4a0",
       "category": "atteintes",
-      "title": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports - Geo.fr",
-      "title_fr": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports - Geo.fr",
-      "summary": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports Geo.fr",
-      "summary_fr": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports Geo.fr",
+      "title": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports - magazine GEO",
+      "title_fr": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports - magazine GEO",
+      "summary": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports magazine GEO",
+      "summary_fr": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports magazine GEO",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Geo.fr (OSINT)",
+      "source": "magazine GEO (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3A1aTg2OEpmYWh1LVFKdEtrMEI3WGNLanA2OUZQalM3Mkd0VlYySnhzdC1qZkY2dnJMMjQzV0stUld2WXl2eG1VWUpzWjd1Z2d5WWtZU2xVeFVicXE0MlJTc0x2NHo5X2hVQXk3Q0RVaURfTFc3U0N3YTFIamRSVHNHWUlmZ01jcnI1cHVLNnEzQlFhbHptQ0h4UklzOTNsT0QxQkxn?oc=5",
       "lat": 20.518,
       "lng": 78.836,
@@ -7798,6 +7798,38 @@
         "pays": "France",
         "region": "Centre-Val de Loire",
         "departement": "Indre (36)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-2d876fe60082",
+      "category": "initiatives",
+      "title": "Forêt domaniale de Tamié - Office national des forêts",
+      "title_fr": "Forêt domaniale de Tamié - Office national des forêts",
+      "summary": "Forêt domaniale de Tamié Office national des forêts",
+      "summary_fr": "Forêt domaniale de Tamié Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkc2UnR5QlNrUmdTVnlMSFBqWndGaXZoZ0Q4ZHdRQWprd2tsT0hpdS1mR2hHc3cwODNzaktrMEYxOU1wdmpWTTJJSUlva2tpVHpJQV81TEVUYUhvcWpVWDB3U19BVkJ2aXRfb1p6WWZaMVZyU0tiODNweXJ2dXcwbEJHanpDcXpGSW92SU82TVNicXhVazV2Q0ItOHdtbU5Da3BQREQ0bUUtSXdESS1wZUY5NDF1UmpoOEg5Nw?oc=5",
+      "lat": 48.848,
+      "lng": 2.422,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
       },
       "domain": "flore",
       "severity": "positif",
@@ -13733,6 +13765,38 @@
       ]
     },
     {
+      "id": "osint-67b0e6177f33",
+      "category": "atteintes",
+      "title": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
+      "title_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
+      "summary": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
+      "summary_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-23",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORFRwVEFRY2ozbnR4Zy1fV05KQ1YwQk9PalNsRWt4UExfMHV3bGM0ZHEyRW9CTThkdEVpY0ttUWdXTkJIUmtTYXRUNno5LU5RN0xjcWRvN2o0Ym1PS3NiM2pFbHJHQ19GcGd2emNnSm1CX0taZ05hZFQ5c2pMc0FwMGVFcERvNkhtMzJ5S3BWeUxKMlVkMlBBVXhfbzJMcGZUckV2eHJfS1otNS1yVlhyQktBTnZibUVORnItTXB6WEZmVV9iaUp4SXRQd0ZPTjhEOGJLWHFMMHc3djZQZ1V5YjBjZnkxZzFNcUgwY3YxNUF5WGw4dnVDbXV0aFBaSFZpMnFJX1lXWC0wb1ZBS2Qtbm1SNnZLWHk1ZVY1VkNHYlV5VFR0a0hMOHNyVUFSQQ?oc=5",
+      "lat": 46.599,
+      "lng": 1.913,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-8dd741ad4d3f",
       "category": "initiatives",
       "title": "Éco-contribution : le ministre de la Transition écologique annonce une augmentation des contrôles après notre enquête - Ouest-France",
@@ -14050,38 +14114,6 @@
         "onf-forets",
         "initiatives",
         "flore"
-      ]
-    },
-    {
-      "id": "osint-67b0e6177f33",
-      "category": "atteintes",
-      "title": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
-      "title_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
-      "summary": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
-      "summary_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORFRwVEFRY2ozbnR4Zy1fV05KQ1YwQk9PalNsRWt4UExfMHV3bGM0ZHEyRW9CTThkdEVpY0ttUWdXTkJIUmtTYXRUNno5LU5RN0xjcWRvN2o0Ym1PS3NiM2pFbHJHQ19GcGd2emNnSm1CX0taZ05hZFQ5c2pMc0FwMGVFcERvNkhtMzJ5S3BWeUxKMlVkMlBBVXhfbzJMcGZUckV2eHJfS1otNS1yVlhyQktBTnZibUVORnItTXB6WEZmVV9iaUp4SXRQd0ZPTjhEOGJLWHFMMHc3djZQZ1V5YjBjZnkxZzFNcUgwY3YxNUF5WGw4dnVDbXV0aFBaSFZpMnFJX1lXWC0wb1ZBS2Qtbm1SNnZLWHk1ZVY1VkNHYlV5VFR0a0hMOHNyVUFSQQ?oc=5",
-      "lat": 46.599,
-      "lng": 1.913,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
@@ -15173,18 +15205,18 @@
       ]
     },
     {
-      "id": "osint-c3e336007d79",
+      "id": "osint-f50ed84ec086",
       "category": "initiatives",
-      "title": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
-      "title_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
-      "summary": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
-      "summary_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
+      "title": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
+      "title_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
+      "summary": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
+      "summary_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
       "lang": "fr",
       "date": "2026-12-21",
-      "source": "Ifremer (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNk9fVm41SjJGWi1fblItWFZqR0xJM3YzMWZIbDMtUzdXbHdTSnNMMG1zb212Y2pqdnJ3T0hteWk1MXNPN0hPRXM4Z0dTMjJIMl9pb3VXU3VDek5oOEp0MHR0TG1OQzRXbnhwYXR3ZDZGNWJyTERudzZkQ216UEV3aUtGTUVMODA1RU9IS29HS0N1SVBnMkE?oc=5",
-      "lat": 48.834,
-      "lng": 2.266,
+      "source": "CNRS Écologie & Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGYtQ3RMcWxveUgxYVhqYjhJMXdILTc1cWdVa1FPUlBIM2NlVTNKMTVZX2R6cVp4dXYwRTh4ZWczSndKQjFxemF1Rlh1dXlvMThHRWJndzF1OC1VZkVVZkkxOTRWSEpTbDNqNlM5S09LTjI3UVQ0djkwYW83Szk0SnZ5ZTQ1cVF3R1J2YWwwM3VQVDkzelFZck11QmlyTHZiRUVWTlE0NmVsRzlvdEJxcGsxVVRUOU9RVkhV?oc=5",
+      "lat": 48.862,
+      "lng": 2.396,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15781,18 +15813,18 @@
       ]
     },
     {
-      "id": "osint-f50ed84ec086",
+      "id": "osint-c3e336007d79",
       "category": "initiatives",
-      "title": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
-      "title_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
-      "summary": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
-      "summary_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
+      "title": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
+      "title_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
+      "summary": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
+      "summary_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
       "lang": "fr",
       "date": "2026-12-21",
-      "source": "CNRS Écologie & Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGYtQ3RMcWxveUgxYVhqYjhJMXdILTc1cWdVa1FPUlBIM2NlVTNKMTVZX2R6cVp4dXYwRTh4ZWczSndKQjFxemF1Rlh1dXlvMThHRWJndzF1OC1VZkVVZkkxOTRWSEpTbDNqNlM5S09LTjI3UVQ0djkwYW83Szk0SnZ5ZTQ1cVF3R1J2YWwwM3VQVDkzelFZck11QmlyTHZiRUVWTlE0NmVsRzlvdEJxcGsxVVRUOU9RVkhV?oc=5",
-      "lat": 48.862,
-      "lng": 2.396,
+      "source": "Ifremer (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNk9fVm41SjJGWi1fblItWFZqR0xJM3YzMWZIbDMtUzdXbHdTSnNMMG1zb212Y2pqdnJ3T0hteWk1MXNPN0hPRXM4Z0dTMjJIMl9pb3VXU3VDek5oOEp0MHR0TG1OQzRXbnhwYXR3ZDZGNWJyTERudzZkQ216UEV3aUtGTUVMODA1RU9IS29HS0N1SVBnMkE?oc=5",
+      "lat": 48.834,
+      "lng": 2.266,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15909,70 +15941,6 @@
       ]
     },
     {
-      "id": "osint-76167b6307cb",
-      "category": "atteintes",
-      "title": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France - Caminteresse",
-      "title_fr": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France - Caminteresse",
-      "summary": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France Caminteresse",
-      "summary_fr": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France Caminteresse",
-      "lang": "fr",
-      "date": "2026-12-20",
-      "source": "Caminteresse (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzI2MFB5WmRKRjViVktJWlp2NWo0Q2FqNk9Xck1jZXRzaWpvUHV5MUQyNXZVSXVtc3ZuUGota1pQb1JPV2lpNERORXVBYWxVdGhFX0g5YXNWWFk2QUM5bTM1UUVITXFZcEdXUkNEczd6RUV0M25vNWNRbW92cTdUMDluV3gyYUR0WnRaMTZfcUE1amdaQ1JCWFE4UnZHVVV6ZWdRNw?oc=5",
-      "lat": 46.535,
-      "lng": 1.883,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigieau-secheresse-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a93350240bbe",
-      "category": "atteintes",
-      "title": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
-      "title_fr": "Fini le « made in China » : ils se lancent dans les jeux de société écolos et français",
-      "summary": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. ⁣Montpellier (Hérault), reportage « Je te défie sur la longévité ! » Sur la carte d'Honorine, un axolotl — une petite sal",
-      "summary_fr": "En France, 70 jeux de société sont vendus par minute. Un succès, qui cache une réalité moins reluisante : l'immense majorité de ces boîtes sont fabriquées en Chine. Les éditeurs français et vraiment écolos font encore figure de pionniers. ⁣Montpellier (Hérault), reportage « Je te défie sur la longévité ! » Sur la carte d'Honorine, un axolotl — une petite sal",
-      "lang": "fr",
-      "date": "2026-12-20",
-      "source": "Reporterre — Le média de l'écologie",
-      "url": "https://reporterre.net/Fini-le-made-in-China-ils-se-lancent-dans-les-jeux-de-societe-ecolos-et-francais",
-      "lat": 43.5572,
-      "lng": 3.379,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Occitanie",
-        "departement": "Hérault (34)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "reporterre",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-02f7acb22006",
       "category": "atteintes",
       "title": "Vigilance jaune crues : variations possibles du niveau des cours d'eau en Haute-Corse et dans les Deux-Sèvres ce 20 décembre 2026 - franceinfo",
@@ -16000,6 +15968,38 @@
       },
       "tags": [
         "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-76167b6307cb",
+      "category": "atteintes",
+      "title": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France - Caminteresse",
+      "title_fr": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France - Caminteresse",
+      "summary": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France Caminteresse",
+      "summary_fr": "Efficaces mais dangereux : ces désherbants sont désormais interdits en France Caminteresse",
+      "lang": "fr",
+      "date": "2026-12-20",
+      "source": "Caminteresse (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbzI2MFB5WmRKRjViVktJWlp2NWo0Q2FqNk9Xck1jZXRzaWpvUHV5MUQyNXZVSXVtc3ZuUGota1pQb1JPV2lpNERORXVBYWxVdGhFX0g5YXNWWFk2QUM5bTM1UUVITXFZcEdXUkNEczd6RUV0M25vNWNRbW92cTdUMDluV3gyYUR0WnRaMTZfcUE1amdaQ1JCWFE4UnZHVVV6ZWdRNw?oc=5",
+      "lat": 46.535,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigieau-secheresse-fr",
         "atteintes",
         "ecosystemes"
       ]
