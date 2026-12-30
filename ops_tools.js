@@ -723,17 +723,38 @@ window.BegiOpsTools = (() => {
     const input = modal.querySelector("#spotlightInput");
     const resEl = modal.querySelector("#spotlightResults");
 
-    const geoQuickMatches = [
-      { keys: ["64", "bayonne", "pau", "biarritz", "pays basque", "pyrenees", "pyrénées", "nive", "hendaye"], label: "📍 Zoomer sur Pyrénées-Atlantiques (64)", filters: { continent: "Europe", pays: "France", region: "Nouvelle-Aquitaine", departement: "Pyrénées-Atlantiques (64)" } },
-      { keys: ["33", "bordeaux", "gironde", "garonne"], label: "📍 Zoomer sur Gironde (33)", filters: { continent: "Europe", pays: "France", region: "Nouvelle-Aquitaine", departement: "Gironde (33)" } },
-      { keys: ["40", "landes", "mont-de-marsan", "dax"], label: "📍 Zoomer sur Landes (40)", filters: { continent: "Europe", pays: "France", region: "Nouvelle-Aquitaine", departement: "Landes (40)" } },
-      { keys: ["79", "deux-sevres", "deux-sèvres", "niort"], label: "📍 Zoomer sur Deux-Sèvres (79)", filters: { continent: "Europe", pays: "France", region: "Nouvelle-Aquitaine", departement: "Deux-Sèvres (79)" } },
-      { keys: ["31", "toulouse", "haute-garonne"], label: "📍 Zoomer sur Haute-Garonne (31)", filters: { continent: "Europe", pays: "France", region: "Occitanie", departement: "Haute-Garonne (31)" } },
-      { keys: ["81", "tarn", "albi", "castres"], label: "📍 Zoomer sur Tarn (81)", filters: { continent: "Europe", pays: "France", region: "Occitanie", departement: "Tarn (81)" } }
-    ];
+    const catalog = window.BegiApp?.getGeoCatalog?.();
+    const geoQuickMatches = [];
+    if (catalog) {
+      for (const dep of catalog.departements || []) {
+        const norm = dep.name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        geoQuickMatches.push({
+          keys: [dep.name.toLowerCase(), norm, dep.code.toLowerCase(), ...(dep.aliases || [])],
+          label: `📍 Département : ${dep.name}`,
+          filters: { continent: "", pays: "", region: "", departement: dep.name }
+        });
+      }
+      for (const reg of catalog.regions || []) {
+        const norm = reg.name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        geoQuickMatches.push({
+          keys: [reg.name.toLowerCase(), norm],
+          label: `🗺️ Région : ${reg.name}`,
+          filters: { continent: "", pays: "", region: reg.name, departement: "" }
+        });
+      }
+      for (const pays of catalog.pays || []) {
+        const norm = pays.name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        geoQuickMatches.push({
+          keys: [pays.name.toLowerCase(), norm],
+          label: `🌐 Pays : ${pays.name}`,
+          filters: { continent: "", pays: pays.name, region: "", departement: "" }
+        });
+      }
+    }
 
     async function renderMatches() {
       const q = input.value.trim().toLowerCase();
+      const qNorm = q.normalize("NFD").replace(/[\u0300-\u036f]/g, "");
       if (q.length >= 4) {
         const analysis = window.SafetyGuard.analyze(q, "recherche rapide");
         if (!analysis.allowed) {
@@ -741,7 +762,9 @@ window.BegiOpsTools = (() => {
           return;
         }
       }
-      const geoHits = q ? geoQuickMatches.filter((g) => g.keys.some((k) => k.includes(q) || q.includes(k))) : geoQuickMatches.slice(0, 3);
+      const geoHits = q
+        ? geoQuickMatches.filter((g) => g.keys.some((k) => k.includes(q) || k.includes(qNorm))).slice(0, 6)
+        : geoQuickMatches.slice(0, 4);
       const itemHits = allItems.filter((it) => {
         if (!q) return true;
         const hay = `${it.title_fr || it.title} ${it.summary_fr || it.summary} ${it.source} ${it.geo?.departement || ""} ${(it.tags || []).join(" ")}`.toLowerCase();
@@ -786,57 +809,113 @@ window.BegiOpsTools = (() => {
   }
 
   // ---------- BRIEFING DU MATIN EXPRESS ----------
-  function openMorningBriefingModal(items, zoneLabel, edition) {
-    const top5 = items.slice(0, 5);
+  function openMorningBriefingModal(items, zoneLabel, edition, fallbackAllItems = [], onSelectItem = null) {
+    const existing = document.getElementById("morningBriefingModal");
+    if (existing) existing.remove();
+
+    const safeItems = Array.isArray(items)
+      ? items.filter((i) => edition === "operationnel" || i.category !== "activisme")
+      : [];
+    const safeFallback = Array.isArray(fallbackAllItems)
+      ? fallbackAllItems.filter((i) => edition === "operationnel" || i.category !== "activisme")
+      : [];
+
+    let useFallback = false;
     const modal = document.createElement("div");
+    modal.id = "morningBriefingModal";
     modal.className = "modal-backdrop open";
-    modal.innerHTML = `
-      <div class="modal-card" style="max-width:680px;">
-        <div class="modal-header">
-          <div>
-            <span class="badge badge-emerald">BRIEFING DU MATIN • ${escapeHtml(zoneLabel)}</span>
-            <h2>Les ${top5.length} points essentiels du jour</h2>
+
+    function renderBrief() {
+      const sourceList = useFallback ? safeFallback : safeItems;
+      const activeZone = useFallback ? "Monde entier (toutes zones)" : (zoneLabel || "Monde entier");
+      const top = sourceList.slice(0, 8);
+      const countAtteintes = sourceList.filter((i) => i.category === "atteintes").length;
+      const countInit = sourceList.filter((i) => i.category === "initiatives").length;
+      const countFake = sourceList.filter((i) => i.category === "fakenews").length;
+      const countOps = edition === "operationnel" ? sourceList.filter((i) => i.category === "activisme").length : 0;
+
+      modal.innerHTML = `
+        <div class="modal-card" style="max-width:720px;">
+          <div class="modal-header">
+            <div>
+              <span class="badge ${edition === "operationnel" ? "badge-danger" : "badge-emerald"}">
+                BRIEFING EXPRESS • ${escapeHtml(activeZone)} • ${edition === "operationnel" ? "OPÉRATIONNEL" : "CITOYEN"}
+              </span>
+              <h2>Les ${top.length} points essentiels (${sourceList.length} fiche(s) sur la période)</h2>
+            </div>
+            <button type="button" class="btn-icon" data-close aria-label="Fermer">✕</button>
           </div>
-          <button type="button" class="btn-icon" data-close>✕</button>
+          <div class="modal-body">
+            <div class="alert-box alert-info small" style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+              <span>🟠 Atteintes : <strong>${countAtteintes}</strong></span>
+              <span>🟢 Initiatives : <strong>${countInit}</strong></span>
+              <span>🟣 Fact-check : <strong>${countFake}</strong></span>
+              ${edition === "operationnel" ? `<span>🔴 Risques/Sabotages (Ops) : <strong>${countOps}</strong></span>` : ""}
+            </div>
+            <div class="btn-row" style="margin-bottom:10px;">
+              <button type="button" id="briefSpeakBtn" class="btn btn-sm btn-primary" ${top.length ? "" : "disabled"}>🔊 Écouter le briefing complet</button>
+              <button type="button" id="briefStopSpeakBtn" class="btn btn-sm btn-secondary">⏹ Arrêter audio</button>
+              ${edition === "operationnel" ? `<button type="button" id="briefExportBtn" class="btn btn-sm btn-secondary">🗺️ Exporter la carte & synthèse</button>` : ""}
+              ${!useFallback && !top.length && safeFallback.length ? `<button type="button" id="briefShowGlobalBtn" class="btn btn-sm btn-cyan">🌍 Voir le briefing Monde (${safeFallback.length} fiches)</button>` : ""}
+            </div>
+            <div class="cards-stack">
+              ${top.length ? top.map((it, idx) => {
+                const rel = getSourceReliability(it);
+                return `
+                  <article class="card border-${it.category}">
+                    <div class="card-meta">
+                      <span class="badge badge-${it.category}">#${idx + 1} • ${escapeHtml(it.tactical_type || it.category)}</span>
+                      <span class="badge badge-cyan">Fiabilité ${escapeHtml(rel.grade)}</span>
+                      <span>${escapeHtml(it.date || "")} • ${escapeHtml(it.geo?.departement || it.geo?.pays || "Monde")}</span>
+                    </div>
+                    <h4>${escapeHtml(it.title_fr || it.title)}</h4>
+                    <p>${escapeHtml(it.summary_fr || it.summary || "")}</p>
+                    <div class="btn-row">
+                      <a href="${escapeHtml(it.url || "#")}" target="_blank" rel="noopener" class="btn btn-xs btn-secondary">🔗 ${escapeHtml(it.source || "Source")} ↗</a>
+                      ${typeof it.lat === "number" ? `<button type="button" class="btn btn-xs btn-cyan" data-brief-focus="${escapeHtml(it.id)}">🗺️ Voir sur la carte</button>` : ""}
+                    </div>
+                  </article>
+                `;
+              }).join("") : `<p class="muted">Aucun événement OSINT recensé sur <strong>${escapeHtml(activeZone)}</strong> pour les dates sélectionnées.</p>`}
+            </div>
+          </div>
         </div>
-        <div class="modal-body">
-          <div class="btn-row" style="margin-bottom:10px;">
-            <button type="button" id="briefSpeakBtn" class="btn btn-sm btn-primary">🔊 Écouter le briefing complet</button>
-            ${edition === "operationnel" ? `<button type="button" id="briefExportBtn" class="btn btn-sm btn-secondary">🗺️ Exporter la carte & synthèse</button>` : ""}
-          </div>
-          <div class="cards-stack">
-            ${top5.length ? top5.map((it, idx) => {
-              const rel = getSourceReliability(it);
-              return `
-                <article class="card border-${it.category}">
-                  <div class="card-meta">
-                    <span class="badge badge-${it.category}">#${idx + 1} • ${escapeHtml(it.tactical_type || it.category)}</span>
-                    <span class="badge badge-cyan">Fiabilité ${rel.grade}</span>
-                    <span>${escapeHtml(it.date)} • ${escapeHtml(it.geo?.departement || it.geo?.pays || "")}</span>
-                  </div>
-                  <h4>${escapeHtml(it.title_fr || it.title)}</h4>
-                  <p>${escapeHtml(it.summary_fr || it.summary)}</p>
-                  <a href="${escapeHtml(it.url)}" target="_blank" rel="noopener" class="small">${escapeHtml(it.source)} ↗</a>
-                </article>
-              `;
-            }).join("") : `<p class="muted">Aucun événement récent sur cette zone.</p>`}
-          </div>
-        </div>
-      </div>
-    `;
+      `;
+
+      const close = () => modal.remove();
+      modal.querySelector("[data-close]")?.addEventListener("click", close);
+      modal.querySelector("#briefSpeakBtn")?.addEventListener("click", () => {
+        if (!top.length) return;
+        const speech = `Briefing BegiBerde pour ${activeZone}. ` +
+          top.map((it, i) => `Point ${i + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary || ""}`).join(" ");
+        window.BegiApp?.speakText(speech);
+      });
+      modal.querySelector("#briefStopSpeakBtn")?.addEventListener("click", () => {
+        window.BegiApp?.speakText("");
+      });
+      modal.querySelector("#briefExportBtn")?.addEventListener("click", () => {
+        close();
+        window.BegiApp?.openMapExport?.();
+      });
+      modal.querySelector("#briefShowGlobalBtn")?.addEventListener("click", () => {
+        useFallback = true;
+        renderBrief();
+      });
+      modal.querySelectorAll("[data-brief-focus]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const it = top.find((x) => x.id === btn.dataset.briefFocus);
+          if (it) {
+            close();
+            if (typeof onSelectItem === "function") onSelectItem(it);
+            else if (typeof it.lat === "number") window.BegiApp?.focusCoordinates?.(it.lat, it.lng, 10);
+          }
+        });
+      });
+    }
+
     document.body.appendChild(modal);
-    const close = () => modal.remove();
-    modal.querySelector("[data-close]").addEventListener("click", close);
-    modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
-    modal.querySelector("#briefSpeakBtn").addEventListener("click", () => {
-      const speech = `Briefing du matin BegiBerde pour ${zoneLabel}. ` +
-        top5.map((it, i) => `Point ${i + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
-      window.BegiApp?.speakText(speech);
-    });
-    modal.querySelector("#briefExportBtn")?.addEventListener("click", () => {
-      close();
-      window.BegiApp?.openMapExport?.();
-    });
+    modal.addEventListener("click", (e) => { if (e.target === modal) modal.remove(); });
+    renderBrief();
   }
 
   function escapeHtml(str) {

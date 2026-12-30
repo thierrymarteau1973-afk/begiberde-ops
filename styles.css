@@ -80,6 +80,20 @@ kbd {
   border-bottom: 1px solid #38BDF8;
   z-index: 30;
 }
+.ollama-notice-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 14px;
+  background: rgba(15, 23, 42, 0.96);
+  color: #E2E8F0;
+  font-size: 12px;
+  border-bottom: 1px solid rgba(56, 189, 248, 0.45);
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+.ollama-notice-banner[hidden] { display: none; }
 
 /* Bandeau supérieur */
 .topbar {
@@ -292,8 +306,11 @@ kbd {
 .ticker-track {
   display: inline-block;
   padding-left: 100%;
-  animation: tickerScroll 48s linear infinite;
+  animation: tickerScroll var(--ticker-duration, 150s) linear infinite;
+  font-size: 13px;
+  letter-spacing: 0.15px;
 }
+.ticker-bar:hover .ticker-track,
 .ticker-track.paused {
   animation-play-state: paused;
 }
@@ -368,8 +385,39 @@ kbd {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  min-width: 102px;
+  min-width: 108px;
   flex: 1;
+}
+.filter-field-world {
+  min-width: 122px;
+  max-width: 145px;
+  flex: 0 0 auto;
+}
+.filter-field-dep {
+  min-width: 155px;
+  flex: 1.3;
+}
+.filter-field-date {
+  min-width: 124px;
+  max-width: 142px;
+  flex: 0 0 auto;
+}
+.geo-world-btn {
+  height: 32px;
+  padding: 0 10px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.geo-world-btn.active-world {
+  border-color: var(--cyan);
+  background: #13253E;
+  color: #67E8F9;
+}
+.filter-field input[type="date"] {
+  height: 32px;
+  padding: 4px 6px;
+  font-size: 12px;
+  color-scheme: dark;
 }
 .filter-field label {
   font-size: 11px;
@@ -467,6 +515,11 @@ select:disabled { opacity: 0.7; cursor: pointer; }
   background: rgba(249, 115, 22, 0.3);
   border-color: #F97316;
   color: #FDBA74;
+}
+.map-pill.active-contours {
+  background: rgba(56, 189, 248, 0.24);
+  border-color: #38BDF8;
+  color: #BAE6FD;
 }
 
 .card.card-highlight {

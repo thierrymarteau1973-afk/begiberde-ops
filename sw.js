@@ -4,7 +4,7 @@
  * avec une durée de conservation maximale de 7 jours (604 800 000 ms).
  */
 
-const CACHE_VERSION = "begiberde-v1.3.1";
+const CACHE_VERSION = "begiberde-v1.4.0";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // 7 jours
@@ -15,6 +15,7 @@ const CORE_ASSETS = [
   "./styles.css",
   "./config.js",
   "./safety_guard.js",
+  "./ollama_writer.js",
   "./auth.js",
   "./ops_tools.js",
   "./dossiers.js",
@@ -28,7 +29,10 @@ const CORE_ASSETS = [
   "./assets/icon-512.png",
   "./data/veille_data.json",
   "./data/archives_osint.json",
-  "./data/idees_recues.json"
+  "./data/idees_recues.json",
+  "./data/geo/departements.geojson",
+  "./data/geo/regions.geojson",
+  "./data/geo/countries.geojson"
 ];
 
 self.addEventListener("install", (event) => {

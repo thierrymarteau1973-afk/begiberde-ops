@@ -6,13 +6,11 @@
  */
 
 window.BegiNewsletter = (() => {
+  let aiNewsletterDraft = null; // { text, model, generatedAt, sources, edition }
+
   function getBccLists() {
     const prefs = window.BegiAuth?.getUserPrefs() || { bccLists: [] };
-    if (!Array.isArray(prefs.bccLists) || prefs.bccLists.length === 0) {
-      return [
-        { id: "bcc-citoyen", name: "Diffusion Veille Citoyenne (Cci)", emails: ["contact@exemple.fr"] }
-      ];
-    }
+    if (!Array.isArray(prefs.bccLists)) return [];
     return prefs.bccLists;
   }
 
@@ -26,6 +24,17 @@ window.BegiNewsletter = (() => {
     const eco = window.BEGIBERDE_CONFIG?.ecoNotice ||
       "🌿 Engagement écoresponsable BegiBerde : Limitez l'impression à l'absolue nécessité.";
     const today = new Date().toLocaleDateString("fr-FR", { weekday: "long", year: "numeric", month: "long", day: "numeric" });
+    const hasAiDraft = aiNewsletterDraft && aiNewsletterDraft.edition === edition && aiNewsletterDraft.text;
+    const aiHtmlSection = hasAiDraft
+      ? `<section style="margin-bottom:24px;padding:14px 16px;background:#F0F9FF;border-left:5px solid #0284C7;border-radius:6px;">
+          <div style="font-size:12px;color:#0369A1;font-weight:700;margin-bottom:8px;">
+            🤖 ÉDITORIAL &amp; SYNTHÈSE RÉDIGÉS PAR IA LOCALE OLLAMA (${escapeHtml(aiNewsletterDraft.model)}) — 100 % SOURCÉ, ZÉRO HALLUCINATION
+          </div>
+          <div style="font-size:14.5px;color:#0F172A;line-height:1.6;">
+            ${window.BegiOllama?.formatAiTextToHtml(aiNewsletterDraft.text, aiNewsletterDraft.sources) || escapeHtml(aiNewsletterDraft.text)}
+          </div>
+        </section>`
+      : "";
 
     const sections = [
       { key: "atteintes", label: "Atteintes au climat & à la biodiversité", color: "#EA580C" },
@@ -79,6 +88,7 @@ window.BegiNewsletter = (() => {
       <div style="color:#475569;font-size:13px;">${escapeHtml(today)} • Édition ${edition === "operationnel" ? "Opérationnelle" : "Citoyen"}</div>
     </div>
   </div>
+  ${aiHtmlSection}
   ${bodySections || "<p>Aucun article sélectionné pour la zone courante.</p>"}
 </body>
 </html>`;
@@ -88,9 +98,12 @@ window.BegiNewsletter = (() => {
     const container = document.getElementById("tab-newsletter");
     if (!container) return;
     const bccLists = getBccLists();
-    const visibleItems = edition === "operationnel"
+    const visibleItems = (edition === "operationnel"
       ? items
-      : items.filter((i) => i.category !== "activisme");
+      : items.filter((i) => i.category !== "activisme")
+    ).filter((i) => !window.BegiOllama || window.BegiOllama.isValidHttpUrl(i.url));
+    const hasAiDraft = aiNewsletterDraft && aiNewsletterDraft.edition === edition && aiNewsletterDraft.text;
+    const ollamaModel = window.BegiOllama?.getConfig?.().model || "llama3:latest";
 
     container.innerHTML = `
       <div class="panel-section">
@@ -98,9 +111,22 @@ window.BegiNewsletter = (() => {
         <div class="eco-callout">${escapeHtml(window.BEGIBERDE_CONFIG?.ecoNotice || "")}</div>
 
         <div class="btn-row" style="margin:10px 0;">
+          <button type="button" id="nlDraftOllamaBtn" class="btn btn-sm btn-emerald" title="Rédiger la newsletter complète via Ollama (${escapeHtml(ollamaModel)}) sur les sources vérifiées">🤖 Rédiger Newsletter (Ollama)</button>
+          <button type="button" id="nlConfigOllamaBtn" class="btn btn-sm btn-secondary" title="Configurer Ollama (Llama 3)">⚙️ Ollama</button>
           <button type="button" id="nlPreviewPdfBtn" class="btn btn-sm btn-primary">📄 Générer Newsletter PDF</button>
-          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-cyan" title="Lire toute la revue de presse à voix haute">🔊 Lire la revue / Newsletter</button>
+          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-cyan" title="Lire toute la revue de presse à voix haute">🔊 Lire</button>
           <button type="button" id="nlStopSpeakBtn" class="btn btn-sm btn-secondary" title="Arrêter la lecture vocale">⏹ Stop</button>
+        </div>
+
+        <div id="nlAiDraftBox" class="card" style="margin-bottom:12px;border-left-color:#38BDF8;${hasAiDraft ? "" : "display:none;"}">
+          <div class="section-header-row">
+            <h4>🤖 Newsletter rédigée par Ollama (${escapeHtml(aiNewsletterDraft?.model || ollamaModel)})</h4>
+            <button type="button" id="nlClearAiBtn" class="btn-link danger-text">Effacer</button>
+          </div>
+          <div class="small" style="color:#E2E8F0;line-height:1.55;">
+            ${hasAiDraft ? (window.BegiOllama?.formatAiTextToHtml(aiNewsletterDraft.text, aiNewsletterDraft.sources) || escapeHtml(aiNewsletterDraft.text)) : ""}
+          </div>
+          <div class="muted small" style="margin-top:6px;">Toutes les références [1], [2]... renvoient directement vers les liens cliquables des médias sources.</div>
         </div>
 
         <div class="card" style="margin-bottom:12px;">
@@ -142,6 +168,33 @@ window.BegiNewsletter = (() => {
       </div>
     `;
 
+    container.querySelector("#nlDraftOllamaBtn")?.addEventListener("click", async (ev) => {
+      const btn = ev.currentTarget;
+      if (!window.BegiOllama) return;
+      btn.disabled = true;
+      btn.textContent = "⏳ Rédaction Ollama en cours...";
+      try {
+        const zone = document.getElementById("geoDepartement")?.value || document.getElementById("geoRegion")?.value || document.getElementById("geoPays")?.value || "Monde entier";
+        const res = await window.BegiOllama.draftNewsletter(visibleItems, edition, zone);
+        aiNewsletterDraft = { ...res, edition };
+        window.BegiUI?.toast(`Newsletter rédigée par Ollama (${res.model}) avec ${res.sources.length} sources cliquables.`, "success");
+        render(items, edition);
+      } catch (err) {
+        window.BegiUI?.toast("Ollama : " + err.message, "warning");
+        btn.disabled = false;
+        btn.textContent = "🤖 Rédiger Newsletter (Ollama)";
+      }
+    });
+
+    container.querySelector("#nlConfigOllamaBtn")?.addEventListener("click", () => {
+      window.BegiOllama?.openConfigModal();
+    });
+
+    container.querySelector("#nlClearAiBtn")?.addEventListener("click", () => {
+      aiNewsletterDraft = null;
+      render(items, edition);
+    });
+
     container.querySelector("#nlPreviewPdfBtn").addEventListener("click", () => {
       const w = window.open("", "_blank");
       if (!w) return window.BegiUI?.toast("Autorisez les fenêtres pop-up pour ouvrir la newsletter PDF.", "warning");
@@ -152,8 +205,10 @@ window.BegiNewsletter = (() => {
     });
 
     container.querySelector("#nlSpeakBriefBtn").addEventListener("click", () => {
-      const text = "Revue de presse et Newsletter BegiBerde. " +
-        visibleItems.slice(0, 8).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
+      const text = (aiNewsletterDraft && aiNewsletterDraft.edition === edition && aiNewsletterDraft.text)
+        ? `Newsletter BegiBerde rédigée par Ollama. ${aiNewsletterDraft.text.replace(/\[\d+\]/g, "")}`
+        : "Revue de presse et Newsletter BegiBerde. " +
+          visibleItems.slice(0, 8).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
       window.BegiApp?.speakText(text);
     });
     container.querySelector("#nlStopSpeakBtn")?.addEventListener("click", () => {

@@ -355,6 +355,11 @@ window.BegiAuth = (() => {
           </div>
         </div>
 
+        <div class="alert-box alert-info small" style="margin-bottom:12px;">
+          🤖 <strong>Information IA locale (Ollama / Llama 3) :</strong> L'usage complet de BegiBerde pour la rédaction automatique des <strong>rapports</strong> et des <strong>newsletters</strong> nécessite l'installation locale d'<strong>Ollama</strong> avec le modèle <strong>Llama 3</strong> (poids sur le disque dur : <strong>≈ 5,5 à 6 Go au total</strong>, dont <strong>4,7 Go</strong> pour Llama 3 et ≈ 0,8 Go pour Ollama). Sans Ollama, toutes les fonctionnalités de <strong>veille, cartographie, alertes et archives</strong> restent pleinement opérationnelles.<br>
+          <span class="muted">(Ollama Llama 3 est une intelligence artificielle qui fonctionne en local sur votre ordinateur et qui n'alimente aucun serveur.)</span>
+        </div>
+
         <div class="auth-tabs" role="tablist">
           <button type="button" class="auth-tab active" data-auth-mode="login">Connexion</button>
           <button type="button" class="auth-tab" data-auth-mode="register">Inscription</button>
@@ -422,6 +427,15 @@ window.BegiAuth = (() => {
               <span><strong>4. Je fais partie des forces de l'ordre</strong> (Gendarmerie nationale <code>@gendarmerie.interieur.gouv.fr</code> / Police nationale <code>@interieur.gouv.fr</code>)</span>
             </label>
             <small class="muted" id="regProfileHint">Sans cette case, vous accédez directement à l'édition Citoyen (publique).</small>
+          </div>
+
+          <div class="form-check-box" style="border-color:rgba(56,189,248,0.45);">
+            <div class="small">
+              🤖 <strong>Prérequis optionnel pour les rapports et newsletters rédigés par IA :</strong><br>
+              L'usage complet (rédaction automatique de rapports et newsletters) nécessite l'installation d'<strong>Ollama + Llama 3</strong> sur votre ordinateur — <strong>espace disque requis : ≈ 5,5 à 6 Go</strong> (<strong>4,7 Go</strong> pour le modèle Llama 3 + ≈ 0,8 Go pour Ollama).<br>
+              <span class="muted">(Ollama Llama 3 est une intelligence artificielle qui fonctionne en local sur votre ordinateur et qui n'alimente aucun serveur.)</span><br>
+              <span class="muted">Si vous n'installez pas Ollama, vous conservez intégralement la veille OSINT, la cartographie interactive, les filtres et les archives.</span>
+            </div>
           </div>
 
           <div class="form-check-box charter-check">

@@ -24,269 +24,194 @@ window.BegiUI = {
 };
 
 window.BegiApp = (() => {
-  const FROZEN_STATE_KEY = "begiberde_frozen_session_v1";
+  const FROZEN_STATE_KEY = "begiberde_frozen_session_v2";
+  const RETENTION_DAYS = 15;
+  const DEMO_ID_PREFIXES = [
+    "att-64-", "att-33-", "att-40-", "att-29-", "att-br-",
+    "ini-64-", "ini-es-", "ini-31-", "ini-ke-",
+    "fak-fr-", "fak-us-", "fak-64-",
+    "ops-sab-", "ops-zad-", "ops-eco-", "ops-act-",
+    "arch-2026-"
+  ];
+  function isDemoItem(it) {
+    const id = String(it?.id || "");
+    return DEMO_ID_PREFIXES.some((p) => id.startsWith(p));
+  }
 
-  // Hiérarchie géographique 5 niveaux avec emprises (bounds) pour le masque grisé GeoJSON
-  const GEO_TREE = {
-    "Europe": {
-      bounds: [[35, -11], [71, 40]],
-      center: [48.5, 5.0],
-      zoom: 4,
-      pays: {
-        "France": {
-          bounds: [[41.2, -5.3], [51.2, 9.7]],
-          center: [46.5, 2.2],
-          zoom: 6,
-          regions: {
-            "Nouvelle-Aquitaine": {
-              bounds: [[42.7, -1.9], [47.2, 2.6]],
-              center: [44.8, -0.3],
-              zoom: 7,
-              departements: {
-                "Pyrénées-Atlantiques (64)": { bounds: [[42.78, -1.80], [43.60, 0.03]], center: [43.33, -0.95], zoom: 9 },
-                "Gironde (33)": { bounds: [[44.19, -1.26], [45.57, 0.32]], center: [44.84, -0.58], zoom: 9 },
-                "Landes (40)": { bounds: [[43.49, -1.52], [44.53, 0.14]], center: [43.96, -0.75], zoom: 9 },
-                "Deux-Sèvres (79)": { bounds: [[45.97, -0.90], [47.11, 0.22]], center: [46.45, -0.35], zoom: 9 }
-              }
-            },
-            "Occitanie": {
-              bounds: [[42.3, -0.3], [45.0, 4.8]],
-              center: [43.7, 2.0],
-              zoom: 7,
-              departements: {
-                "Haute-Garonne (31)": { bounds: [[42.69, 0.44], [43.92, 2.04]], center: [43.5, 1.3], zoom: 9 },
-                "Tarn (81)": { bounds: [[43.38, 1.54], [44.20, 2.94]], center: [43.8, 2.2], zoom: 9 }
-              }
-            },
-            "Bretagne": {
-              bounds: [[47.2, -5.2], [48.9, -1.0]],
-              center: [48.2, -2.9],
-              zoom: 8,
-              departements: {
-                "Finistère (29)": { bounds: [[47.70, -5.15], [48.75, -3.38]], center: [48.20, -4.15], zoom: 9 }
-              }
-            },
-            "Île-de-France": {
-              bounds: [[48.1, 1.4], [49.2, 3.6]],
-              center: [48.85, 2.35],
-              zoom: 9,
-              departements: {
-                "Paris (75)": { bounds: [[48.81, 2.22], [48.91, 2.47]], center: [48.856, 2.352], zoom: 12 }
-              }
-            },
-            "Auvergne-Rhône-Alpes": {
-              bounds: [[44.1, 2.0], [46.8, 7.2]],
-              center: [45.5, 4.8],
-              zoom: 7,
-              departements: {
-                "Rhône (69)": { bounds: [[45.45, 4.24], [46.31, 5.16]], center: [45.76, 4.83], zoom: 10 },
-                "Isère (38)": { bounds: [[44.70, 4.74], [45.88, 6.36]], center: [45.26, 5.58], zoom: 9 }
-              }
-            },
-            "Provence-Alpes-Côte d'Azur": {
-              bounds: [[42.98, 4.23], [45.13, 7.72]],
-              center: [43.95, 6.0],
-              zoom: 7,
-              departements: {
-                "Bouches-du-Rhône (13)": { bounds: [[43.16, 4.23], [43.92, 5.82]], center: [43.53, 5.09], zoom: 9 },
-                "Var (83)": { bounds: [[42.98, 5.65], [43.80, 6.94]], center: [43.40, 6.24], zoom: 9 },
-                "Alpes-Maritimes (06)": { bounds: [[43.48, 6.63], [44.36, 7.72]], center: [43.93, 7.12], zoom: 9 }
-              }
-            },
-            "Pays de la Loire": {
-              bounds: [[46.27, -2.56], [48.57, 0.92]],
-              center: [47.48, -0.82],
-              zoom: 7,
-              departements: {
-                "Loire-Atlantique (44)": { bounds: [[46.86, -2.56], [47.84, -0.92]], center: [47.35, -1.70], zoom: 9 },
-                "Vendée (85)": { bounds: [[46.27, -2.40], [47.09, -0.54]], center: [46.67, -1.43], zoom: 9 }
-              }
-            },
-            "Normandie": {
-              bounds: [[48.18, -1.95], [50.07, 1.80]],
-              center: [49.18, 0.0],
-              zoom: 7,
-              departements: {
-                "Seine-Maritime (76)": { bounds: [[49.24, 0.07], [50.07, 1.79]], center: [49.65, 1.03], zoom: 9 },
-                "Calvados (14)": { bounds: [[48.75, -1.16], [49.43, 0.45]], center: [49.10, -0.37], zoom: 9 }
-              }
-            },
-            "Hauts-de-France": {
-              bounds: [[48.84, 1.38], [51.09, 4.26]],
-              center: [49.97, 2.82],
-              zoom: 7,
-              departements: {
-                "Nord (59)": { bounds: [[49.97, 2.07], [51.09, 4.23]], center: [50.53, 3.15], zoom: 9 },
-                "Pas-de-Calais (62)": { bounds: [[50.02, 1.55], [51.01, 3.19]], center: [50.50, 2.35], zoom: 9 }
-              }
-            },
-            "Grand Est": {
-              bounds: [[47.42, 3.38], [49.61, 8.23]],
-              center: [48.68, 5.80],
-              zoom: 7,
-              departements: {
-                "Bas-Rhin (67)": { bounds: [[48.12, 6.94], [49.08, 8.23]], center: [48.60, 7.60], zoom: 9 },
-                "Moselle (57)": { bounds: [[48.53, 5.89], [49.52, 7.64]], center: [49.04, 6.66], zoom: 9 }
-              }
-            },
-            "Bourgogne-Franche-Comté": {
-              bounds: [[46.16, 2.84], [48.40, 7.14]],
-              center: [47.28, 4.99],
-              zoom: 7,
-              departements: {
-                "Côte-d'Or (21)": { bounds: [[46.90, 4.06], [48.03, 5.52]], center: [47.42, 4.78], zoom: 9 }
-              }
-            },
-            "Centre-Val de Loire": {
-              bounds: [[46.35, 0.05], [48.94, 3.13]],
-              center: [47.65, 1.65],
-              zoom: 7,
-              departements: {
-                "Loiret (45)": { bounds: [[47.48, 1.51], [48.34, 3.13]], center: [47.91, 2.32], zoom: 9 }
-              }
-            },
-            "Corse": {
-              bounds: [[41.33, 8.54], [43.03, 9.56]],
-              center: [42.15, 9.05],
-              zoom: 8,
-              departements: {
-                "Corse-du-Sud (2A)": { bounds: [[41.33, 8.54], [42.38, 9.41]], center: [41.86, 8.98], zoom: 9 },
-                "Haute-Corse (2B)": { bounds: [[41.85, 8.57], [43.03, 9.56]], center: [42.44, 9.21], zoom: 9 }
-              }
-            },
-            "Guadeloupe (DOM)": {
-              bounds: [[15.80, -61.85], [16.52, -61.00]],
-              center: [16.25, -61.55],
-              zoom: 9,
-              departements: {
-                "Guadeloupe (971)": { bounds: [[15.80, -61.85], [16.52, -61.00]], center: [16.25, -61.55], zoom: 10 }
-              }
-            },
-            "Martinique (DOM)": {
-              bounds: [[14.38, -61.24], [14.89, -60.80]],
-              center: [14.64, -61.02],
-              zoom: 10,
-              departements: {
-                "Martinique (972)": { bounds: [[14.38, -61.24], [14.89, -60.80]], center: [14.64, -61.02], zoom: 10 }
-              }
-            },
-            "Guyane (DOM)": {
-              bounds: [[2.10, -54.62], [5.76, -51.60]],
-              center: [3.93, -53.13],
-              zoom: 7,
-              departements: {
-                "Guyane (973)": { bounds: [[2.10, -54.62], [5.76, -51.60]], center: [3.93, -53.13], zoom: 7 }
-              }
-            },
-            "La Réunion (DOM)": {
-              bounds: [[-21.40, 55.20], [-20.86, 55.85]],
-              center: [-21.11, 55.53],
-              zoom: 10,
-              departements: {
-                "La Réunion (974)": { bounds: [[-21.40, 55.20], [-20.86, 55.85]], center: [-21.11, 55.53], zoom: 10 }
-              }
-            },
-            "Mayotte (DOM)": {
-              bounds: [[-13.02, 45.01], [-12.63, 45.32]],
-              center: [-12.83, 45.17],
-              zoom: 11,
-              departements: {
-                "Mayotte (976)": { bounds: [[-13.02, 45.01], [-12.63, 45.32]], center: [-12.83, 45.17], zoom: 11 }
-              }
-            },
-            "Outre-mer — Collectivités (COM / TOM)": {
-              bounds: [[-27.90, -178.20], [47.15, 168.20]],
-              center: [-17.68, -149.41],
-              zoom: 3,
-              departements: {
-                "Saint-Pierre-et-Miquelon (975)": { bounds: [[46.74, -56.42], [47.15, -56.12]], center: [46.89, -56.32], zoom: 10 },
-                "Saint-Barthélemy (977)": { bounds: [[17.87, -62.88], [17.93, -62.78]], center: [17.90, -62.83], zoom: 12 },
-                "Saint-Martin (978)": { bounds: [[18.04, -63.16], [18.13, -63.00]], center: [18.08, -63.06], zoom: 12 },
-                "Wallis-et-Futuna (986)": { bounds: [[-14.37, -178.20], [-13.18, -176.10]], center: [-13.77, -177.15], zoom: 8 },
-                "Polynésie française (987)": { bounds: [[-27.90, -154.80], [-7.80, -134.90]], center: [-17.68, -149.41], zoom: 6 },
-                "Nouvelle-Calédonie (988)": { bounds: [[-22.75, 163.50], [-19.50, 168.20]], center: [-21.25, 165.45], zoom: 7 },
-                "Terres australes et antarctiques françaises (984)": { bounds: [[-50.10, 50.00], [-37.70, 77.70]], center: [-49.35, 69.35], zoom: 5 }
-              }
-            }
-          }
-        },
-        "Espagne": {
-          bounds: [[36.0, -9.5], [43.8, 3.4]],
-          center: [40.4, -3.7],
-          zoom: 6,
-          regions: {
-            "Pays Basque (Euskadi)": {
-              bounds: [[42.47, -3.45], [43.46, -1.73]],
-              center: [43.05, -2.55],
-              zoom: 9,
-              departements: {
-                "Gipuzkoa": { bounds: [[42.89, -2.60], [43.40, -1.73]], center: [43.18, -2.08], zoom: 10 }
-              }
-            }
-          }
-        }
-      }
-    },
-    "Amérique du Nord": {
-      bounds: [[15, -168], [72, -52]],
-      center: [42, -98],
-      zoom: 3,
-      pays: {
-        "États-Unis": {
-          bounds: [[24.5, -125], [49.4, -66.9]],
-          center: [39.5, -98.3],
-          zoom: 4,
-          regions: {
-            "District of Columbia": {
-              bounds: [[38.79, -77.12], [38.99, -76.90]],
-              center: [38.907, -77.036],
-              zoom: 11,
-              departements: { "Washington": { bounds: [[38.80, -77.12], [38.99, -76.90]], center: [38.907, -77.036], zoom: 11 } }
-            }
-          }
-        }
-      }
-    },
-    "Amérique du Sud": {
-      bounds: [[-56, -82], [13, -34]],
-      center: [-15, -60],
-      zoom: 3,
-      pays: {
-        "Brésil": {
-          bounds: [[-33.8, -74.0], [5.3, -34.8]],
-          center: [-10.8, -53.2],
-          zoom: 4,
-          regions: {
-            "Rondônia": {
-              bounds: [[-13.7, -66.8], [-7.9, -59.7]],
-              center: [-10.8, -63.0],
-              zoom: 6,
-              departements: { "Porto Velho": { bounds: [[-9.8, -65.5], [-8.0, -62.5]], center: [-8.76, -63.90], zoom: 8 } }
-            }
-          }
-        }
-      }
-    },
-    "Afrique": {
-      bounds: [[-35, -18], [38, 52]],
-      center: [2, 20],
-      zoom: 3,
-      pays: {
-        "Kenya": {
-          bounds: [[-4.7, 33.9], [5.0, 41.9]],
-          center: [-0.2, 37.9],
-          zoom: 6,
-          regions: {
-            "Côte": {
-              bounds: [[-4.6, 38.5], [-1.6, 41.6]],
-              center: [-2.8, 40.3],
-              zoom: 7,
-              departements: { "Lamu": { bounds: [[-2.55, 40.2], [-1.75, 41.4]], center: [-2.27, 40.90], zoom: 9 } }
-            }
-          }
-        }
-      }
-    }
+  // Catalogue géographique complet et indépendant (6 continents, 28 pays, 19 régions FR/OM, 101 départements + 7 COM/TOM)
+  const GEO_CATALOG = {
+    continents: [
+      { name: "Europe", center: [50.0, 10.0], zoom: 4, bounds: [[35, -12], [71, 45]] },
+      { name: "Amérique du Nord", center: [44.0, -100.0], zoom: 3, bounds: [[15, -168], [72, -52]] },
+      { name: "Amérique du Sud", center: [-15.0, -60.0], zoom: 3, bounds: [[-56, -82], [13, -34]] },
+      { name: "Afrique", center: [2.0, 20.0], zoom: 3, bounds: [[-35, -18], [38, 52]] },
+      { name: "Asie", center: [34.0, 95.0], zoom: 3, bounds: [[-10, 40], [72, 150]] },
+      { name: "Océanie", center: [-22.0, 140.0], zoom: 4, bounds: [[-48, 110], [0, 180]] }
+    ],
+    pays: [
+      { name: "France", continent: "Europe", center: [46.6, 2.2], zoom: 6, aliases: ["france"] },
+      { name: "Allemagne", continent: "Europe", center: [51.16, 10.45], zoom: 6, aliases: ["germany", "allemagne"] },
+      { name: "Belgique", continent: "Europe", center: [50.5, 4.47], zoom: 7, aliases: ["belgium", "belgique"] },
+      { name: "Espagne", continent: "Europe", center: [40.4, -3.7], zoom: 6, aliases: ["spain", "espagne"] },
+      { name: "Grèce", continent: "Europe", center: [39.07, 21.82], zoom: 6, aliases: ["greece", "grece"] },
+      { name: "Italie", continent: "Europe", center: [42.5, 12.57], zoom: 6, aliases: ["italy", "italie"] },
+      { name: "Norvège", continent: "Europe", center: [62.5, 10.0], zoom: 5, aliases: ["norway", "norvege"] },
+      { name: "Pays-Bas", continent: "Europe", center: [52.13, 5.29], zoom: 7, aliases: ["netherlands", "pays bas"] },
+      { name: "Pologne", continent: "Europe", center: [51.92, 19.15], zoom: 6, aliases: ["poland", "pologne"] },
+      { name: "Portugal", continent: "Europe", center: [39.4, -8.22], zoom: 6, aliases: ["portugal"] },
+      { name: "Royaume-Uni", continent: "Europe", center: [54.5, -2.5], zoom: 6, aliases: ["united kingdom", "great britain", "royaume uni"] },
+      { name: "Russie", continent: "Europe", center: [61.5, 95.0], zoom: 3, aliases: ["russia", "russian federation", "russie"] },
+      { name: "Suède", continent: "Europe", center: [62.0, 15.0], zoom: 5, aliases: ["sweden", "suede"] },
+      { name: "Suisse", continent: "Europe", center: [46.82, 8.23], zoom: 7, aliases: ["switzerland", "suisse"] },
+      { name: "Ukraine", continent: "Europe", center: [48.38, 31.17], zoom: 6, aliases: ["ukraine"] },
+      { name: "Canada", continent: "Amérique du Nord", center: [56.13, -106.35], zoom: 4, aliases: ["canada"] },
+      { name: "États-Unis", continent: "Amérique du Nord", center: [39.5, -98.35], zoom: 4, aliases: ["united states of america", "united states", "usa", "etats unis"] },
+      { name: "Mexique", continent: "Amérique du Nord", center: [23.63, -102.55], zoom: 5, aliases: ["mexico", "mexique"] },
+      { name: "Argentine", continent: "Amérique du Sud", center: [-38.42, -63.62], zoom: 4, aliases: ["argentina", "argentine"] },
+      { name: "Brésil", continent: "Amérique du Sud", center: [-10.8, -53.2], zoom: 4, aliases: ["brazil", "bresil"] },
+      { name: "Colombie", continent: "Amérique du Sud", center: [4.57, -74.3], zoom: 5, aliases: ["colombia", "colombie"] },
+      { name: "Pérou", continent: "Amérique du Sud", center: [-9.19, -75.02], zoom: 5, aliases: ["peru", "perou"] },
+      { name: "Afrique du Sud", continent: "Afrique", center: [-30.56, 22.94], zoom: 5, aliases: ["south africa", "afrique du sud"] },
+      { name: "Kenya", continent: "Afrique", center: [-0.02, 37.91], zoom: 6, aliases: ["kenya"] },
+      { name: "Maroc", continent: "Afrique", center: [31.79, -7.09], zoom: 6, aliases: ["morocco", "maroc"] },
+      { name: "République démocratique du Congo", continent: "Afrique", center: [-2.88, 23.66], zoom: 5, aliases: ["democratic republic of the congo", "dem rep congo", "congo"] },
+      { name: "Chine", continent: "Asie", center: [35.86, 104.2], zoom: 4, aliases: ["china", "chine"] },
+      { name: "Inde", continent: "Asie", center: [20.59, 78.96], zoom: 5, aliases: ["india", "inde"] },
+      { name: "Indonésie", continent: "Asie", center: [-0.79, 113.92], zoom: 5, aliases: ["indonesia", "indonesie"] },
+      { name: "Japon", continent: "Asie", center: [36.2, 138.25], zoom: 5, aliases: ["japan", "japon"] },
+      { name: "Australie", continent: "Océanie", center: [-25.27, 133.78], zoom: 4, aliases: ["australia", "australie"] }
+    ],
+    regions: [
+      { name: "Auvergne-Rhône-Alpes", code: "84", center: [45.5, 4.8], zoom: 7 },
+      { name: "Bourgogne-Franche-Comté", code: "27", center: [47.28, 4.99], zoom: 7 },
+      { name: "Bretagne", code: "53", center: [48.2, -2.9], zoom: 8 },
+      { name: "Centre-Val de Loire", code: "24", center: [47.55, 1.65], zoom: 7 },
+      { name: "Corse", code: "94", center: [42.15, 9.05], zoom: 8 },
+      { name: "Grand Est", code: "44", center: [48.68, 5.8], zoom: 7 },
+      { name: "Hauts-de-France", code: "32", center: [49.97, 2.82], zoom: 7 },
+      { name: "Île-de-France", code: "11", center: [48.85, 2.35], zoom: 9 },
+      { name: "Normandie", code: "28", center: [49.18, 0.0], zoom: 7 },
+      { name: "Nouvelle-Aquitaine", code: "75", center: [44.8, -0.3], zoom: 7 },
+      { name: "Occitanie", code: "76", center: [43.7, 2.0], zoom: 7 },
+      { name: "Pays de la Loire", code: "52", center: [47.48, -0.82], zoom: 7 },
+      { name: "Provence-Alpes-Côte d'Azur", code: "93", center: [43.95, 6.0], zoom: 7 },
+      { name: "Guadeloupe (DOM)", code: "01", center: [16.25, -61.55], zoom: 9 },
+      { name: "Martinique (DOM)", code: "02", center: [14.64, -61.02], zoom: 10 },
+      { name: "Guyane (DOM)", code: "03", center: [3.93, -53.13], zoom: 7 },
+      { name: "La Réunion (DOM)", code: "04", center: [-21.11, 55.53], zoom: 10 },
+      { name: "Mayotte (DOM)", code: "06", center: [-12.83, 45.17], zoom: 11 },
+      { name: "Outre-mer — Collectivités (COM / TOM)", code: "COM", center: [-17.68, -149.41], zoom: 3 }
+    ],
+    departements: [
+      { code: "01", name: "Ain (01)", region: "Auvergne-Rhône-Alpes", center: [46.10, 5.35], zoom: 9 },
+      { code: "02", name: "Aisne (02)", region: "Hauts-de-France", center: [49.56, 3.56], zoom: 9 },
+      { code: "03", name: "Allier (03)", region: "Auvergne-Rhône-Alpes", center: [46.39, 3.19], zoom: 9 },
+      { code: "04", name: "Alpes-de-Haute-Provence (04)", region: "Provence-Alpes-Côte d'Azur", center: [44.11, 6.24], zoom: 9 },
+      { code: "05", name: "Hautes-Alpes (05)", region: "Provence-Alpes-Côte d'Azur", center: [44.66, 6.26], zoom: 9 },
+      { code: "06", name: "Alpes-Maritimes (06)", region: "Provence-Alpes-Côte d'Azur", center: [43.94, 7.12], zoom: 9 },
+      { code: "07", name: "Ardèche (07)", region: "Auvergne-Rhône-Alpes", center: [44.75, 4.43], zoom: 9 },
+      { code: "08", name: "Ardennes (08)", region: "Grand Est", center: [49.62, 4.64], zoom: 9 },
+      { code: "09", name: "Ariège (09)", region: "Occitanie", center: [42.92, 1.50], zoom: 9 },
+      { code: "10", name: "Aube (10)", region: "Grand Est", center: [48.30, 4.16], zoom: 9 },
+      { code: "11", name: "Aude (11)", region: "Occitanie", center: [43.10, 2.41], zoom: 9 },
+      { code: "12", name: "Aveyron (12)", region: "Occitanie", center: [44.28, 2.68], zoom: 9 },
+      { code: "13", name: "Bouches-du-Rhône (13)", region: "Provence-Alpes-Côte d'Azur", center: [43.54, 5.09], zoom: 9 },
+      { code: "14", name: "Calvados (14)", region: "Normandie", center: [49.10, -0.36], zoom: 9 },
+      { code: "15", name: "Cantal (15)", region: "Auvergne-Rhône-Alpes", center: [45.05, 2.67], zoom: 9 },
+      { code: "16", name: "Charente (16)", region: "Nouvelle-Aquitaine", center: [45.72, 0.20], zoom: 9 },
+      { code: "17", name: "Charente-Maritime (17)", region: "Nouvelle-Aquitaine", center: [45.78, -0.82], zoom: 9 },
+      { code: "18", name: "Cher (18)", region: "Centre-Val de Loire", center: [47.07, 2.49], zoom: 9 },
+      { code: "19", name: "Corrèze (19)", region: "Nouvelle-Aquitaine", center: [45.36, 1.88], zoom: 9 },
+      { code: "2A", name: "Corse-du-Sud (2A)", region: "Corse", center: [41.86, 8.99], zoom: 9 },
+      { code: "2B", name: "Haute-Corse (2B)", region: "Corse", center: [42.39, 9.21], zoom: 9 },
+      { code: "21", name: "Côte-d'Or (21)", region: "Bourgogne-Franche-Comté", center: [47.43, 4.77], zoom: 9 },
+      { code: "22", name: "Côtes-d'Armor (22)", region: "Bretagne", center: [48.44, -2.86], zoom: 9 },
+      { code: "23", name: "Creuse (23)", region: "Nouvelle-Aquitaine", center: [46.09, 2.02], zoom: 9 },
+      { code: "24", name: "Dordogne (24)", region: "Nouvelle-Aquitaine", center: [45.10, 0.74], zoom: 9 },
+      { code: "25", name: "Doubs (25)", region: "Bourgogne-Franche-Comté", center: [47.17, 6.36], zoom: 9 },
+      { code: "26", name: "Drôme (26)", region: "Auvergne-Rhône-Alpes", center: [44.68, 5.17], zoom: 9 },
+      { code: "27", name: "Eure (27)", region: "Normandie", center: [49.11, 1.00], zoom: 9 },
+      { code: "28", name: "Eure-et-Loir (28)", region: "Centre-Val de Loire", center: [48.39, 1.37], zoom: 9 },
+      { code: "29", name: "Finistère (29)", region: "Bretagne", center: [48.26, -4.06], zoom: 9 },
+      { code: "30", name: "Gard (30)", region: "Occitanie", center: [43.99, 4.18], zoom: 9 },
+      { code: "31", name: "Haute-Garonne (31)", region: "Occitanie", center: [43.36, 1.17], zoom: 9 },
+      { code: "32", name: "Gers (32)", region: "Occitanie", center: [43.69, 0.45], zoom: 9 },
+      { code: "33", name: "Gironde (33)", region: "Nouvelle-Aquitaine", center: [44.83, -0.58], zoom: 9 },
+      { code: "34", name: "Hérault (34)", region: "Occitanie", center: [43.58, 3.37], zoom: 9 },
+      { code: "35", name: "Ille-et-Vilaine (35)", region: "Bretagne", center: [48.15, -1.64], zoom: 9 },
+      { code: "36", name: "Indre (36)", region: "Centre-Val de Loire", center: [46.78, 1.58], zoom: 9 },
+      { code: "37", name: "Indre-et-Loire (37)", region: "Centre-Val de Loire", center: [47.26, 0.69], zoom: 9, aliases: ["tours", "touraine", "chinon"] },
+      { code: "38", name: "Isère (38)", region: "Auvergne-Rhône-Alpes", center: [45.26, 5.58], zoom: 9 },
+      { code: "39", name: "Jura (39)", region: "Bourgogne-Franche-Comté", center: [46.73, 5.70], zoom: 9 },
+      { code: "40", name: "Landes (40)", region: "Nouvelle-Aquitaine", center: [43.97, -0.78], zoom: 9 },
+      { code: "41", name: "Loir-et-Cher (41)", region: "Centre-Val de Loire", center: [47.62, 1.43], zoom: 9 },
+      { code: "42", name: "Loire (42)", region: "Auvergne-Rhône-Alpes", center: [45.73, 4.17], zoom: 9 },
+      { code: "43", name: "Haute-Loire (43)", region: "Auvergne-Rhône-Alpes", center: [45.13, 3.81], zoom: 9 },
+      { code: "44", name: "Loire-Atlantique (44)", region: "Pays de la Loire", center: [47.36, -1.68], zoom: 9 },
+      { code: "45", name: "Loiret (45)", region: "Centre-Val de Loire", center: [47.91, 2.34], zoom: 9, aliases: ["orleans", "orléans"] },
+      { code: "46", name: "Lot (46)", region: "Occitanie", center: [44.62, 1.61], zoom: 9 },
+      { code: "47", name: "Lot-et-Garonne (47)", region: "Nouvelle-Aquitaine", center: [44.37, 0.46], zoom: 9 },
+      { code: "48", name: "Lozère (48)", region: "Occitanie", center: [44.52, 3.50], zoom: 9 },
+      { code: "49", name: "Maine-et-Loire (49)", region: "Pays de la Loire", center: [47.39, -0.56], zoom: 9 },
+      { code: "50", name: "Manche (50)", region: "Normandie", center: [49.08, -1.33], zoom: 9 },
+      { code: "51", name: "Marne (51)", region: "Grand Est", center: [48.95, 4.24], zoom: 9 },
+      { code: "52", name: "Haute-Marne (52)", region: "Grand Est", center: [48.11, 5.23], zoom: 9 },
+      { code: "53", name: "Mayenne (53)", region: "Pays de la Loire", center: [48.15, -0.66], zoom: 9 },
+      { code: "54", name: "Meurthe-et-Moselle (54)", region: "Grand Est", center: [48.79, 6.17], zoom: 9 },
+      { code: "55", name: "Meuse (55)", region: "Grand Est", center: [48.99, 5.38], zoom: 9 },
+      { code: "56", name: "Morbihan (56)", region: "Bretagne", center: [47.85, -2.81], zoom: 9 },
+      { code: "57", name: "Moselle (57)", region: "Grand Est", center: [49.04, 6.66], zoom: 9 },
+      { code: "58", name: "Nièvre (58)", region: "Bourgogne-Franche-Comté", center: [47.12, 3.50], zoom: 9 },
+      { code: "59", name: "Nord (59)", region: "Hauts-de-France", center: [50.45, 3.22], zoom: 9 },
+      { code: "60", name: "Oise (60)", region: "Hauts-de-France", center: [49.41, 2.43], zoom: 9 },
+      { code: "61", name: "Orne (61)", region: "Normandie", center: [48.62, 0.13], zoom: 9 },
+      { code: "62", name: "Pas-de-Calais (62)", region: "Hauts-de-France", center: [50.49, 2.29], zoom: 9 },
+      { code: "63", name: "Puy-de-Dôme (63)", region: "Auvergne-Rhône-Alpes", center: [45.73, 3.14], zoom: 9 },
+      { code: "64", name: "Pyrénées-Atlantiques (64)", region: "Nouvelle-Aquitaine", center: [43.26, -0.76], zoom: 9, aliases: ["bayonne", "pau", "biarritz", "pays basque"] },
+      { code: "65", name: "Hautes-Pyrénées (65)", region: "Occitanie", center: [43.05, 0.16], zoom: 9 },
+      { code: "66", name: "Pyrénées-Orientales (66)", region: "Occitanie", center: [42.60, 2.52], zoom: 9 },
+      { code: "67", name: "Bas-Rhin (67)", region: "Grand Est", center: [48.67, 7.55], zoom: 9 },
+      { code: "68", name: "Haut-Rhin (68)", region: "Grand Est", center: [47.86, 7.27], zoom: 9 },
+      { code: "69", name: "Rhône (69)", region: "Auvergne-Rhône-Alpes", center: [45.87, 4.64], zoom: 10 },
+      { code: "70", name: "Haute-Saône (70)", region: "Bourgogne-Franche-Comté", center: [47.64, 6.09], zoom: 9 },
+      { code: "71", name: "Saône-et-Loire (71)", region: "Bourgogne-Franche-Comté", center: [46.64, 4.54], zoom: 9 },
+      { code: "72", name: "Sarthe (72)", region: "Pays de la Loire", center: [47.99, 0.22], zoom: 9 },
+      { code: "73", name: "Savoie (73)", region: "Auvergne-Rhône-Alpes", center: [45.48, 6.44], zoom: 9 },
+      { code: "74", name: "Haute-Savoie (74)", region: "Auvergne-Rhône-Alpes", center: [46.03, 6.43], zoom: 9 },
+      { code: "75", name: "Paris (75)", region: "Île-de-France", center: [48.856, 2.352], zoom: 12 },
+      { code: "76", name: "Seine-Maritime (76)", region: "Normandie", center: [49.66, 1.03], zoom: 9 },
+      { code: "77", name: "Seine-et-Marne (77)", region: "Île-de-France", center: [48.63, 2.93], zoom: 9 },
+      { code: "78", name: "Yvelines (78)", region: "Île-de-France", center: [48.82, 1.84], zoom: 10 },
+      { code: "79", name: "Deux-Sèvres (79)", region: "Nouvelle-Aquitaine", center: [46.56, -0.32], zoom: 9 },
+      { code: "80", name: "Somme (80)", region: "Hauts-de-France", center: [49.96, 2.28], zoom: 9 },
+      { code: "81", name: "Tarn (81)", region: "Occitanie", center: [43.78, 2.20], zoom: 9 },
+      { code: "82", name: "Tarn-et-Garonne (82)", region: "Occitanie", center: [44.09, 1.28], zoom: 9 },
+      { code: "83", name: "Var (83)", region: "Provence-Alpes-Côte d'Azur", center: [43.44, 6.24], zoom: 9 },
+      { code: "84", name: "Vaucluse (84)", region: "Provence-Alpes-Côte d'Azur", center: [44.01, 5.18], zoom: 9 },
+      { code: "85", name: "Vendée (85)", region: "Pays de la Loire", center: [46.68, -1.30], zoom: 9 },
+      { code: "86", name: "Vienne (86)", region: "Nouvelle-Aquitaine", center: [46.56, 0.46], zoom: 9 },
+      { code: "87", name: "Haute-Vienne (87)", region: "Nouvelle-Aquitaine", center: [45.89, 1.24], zoom: 9 },
+      { code: "88", name: "Vosges (88)", region: "Grand Est", center: [48.20, 6.38], zoom: 9 },
+      { code: "89", name: "Yonne (89)", region: "Bourgogne-Franche-Comté", center: [47.84, 3.56], zoom: 9 },
+      { code: "90", name: "Territoire de Belfort (90)", region: "Bourgogne-Franche-Comté", center: [47.63, 6.93], zoom: 10 },
+      { code: "91", name: "Essonne (91)", region: "Île-de-France", center: [48.52, 2.24], zoom: 10 },
+      { code: "92", name: "Hauts-de-Seine (92)", region: "Île-de-France", center: [48.85, 2.25], zoom: 11 },
+      { code: "93", name: "Seine-Saint-Denis (93)", region: "Île-de-France", center: [48.92, 2.48], zoom: 11 },
+      { code: "94", name: "Val-de-Marne (94)", region: "Île-de-France", center: [48.78, 2.47], zoom: 11 },
+      { code: "95", name: "Val-d'Oise (95)", region: "Île-de-France", center: [49.08, 2.13], zoom: 10 },
+      { code: "971", name: "Guadeloupe (971)", region: "Guadeloupe (DOM)", center: [16.25, -61.55], zoom: 10 },
+      { code: "972", name: "Martinique (972)", region: "Martinique (DOM)", center: [14.64, -61.02], zoom: 10 },
+      { code: "973", name: "Guyane (973)", region: "Guyane (DOM)", center: [3.93, -53.13], zoom: 7 },
+      { code: "974", name: "La Réunion (974)", region: "La Réunion (DOM)", center: [-21.11, 55.53], zoom: 10 },
+      { code: "975", name: "Saint-Pierre-et-Miquelon (975)", region: "Outre-mer — Collectivités (COM / TOM)", center: [46.89, -56.32], zoom: 10 },
+      { code: "976", name: "Mayotte (976)", region: "Mayotte (DOM)", center: [-12.83, 45.17], zoom: 11 },
+      { code: "977", name: "Saint-Barthélemy (977)", region: "Outre-mer — Collectivités (COM / TOM)", center: [17.90, -62.83], zoom: 12 },
+      { code: "978", name: "Saint-Martin (978)", region: "Outre-mer — Collectivités (COM / TOM)", center: [18.08, -63.06], zoom: 12 },
+      { code: "984", name: "Terres australes et antarctiques françaises (984)", region: "Outre-mer — Collectivités (COM / TOM)", center: [-49.35, 69.35], zoom: 5 },
+      { code: "986", name: "Wallis-et-Futuna (986)", region: "Outre-mer — Collectivités (COM / TOM)", center: [-13.77, -177.15], zoom: 8 },
+      { code: "987", name: "Polynésie française (987)", region: "Outre-mer — Collectivités (COM / TOM)", center: [-17.68, -149.41], zoom: 8 },
+      { code: "988", name: "Nouvelle-Calédonie (988)", region: "Outre-mer — Collectivités (COM / TOM)", center: [-21.25, 165.45], zoom: 7 }
+    ]
   };
 
   // Contacts faune/animaux/vétérinaires spécifiques par département (+ annuaire national)
@@ -319,14 +244,17 @@ window.BegiApp = (() => {
       departement: "",
       domain: "all",
       tactical: "all",
-      periodDays: "all"
+      dateStart: "",
+      dateEnd: ""
     },
     mapView: { lat: 46.6, lng: 2.2, zoom: 6 },
     publicItems: [],
     opsItems: [],
+    archiveItems: [],
     rssHealth: null,
     tickerPaused: false,
     heatmapActive: false,
+    contoursActive: true,
     highlightedItemId: null,
     translatedCards: {},
     deferredInstallPrompt: null
@@ -337,6 +265,9 @@ window.BegiApp = (() => {
   let markersLayer = null;
   let heatmapLayer = null;
   let maskLayer = null;
+  let contoursLayer = null;
+  let selectedBorderLayer = null;
+  let geoBordersCache = { countries: null, regions: null, departements: null };
   let markerById = new Map();
   let googleMap = null;
   let googleMarkers = [];
@@ -388,6 +319,25 @@ window.BegiApp = (() => {
     document.addEventListener("visibilitychange", () => {
       if (document.visibilityState === "hidden") persistFrozenSession();
     });
+
+    // Vérification non bloquante d'Ollama (Llama 3) à l'ouverture de l'application
+    checkAndDisplayOllamaNotice();
+  }
+
+  async function checkAndDisplayOllamaNotice() {
+    const banner = document.getElementById("ollamaNoticeBanner");
+    const btn = document.getElementById("btnOllamaConfig");
+    if (!window.BegiOllama) return;
+    const status = await window.BegiOllama.checkConnection();
+    if (btn) {
+      btn.textContent = status.online ? `🤖 Ollama (${status.model.split(":")[0]})` : "🤖 Ollama";
+      btn.classList.toggle("btn-emerald", Boolean(status.online));
+      btn.classList.toggle("btn-secondary", !status.online);
+    }
+    if (banner) {
+      const dismissed = sessionStorage.getItem("begiberde_ollama_banner_dismissed") === "1";
+      banner.hidden = status.online || dismissed;
+    }
   }
 
   function applyRoleVisibility() {
@@ -444,6 +394,8 @@ window.BegiApp = (() => {
       if (!raw) return false;
       const snap = JSON.parse(raw);
       if (!snap || !Array.isArray(snap.publicItems) || snap.publicItems.length === 0) return false;
+      const cleanPub = snap.publicItems.filter((it) => !isDemoItem(it));
+      if (cleanPub.length === 0) return false;
       state.activeTab = snap.activeTab || "atteintes";
       if (state.edition !== "operationnel" && state.activeTab === "activisme") {
         state.activeTab = "atteintes";
@@ -456,11 +408,14 @@ window.BegiApp = (() => {
       } else {
         state.mapView = { lat: 46.6, lng: 2.2, zoom: 6 };
       }
-      state.publicItems = snap.publicItems;
-      state.opsItems = state.edition === "operationnel" ? (snap.opsItems || []) : [];
+      state.publicItems = cleanPub;
+      state.opsItems = state.edition === "operationnel" ? (snap.opsItems || []).filter((it) => !isDemoItem(it)) : [];
       state.rssHealth = state.user.isModerator ? snap.rssHealth : null;
       syncFilterControlsFromState();
       window.BegiScience?.load().then(() => window.BegiScience.render());
+      window.BegiSearch?.loadArchives().then((recs) => {
+        state.archiveItems = (recs || []).filter((r) => !isDemoItem(r) && (state.edition === "operationnel" || (r.visibility !== "operationnel" && r.category !== "activisme")));
+      });
       return true;
     } catch {
       return false;
@@ -473,7 +428,7 @@ window.BegiApp = (() => {
       const pubResp = await fetch("data/veille_data.json" + bust);
       if (pubResp.ok) {
         const pubJson = await pubResp.json();
-        state.publicItems = pubJson.items || [];
+        state.publicItems = (pubJson.items || []).filter((it) => !isDemoItem(it));
       }
     } catch {
       window.BegiUI.toast("Mode hors-ligne actif : lecture depuis le cache PWA (7 jours).", "warning");
@@ -485,7 +440,7 @@ window.BegiApp = (() => {
         const opsResp = await fetch("data/veille_ops.json" + bust);
         if (opsResp.ok) {
           const opsJson = await opsResp.json();
-          state.opsItems = opsJson.items || [];
+          state.opsItems = (opsJson.items || []).filter((it) => !isDemoItem(it));
         }
       } catch {
         // ignore if absent
@@ -504,7 +459,10 @@ window.BegiApp = (() => {
     }
 
     await window.BegiScience?.load();
-    await window.BegiSearch?.loadArchives();
+    const archRecords = await window.BegiSearch?.loadArchives();
+    state.archiveItems = (archRecords || []).filter(
+      (r) => !isDemoItem(r) && (state.edition === "operationnel" || (r.visibility !== "operationnel" && r.category !== "activisme"))
+    );
 
     if (isManualF5) {
       document.getElementById("frozenSessionBanner").hidden = true;
@@ -622,14 +580,30 @@ window.BegiApp = (() => {
       minZoom: 2,
       maxZoom: 18,
       zoomControl: true,
-      scrollWheelZoom: true,
-      wheelDebounceTime: 25,
-      wheelPxPerZoomLevel: 40,
+      scrollWheelZoom: false,
       zoomDelta: 1,
-      zoomSnap: 0.5,
+      zoomSnap: 1,
       worldCopyJump: true
     });
-    leafletMap.scrollWheelZoom.enable();
+
+    // Gestionnaire de molette dédié (zoom avant ET dézoom arrière garantis à chaque cran sous Chrome Windows)
+    let lastWheelZoomAt = 0;
+    mapEl.addEventListener("wheel", (ev) => {
+      if (ev.target.closest?.(".leaflet-popup-content, .map-legend")) return;
+      ev.preventDefault();
+      ev.stopPropagation();
+      const now = Date.now();
+      if (now - lastWheelZoomAt < 110) return;
+      const dy = ev.deltaY;
+      if (!dy) return;
+      lastWheelZoomAt = now;
+      const curZoom = leafletMap.getZoom();
+      const step = dy < 0 ? 1 : -1;
+      const nextZoom = Math.max(2, Math.min(18, Math.round(curZoom) + step));
+      if (nextZoom === curZoom) return;
+      const latLng = leafletMap.mouseEventToLatLng(ev);
+      leafletMap.setZoomAround(latLng, nextZoom, { animate: true });
+    }, { passive: false, capture: true });
 
     // Tuiles OpenStreetMap 100 % gratuites sans clé API (CARTO exige désormais une clé API payante)
     mapEl.classList.add("osm-dark-fallback");
@@ -663,6 +637,8 @@ window.BegiApp = (() => {
       ? L.markerClusterGroup({ maxClusterRadius: 42, spiderfyOnMaxZoom: true }).addTo(leafletMap)
       : L.layerGroup().addTo(leafletMap);
     heatmapLayer = L.layerGroup().addTo(leafletMap);
+    contoursLayer = L.layerGroup().addTo(leafletMap);
+    selectedBorderLayer = L.layerGroup().addTo(leafletMap);
     maskLayer = L.layerGroup().addTo(leafletMap);
     document.getElementById("mapEngineBadge").textContent = "Moteur : OpenStreetMap Sombre (Gratuit)";
 
@@ -674,9 +650,129 @@ window.BegiApp = (() => {
     }
     window.addEventListener("resize", () => leafletMap?.invalidateSize({ animate: false }));
 
+    loadAdministrativeContours();
     renderMapMarkers();
     updateGeoJsonMask();
     scheduleMapSizeRefresh();
+  }
+
+  function normalizeGeoName(str) {
+    return String(str || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\s*\([^)]*\)\s*/g, " ")
+      .replace(/[-_'’]/g, " ")
+      .replace(/\s+/g, " ")
+      .trim()
+      .toLowerCase();
+  }
+
+  async function fetchFirstJson(urls) {
+    for (const url of urls) {
+      try {
+        const resp = await fetch(url);
+        if (resp.ok) return await resp.json();
+      } catch { /* essayer le miroir suivant */ }
+    }
+    return null;
+  }
+
+  async function loadAdministrativeContours() {
+    if (!leafletMap || !contoursLayer) return;
+    const [countries, regions, departements] = await Promise.all([
+      geoBordersCache.countries
+        ? Promise.resolve(geoBordersCache.countries)
+        : fetchFirstJson([
+            "data/geo/countries.geojson",
+            "https://raw.githubusercontent.com/johan/world.geo.json/master/countries.geo.json"
+          ]),
+      geoBordersCache.regions
+        ? Promise.resolve(geoBordersCache.regions)
+        : fetchFirstJson([
+            "data/geo/regions.geojson",
+            "https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/regions-avec-outre-mer.geojson",
+            "https://geo.api.gouv.fr/regions?format=geojson&geometry=contour"
+          ]),
+      geoBordersCache.departements
+        ? Promise.resolve(geoBordersCache.departements)
+        : fetchFirstJson([
+            "data/geo/departements.geojson",
+            "https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/departements-avec-outre-mer.geojson",
+            "https://geo.api.gouv.fr/departements?format=geojson&geometry=contour"
+          ])
+    ]);
+    if (countries) geoBordersCache.countries = countries;
+    if (regions) geoBordersCache.regions = regions;
+    if (departements) geoBordersCache.departements = departements;
+
+    renderAdministrativeContours();
+    updateGeoJsonMask();
+  }
+
+  function renderAdministrativeContours() {
+    if (!leafletMap || !contoursLayer) return;
+    contoursLayer.clearLayers();
+    if (!state.contoursActive) return;
+
+    // 1. Contours fins des pays (monde)
+    if (geoBordersCache.countries) {
+      L.geoJSON(geoBordersCache.countries, {
+        style: {
+          color: "#94A3B8",
+          weight: 0.9,
+          opacity: 0.48,
+          fill: false
+        },
+        interactive: false
+      }).addTo(contoursLayer);
+    }
+
+    // 2. Contours fins des départements de France (101 dép. + DROM-COM)
+    if (geoBordersCache.departements) {
+      L.geoJSON(geoBordersCache.departements, {
+        style: {
+          color: "#22D3EE",
+          weight: 0.75,
+          opacity: 0.52,
+          dashArray: "3 3",
+          fillColor: "#06B6D4",
+          fillOpacity: 0.01
+        },
+        onEachFeature: (feature, layer) => {
+          const nom = feature.properties?.nom || feature.properties?.name || "";
+          const code = feature.properties?.code || "";
+          if (nom) {
+            layer.bindTooltip(code ? `${nom} (${code})` : nom, { sticky: true, direction: "top" });
+          }
+        }
+      }).addTo(contoursLayer);
+    }
+
+    // 3. Contours fins des régions de France (métropole + DOM)
+    if (geoBordersCache.regions) {
+      L.geoJSON(geoBordersCache.regions, {
+        style: {
+          color: "#38BDF8",
+          weight: 1.2,
+          opacity: 0.72,
+          fill: false
+        },
+        interactive: false
+      }).addTo(contoursLayer);
+    }
+  }
+
+  function toggleContours() {
+    state.contoursActive = !state.contoursActive;
+    const btn = document.getElementById("btnToggleContours");
+    btn?.classList.toggle("active-contours", state.contoursActive);
+    renderAdministrativeContours();
+    window.BegiUI.toast(
+      state.contoursActive
+        ? "🗺️ Contours des pays, régions et départements affichés."
+        : "Contours administratifs masqués.",
+      "info"
+    );
   }
 
   function getMapCenterZoom() {
@@ -700,32 +796,147 @@ window.BegiApp = (() => {
     }
   }
 
-  // Masque grisé GeoJSON : couvre le globe entier avec un "trou" sur la zone géographique sélectionnée
-  function updateGeoJsonMask() {
+  // Extraction des anneaux extérieurs GeoJSON pour découper un masque inversé exact (tout l'extérieur assombri)
+  function extractOuterRings(featureList) {
+    const holes = [];
+    for (const ft of featureList) {
+      const g = ft?.geometry;
+      if (!g) continue;
+      if (g.type === "Polygon" && Array.isArray(g.coordinates?.[0])) {
+        holes.push(g.coordinates[0]);
+      } else if (g.type === "MultiPolygon" && Array.isArray(g.coordinates)) {
+        for (const poly of g.coordinates) {
+          if (Array.isArray(poly?.[0])) holes.push(poly[0]);
+        }
+      }
+    }
+    return holes;
+  }
+
+  function findMatchedGeoFeatures() {
+    const f = state.filters;
+    if (f.departement && geoBordersCache.departements?.features) {
+      const codeMatch = f.departement.match(/\(([^)]+)\)/);
+      const wantedCode = codeMatch ? codeMatch[1].trim().toUpperCase() : "";
+      const wantedName = normalizeGeoName(f.departement);
+      const found = geoBordersCache.departements.features.find((ft) => {
+        const p = ft.properties || {};
+        if (wantedCode && String(p.code || "").toUpperCase() === wantedCode) return true;
+        return normalizeGeoName(p.nom || p.name) === wantedName;
+      });
+      return found ? [found] : [];
+    }
+    if (f.region) {
+      if (f.region.includes("COM / TOM") && geoBordersCache.departements?.features) {
+        const comCodes = new Set(["975", "977", "978", "984", "986", "987", "988"]);
+        return geoBordersCache.departements.features.filter((ft) => comCodes.has(String(ft.properties?.code || "")));
+      }
+      if (geoBordersCache.regions?.features) {
+        const regMeta = GEO_CATALOG.regions.find((r) => r.name === f.region);
+        const wantedName = normalizeGeoName(f.region);
+        const found = geoBordersCache.regions.features.find((ft) => {
+          const p = ft.properties || {};
+          if (regMeta?.code && String(p.code || "") === regMeta.code) return true;
+          return normalizeGeoName(p.nom || p.name) === wantedName;
+        });
+        return found ? [found] : [];
+      }
+    }
+    if (f.pays && geoBordersCache.countries?.features) {
+      const pMeta = GEO_CATALOG.pays.find((p) => p.name === f.pays);
+      const wantedKey = normalizeGeoName(f.pays);
+      const candidates = pMeta?.aliases ? pMeta.aliases.map(normalizeGeoName) : [wantedKey];
+      const found = geoBordersCache.countries.features.find((ft) => {
+        const n = normalizeGeoName(ft.properties?.name || ft.properties?.nom);
+        return candidates.includes(n);
+      });
+      return found ? [found] : [];
+    }
+    if (f.continent && geoBordersCache.countries?.features) {
+      const aliasSet = new Set();
+      GEO_CATALOG.pays
+        .filter((p) => p.continent === f.continent)
+        .forEach((p) => (p.aliases || [p.name]).forEach((a) => aliasSet.add(normalizeGeoName(a))));
+      return geoBordersCache.countries.features.filter((ft) => {
+        const n = normalizeGeoName(ft.properties?.name || ft.properties?.nom);
+        return aliasSet.has(n);
+      });
+    }
+    return [];
+  }
+
+  // Masque assombri sur TOUT ce qui est hors zone + trait FIN précis autour du vrai contour frontalier
+  function updateGeoJsonMask(shouldFitBounds = false) {
     if (!leafletMap || !maskLayer) return;
     maskLayer.clearLayers();
+    if (selectedBorderLayer) selectedBorderLayer.clearLayers();
+
+    const f = state.filters;
+    if (!f.departement && !f.region && !f.pays && !f.continent) {
+      return;
+    }
+
+    const matchedFeatures = findMatchedGeoFeatures();
+    if (matchedFeatures.length > 0) {
+      const outerRings = extractOuterRings(matchedFeatures);
+      if (outerRings.length > 0) {
+        const worldRing = [[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]];
+        const invertedMask = {
+          type: "Feature",
+          geometry: {
+            type: "Polygon",
+            coordinates: [worldRing, ...outerRings]
+          }
+        };
+        L.geoJSON(invertedMask, {
+          style: {
+            stroke: false,
+            fillColor: "#020617",
+            fillOpacity: 0.66,
+            fillRule: "evenodd"
+          },
+          interactive: false
+        }).addTo(maskLayer);
+      }
+
+      if (selectedBorderLayer) {
+        const borderLayer = L.geoJSON({ type: "FeatureCollection", features: matchedFeatures }, {
+          style: {
+            color: "#38BDF8",
+            weight: 1.35,
+            opacity: 0.95,
+            fill: false
+          },
+          interactive: false
+        }).addTo(selectedBorderLayer);
+
+        if (shouldFitBounds && matchedFeatures.length === 1) {
+          try {
+            const b = borderLayer.getBounds();
+            if (b.isValid()) {
+              const spanLng = Math.abs(b.getEast() - b.getWest());
+              // Pour les pays couvrant l'antiméridien (ex: Russie), utiliser le centre catalogué
+              if (spanLng > 180) {
+                const node = getSelectedGeoNode();
+                if (node?.center) focusCoordinates(node.center[0], node.center[1], node.zoom || 4);
+              } else {
+                leafletMap.fitBounds(b, { padding: [30, 30], maxZoom: f.departement ? 10 : 8 });
+              }
+            }
+          } catch { /* ignore */ }
+        }
+      }
+      return;
+    }
+
+    // Repli léger uniquement si le GeoJSON n'a pas encore fini de charger
     const sel = getSelectedGeoNode();
     if (!sel || !sel.bounds) return;
-
     const [[s, w], [n, e]] = sel.bounds;
     const worldRing = [[-180, -85], [180, -85], [180, 85], [-180, 85], [-180, -85]];
     const holeRing = [[w, s], [w, n], [e, n], [e, s], [w, s]];
-
-    const maskFeature = {
-      type: "Feature",
-      geometry: {
-        type: "Polygon",
-        coordinates: [worldRing, holeRing]
-      }
-    };
-
-    L.geoJSON(maskFeature, {
-      style: {
-        color: "#06B6D4",
-        weight: 2,
-        fillColor: "#020617",
-        fillOpacity: 0.58
-      },
+    L.geoJSON({ type: "Feature", geometry: { type: "Polygon", coordinates: [worldRing, holeRing] } }, {
+      style: { color: "#38BDF8", weight: 1.2, fillColor: "#020617", fillOpacity: 0.62 },
       interactive: false
     }).addTo(maskLayer);
   }
@@ -852,131 +1063,91 @@ window.BegiApp = (() => {
     `;
   }
 
-  // ---------- FILTRES GÉOGRAPHIQUES EN CASCADE (TOUJOURS ACCESSIBLES, SANS VERROUILLAGE) ----------
-  function findGeoParents({ pays = "", region = "", departement = "" }) {
-    for (const [cName, cNode] of Object.entries(GEO_TREE)) {
-      for (const [pName, pNode] of Object.entries(cNode.pays || {})) {
-        if (pays && pName === pays) {
-          return { continent: cName, pays: pName };
-        }
-        for (const [rName, rNode] of Object.entries(pNode.regions || {})) {
-          if (region && rName === region) {
-            return { continent: cName, pays: pName, region: rName };
-          }
-          for (const dName of Object.keys(rNode.departements || {})) {
-            if (departement && dName === departement) {
-              return { continent: cName, pays: pName, region: rName, departement: dName };
-            }
-          }
-        }
-      }
-    }
-    return {};
-  }
-
+  // ---------- FILTRES GÉOGRAPHIQUES 100 % INDÉPENDANTS (MONDE / CONTINENT / PAYS / RÉGION / 101 DÉP. + DROM-COM) ----------
   function populateGeoDropdowns() {
     const contSel = document.getElementById("geoContinent");
-    contSel.innerHTML = `<option value="">Tous continents</option>` +
-      Object.keys(GEO_TREE).map((c) => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+    if (contSel) {
+      contSel.innerHTML = `<option value="">Tous continents</option>` +
+        GEO_CATALOG.continents.map((c) => `<option value="${escapeHtml(c.name)}">${escapeHtml(c.name)}</option>`).join("");
+    }
+    const paysSel = document.getElementById("geoPays");
+    if (paysSel) {
+      paysSel.innerHTML = `<option value="">Tous pays</option>` +
+        GEO_CATALOG.pays.map((p) => `<option value="${escapeHtml(p.name)}">${escapeHtml(p.name)}</option>`).join("");
+    }
+    const regSel = document.getElementById("geoRegion");
+    if (regSel) {
+      regSel.innerHTML = `<option value="">Toutes régions</option>` +
+        GEO_CATALOG.regions.map((r) => `<option value="${escapeHtml(r.name)}">${escapeHtml(r.name)}</option>`).join("");
+    }
+    renderDepartementDropdown();
     syncFilterControlsFromState();
+  }
+
+  function renderDepartementDropdown() {
+    const depSel = document.getElementById("geoDepartement");
+    if (!depSel) return;
+    depSel.disabled = false;
+    const activeReg = state.filters.region;
+    const allDeps = GEO_CATALOG.departements;
+
+    if (activeReg) {
+      const regDeps = allDeps.filter((d) => d.region === activeReg);
+      const otherDeps = allDeps.filter((d) => d.region !== activeReg);
+      depSel.innerHTML =
+        `<option value="">Tous départements (101 + DROM-COM)</option>` +
+        (regDeps.length
+          ? `<optgroup label="${escapeHtml(activeReg)} (${regDeps.length} dép.)">` +
+            regDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("") +
+            `</optgroup>`
+          : "") +
+        `<optgroup label="Tous les autres départements de France & DROM-COM">` +
+        otherDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("") +
+        `</optgroup>`;
+    } else {
+      depSel.innerHTML =
+        `<option value="">Tous départements (101 + DROM-COM)</option>` +
+        allDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("");
+    }
   }
 
   function syncFilterControlsFromState() {
     const f = state.filters;
+    const worldBtn = document.getElementById("geoMonde");
     const contSel = document.getElementById("geoContinent");
     const paysSel = document.getElementById("geoPays");
     const regSel = document.getElementById("geoRegion");
     const depSel = document.getElementById("geoDepartement");
 
-    contSel.value = f.continent || "";
-    updateCascadePays();
-    paysSel.value = f.pays || "";
-    updateCascadeRegion();
-    regSel.value = f.region || "";
-    updateCascadeDepartement();
-    depSel.value = f.departement || "";
+    const isWorld = !f.continent && !f.pays && !f.region && !f.departement;
+    if (worldBtn) worldBtn.classList.toggle("active-world", isWorld);
+    if (contSel) contSel.value = f.continent || "";
+    if (paysSel) paysSel.value = f.pays || "";
+    if (regSel) regSel.value = f.region || "";
+    renderDepartementDropdown();
+    if (depSel) depSel.value = f.departement || "";
 
-    document.getElementById("filterDomain").value = f.domain || "all";
+    const domSel = document.getElementById("filterDomain");
+    if (domSel) domSel.value = f.domain || "all";
     const tac = document.getElementById("filterTactical");
     if (tac) tac.value = f.tactical || "all";
+    const ds = document.getElementById("filterDateStart");
+    if (ds) ds.value = f.dateStart || "";
+    const de = document.getElementById("filterDateEnd");
+    if (de) de.value = f.dateEnd || "";
     updateFauneAlertButtonVisibility();
-  }
-
-  function updateCascadePays() {
-    const paysSel = document.getElementById("geoPays");
-    paysSel.disabled = false;
-    const list = [];
-    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
-    continents.forEach((cName) => {
-      const cNode = GEO_TREE[cName];
-      if (!cNode?.pays) return;
-      Object.keys(cNode.pays).forEach((p) => {
-        if (!list.includes(p)) list.push(p);
-      });
-    });
-    paysSel.innerHTML = `<option value="">Tous pays</option>` +
-      list.map((p) => `<option value="${escapeHtml(p)}">${escapeHtml(p)}</option>`).join("");
-  }
-
-  function updateCascadeRegion() {
-    const regSel = document.getElementById("geoRegion");
-    regSel.disabled = false;
-    const list = [];
-    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
-    continents.forEach((cName) => {
-      const cNode = GEO_TREE[cName];
-      const paysList = state.filters.pays
-        ? (cNode?.pays?.[state.filters.pays] ? [state.filters.pays] : [])
-        : Object.keys(cNode?.pays || {});
-      paysList.forEach((pName) => {
-        const pNode = cNode.pays[pName];
-        Object.keys(pNode?.regions || {}).forEach((r) => {
-          if (!list.includes(r)) list.push(r);
-        });
-      });
-    });
-    regSel.innerHTML = `<option value="">Toutes régions</option>` +
-      list.map((r) => `<option value="${escapeHtml(r)}">${escapeHtml(r)}</option>`).join("");
-  }
-
-  function updateCascadeDepartement() {
-    const depSel = document.getElementById("geoDepartement");
-    depSel.disabled = false;
-    const list = [];
-    const continents = state.filters.continent ? [state.filters.continent] : Object.keys(GEO_TREE);
-    continents.forEach((cName) => {
-      const cNode = GEO_TREE[cName];
-      const paysList = state.filters.pays
-        ? (cNode?.pays?.[state.filters.pays] ? [state.filters.pays] : [])
-        : Object.keys(cNode?.pays || {});
-      paysList.forEach((pName) => {
-        const pNode = cNode.pays[pName];
-        const regList = state.filters.region
-          ? (pNode?.regions?.[state.filters.region] ? [state.filters.region] : [])
-          : Object.keys(pNode?.regions || {});
-        regList.forEach((rName) => {
-          const rNode = pNode.regions[rName];
-          Object.keys(rNode?.departements || {}).forEach((d) => {
-            if (!list.includes(d)) list.push(d);
-          });
-        });
-      });
-    });
-    depSel.innerHTML = `<option value="">Tous départements</option>` +
-      list.map((d) => `<option value="${escapeHtml(d)}">${escapeHtml(d)}</option>`).join("");
   }
 
   function getSelectedGeoNode() {
     const f = state.filters;
-    if (f.departement) return GEO_TREE[f.continent]?.pays?.[f.pays]?.regions?.[f.region]?.departements?.[f.departement];
-    if (f.region) return GEO_TREE[f.continent]?.pays?.[f.pays]?.regions?.[f.region];
-    if (f.pays) return GEO_TREE[f.continent]?.pays?.[f.pays];
-    if (f.continent) return GEO_TREE[f.continent];
+    if (f.departement) return GEO_CATALOG.departements.find((d) => d.name === f.departement) || null;
+    if (f.region) return GEO_CATALOG.regions.find((r) => r.name === f.region) || null;
+    if (f.pays) return GEO_CATALOG.pays.find((p) => p.name === f.pays) || null;
+    if (f.continent) return GEO_CATALOG.continents.find((c) => c.name === f.continent) || null;
     return null;
   }
 
   function updateFauneAlertButtonVisibility() {
-    // Bouton "Alerte faune / divagation" affiché UNIQUEMENT au niveau départemental
     const btn = document.getElementById("btnAlerteFaune");
     if (btn) {
       btn.hidden = !Boolean(state.filters.departement);
@@ -985,40 +1156,73 @@ window.BegiApp = (() => {
 
   function focusSelectedGeo() {
     const node = getSelectedGeoNode();
+    updateGeoJsonMask(true);
+    const matched = findMatchedGeoFeatures();
+    if (matched.length === 1 && !useGoogleMaps && leafletMap) {
+      return; // fitBounds déjà exécuté sur le vrai polygone administratif
+    }
     if (node && node.center) {
       focusCoordinates(node.center[0], node.center[1], node.zoom || 7);
     } else {
-      // Cadrage par défaut sur la France entière
       focusCoordinates(46.6, 2.2, 6);
     }
-    updateGeoJsonMask();
+  }
+
+  function getAllActiveItemsForEdition() {
+    const raw = state.edition === "operationnel"
+      ? [...state.publicItems, ...state.opsItems]
+      : [...state.publicItems];
+    const cutoffIso = new Date(Date.now() - RETENTION_DAYS * 86400000).toISOString().slice(0, 10);
+    const fresh = raw.filter((it) => !isDemoItem(it) && (!it.date || it.date >= cutoffIso));
+    return window.BegiOpsTools ? window.BegiOpsTools.deduplicateItems(fresh) : fresh;
   }
 
   function getFilteredItems() {
-    const rawCombined = state.edition === "operationnel"
+    const f = state.filters;
+    const hasCustomDates = Boolean(f.dateStart || f.dateEnd);
+
+    let pool = state.edition === "operationnel"
       ? [...state.publicItems, ...state.opsItems]
       : [...state.publicItems];
-    const combined = window.BegiOpsTools ? window.BegiOpsTools.deduplicateItems(rawCombined) : rawCombined;
 
-    const f = state.filters;
-    const nowMs = Date.now();
-    const maxDays = f.periodDays && f.periodDays !== "all" ? Number(f.periodDays) : null;
+    // Si l'utilisateur choisit des dates dans les grilles calendaires, inclure l'historique des archives sur la carte
+    if (hasCustomDates && state.archiveItems.length) {
+      const archAllowed = state.archiveItems.filter(
+        (r) => state.edition === "operationnel" || (r.visibility !== "operationnel" && r.category !== "activisme")
+      );
+      pool = [...pool, ...archAllowed];
+    }
 
-    return combined.filter((it) => {
-      if (f.continent && it.geo?.continent !== f.continent) return false;
-      if (f.pays && it.geo?.pays !== f.pays) return false;
-      if (f.region && it.geo?.region !== f.region) return false;
-      if (f.departement && it.geo?.departement !== f.departement) return false;
-      if (f.domain !== "all" && it.domain !== f.domain) return false;
+    const deduped = (window.BegiOpsTools ? window.BegiOpsTools.deduplicateItems(pool) : pool)
+      .filter((it) => !isDemoItem(it) && (!window.BegiOllama || window.BegiOllama.isValidHttpUrl(it.url)));
+
+    // Par défaut (sans dates manuelles) : purge automatique des cartes au-delà de 15 jours glissants
+    const cutoff15d = new Date(Date.now() - RETENTION_DAYS * 86400000).toISOString().slice(0, 10);
+
+    return deduped.filter((it) => {
+      if (f.departement) {
+        if (normalizeGeoName(it.geo?.departement) !== normalizeGeoName(f.departement)) return false;
+      } else if (f.region) {
+        if (normalizeGeoName(it.geo?.region) !== normalizeGeoName(f.region)) return false;
+      } else if (f.pays) {
+        if (normalizeGeoName(it.geo?.pays) !== normalizeGeoName(f.pays)) return false;
+      } else if (f.continent) {
+        if (normalizeGeoName(it.geo?.continent) !== normalizeGeoName(f.continent)) return false;
+      }
+
+      if (f.domain !== "all" && it.domain && it.domain !== f.domain) return false;
       if (state.edition === "operationnel" && f.tactical !== "all" && it.category === "activisme") {
         if (it.tactical_type !== f.tactical) return false;
       }
-      if (maxDays && it.date) {
-        const dMs = Date.parse(it.date);
-        if (!Number.isNaN(dMs) && (nowMs - dMs) > maxDays * 86400000) return false;
+
+      if (hasCustomDates) {
+        if (f.dateStart && it.date && it.date < f.dateStart) return false;
+        if (f.dateEnd && it.date && it.date > f.dateEnd) return false;
+      } else {
+        if (it.date && it.date < cutoff15d) return false;
       }
       return true;
-    });
+    }).sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
   }
 
   function getCurrentZoneLabel() {
@@ -1041,10 +1245,15 @@ window.BegiApp = (() => {
   }
 
   function applyGeoShortcut(geoFilters) {
-    state.filters.continent = geoFilters.continent || "";
-    state.filters.pays = geoFilters.pays || "";
-    state.filters.region = geoFilters.region || "";
-    state.filters.departement = geoFilters.departement || "";
+    // Respect de l'indépendance des 5 niveaux : seul le niveau le plus précis du raccourci est activé
+    state.filters.continent = "";
+    state.filters.pays = "";
+    state.filters.region = "";
+    state.filters.departement = "";
+    if (geoFilters.departement) state.filters.departement = geoFilters.departement;
+    else if (geoFilters.region) state.filters.region = geoFilters.region;
+    else if (geoFilters.pays) state.filters.pays = geoFilters.pays;
+    else if (geoFilters.continent) state.filters.continent = geoFilters.continent;
     syncFilterControlsFromState();
     focusSelectedGeo();
     renderAll();
@@ -1096,13 +1305,20 @@ window.BegiApp = (() => {
     const track = document.getElementById("newsTickerTrack");
     if (!track) return;
     if (!items.length) {
-      track.textContent = "Aucune alerte sur la zone filtrée — appuyez sur R pour élargir au monde.";
+      track.style.setProperty("--ticker-duration", "60s");
+      track.textContent = "Aucune alerte sur la zone et les dates filtrées — cliquez sur Monde entier ou appuyez sur R pour élargir.";
       return;
     }
-    track.innerHTML = items.map((it) => {
+    const htmlParts = items.map((it) => {
       const tag = it.category === "activisme" ? "[OPS]" : it.category === "initiatives" ? "[INITIATIVE]" : it.category === "fakenews" ? "[FACT-CHECK]" : "[CLIMAT]";
-      return `<span style="margin-right:34px;"><strong>${tag}</strong> ${escapeHtml(it.title_fr || it.title)} (${escapeHtml(it.geo?.departement || it.geo?.pays || "Monde")})</span>`;
-    }).join("");
+      const loc = it.geo?.departement || it.geo?.region || it.geo?.pays || "Monde";
+      return `<span style="margin-right:48px;"><strong>${tag}</strong> ${escapeHtml(it.title_fr || it.title)} (${escapeHtml(loc)})</span>`;
+    });
+    track.innerHTML = htmlParts.join("");
+    // Défilement volontairement lent et confortable (~4 caractères/seconde) pour les personnes ayant des difficultés de lecture
+    const totalChars = items.reduce((acc, it) => acc + (it.title_fr || it.title || "").length + 22, 0);
+    const slowDurationSec = Math.max(130, Math.min(900, Math.round(totalChars * 0.28)));
+    track.style.setProperty("--ticker-duration", `${slowDurationSec}s`);
   }
 
   function renderCategoryTab(containerId, items, heading, catKey) {
@@ -1512,9 +1728,12 @@ window.BegiApp = (() => {
         <div class="modal-body">
           <div class="alert-box alert-info small">
             Dernière exécution : <strong>${escapeHtml(h.generated_at || "—")}</strong> •
-            Sains : <strong>${h.summary?.healthy ?? 0}</strong> •
+            Sains : <strong>${h.summary?.healthy ?? 0}/${h.summary?.total_feeds ?? (h.feeds?.length || 0)}</strong> •
             Bascule miroir : <strong>${h.summary?.fallback_active ?? 0}</strong> •
-            En veille (≥3 échecs) : <strong>${h.summary?.paused_cooldown ?? 0}</strong>
+            Relance 2h : <strong>${h.summary?.retry_scheduled ?? 0}</strong> •
+            Reprise lendemain : <strong>${h.summary?.paused_cooldown ?? 0}</strong><br>
+            Politique : <strong>${escapeHtml(h.summary?.retry_policy || "3 tentatives forcées toutes les 2h puis reprise le lendemain")}</strong> •
+            Purge cartes : <strong>${h.summary?.retention_days ?? 15} jours glissants</strong>
           </div>
           <table class="criblage-table">
             <thead>
@@ -1560,6 +1779,123 @@ window.BegiApp = (() => {
     root.querySelector("#doExportSyncBtn").addEventListener("click", () => window.BegiAuth.exportUserPrefsJson());
     root.querySelector("#doImportSyncBtn").addEventListener("click", () => {
       document.getElementById("hiddenSyncFileInput").click();
+    });
+  }
+
+  function openDownloadOpsOsModal() {
+    const isOps = state.edition === "operationnel";
+    const zipFile = isOps ? "BegiBerde-Ops-Windows.zip" : "BegiBerde-Citoyen-Windows.zip";
+    const edLabel = isOps ? "Édition Opérationnelle" : "Édition Citoyen";
+    openDynamicModal(`
+      <div class="modal-card ${isOps ? "modal-danger" : ""}" style="max-width:580px;">
+        <div class="modal-header ${isOps ? "danger-header" : ""}">
+          <div>
+            <span class="badge ${isOps ? "badge-danger" : "badge-emerald"}">${edLabel.toUpperCase()} • POSTE WINDOWS</span>
+            <h2>Télécharger BegiBerde (${edLabel} — Windows)</h2>
+          </div>
+          <button type="button" class="btn-icon" data-close-modal aria-label="Fermer">✕</button>
+        </div>
+        <div class="modal-body">
+          <div class="card border-initiatives" style="margin-bottom:12px;">
+            <h4>🪟 Version autonome Windows (10 / 11) — ${edLabel}</h4>
+            <p class="small">Archive <code>.zip</code> prête à l'emploi : interface ${edLabel} complète, flux OSINT réels (sans aucun mélange entre éditions), contours GeoJSON locaux, lanceur <code>Lancer_BegiBerde_Windows.bat</code>, raccourci Bureau et script <code>configurer_ollama.ps1</code>.</p>
+            <a href="downloads/${zipFile}" download="${zipFile}" class="btn btn-sm btn-emerald" style="margin-top:6px;">⬇ Télécharger ${zipFile}</a>
+          </div>
+          <div class="alert-box alert-info small" style="margin-bottom:0;">
+            🤖 <strong>Rappel IA locale :</strong> L'usage complet (rédaction automatique des rapports et newsletters) nécessite Ollama + Llama 3 (≈ 5,5 à 6 Go sur disque, dont 4,7 Go pour Llama 3). Sans Ollama, toute la veille et la cartographie restent 100 % opérationnelles.<br>
+            <span class="muted">(Ollama Llama 3 est une intelligence artificielle qui fonctionne en local sur votre ordinateur et qui n'alimente aucun serveur.)</span>
+          </div>
+        </div>
+      </div>
+    `);
+  }
+
+  function openHelpGuideModal() {
+    const isOps = state.edition === "operationnel";
+    openDynamicModal(`
+      <div class="modal-card" style="max-width:780px;">
+        <div class="modal-header">
+          <div>
+            <span class="badge badge-cyan">MODE D'EMPLOI COMPLET • ${isOps ? "ÉDITION OPÉRATIONNELLE" : "ÉDITION CITOYEN"}</span>
+            <h2>Aide BegiBerde — Guide d'utilisation, Ollama &amp; Fonctionnement local</h2>
+          </div>
+          <button type="button" class="btn-icon" data-close-modal aria-label="Fermer">✕</button>
+        </div>
+        <div class="modal-body" id="helpGuideContent">
+          <div class="btn-row" style="margin:0 0 12px;">
+            <button type="button" id="btnSpeakHelpGuide" class="btn btn-sm btn-primary">🔊 Écouter le mode d'emploi</button>
+            <button type="button" id="btnStopSpeakHelpGuide" class="btn btn-sm btn-secondary">⏹ Arrêter audio</button>
+            <button type="button" id="btnOpenOllamaFromHelp" class="btn btn-sm btn-cyan">⚙️ Configurer Ollama</button>
+            <button type="button" id="btnOpenCharterFromHelp" class="btn btn-sm btn-secondary">📜 Charte éthique</button>
+          </div>
+
+          <section class="charter-article">
+            <h4>1. Veille OSINT en direct &amp; corrélation avec la carte</h4>
+            <p>
+              BegiBerde agrège automatiquement des sources ouvertes (organismes institutionnels français, européens et onusiens, presse nationale, presse régionale de toutes les régions de France et DROM-COM, et presse internationale).
+              <strong>Corrélation totale :</strong> chaque fiche affichée dans les onglets <em>Atteintes au climat</em> (🟠), <em>Initiatives positives</em> (🟢), <em>Fake news</em> (🟣)${isOps ? " ainsi que <em>Activisme, Sabotages &amp; Risques</em> (🔴 / ▲)" : ""} correspond à un marqueur géolocalisé sur la carte. Cliquer sur un marqueur met en surbrillance la fiche associée, et cliquer sur <strong>🗺️ Carte</strong> dans une fiche centre aussitôt la carte sur le lieu de l'événement.
+            </p>
+            <p style="margin-top:6px;">
+              <strong>Zéro hallucination :</strong> toute actualité dispose obligatoirement d'un lien cliquable vers la page officielle du média ou de l'organisme source.
+              Pour garder une carte fluide et lisible, les cartes actives sont <strong>purgées automatiquement au-delà de 15 jours glissants</strong> ; tout l'historique reste accessible sur la carte via les grilles calendaires <strong>Date de début / Date de fin</strong> ou le bouton <strong>Archives (H)</strong>.
+              En cas de coupure d'un flux RSS, le collecteur relance automatiquement <strong>3 fois toutes les 2 heures</strong>, active un forçage renforcé avec miroir, puis retente automatiquement le <strong>lendemain (1 jour)</strong>.
+            </p>
+          </section>
+
+          <section class="charter-article">
+            <h4>2. Navigation cartographique &amp; 5 niveaux géographiques indépendants</h4>
+            <p>
+              Les 5 commandes <strong>Monde</strong>, <strong>Continent</strong>, <strong>Pays</strong>, <strong>Région</strong> et <strong>Département (101 + DROM-COM)</strong> sont <strong>100 % indépendantes</strong>. Vous pouvez sauter directement de n'importe quel pays (ex. Russie) vers n'importe quel département français (ex. Indre-et-Loire) en un clic : la zone précédente disparaît immédiatement.
+              La zone choisie est mise en valeur par ses <strong>vraies limites frontalières en trait fin</strong> tandis que l'extérieur est assombri.
+              Le bandeau défilant en haut se met en pause automatiquement au survol de la souris ou avec la touche <kbd>Espace</kbd>.
+            </p>
+          </section>
+
+          <section class="charter-article">
+            <h4>3. Qu'est-ce qu'Ollama (Llama 3) ?</h4>
+            <p>
+              <strong>Ollama</strong> est un logiciel libre qui permet d'exécuter un modèle d'intelligence artificielle — ici <strong>Llama 3</strong> — <strong>directement sur votre propre ordinateur</strong>, sans abonnement et sans connexion à un serveur d'IA distant.
+            </p>
+            <div class="alert-box alert-info small" style="margin:8px 0;">
+              <strong>Usage complet vs usage sans Ollama :</strong><br>
+              • L'installation d'<strong>Ollama + Llama 3</strong> est requise pour la <strong>rédaction automatique des rapports</strong> (onglet <em>Dossiers</em>) et des <strong>newsletters</strong> (onglet <em>Revue &amp; PDF</em>), avec citations cliquables <code>[1 ↗]</code> strictement sourcées.<br>
+              • <strong>Espace disque requis sur votre ordinateur :</strong> environ <strong>5,5 à 6 Go au total</strong> (<strong>4,7 Go</strong> pour le modèle <code>llama3:latest</code> + ≈ 0,8 Go pour Ollama ; 8 Go de RAM recommandés).<br>
+              • <em>(Ollama Llama 3 est une intelligence artificielle qui fonctionne en local sur votre ordinateur et qui n'alimente aucun serveur.)</em><br>
+              • <strong>Sans installer Ollama :</strong> toutes les fonctionnalités de veille OSINT, cartographie, filtres géographiques et calendaires, briefing, alertes et archives restent <strong>100 % opérationnelles</strong>.
+            </div>
+            <p class="small muted">
+              Pour activer Ollama sous Windows avec Chrome ou GitHub Pages : installez Ollama depuis <code>ollama.com</code>, téléchargez Llama 3 (<code>ollama pull llama3</code>), puis lancez une fois <code>scripts/configurer_ollama.ps1</code> pour autoriser le navigateur local (<code>OLLAMA_ORIGINS=*</code>).
+            </p>
+          </section>
+
+          <section class="charter-article" style="border-bottom:none;margin-bottom:0;">
+            <h4>4. Fonctionnement de BegiBerde en local &amp; confidentialité</h4>
+            <p>
+              BegiBerde est une application web autonome (PWA) conçue pour protéger vos données :
+            </p>
+            <ul class="takeaway-list">
+              <li><strong>Stockage 100 % local :</strong> votre session, vos zones favorites, vos listes Cci, vos dossiers et vos notes sont enregistrés uniquement sur votre ordinateur (<code>localStorage</code> et dossiers locaux via <em>File System Access API</em>). Aucune donnée utilisateur n'est transmise à un serveur externe.</li>
+              <li><strong>Mode hors-ligne 7 jours :</strong> le Service Worker met en cache l'interface, les contours administratifs et les derniers flux pour continuer à travailler même sans réseau.</li>
+              <li><strong>Synchronisation portable :</strong> le bouton <strong>⇄ Sync .json</strong> permet d'exporter et réimporter vos dossiers et préférences d'un poste à l'autre.</li>
+              <li><strong>Accessibilité &amp; sécurité :</strong> activez le haut-parleur <strong>Survol (S)</strong> pour la lecture vocale des menus, utilisez <strong>Briefing</strong> pour une synthèse rapide, et appuyez sur <kbd>F5</kbd> pour forcer un rafraîchissement immédiat. Le module <code>safety_guard.js</code> garantit le respect permanent de la Charte (aucune géolocalisation temps réel des forces de l'ordre ou des secours).</li>
+            </ul>
+          </section>
+        </div>
+      </div>
+    `);
+    const root = document.getElementById("dynamicModalRoot");
+    root.querySelector("#btnSpeakHelpGuide")?.addEventListener("click", () => {
+      const txt = root.querySelector("#helpGuideContent")?.innerText || "";
+      speakText(txt);
+    });
+    root.querySelector("#btnStopSpeakHelpGuide")?.addEventListener("click", () => speakText(""));
+    root.querySelector("#btnOpenOllamaFromHelp")?.addEventListener("click", () => {
+      root.innerHTML = "";
+      window.BegiOllama?.openConfigModal(() => checkAndDisplayOllamaNotice());
+    });
+    root.querySelector("#btnOpenCharterFromHelp")?.addEventListener("click", () => {
+      root.innerHTML = "";
+      window.BegiAuth?.openCharterModal();
     });
   }
 
@@ -1938,7 +2274,20 @@ window.BegiApp = (() => {
       }, applyGeoShortcut);
     });
     document.getElementById("btnMorningBrief")?.addEventListener("click", () => {
-      window.BegiOpsTools?.openMorningBriefingModal(getFilteredItems(), getCurrentZoneLabel(), state.edition);
+      window.BegiOpsTools?.openMorningBriefingModal(
+        getFilteredItems(),
+        getCurrentZoneLabel(),
+        state.edition,
+        getAllActiveItemsForEdition(),
+        (it) => {
+          if (typeof it.lat === "number") {
+            focusCoordinates(it.lat, it.lng, 10);
+            const mk = markerById.get(it.id);
+            if (mk && mk.openPopup) setTimeout(() => mk.openPopup(), 400);
+          }
+          highlightItemInPanel(it);
+        }
+      );
     });
     document.getElementById("btnPinFavZone")?.addEventListener("click", () => {
       window.BegiOpsTools?.pinCurrentZone(state.filters);
@@ -1957,8 +2306,13 @@ window.BegiApp = (() => {
     document.getElementById("btnCenterFrance")?.addEventListener("click", () => {
       focusCoordinates(46.6, 2.2, 6);
     });
-    document.getElementById("filterPeriod")?.addEventListener("change", (e) => {
-      state.filters.periodDays = e.target.value;
+    document.getElementById("btnToggleContours")?.addEventListener("click", toggleContours);
+    document.getElementById("filterDateStart")?.addEventListener("change", (e) => {
+      state.filters.dateStart = e.target.value;
+      renderAll();
+    });
+    document.getElementById("filterDateEnd")?.addEventListener("change", (e) => {
+      state.filters.dateEnd = e.target.value;
       renderAll();
     });
     initSplitResizer();
@@ -1966,6 +2320,19 @@ window.BegiApp = (() => {
     document.getElementById("btnSearchArchives").addEventListener("click", () => window.BegiSearch.openModal(state.edition));
     document.getElementById("btnShareApp").addEventListener("click", openShareModal);
     document.getElementById("btnSyncJson").addEventListener("click", openSyncModal);
+    document.getElementById("btnOllamaConfig")?.addEventListener("click", () => {
+      window.BegiOllama?.openConfigModal(() => checkAndDisplayOllamaNotice());
+    });
+    document.getElementById("btnHelpGuide")?.addEventListener("click", openHelpGuideModal);
+    document.getElementById("btnDownloadOpsOs")?.addEventListener("click", openDownloadOpsOsModal);
+    document.getElementById("btnBannerOllamaCfg")?.addEventListener("click", () => {
+      window.BegiOllama?.openConfigModal(() => checkAndDisplayOllamaNotice());
+    });
+    document.getElementById("btnDismissOllamaBanner")?.addEventListener("click", () => {
+      sessionStorage.setItem("begiberde_ollama_banner_dismissed", "1");
+      const b = document.getElementById("ollamaNoticeBanner");
+      if (b) b.hidden = true;
+    });
     document.getElementById("btnShortcutsHelp").addEventListener("click", openShortcutsModal);
     document.getElementById("moderatorHealthBtn").addEventListener("click", openModeratorRssHealthModal);
     document.getElementById("btnUrgenceAbsolue").addEventListener("click", openUrgenceAbsolueModal);
@@ -1994,8 +2361,18 @@ window.BegiApp = (() => {
       e.target.value = "";
     });
 
-    // Filtres géographiques en cascade
-    document.getElementById("geoContinent").addEventListener("change", (e) => {
+    // Filtres géographiques 100 % indépendants : sélectionner un niveau efface immédiatement les autres
+    document.getElementById("geoMonde")?.addEventListener("click", () => {
+      state.filters.continent = "";
+      state.filters.pays = "";
+      state.filters.region = "";
+      state.filters.departement = "";
+      syncFilterControlsFromState();
+      focusSelectedGeo();
+      renderAll();
+      window.BegiUI.toast("Vue Monde entier activée.", "info");
+    });
+    document.getElementById("geoContinent")?.addEventListener("change", (e) => {
       state.filters.continent = e.target.value;
       state.filters.pays = "";
       state.filters.region = "";
@@ -2004,41 +2381,29 @@ window.BegiApp = (() => {
       focusSelectedGeo();
       renderAll();
     });
-    document.getElementById("geoPays").addEventListener("change", (e) => {
-      const val = e.target.value;
-      if (val) {
-        const parents = findGeoParents({ pays: val });
-        if (parents.continent) state.filters.continent = parents.continent;
-      }
-      state.filters.pays = val;
+    document.getElementById("geoPays")?.addEventListener("change", (e) => {
+      state.filters.pays = e.target.value;
+      state.filters.continent = "";
       state.filters.region = "";
       state.filters.departement = "";
       syncFilterControlsFromState();
       focusSelectedGeo();
       renderAll();
     });
-    document.getElementById("geoRegion").addEventListener("change", (e) => {
-      const val = e.target.value;
-      if (val) {
-        const parents = findGeoParents({ region: val });
-        if (parents.continent) state.filters.continent = parents.continent;
-        if (parents.pays) state.filters.pays = parents.pays;
-      }
-      state.filters.region = val;
+    document.getElementById("geoRegion")?.addEventListener("change", (e) => {
+      state.filters.region = e.target.value;
+      state.filters.continent = "";
+      state.filters.pays = "";
       state.filters.departement = "";
       syncFilterControlsFromState();
       focusSelectedGeo();
       renderAll();
     });
-    document.getElementById("geoDepartement").addEventListener("change", (e) => {
-      const val = e.target.value;
-      if (val) {
-        const parents = findGeoParents({ departement: val });
-        if (parents.continent) state.filters.continent = parents.continent;
-        if (parents.pays) state.filters.pays = parents.pays;
-        if (parents.region) state.filters.region = parents.region;
-      }
-      state.filters.departement = val;
+    document.getElementById("geoDepartement")?.addEventListener("change", (e) => {
+      state.filters.departement = e.target.value;
+      state.filters.continent = "";
+      state.filters.pays = "";
+      state.filters.region = "";
       syncFilterControlsFromState();
       focusSelectedGeo();
       renderAll();
@@ -2107,18 +2472,18 @@ window.BegiApp = (() => {
       } else if (e.key === "Escape") {
         closeA11ySelectPopup();
         document.getElementById("dynamicModalRoot").innerHTML = "";
+        ["morningBriefingModal", "spotlightModal", "mapExportModal", "customSourcesModal", "searchArchivesModal", "charterModal", "ollamaConfigModal"]
+          .forEach((id) => document.getElementById(id)?.remove());
       }
     });
   }
 
   function resetFilters() {
-    state.filters = { continent: "", pays: "", region: "", departement: "", domain: "all", tactical: "all", periodDays: "all" };
-    const pSel = document.getElementById("filterPeriod");
-    if (pSel) pSel.value = "all";
+    state.filters = { continent: "", pays: "", region: "", departement: "", domain: "all", tactical: "all", dateStart: "", dateEnd: "" };
     syncFilterControlsFromState();
     focusSelectedGeo();
     renderAll();
-    window.BegiUI.toast("Filtres réinitialisés (vue Monde).", "info");
+    window.BegiUI.toast("Filtres réinitialisés (vue Monde — 15 derniers jours actifs).", "info");
   }
 
   function toggleTicker() {
@@ -2169,6 +2534,7 @@ window.BegiApp = (() => {
     focusCoordinates,
     speakText,
     fetchAllData,
-    openMapExport
+    openMapExport,
+    getGeoCatalog: () => GEO_CATALOG
   };
 })();
