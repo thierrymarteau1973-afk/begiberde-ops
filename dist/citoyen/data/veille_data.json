@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:45:07Z",
+  "generated_at": "2026-12-30T20:38:25Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -96,6 +96,38 @@
       },
       "tags": [
         "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-61a71dffb67f",
+      "category": "atteintes",
+      "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+      "title_fr": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+      "summary": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes.",
+      "summary_fr": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+      "lat": 48.792,
+      "lng": 2.337,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
         "atteintes",
         "ecosystemes"
       ]
@@ -386,6 +418,38 @@
         "lemonde-planete",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-e17d123a386f",
+      "category": "atteintes",
+      "title": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
+      "title_fr": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
+      "summary": "La ministre de l’Agriculture a dénoncé ce mercredi 30 décembre une «offensive claire» de Washington sur les marchés des pays tiers après l’adoption récente du Farm Bill, rappelant que la protection des indications géographiques constituait une «ligne rouge» pour la France.",
+      "summary_fr": "La ministre de l’Agriculture a dénoncé ce mercredi 30 décembre une «offensive claire» de Washington sur les marchés des pays tiers après l’adoption récente du Farm Bill, rappelant que la protection des indications géographiques constituait une «ligne rouge» pour la France.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/agriculture/gruyere-de-floride-ou-munster-du-texas-la-france-remontee-contre-une-loi-des-etats-unis-sur-la-libre-appellation-des-fromages-20261230_EOPZKSYZAZASXCGWJ3N3DLJQJA/",
+      "lat": 40.128,
+      "lng": -98.489,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -1445,6 +1509,38 @@
       ]
     },
     {
+      "id": "osint-1763930330fe",
+      "category": "atteintes",
+      "title": "Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre pour les agriculteurs - franceinfo",
+      "title_fr": "Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre pour les agriculteurs - franceinfo",
+      "summary": "Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre pour les agriculteurs franceinfo",
+      "summary_fr": "Après la sécheresse historique de 2026, un fonds d'allègement des charges bancaires ouvre pour les agriculteurs franceinfo",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNME1HRWw2VFI1UXJ4Q2RPM0E4dUZwNndBNllBNDdGUnlNT0FUSWlJSTdDZVMyNXpGQjU5Y3JzRExnQ3M5SS1ycXVmaXlIYkI5Z1o2b1pYRlA1TTBrR1dzbVE3aUVscDA0UmRkelNVamdZdzh2VmNEalUtVXozZkJUa2VCYVdDRWNpUkk2bnZWYk9vTjhHXzFQdGxlN1VYMEtiZDdTd1N3NHIzNmt6cWQ4ZGJDRDgwb3ExaFJFdHR1OVgtSm1ISHp5Uk52WjA0Q0R3MzdvazE5YldHa0xJdmc5a3c0czVlYnhlUmtkeEtOWWlnU1JZblBiby03VWVZSG56MmxnWmVCaEFpVWc2NjlHZ0Q4X01aZzJXV3dYdmplMEZPYUFsbURJ?oc=5",
+      "lat": 46.543,
+      "lng": 1.853,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-f4174b0595f5",
       "category": "atteintes",
       "title": "MÉTÉO. Plages fermées, alerte submersion et rafales de vent à 100 km/h : comment la tempête Éric, attendue pour le Nouvel An, menace déjà le littoral aquitain",
@@ -1893,6 +1989,38 @@
       ]
     },
     {
+      "id": "osint-b62f7dbc1a79",
+      "category": "atteintes",
+      "title": "Charnier de renards découvert dans le Jura : le louvetier avait été condamné à 1 000 € d’amende",
+      "title_fr": "Charnier de renards découvert dans le Jura : le louvetier avait été condamné à 1 000 € d’amende",
+      "summary": "Le dimanche 10 mars 2024, un charnier de renards avait été découvert sur la commune de Fort-du-Plasne dans le Jura, au bord de la Lemme.",
+      "summary_fr": "Le dimanche 10 mars 2024, un charnier de renards avait été découvert sur la commune de Fort-du-Plasne dans le Jura, au bord de la Lemme.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/charnier-de-renards-decouvert-dans-le-jura-le-louvetier-avait-ete-condamne-a-1-000-d-amende",
+      "lat": 46.7086,
+      "lng": 5.7115,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-8c5f0694e7ec",
       "category": "atteintes",
       "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
@@ -2176,198 +2304,6 @@
       },
       "tags": [
         "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-160c4693a114",
-      "category": "atteintes",
-      "title": "Pays viennois. Il n’y aura pas de collecte des déchets ménagers le 1er janvier",
-      "title_fr": "Pays viennois. Il n’y aura pas de collecte des déchets ménagers le 1er janvier",
-      "summary": "Les collectes des ordures ménagères (bac gris) et des emballages & papiers (bac jaune) seront reportées au samedi 2 janvier.",
-      "summary_fr": "Les collectes des ordures ménagères (bac gris) et des emballages & papiers (bac jaune) seront reportées au samedi 2 janvier.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/il-n-y-aura-pas-de-collecte-des-dechets-menagers-le-1er-janvier",
-      "lat": 45.78,
-      "lng": 4.865,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c3dd2b29c472",
-      "category": "atteintes",
-      "title": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
-      "title_fr": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
-      "summary": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
-      "summary_fr": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-chantier-de-la-ricandelle-avance",
-      "lat": 45.7234,
-      "lng": 4.1485,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Loire (42)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-3a1cc7d21722",
-      "category": "atteintes",
-      "title": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
-      "title_fr": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
-      "summary": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
-      "summary_fr": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/deux-enclos-ephemeres-pour-jeter-son-sapin-de-noel-apres-les-fetes",
-      "lat": 45.216,
-      "lng": 5.784,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9c3bbe66a7c4",
-      "category": "atteintes",
-      "title": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
-      "title_fr": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
-      "summary": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
-      "summary_fr": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/une-collecte-de-sapins-pres-de-la-caserne-des-pompiers-a-partir-du-9-janvier",
-      "lat": 45.264,
-      "lng": 5.689,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5259236a125d",
-      "category": "atteintes",
-      "title": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
-      "title_fr": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
-      "summary": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
-      "summary_fr": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-projet-alimentaire-territorial-passe-par-le-tiers-lieu-la-popote",
-      "lat": 45.459,
-      "lng": 6.416,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Savoie (73)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-eec4cffecc6a",
-      "category": "atteintes",
-      "title": "Nyons. Des permanences pour accompagner les projets de rénovation",
-      "title_fr": "Nyons. Des permanences pour accompagner les projets de rénovation",
-      "summary": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
-      "summary_fr": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/des-permanences-pour-accompagner-les-projets-de-renovation",
-      "lat": 45.136,
-      "lng": 5.629,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -4293,6 +4229,198 @@
       ]
     },
     {
+      "id": "osint-160c4693a114",
+      "category": "atteintes",
+      "title": "Pays viennois. Il n’y aura pas de collecte des déchets ménagers le 1er janvier",
+      "title_fr": "Pays viennois. Il n’y aura pas de collecte des déchets ménagers le 1er janvier",
+      "summary": "Les collectes des ordures ménagères (bac gris) et des emballages & papiers (bac jaune) seront reportées au samedi 2 janvier.",
+      "summary_fr": "Les collectes des ordures ménagères (bac gris) et des emballages & papiers (bac jaune) seront reportées au samedi 2 janvier.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/il-n-y-aura-pas-de-collecte-des-dechets-menagers-le-1er-janvier",
+      "lat": 45.78,
+      "lng": 4.865,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c3dd2b29c472",
+      "category": "atteintes",
+      "title": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
+      "title_fr": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
+      "summary": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
+      "summary_fr": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-chantier-de-la-ricandelle-avance",
+      "lat": 45.7234,
+      "lng": 4.1485,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Loire (42)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3a1cc7d21722",
+      "category": "atteintes",
+      "title": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
+      "title_fr": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
+      "summary": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
+      "summary_fr": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/deux-enclos-ephemeres-pour-jeter-son-sapin-de-noel-apres-les-fetes",
+      "lat": 45.216,
+      "lng": 5.784,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9c3bbe66a7c4",
+      "category": "atteintes",
+      "title": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
+      "title_fr": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
+      "summary": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
+      "summary_fr": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/une-collecte-de-sapins-pres-de-la-caserne-des-pompiers-a-partir-du-9-janvier",
+      "lat": 45.264,
+      "lng": 5.689,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5259236a125d",
+      "category": "atteintes",
+      "title": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
+      "title_fr": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
+      "summary": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
+      "summary_fr": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-projet-alimentaire-territorial-passe-par-le-tiers-lieu-la-popote",
+      "lat": 45.459,
+      "lng": 6.416,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-eec4cffecc6a",
+      "category": "atteintes",
+      "title": "Nyons. Des permanences pour accompagner les projets de rénovation",
+      "title_fr": "Nyons. Des permanences pour accompagner les projets de rénovation",
+      "summary": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
+      "summary_fr": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/des-permanences-pour-accompagner-les-projets-de-renovation",
+      "lat": 45.136,
+      "lng": 5.629,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-98436a9153c7",
       "category": "atteintes",
       "title": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
@@ -5413,38 +5541,6 @@
       ]
     },
     {
-      "id": "osint-c2b6fcc75967",
-      "category": "atteintes",
-      "title": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-      "title_fr": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
-      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
-      "summary_fr": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
-      "lat": 44.708,
-      "lng": 5.1755,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Drôme (26)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-14479d1623ef",
       "category": "atteintes",
       "title": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
@@ -6277,38 +6373,6 @@
       ]
     },
     {
-      "id": "osint-632c1d0095b6",
-      "category": "atteintes",
-      "title": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
-      "title_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
-      "summary": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
-      "summary_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ0xhSzdmUE1MTXpGZVo2akRQYkFESmRNUXV0M3RPaFFOcHA4V0Jya2Y0YzVpc3pDVEk3YzN1T3NWNTlrV2cwek5wTFBjRm5FUV96NzVYZnhrN2FUUlFhU19YYzR2WEx3bkFSd1RJMlRHSk50NWVIY194a2tOQ3VDLXpiNEEyd0xkYi0xX0VIV2t0MDI0T3J6U2cxb1ZJZFlNYTVKWDlFUmdqclRkSTRMcU5IMmItaVR1R3BtWXp0LWc4X1RoVVFPV2FvNWxrN2d4MGpEQlc2T29HVjExZWEwS1Q0V3kzQWJlVXlrUEROd2c1WjdVU2V6Q0NxcGVXeDNral9oNTlsdFhXZXFjZVNJUUtmd3Y1YmZQOXc?oc=5",
-      "lat": 46.635,
-      "lng": 1.918,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-8ea41a7f78a0",
       "category": "atteintes",
       "title": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval - Ouest-France",
@@ -7105,6 +7169,70 @@
       "tags": [
         "gnews-fakenews-climat",
         "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c2b6fcc75967",
+      "category": "atteintes",
+      "title": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+      "title_fr": "A Crest (Drôme), un collectif d’habitants a réduit le nombre de voitures dans la ville",
+      "summary": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
+      "summary_fr": "Avec la série « On avance », « Le Monde » part à la rencontre de personnes qui agissent collectivement pour le climat et la biodiversité.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html",
+      "lat": 44.708,
+      "lng": 5.1755,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Drôme (26)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-632c1d0095b6",
+      "category": "atteintes",
+      "title": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
+      "title_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
+      "summary": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
+      "summary_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ0xhSzdmUE1MTXpGZVo2akRQYkFESmRNUXV0M3RPaFFOcHA4V0Jya2Y0YzVpc3pDVEk3YzN1T3NWNTlrV2cwek5wTFBjRm5FUV96NzVYZnhrN2FUUlFhU19YYzR2WEx3bkFSd1RJMlRHSk50NWVIY194a2tOQ3VDLXpiNEEyd0xkYi0xX0VIV2t0MDI0T3J6U2cxb1ZJZFlNYTVKWDlFUmdqclRkSTRMcU5IMmItaVR1R3BtWXp0LWc4X1RoVVFPV2FvNWxrN2d4MGpEQlc2T29HVjExZWEwS1Q0V3kzQWJlVXlrUEROd2c1WjdVU2V6Q0NxcGVXeDNral9oNTlsdFhXZXFjZVNJUUtmd3Y1YmZQOXc?oc=5",
+      "lat": 46.635,
+      "lng": 1.918,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
         "ecosystemes"
       ]
     },
@@ -8834,6 +8962,38 @@
         "gnews-pqr-ouest-sud",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-b9e2366b3a1a",
+      "category": "atteintes",
+      "title": "Après les graves inondations en Argentine, une fillette demande l’aide de Lionel Messi et reçoit une réponse favorable - Ouest-France",
+      "title_fr": "Après les graves inondations en Argentine, une fillette demande l’aide de Lionel Messi et reçoit une réponse favorable - Ouest-France",
+      "summary": "Après les graves inondations en Argentine, une fillette demande l’aide de Lionel Messi et reçoit une réponse favorable Ouest-France",
+      "summary_fr": "Après les graves inondations en Argentine, une fillette demande l’aide de Lionel Messi et reçoit une réponse favorable Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNNzhNLVNEU0JiNE1zaWxGQW53MHJ3R0N1VDUtUWkzdDdrdTd2WElnRFN5bUxKNWtyZmxlZk1oWUVqUTFlVXJvU0tLQ24zWTc5Q2xWTHpxcHRscEZpYUZsN3JqcG54aUtXRmJ0UlhaZ01OdlVJQ09rREN4YW1QMm9aZjJCbW54THRkaDJzNjNvMmRRVlN3UEFlZDM0dEo3RFBnajNUSDRYMU1ab0dxajZLTU1WWHNHQUc5RmtCTkE2OWo4LUlleHlJZUFBaEx3QmpIWlFldVpiY0FzNzBDQzZkcFMtb2Z5MlE1N0RIcjhwSk14aWtxMzhISXJ2X0JKSFBnQU9vX3lwczJJNHNxdXAyajVLRUc1MjhDYkxZc3FyMkZHOGFDY2ZuQmplNURpU3NidHlr?oc=5",
+      "lat": 46.611,
+      "lng": 1.953,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -10821,38 +10981,6 @@
       ]
     },
     {
-      "id": "osint-815b7b3764a8",
-      "category": "atteintes",
-      "title": "Trafic d’espèces sauvages : vénal et viral",
-      "title_fr": "Trafic d’espèces sauvages : vénal et viral",
-      "summary": "Si le commerce d’animaux sauvages a toujours existé, il est aujourd’hui démultiplié par les réseaux sociaux où des images «cool» racontent un trafic qui génère du mal-être animal, menace certaines espèces et alimente un business criminel.",
-      "summary_fr": "Si le commerce d’animaux sauvages a toujours existé, il est aujourd’hui démultiplié par les réseaux sociaux où des images «cool» racontent un trafic qui génère du mal-être animal, menace certaines espèces et alimente un business criminel.",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/idees-et-debats/editorial/trafic-despeces-sauvages-venal-et-viral-20261225_GCM4MEU235BN7AN5IKUG46E3LQ/",
-      "lat": 48.858,
-      "lng": 2.405,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-1aae12cd346b",
       "category": "atteintes",
       "title": "Victoire face au cadmium, recul de la déforestation, grand tétras protégé… 100 bonnes nouvelles pour l’écologie en 2026",
@@ -11072,134 +11200,6 @@
       },
       "tags": [
         "fr3-centre-val-de-loire",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-3e4a62010fad",
-      "category": "atteintes",
-      "title": "Sécheresse, inondations et coulées de boue : plusieurs communes du Gard reconnues en état de catastrophe naturelle - Midi Libre",
-      "title_fr": "Sécheresse, inondations et coulées de boue : plusieurs communes du Gard reconnues en état de catastrophe naturelle - Midi Libre",
-      "summary": "Sécheresse, inondations et coulées de boue : plusieurs communes du Gard reconnues en état de catastrophe naturelle Midi Libre",
-      "summary_fr": "Sécheresse, inondations et coulées de boue : plusieurs communes du Gard reconnues en état de catastrophe naturelle Midi Libre",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Midi Libre (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQkx5XzFHb3pFTVRYM1c5WlRma25XcHJqWThPc3g2NG5nRk1TZEd1MURJV3Y1VE5mczNaV1d3UXdZdFdPYk1rb0d2Z3NKb2dGYV80Znl4eVVaeVZfVXZKN0tUN25LOXB2S3ZLNENLTnZiUHZHVDJ1NnE0eWd3YldDMk52NWYyVXhVMndxNS1rQ3FpeWxYeTE4eGk1RVhJVkdYRkR5SVBMZ3NMNXJlMHV3cXZvOWhsOWJyY1RzNFQ5Rk1pX0dsYzNOOVc4LTVIRGtUdThNclAxOXE4OFBuMGN5WjBKRWNneTZiODctWlE4VDAzUQ?oc=5",
-      "lat": 43.9834,
-      "lng": 4.201,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Occitanie",
-        "departement": "Gard (30)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a6965ab49ff5",
-      "category": "atteintes",
-      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "title_fr": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
-      "summary": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-      "summary_fr": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
-      "lang": "en",
-      "date": "2026-12-25",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-      "lat": 51.438,
-      "lng": -0.108,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-252d5160108a",
-      "category": "atteintes",
-      "title": "Jusqu’à 30 °C à Tel-Aviv : Israël affiche des records de chaleur pour fin décembre",
-      "title_fr": "Jusqu’à 30 °C à Tel-Aviv : Israël affiche des records de chaleur pour fin décembre",
-      "summary": "Dans l’ensemble du pays, le service météorologique enregistre des températures «supérieures de 8 à 11 degrés à la moyenne pour cette période de l’année». Il pointe les effets du changement climatique et du phénomène El Niño, particulièrement intense.",
-      "summary_fr": "Dans l’ensemble du pays, le service météorologique enregistre des températures «supérieures de 8 à 11 degrés à la moyenne pour cette période de l’année». Il pointe les effets du changement climatique et du phénomène El Niño, particulièrement intense.",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/environnement/climat/jusqua-30-c-a-tel-aviv-israel-affiche-des-records-de-chaleur-pour-fin-decembre-20261225_52S45754DJAWFO3MUNMZZJP42M/",
-      "lat": 48.862,
-      "lng": 2.295,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-485f9ba8973c",
-      "category": "atteintes",
-      "title": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-      "title_fr": "RDC : au moins 115 morts et 12 disparus après des pluies diluviennes à Kinshasa",
-      "summary": "A la veille de Noël, la capitale congolaise a connu des glissements de terrain, des débordements de rivières et des bâtiments effondrés. L’urbanisation anarchique, le manque d’infrastructures et la crise climatique rendent le pays vulnérable aux phénomènes extrêmes.",
-      "summary_fr": "A la veille de Noël, la capitale congolaise a connu des glissements de terrain, des débordements de rivières et des bâtiments effondrés. L’urbanisation anarchique, le manque d’infrastructures et la crise climatique rendent le pays vulnérable aux phénomènes extrêmes.",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/international/afrique/rdc-au-moins-115-morts-et-12-disparus-apres-des-pluies-diluviennes-a-kinshasa-20261225_VZCHWXDA3FDJZCFC26HGEX2J7I/",
-      "lat": -3.045,
-      "lng": 23.62,
-      "geo": {
-        "continent": "Afrique",
-        "pays": "République démocratique du Congo",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
         "atteintes",
         "ecosystemes"
       ]
