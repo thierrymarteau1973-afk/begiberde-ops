@@ -4,7 +4,7 @@
  * avec une durée de conservation maximale de 7 jours (604 800 000 ms).
  */
 
-const CACHE_VERSION = "begiberde-v1.4.0";
+const CACHE_VERSION = "begiberde-v1.4.1";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // 7 jours

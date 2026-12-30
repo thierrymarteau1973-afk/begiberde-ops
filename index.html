@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
-  <link rel="stylesheet" href="styles.css?v=1.4.0">
+  <link rel="stylesheet" href="styles.css?v=1.4.1">
 </head>
 <body>
   <!-- Écran de connexion / inscription / récupération -->
@@ -68,33 +68,41 @@
       <button type="button" id="btnSearchArchives" class="btn btn-secondary" title="Recherche et Archives (Raccourci H)">
         🔎 Archives <kbd>H</kbd>
       </button>
-      <button type="button" id="btnShareApp" class="btn btn-secondary" title="Partager BegiBerde (Édition Citoyen)">
-        🔗 Partager
-      </button>
-      <button type="button" id="btnSyncJson" class="btn btn-secondary" title="Exporter / Importer préférences et favoris (.json)">
-        ⇄ Sync .json
-      </button>
-      <button type="button" id="btnOllamaConfig" class="btn btn-secondary" title="IA locale Ollama (Llama 3) pour rédiger rapports et newsletters">
-        🤖 Ollama
-      </button>
       <button type="button" id="btnHelpGuide" class="btn btn-cyan" title="Mode d'emploi complet, Ollama et fonctionnement en local">
         ❓ Aide
       </button>
-      <button type="button" id="btnDownloadOpsOs" class="btn btn-secondary" title="Télécharger la version autonome Windows (.zip)">
-        ⬇ Windows (.zip)
-      </button>
-      <button type="button" id="btnPwaInstall" class="btn btn-emerald" hidden>
-        ⬇ Installer PWA
-      </button>
-      <button type="button" id="btnShortcutsHelp" class="btn btn-secondary btn-icon-text" title="Raccourcis clavier">
-        ⌨️
-      </button>
-      <button type="button" id="btnFullscreen" class="btn btn-secondary btn-icon-text" title="Mode Plein Écran">
-        ⛶
-      </button>
-      <button type="button" id="btnLogout" class="btn btn-secondary" title="Déconnexion">
-        Déconnexion
-      </button>
+      <div class="settings-menu-wrap" id="settingsMenuWrap">
+        <button type="button" id="btnSettingsMenu" class="btn btn-secondary" aria-haspopup="menu" aria-expanded="false" aria-controls="settingsDropdownMenu" title="Ouvrir les paramètres et outils secondaires (Partager, Sync JSON, Ollama, Windows, Plein écran, Déconnexion)">
+          ⚙️ Paramètres ▾
+        </button>
+        <div id="settingsDropdownMenu" class="settings-dropdown" role="menu" aria-label="Paramètres BegiBerde" hidden>
+          <button type="button" id="btnShareApp" class="settings-dropdown-item" role="menuitem" title="Partager BegiBerde (Édition Citoyen)">
+            🔗 Partager BegiBerde
+          </button>
+          <button type="button" id="btnSyncJson" class="settings-dropdown-item" role="menuitem" title="Exporter ou importer vos préférences et dossiers (.json)">
+            ⇄ Sync .json (Sauvegarde)
+          </button>
+          <button type="button" id="btnOllamaConfig" class="settings-dropdown-item" role="menuitem" title="IA locale Ollama (Llama 3) pour rédiger rapports et newsletters">
+            🤖 Ollama (IA locale)
+          </button>
+          <button type="button" id="btnDownloadOpsOs" class="settings-dropdown-item" role="menuitem" title="Télécharger la version autonome Windows (.zip)">
+            ⬇ Windows (.zip)
+          </button>
+          <button type="button" id="btnPwaInstall" class="settings-dropdown-item" role="menuitem" hidden title="Installer BegiBerde en application sur cet appareil">
+            ⬇ Installer PWA
+          </button>
+          <button type="button" id="btnShortcutsHelp" class="settings-dropdown-item" role="menuitem" title="Afficher les raccourcis clavier">
+            ⌨️ Raccourcis clavier
+          </button>
+          <button type="button" id="btnFullscreen" class="settings-dropdown-item" role="menuitem" title="Basculer en mode plein écran">
+            ⛶ Plein écran
+          </button>
+          <div class="settings-dropdown-sep" role="separator"></div>
+          <button type="button" id="btnLogout" class="settings-dropdown-item settings-dropdown-danger" role="menuitem" title="Se déconnecter de la session BegiBerde">
+            🚪 Déconnexion
+          </button>
+        </div>
+      </div>
     </div>
   </header>
 
@@ -178,14 +186,10 @@
       </div>
       <div class="filter-actions">
         <button type="button" id="btnZoomGeo" class="btn btn-xs btn-cyan" title="Centrer la carte (Z)">🎯 Focus <kbd>Z</kbd></button>
-        <button type="button" id="btnPinFavZone" class="btn btn-xs btn-secondary" title="Épingler cette zone en favori">⭐ Épingler</button>
         <button type="button" id="btnResetFilters" class="btn btn-xs btn-secondary" title="Réinitialiser tous les filtres et revenir aux 15 derniers jours (R)">↺ Reset <kbd>R</kbd></button>
       </div>
     </div>
   </section>
-
-  <!-- Barre des zones favorites en 1 clic -->
-  <div class="fav-zones-bar" id="favZonesBar" aria-label="Zones favorites en 1 clic"></div>
 
   <!-- Corps principal Split View 70% Carte / 30% Panneau à onglets (redimensionnable) -->
   <main class="workspace-split" id="workspaceSplit">
@@ -286,6 +290,6 @@
   <script src="newsletter.js?v=1.4.0"></script>
   <script src="search.js?v=1.4.0"></script>
   <script src="idees_recues.js?v=1.4.0"></script>
-  <script src="app.js?v=1.4.0"></script>
+  <script src="app.js?v=1.4.1"></script>
 </body>
 </html>

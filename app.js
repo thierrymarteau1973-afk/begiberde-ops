@@ -1305,7 +1305,7 @@ window.BegiApp = (() => {
     const track = document.getElementById("newsTickerTrack");
     if (!track) return;
     if (!items.length) {
-      track.style.setProperty("--ticker-duration", "60s");
+      track.style.setProperty("--ticker-duration", "90s");
       track.textContent = "Aucune alerte sur la zone et les dates filtrées — cliquez sur Monde entier ou appuyez sur R pour élargir.";
       return;
     }
@@ -1315,9 +1315,11 @@ window.BegiApp = (() => {
       return `<span style="margin-right:48px;"><strong>${tag}</strong> ${escapeHtml(it.title_fr || it.title)} (${escapeHtml(loc)})</span>`;
     });
     track.innerHTML = htmlParts.join("");
-    // Défilement volontairement lent et confortable (~4 caractères/seconde) pour les personnes ayant des difficultés de lecture
-    const totalChars = items.reduce((acc, it) => acc + (it.title_fr || it.title || "").length + 22, 0);
-    const slowDurationSec = Math.max(130, Math.min(900, Math.round(totalChars * 0.28)));
+    // Vitesse constante très lente et confortable (~38 px/s, sans plafond qui accélère quand il y a 350+ fiches)
+    const viewportW = track.parentElement?.clientWidth || window.innerWidth || 1440;
+    const totalChars = items.reduce((acc, it) => acc + (it.title_fr || it.title || "").length + 28, 0);
+    const totalPx = Math.max(track.scrollWidth || 0, viewportW + totalChars * 8.5);
+    const slowDurationSec = Math.max(90, Math.round(totalPx / 38));
     track.style.setProperty("--ticker-duration", `${slowDurationSec}s`);
   }
 
@@ -2289,9 +2291,38 @@ window.BegiApp = (() => {
         }
       );
     });
-    document.getElementById("btnPinFavZone")?.addEventListener("click", () => {
-      window.BegiOpsTools?.pinCurrentZone(state.filters);
-      renderFavoriteZonesBar();
+    // Menu déroulant Paramètres (regroupe Partager, Sync JSON, Ollama, Windows, PWA, Raccourcis, Plein écran, Déconnexion)
+    const settingsBtn = document.getElementById("btnSettingsMenu");
+    const settingsMenu = document.getElementById("settingsDropdownMenu");
+    const closeSettingsMenu = () => {
+      if (!settingsMenu || !settingsBtn) return;
+      settingsMenu.hidden = true;
+      settingsBtn.setAttribute("aria-expanded", "false");
+    };
+    settingsBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!settingsMenu) return;
+      const willOpen = settingsMenu.hidden;
+      settingsMenu.hidden = !willOpen;
+      settingsBtn.setAttribute("aria-expanded", String(willOpen));
+      if (willOpen && a11yHoverMode) {
+        speakText("Menu Paramètres ouvert. Survolez les options pour les écouter.", true);
+      }
+    });
+    settingsMenu?.addEventListener("click", (e) => {
+      if (e.target.closest?.("button")) {
+        closeSettingsMenu();
+      }
+    });
+    document.addEventListener("click", (e) => {
+      if (settingsMenu && !settingsMenu.hidden && !e.target.closest?.("#settingsMenuWrap")) {
+        closeSettingsMenu();
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && settingsMenu && !settingsMenu.hidden) {
+        closeSettingsMenu();
+      }
     });
     document.getElementById("btnToggleHeatmap")?.addEventListener("click", toggleHeatmap);
     document.getElementById("btnExportMapOps")?.addEventListener("click", openMapExport);

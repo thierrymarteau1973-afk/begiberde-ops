@@ -225,6 +225,70 @@ kbd {
   flex-wrap: wrap;
 }
 
+/* Menu déroulant Paramètres (allègement du bandeau supérieur) */
+.settings-menu-wrap {
+  position: relative;
+  display: inline-block;
+}
+.settings-dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 245px;
+  background: #0F172A;
+  border: 2px solid var(--cyan);
+  border-radius: 10px;
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.78);
+  padding: 6px;
+  z-index: 2600;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.settings-dropdown[hidden] {
+  display: none;
+}
+.settings-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  padding: 9px 12px;
+  background: transparent;
+  color: #F8FAFC;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s, border-color 0.14s;
+}
+.settings-dropdown-item[hidden] {
+  display: none;
+}
+.settings-dropdown-item:hover,
+.settings-dropdown-item:focus {
+  background: #162B47;
+  border-color: var(--sky);
+  color: #FFFFFF;
+  outline: none;
+}
+.settings-dropdown-danger {
+  color: #FCA5A5;
+}
+.settings-dropdown-danger:hover,
+.settings-dropdown-danger:focus {
+  background: rgba(220, 38, 38, 0.22);
+  border-color: var(--red);
+  color: #FECACA;
+}
+.settings-dropdown-sep {
+  height: 1px;
+  background: var(--border);
+  margin: 4px 6px;
+}
+
 /* Badges */
 .badge {
   display: inline-flex;
@@ -306,9 +370,9 @@ kbd {
 .ticker-track {
   display: inline-block;
   padding-left: 100%;
-  animation: tickerScroll var(--ticker-duration, 150s) linear infinite;
-  font-size: 13px;
-  letter-spacing: 0.15px;
+  animation: tickerScroll var(--ticker-duration, 260s) linear infinite;
+  font-size: 14px;
+  letter-spacing: 0.2px;
 }
 .ticker-bar:hover .ticker-track,
 .ticker-track.paused {
