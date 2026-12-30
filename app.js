@@ -2334,6 +2334,15 @@ window.BegiApp = (() => {
       if (leafletMap) leafletMap.zoomIn(1);
       else if (googleMap) googleMap.setZoom(googleMap.getZoom() + 1);
     });
+    document.getElementById("btnRecenterSector")?.addEventListener("click", () => {
+      focusSelectedGeo();
+      const label = currentGeoLabel();
+      const targetName = label === "Monde entier" ? "France entière" : label;
+      window.BegiUI.toast(`🎯 Carte recentrée sur : ${targetName}`, "info");
+      if (a11yHoverMode) {
+        speakText(`Carte recentrée sur ${targetName}`, true);
+      }
+    });
     document.getElementById("btnCenterFrance")?.addEventListener("click", () => {
       focusCoordinates(46.6, 2.2, 6);
     });
