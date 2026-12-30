@@ -11,7 +11,7 @@
 
 window.BEGIBERDE_CONFIG = {
   appName: "BegiBerde",
-  version: "1.5.1",
+  version: "1.5.2",
 
   // "citoyen" ou "operationnel" (par défaut "operationnel" sur le poste du créateur)
   edition: "operationnel",

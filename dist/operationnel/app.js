@@ -255,6 +255,7 @@ window.BegiApp = (() => {
     tickerPaused: false,
     heatmapActive: false,
     contoursActive: true,
+    legendExpandedInPanel: false,
     basemapId: "dark",
     mapCustom: {
       brightness: 100,
@@ -551,7 +552,7 @@ window.BegiApp = (() => {
       btn.classList.toggle("btn-secondary", !status.online);
     }
     if (banner) {
-      const dismissed = sessionStorage.getItem("begiberde_ollama_banner_dismissed") === "1";
+      const dismissed = localStorage.getItem("begiberde_ollama_banner_dismissed") === "1";
       banner.hidden = status.online || dismissed;
     }
   }
@@ -576,6 +577,7 @@ window.BegiApp = (() => {
     });
     const tacWrap = document.getElementById("tacticalFilterWrap");
     if (tacWrap) tacWrap.hidden = !isOps;
+    renderMapCustomizePanel();
 
     if (!isOps && state.activeTab === "activisme") {
       state.activeTab = "atteintes";
@@ -733,7 +735,8 @@ window.BegiApp = (() => {
       mapTypeControl: false,
       streetViewControl: false
     });
-    document.getElementById("mapEngineBadge").textContent = "Moteur : Google Maps Sombre";
+    const engineBadge = document.getElementById("mapEngineBadge");
+    if (engineBadge) engineBadge.textContent = "Moteur : Google Maps Sombre";
     renderMapMarkers();
   }
 
@@ -794,7 +797,7 @@ window.BegiApp = (() => {
       zoom,
       minZoom: 2,
       maxZoom: 18,
-      zoomControl: true,
+      zoomControl: false,
       scrollWheelZoom: false,
       zoomDelta: 1,
       zoomSnap: 1,
@@ -1052,13 +1055,35 @@ window.BegiApp = (() => {
     if (!panel) return;
     const c = state.mapCustom || DEFAULT_MAP_CUSTOM;
     const meta = getActiveBasemapMeta();
+    const isOps = state.edition === "operationnel";
     panel.innerHTML = `
       <div class="map-cust-header">
         <div>
-          <h4>🎨 Personnaliser la carte</h4>
+          <h4>🎨 Affichage &amp; Couches</h4>
           <div class="map-cust-active-base">Fond actif : <strong id="mapCustActiveBasemapName">${escapeHtml(meta.name)}</strong></div>
         </div>
         <button type="button" id="btnCloseCustomizePanel" class="btn-icon" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><span>Couches &amp; repères</span></div>
+        <div class="btn-row" style="margin-top:4px;">
+          <button type="button" id="panelToggleContoursBtn" class="btn btn-xs ${state.contoursActive ? "btn-cyan" : "btn-secondary"}">
+            🗺️ Contours : ${state.contoursActive ? "Activés" : "Masqués"}
+          </button>
+          ${isOps ? `<button type="button" id="panelToggleHeatmapBtn" class="btn btn-xs ${state.heatmapActive ? "btn-danger" : "btn-secondary"}">🔥 Heatmap : ${state.heatmapActive ? "Activée" : "Masquée"}</button>` : ""}
+          <button type="button" id="panelToggleLegendBtn" class="btn btn-xs ${state.legendExpandedInPanel ? "btn-emerald" : "btn-secondary"}" aria-expanded="${state.legendExpandedInPanel ? "true" : "false"}">
+            📋 Légende ${state.legendExpandedInPanel ? "▴" : "▾"}
+          </button>
+        </div>
+        <div id="panelLegendContent" class="legend-body" style="margin-top:8px;padding:8px;border-radius:8px;background:rgba(15,23,42,0.85);border:1px solid var(--border);" ${state.legendExpandedInPanel ? "" : "hidden"}>
+          <div class="legend-row"><span class="swatch swatch-orange"></span> Atteintes au climat</div>
+          <div class="legend-row"><span class="swatch swatch-emerald"></span> Initiatives positives</div>
+          <div class="legend-row"><span class="swatch swatch-violet"></span> Fake news / Désinfo</div>
+          <div class="legend-row"><span class="swatch swatch-sky"></span> Études scientifiques</div>
+          ${isOps ? `<div class="legend-row"><span class="swatch swatch-red"></span> Activisme / Risques (Ops)</div><div class="legend-row"><span class="swatch-triangle"></span> Sabotage / Écoterrorisme (Ops)</div>` : ""}
+          <div class="legend-row"><span class="swatch swatch-cyan"></span> Focus géographique GeoJSON</div>
+        </div>
       </div>
 
       <div class="map-cust-group">
@@ -1123,6 +1148,18 @@ window.BegiApp = (() => {
     `;
 
     panel.querySelector("#btnCloseCustomizePanel")?.addEventListener("click", closeMapCustomizePanel);
+    panel.querySelector("#panelToggleContoursBtn")?.addEventListener("click", () => {
+      toggleContours();
+      renderMapCustomizePanel();
+    });
+    panel.querySelector("#panelToggleHeatmapBtn")?.addEventListener("click", () => {
+      toggleHeatmap();
+      renderMapCustomizePanel();
+    });
+    panel.querySelector("#panelToggleLegendBtn")?.addEventListener("click", () => {
+      state.legendExpandedInPanel = !state.legendExpandedInPanel;
+      renderMapCustomizePanel();
+    });
 
     const bindRange = (id, key, valId, suffix, redrawVectors = false) => {
       const inp = panel.querySelector(`#${id}`);
@@ -1554,7 +1591,17 @@ window.BegiApp = (() => {
           fillOpacity: 0.9
         });
       }
-      marker.bindPopup(buildPopupHtml(item));
+      marker.bindPopup(buildPopupHtml(item), { maxWidth: 360, minWidth: 270 });
+      marker.on("popupopen", (ev) => {
+        const popEl = ev.popup?.getElement?.();
+        if (!popEl) return;
+        popEl.querySelector("[data-pop-dossier]")?.addEventListener("click", () => {
+          window.BegiDossiers?.addItemToActiveDossier(item);
+        });
+        popEl.querySelector("[data-pop-speak]")?.addEventListener("click", () => {
+          speakText(`${item.title_fr || item.title}. ${item.summary_fr || item.summary || ""}`);
+        });
+      });
       // Lien bidirectionnel Carte -> Panneau de droite
       marker.on("click", () => highlightItemInPanel(item));
       marker.addTo(markersLayer);
@@ -1593,12 +1640,29 @@ window.BegiApp = (() => {
   }
 
   function buildPopupHtml(item) {
+    const isOps = state.edition === "operationnel" && item.category === "activisme";
+    const loc = item.geo?.departement || item.geo?.region || item.geo?.pays || "France / International";
+    const rel = item.source_reliability?.grade ? `Grade ${escapeHtml(item.source_reliability.grade)}` : "";
+    const opsBlock = isOps && (item.tactical_type || item.modus_operandi)
+      ? `<div style="margin:6px 0;padding:5px 8px;border-radius:6px;background:rgba(220,38,38,0.18);border:1px solid rgba(239,68,68,0.5);font-size:11.5px;color:#FECACA;">
+           <strong>⚠️ Ops :</strong> ${escapeHtml(item.tactical_type || "action_directe")}${item.modus_operandi?.criticite ? ` • Criticité ${escapeHtml(item.modus_operandi.criticite)}/5` : ""}
+         </div>`
+      : "";
     return `
-      <div style="max-width:260px;">
-        <div style="font-size:11px;color:#94A3B8;margin-bottom:3px;">${escapeHtml(item.date)} • ${escapeHtml(item.source)}</div>
-        <strong style="font-size:13px;display:block;margin-bottom:5px;">${escapeHtml(item.title_fr || item.title)}</strong>
-        <p style="margin:0 0 6px;font-size:12px;color:#CBD5E1;">${escapeHtml((item.summary_fr || item.summary || "").slice(0, 170))}...</p>
-        <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" style="color:#38BDF8;font-size:12px;">Ouvrir la source OSINT ↗</a>
+      <div style="max-width:340px;line-height:1.45;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;color:#94A3B8;margin-bottom:4px;">
+          <span>${escapeHtml(item.date || "")} • ${escapeHtml(item.source || "OSINT")}</span>
+          ${rel ? `<span style="padding:1px 6px;border-radius:999px;background:rgba(56,189,248,0.18);color:#7DD3FC;font-weight:700;">${rel}</span>` : ""}
+        </div>
+        <div style="font-size:11px;color:#67E8F9;margin-bottom:4px;">📍 ${escapeHtml(loc)}</div>
+        <strong style="font-size:13.5px;display:block;margin-bottom:6px;color:#F8FAFC;">${escapeHtml(item.title_fr || item.title)}</strong>
+        ${opsBlock}
+        <p style="margin:0 0 8px;font-size:12.5px;color:#CBD5E1;max-height:130px;overflow-y:auto;">${escapeHtml(item.summary_fr || item.summary || "")}</p>
+        <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+          <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" class="btn btn-xs btn-cyan" style="color:#fff;text-decoration:none;">🔗 Source ↗</a>
+          <button type="button" data-pop-dossier="1" class="btn btn-xs btn-secondary">📁 + Dossier</button>
+          <button type="button" data-pop-speak="1" class="btn btn-xs btn-secondary">🔊 Écouter</button>
+        </div>
       </div>
     `;
   }
@@ -1628,27 +1692,11 @@ window.BegiApp = (() => {
     const depSel = document.getElementById("geoDepartement");
     if (!depSel) return;
     depSel.disabled = false;
-    const activeReg = state.filters.region;
     const allDeps = GEO_CATALOG.departements;
-
-    if (activeReg) {
-      const regDeps = allDeps.filter((d) => d.region === activeReg);
-      const otherDeps = allDeps.filter((d) => d.region !== activeReg);
-      depSel.innerHTML =
-        `<option value="">Tous départements (101 + DROM-COM)</option>` +
-        (regDeps.length
-          ? `<optgroup label="${escapeHtml(activeReg)} (${regDeps.length} dép.)">` +
-            regDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("") +
-            `</optgroup>`
-          : "") +
-        `<optgroup label="Tous les autres départements de France & DROM-COM">` +
-        otherDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("") +
-        `</optgroup>`;
-    } else {
-      depSel.innerHTML =
-        `<option value="">Tous départements (101 + DROM-COM)</option>` +
-        allDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("");
-    }
+    // Liste toujours complète et dans l'ordre fixe (indépendance totale vis-à-vis de la région)
+    depSel.innerHTML =
+      `<option value="">Tous départements (101 + DROM-COM)</option>` +
+      allDeps.map((d) => `<option value="${escapeHtml(d.name)}">${escapeHtml(d.code)} — ${escapeHtml(d.name)}</option>`).join("");
   }
 
   function syncFilterControlsFromState() {
@@ -2006,9 +2054,11 @@ window.BegiApp = (() => {
           <h4>Portails étatiques officiels</h4>
           <div class="links-grid">
             <a class="official-link" href="https://www.masecurite.interieur.gouv.fr/" target="_blank" rel="noopener">Ma Sécurité (Intérieur)<small>masecurite.interieur.gouv.fr</small></a>
-            <a class="official-link" href="https://vigilance.meteofrance.fr/" target="_blank" rel="noopener">Vigilance Météo-France<small>vigilance.meteofrance.fr</small></a>
-            <a class="official-link" href="https://www.vigicrues.gouv.fr/" target="_blank" rel="noopener">Vigicrues<small>vigicrues.gouv.fr</small></a>
-            <a class="official-link" href="https://www.feux-foret.fr/" target="_blank" rel="noopener">Feux de Forêt<small>feux-foret.fr</small></a>
+            <a class="official-link" href="https://vigilance.meteofrance.fr/fr" target="_blank" rel="noopener">Vigilance Météo-France<small>vigilance.meteofrance.fr (France)</small></a>
+            <a class="official-link" href="https://www.vigicrues.gouv.fr/" target="_blank" rel="noopener">Vigicrues (Crues &amp; Inondations)<small>vigicrues.gouv.fr (France)</small></a>
+            <a class="official-link" href="https://meteofrance.com/meteo-des-forets" target="_blank" rel="noopener">Météo des Forêts (Vigie Incendie)<small>meteofrance.com/meteo-des-forets (France)</small></a>
+            <a class="official-link" href="https://www.feux-foret.gouv.fr/" target="_blank" rel="noopener">Feux de Forêt — Prévention<small>feux-foret.gouv.fr (France)</small></a>
+            <a class="official-link" href="https://vigieau.gouv.fr/" target="_blank" rel="noopener">VigiEau — Sécheresse &amp; Restrictions<small>vigieau.gouv.fr (France)</small></a>
             <a class="official-link" href="https://www.georisques.gouv.fr/" target="_blank" rel="noopener">Géorisques<small>georisques.gouv.fr</small></a>
             <a class="official-link" href="https://www.ofb.gouv.fr/" target="_blank" rel="noopener">OFB — Police de l'environnement<small>ofb.gouv.fr</small></a>
             <a class="official-link" href="https://wwz.cedre.fr/" target="_blank" rel="noopener">CEDRE — Pollutions maritimes<small>wwz.cedre.fr</small></a>
@@ -2927,9 +2977,6 @@ window.BegiApp = (() => {
         speakText(`Carte recentrée sur ${targetName}`, true);
       }
     });
-    document.getElementById("btnCenterFrance")?.addEventListener("click", () => {
-      focusCoordinates(46.6, 2.2, 6);
-    });
     document.getElementById("btnToggleContours")?.addEventListener("click", toggleContours);
     document.getElementById("filterDateStart")?.addEventListener("change", (e) => {
       state.filters.dateStart = e.target.value;
@@ -2941,7 +2988,7 @@ window.BegiApp = (() => {
     });
     initSplitResizer();
 
-    document.getElementById("btnSearchArchives").addEventListener("click", () => window.BegiSearch.openModal(state.edition));
+    document.getElementById("btnSearchArchives")?.addEventListener("click", () => window.BegiSearch.openModal(state.edition));
     document.getElementById("btnShareApp").addEventListener("click", openShareModal);
     document.getElementById("btnSyncJson").addEventListener("click", openSyncModal);
     document.getElementById("btnOllamaConfig")?.addEventListener("click", () => {
@@ -2953,7 +3000,11 @@ window.BegiApp = (() => {
       window.BegiOllama?.openConfigModal(() => checkAndDisplayOllamaNotice());
     });
     document.getElementById("btnDismissOllamaBanner")?.addEventListener("click", () => {
-      sessionStorage.setItem("begiberde_ollama_banner_dismissed", "1");
+      try {
+        localStorage.setItem("begiberde_ollama_banner_dismissed", "1");
+      } catch {
+        sessionStorage.setItem("begiberde_ollama_banner_dismissed", "1");
+      }
       const b = document.getElementById("ollamaNoticeBanner");
       if (b) b.hidden = true;
     });
@@ -2971,10 +3022,9 @@ window.BegiApp = (() => {
     document.getElementById("btnTickerToggle").addEventListener("click", toggleTicker);
     document.getElementById("btnToggleMapFocus").addEventListener("click", toggleMapExpanded);
 
-    document.getElementById("toggleLegendBtn").addEventListener("click", () => {
-      const body = document.getElementById("legendBody");
-      const collapsed = body.classList.toggle("collapsed");
-      document.getElementById("toggleLegendBtn").textContent = collapsed ? "Légende ▸" : "Légende ▾";
+    document.getElementById("toggleLegendBtn")?.addEventListener("click", () => {
+      const aside = document.getElementById("mapLegend");
+      if (aside) aside.hidden = true;
     });
 
     document.getElementById("hiddenSyncFileInput").addEventListener("change", (e) => {
@@ -2992,7 +3042,8 @@ window.BegiApp = (() => {
       state.filters.region = "";
       state.filters.departement = "";
       syncFilterControlsFromState();
-      focusSelectedGeo();
+      updateGeoJsonMask(false);
+      focusCoordinates(20, 5, 2);
       renderAll();
       window.BegiUI.toast("Vue Monde entier activée.", "info");
     });
@@ -3041,7 +3092,6 @@ window.BegiApp = (() => {
       renderAll();
     });
 
-    document.getElementById("btnZoomGeo").addEventListener("click", focusSelectedGeo);
     document.getElementById("btnResetFilters").addEventListener("click", resetFilters);
 
     // Raccourcis clavier globaux (Ctrl+K, 1-7, H, A, F, Z, M, S, D, R, Espace, F5)

@@ -111,11 +111,9 @@ window.BegiNewsletter = (() => {
         <div class="eco-callout">${escapeHtml(window.BEGIBERDE_CONFIG?.ecoNotice || "")}</div>
 
         <div class="btn-row" style="margin:10px 0;">
-          <button type="button" id="nlDraftOllamaBtn" class="btn btn-sm btn-emerald" title="Rédiger la newsletter complète via Ollama (${escapeHtml(ollamaModel)}) sur les sources vérifiées">🤖 Rédiger Newsletter (Ollama)</button>
-          <button type="button" id="nlConfigOllamaBtn" class="btn btn-sm btn-secondary" title="Configurer Ollama (Llama 3)">⚙️ Ollama</button>
-          <button type="button" id="nlPreviewPdfBtn" class="btn btn-sm btn-primary">📄 Générer Newsletter PDF</button>
-          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-cyan" title="Lire toute la revue de presse à voix haute">🔊 Lire</button>
-          <button type="button" id="nlStopSpeakBtn" class="btn btn-sm btn-secondary" title="Arrêter la lecture vocale">⏹ Stop</button>
+          <button type="button" id="nlDraftOllamaBtn" class="btn btn-sm btn-emerald" title="Rédiger la newsletter complète via Ollama (${escapeHtml(ollamaModel)}) sur les sources vérifiées">🤖 Rédiger Newsletter</button>
+          <button type="button" id="nlPreviewPdfBtn" class="btn btn-sm btn-primary">📄 Exporter / PDF</button>
+          <button type="button" id="nlSpeakBriefBtn" class="btn btn-sm btn-cyan" title="Lire ou arrêter la lecture vocale de la revue de presse">🔊 Lire / Stop</button>
         </div>
 
         <div id="nlAiDraftBox" class="card" style="margin-bottom:12px;border-left-color:#38BDF8;${hasAiDraft ? "" : "display:none;"}">
@@ -186,16 +184,12 @@ window.BegiNewsletter = (() => {
       }
     });
 
-    container.querySelector("#nlConfigOllamaBtn")?.addEventListener("click", () => {
-      window.BegiOllama?.openConfigModal();
-    });
-
     container.querySelector("#nlClearAiBtn")?.addEventListener("click", () => {
       aiNewsletterDraft = null;
       render(items, edition);
     });
 
-    container.querySelector("#nlPreviewPdfBtn").addEventListener("click", () => {
+    container.querySelector("#nlPreviewPdfBtn")?.addEventListener("click", () => {
       const w = window.open("", "_blank");
       if (!w) return window.BegiUI?.toast("Autorisez les fenêtres pop-up pour ouvrir la newsletter PDF.", "warning");
       w.document.write(buildNewsletterHtml(visibleItems, edition));
@@ -204,15 +198,19 @@ window.BegiNewsletter = (() => {
       setTimeout(() => w.print(), 300);
     });
 
-    container.querySelector("#nlSpeakBriefBtn").addEventListener("click", () => {
+    container.querySelector("#nlSpeakBriefBtn")?.addEventListener("click", (ev) => {
+      const btn = ev.currentTarget;
+      if (window.speechSynthesis && window.speechSynthesis.speaking) {
+        window.BegiApp?.speakText("");
+        btn.textContent = "🔊 Lire / Stop";
+        return;
+      }
       const text = (aiNewsletterDraft && aiNewsletterDraft.edition === edition && aiNewsletterDraft.text)
         ? `Newsletter BegiBerde rédigée par Ollama. ${aiNewsletterDraft.text.replace(/\[\d+\]/g, "")}`
         : "Revue de presse et Newsletter BegiBerde. " +
           visibleItems.slice(0, 8).map((it, idx) => `Point ${idx + 1} : ${it.title_fr || it.title}. ${it.summary_fr || it.summary}`).join(" ");
+      btn.textContent = "⏹ Arrêter";
       window.BegiApp?.speakText(text);
-    });
-    container.querySelector("#nlStopSpeakBtn")?.addEventListener("click", () => {
-      window.BegiApp?.speakText("");
     });
 
     container.querySelector("#bccAddForm").addEventListener("submit", async (e) => {

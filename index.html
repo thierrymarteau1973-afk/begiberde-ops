@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
-  <link rel="stylesheet" href="styles.css?v=1.5.1">
+  <link rel="stylesheet" href="styles.css?v=1.5.2">
 </head>
 <body>
   <!-- Écran de connexion / inscription / récupération -->
@@ -59,20 +59,14 @@
     </div>
 
     <div class="topbar-actions">
-      <button type="button" id="btnSpotlightSearch" class="btn btn-cyan" title="Recherche instantanée (Ctrl+K)">
-        ⚡ Recherche rapide <kbd>Ctrl+K</kbd>
+      <button type="button" id="btnSpotlightSearch" class="btn btn-cyan" title="Recherche rapide (Ctrl+K) et Archives OSINT (H)">
+        🔎 Recherche & Archives <kbd>Ctrl+K</kbd>
       </button>
       <button type="button" id="btnMorningBrief" class="btn btn-emerald" title="Briefing express du matin">
         ☀️ Briefing
       </button>
-      <button type="button" id="btnSearchArchives" class="btn btn-secondary" title="Recherche et Archives (Raccourci H)">
-        🔎 Archives <kbd>H</kbd>
-      </button>
-      <button type="button" id="btnHelpGuide" class="btn btn-cyan" title="Mode d'emploi complet, Ollama et fonctionnement en local">
-        ❓ Aide
-      </button>
       <div class="settings-menu-wrap" id="settingsMenuWrap">
-        <button type="button" id="btnSettingsMenu" class="btn btn-secondary" aria-haspopup="menu" aria-expanded="false" aria-controls="settingsDropdownMenu" title="Ouvrir les paramètres et outils secondaires (Partager, Sync JSON, Ollama, Windows, Plein écran, Déconnexion)">
+        <button type="button" id="btnSettingsMenu" class="btn btn-secondary" aria-haspopup="menu" aria-expanded="false" aria-controls="settingsDropdownMenu" title="Ouvrir les paramètres, l'aide et les outils secondaires">
           ⚙️ Paramètres ▾
         </button>
         <div id="settingsDropdownMenu" class="settings-dropdown" role="menu" aria-label="Paramètres BegiBerde" hidden>
@@ -90,6 +84,10 @@
           </button>
           <button type="button" id="btnPwaInstall" class="settings-dropdown-item" role="menuitem" hidden title="Installer BegiBerde en application sur cet appareil">
             ⬇ Installer PWA
+          </button>
+          <div class="settings-dropdown-sep" role="separator"></div>
+          <button type="button" id="btnHelpGuide" class="settings-dropdown-item" role="menuitem" title="Mode d'emploi complet, Ollama et fonctionnement en local">
+            ❓ Aide & mode d'emploi
           </button>
           <button type="button" id="btnShortcutsHelp" class="settings-dropdown-item" role="menuitem" title="Afficher les raccourcis clavier">
             ⌨️ Raccourcis clavier
@@ -185,7 +183,6 @@
         <input type="date" id="filterDateEnd" title="Date de fin pour la cartographie et les flux affichés.">
       </div>
       <div class="filter-actions">
-        <button type="button" id="btnZoomGeo" class="btn btn-xs btn-cyan" title="Centrer la carte (Z)">🎯 Focus <kbd>Z</kbd></button>
         <button type="button" id="btnResetFilters" class="btn btn-xs btn-secondary" title="Réinitialiser tous les filtres et revenir aux 15 derniers jours (R)">↺ Reset <kbd>R</kbd></button>
       </div>
     </div>
@@ -199,7 +196,6 @@
 
       <!-- Barre flottante carte -->
       <div class="map-overlay-top">
-        <span id="mapEngineBadge" class="map-pill">Fond : Obsidienne Sombre</span>
         <span id="mapCounterBadge" class="map-pill">0 événement affiché</span>
 
         <!-- Menu déroulant Fond de carte avec aperçus cliquables -->
@@ -210,34 +206,31 @@
           <div id="basemapDropdownMenu" class="basemap-dropdown" role="menu" aria-label="Choisir un fond de carte" hidden></div>
         </div>
 
-        <!-- Panneau Personnaliser carte (appliqué directement sur le fond sélectionné) -->
+        <!-- Panneau Affichage unique (couches, légende et personnalisation du fond) -->
         <div class="map-dropdown-wrap" id="customizeMapWrap">
-          <button type="button" id="btnCustomizeMap" class="map-pill map-pill-btn map-pill-customize" aria-expanded="false" aria-controls="mapCustomizePanel" title="Personnaliser le rendu sur le fond de carte sélectionné">
-            🎨 Personnaliser carte
+          <button type="button" id="btnCustomizeMap" class="map-pill map-pill-btn map-pill-customize" aria-expanded="false" aria-controls="mapCustomizePanel" title="Affichage carte : contours, légende, heatmap et personnalisation du fond">
+            🎨 Affichage ▾
           </button>
         </div>
 
         <button type="button" id="btnZoomOutMap" class="map-pill map-pill-btn" title="Dézoomer / Réduire la carte (Touche -)">➖ Réduire</button>
         <button type="button" id="btnZoomInMap" class="map-pill map-pill-btn" title="Zoomer / Agrandir la carte (Touche +)">➕ Agrandir</button>
-        <button type="button" id="btnRecenterSector" class="map-pill map-pill-btn map-pill-recenter" title="Recentrer la carte sur le secteur sélectionné (Département, Région, Pays ou France — Touche Z)">🎯 Recentrer</button>
-        <button type="button" id="btnCenterFrance" class="map-pill map-pill-btn" title="Recentrer sur la France entière">🇫🇷 France</button>
-        <button type="button" id="btnToggleContours" class="map-pill map-pill-btn active-contours" title="Afficher / masquer les contours des pays, régions et départements">🗺️ Contours</button>
+        <button type="button" id="btnRecenterSector" class="map-pill map-pill-btn map-pill-recenter" title="Recentrer la carte sur le secteur sélectionné, ou sur la France entière si aucun filtre (Touche Z)">🎯 Recentrer <kbd>Z</kbd></button>
         <button type="button" id="btnToggleMapFocus" class="map-pill map-pill-btn" title="Basculer taille carte (M)">⇄ Mode carte (M)</button>
-        <button type="button" id="btnToggleHeatmap" class="map-pill map-pill-btn ops-only" hidden title="Carte de chaleur des risques (Ops)">🔥 Heatmap</button>
         <button type="button" id="btnExportMapOps" class="map-pill map-pill-btn map-pill-ops ops-only" hidden title="Exporter la carte vers un document au choix (PNG, PDF, Word, GeoJSON, CSV)">🗺️ Exporter la carte</button>
       </div>
 
-      <!-- Panneau flottant de personnalisation en direct sur le fond sélectionné -->
-      <aside id="mapCustomizePanel" class="map-customize-panel" aria-label="Personnaliser le fond de carte sélectionné" hidden></aside>
+      <!-- Panneau flottant unique Affichage (couches, légende et personnalisation du fond) -->
+      <aside id="mapCustomizePanel" class="map-customize-panel" aria-label="Affichage, légende et personnalisation de la carte" hidden></aside>
 
       <!-- Garantie éthique carte -->
       <div class="map-ethics-note">
         🛡️ Sources ouvertes uniquement — Aucune position temps réel des forces de l'ordre ou des secours n'est collectée ni affichée.
       </div>
 
-      <!-- Légende repliable -->
-      <aside id="mapLegend" class="map-legend">
-        <button type="button" id="toggleLegendBtn" class="legend-toggle">Légende ▾</button>
+      <!-- Légende masquée par défaut (accessible dans le menu Affichage) -->
+      <aside id="mapLegend" class="map-legend" hidden>
+        <button type="button" id="toggleLegendBtn" class="legend-toggle">Légende ✕</button>
         <div id="legendBody" class="legend-body">
           <div class="legend-row"><span class="swatch swatch-orange"></span> Atteintes au climat</div>
           <div class="legend-row"><span class="swatch swatch-emerald"></span> Initiatives positives</div>
@@ -301,15 +294,15 @@
   <!-- Scripts Leaflet + MarkerCluster (avec miroirs automatiques jsDelivr) + modules BegiBerde -->
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';document.head.appendChild(s);"></script>
   <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js';document.head.appendChild(s);"></script>
-  <script src="config.js?v=1.5.1"></script>
-  <script src="safety_guard.js?v=1.5.1"></script>
-  <script src="ollama_writer.js?v=1.5.1"></script>
-  <script src="auth.js?v=1.5.1"></script>
-  <script src="ops_tools.js?v=1.5.1"></script>
-  <script src="dossiers.js?v=1.5.1"></script>
-  <script src="newsletter.js?v=1.5.1"></script>
-  <script src="search.js?v=1.5.1"></script>
-  <script src="idees_recues.js?v=1.5.1"></script>
-  <script src="app.js?v=1.5.1"></script>
+  <script src="config.js?v=1.5.2"></script>
+  <script src="safety_guard.js?v=1.5.2"></script>
+  <script src="ollama_writer.js?v=1.5.2"></script>
+  <script src="auth.js?v=1.5.2"></script>
+  <script src="ops_tools.js?v=1.5.2"></script>
+  <script src="dossiers.js?v=1.5.2"></script>
+  <script src="newsletter.js?v=1.5.2"></script>
+  <script src="search.js?v=1.5.2"></script>
+  <script src="idees_recues.js?v=1.5.2"></script>
+  <script src="app.js?v=1.5.2"></script>
 </body>
 </html>

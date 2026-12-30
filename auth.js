@@ -377,7 +377,7 @@ window.BegiAuth = (() => {
           <div class="form-group">
             <label for="loginPassword">Mot de passe</label>
             <input type="password" id="loginPassword" autocomplete="current-password" placeholder="••••••••">
-            <small class="muted">Le modérateur habilité (${cfg.moderatorEmail}) est dispensé d'inscription.</small>
+            <small class="muted">${cfg.edition === "operationnel" ? "Accès réservé aux comptes habilités et au modérateur." : "Connectez-vous ou créez un compte gratuit dans l'onglet Inscription."}</small>
           </div>
           <button type="submit" class="btn btn-primary btn-block">Accéder à BegiBerde</button>
         </form>

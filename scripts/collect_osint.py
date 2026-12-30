@@ -33,6 +33,7 @@ import time
 import urllib.error
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 from typing import Any
 
@@ -581,10 +582,207 @@ RSS_FEEDS: list[dict[str, Any]] = [
         ],
     },
 
+    # --- VIGILANCES OFFICIELLES FRANCE UNIQUEMENT (VIGICRUES, MÉTÉO DES FORÊTS / INCENDIES, VIGIEAU) ---
+    {
+        "id": "rss-vigicrues-fr",
+        "name": "Vigicrues & Crues — Vigilance Inondations (France)",
+        "category": "atteintes",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 16,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (46.603, 1.888),
+        "urls": [
+            "https://news.google.com/rss/search?q=(Vigicrues+OR+%22vigilance+crues%22+OR+%22crue+majeure%22+OR+%22alerte+inondation%22)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+            "https://news.google.com/rss/search?q=site:vigicrues.gouv.fr+when:30d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-vigie-incendies-fr",
+        "name": "Météo des Forêts & Vigie-Incendies — Feux de Forêt (France)",
+        "category": "atteintes",
+        "domain": "flore",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 16,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (44.000, 2.500),
+        "urls": [
+            "https://news.google.com/rss/search?q=(%22M%C3%A9t%C3%A9o+des+for%C3%AAts%22+OR+%22feux+de+for%C3%AAt%22+OR+%22incendie+de+for%C3%AAt%22+OR+%22risque+incendie%22)+(France+OR+ONF+OR+%22M%C3%A9t%C3%A9o-France%22)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+            "https://news.google.com/rss/search?q=(feux-foret.gouv.fr+OR+%22vigilance+feux+de+for%C3%AAt%22)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-vigieau-secheresse-fr",
+        "name": "VigiEau & Sécheresse — Restrictions d'Eau (France)",
+        "category": "atteintes",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 12,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (46.603, 1.888),
+        "urls": [
+            "https://news.google.com/rss/search?q=(VigiEau+OR+%22arr%C3%AAt%C3%A9+s%C3%A9cheresse%22+OR+%22nappes+phr%C3%A9atiques%22+OR+%22restriction+d%27eau%22)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+
+    # --- MÉDIAS, BLOGS & ASSOCIATIONS SPÉCIALISÉS ÉCOLOGIE / BIODIVERSITÉ ---
+    {
+        "id": "rss-reporterre",
+        "name": "Reporterre — Le média de l'écologie",
+        "category": "atteintes",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 12,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Paris (75)"},
+        "coords": (48.856, 2.352),
+        "urls": [
+            "https://reporterre.net/spip.php?page=backend",
+            "https://news.google.com/rss/search?q=site:reporterre.net+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-natura-sciences",
+        "name": "Natura Sciences — Écologie & Climat",
+        "category": "initiatives",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Paris (75)"},
+        "coords": (48.860, 2.350),
+        "urls": [
+            "https://www.natura-sciences.com/feed",
+            "https://news.google.com/rss/search?q=site:natura-sciences.com+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-goodplanet",
+        "name": "GoodPlanet Mag' — Biodiversité & Solutions",
+        "category": "initiatives",
+        "domain": "faune",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Paris (75)"},
+        "coords": (48.858, 2.238),
+        "urls": [
+            "https://www.goodplanet.info/feed/",
+            "https://news.google.com/rss/search?q=site:goodplanet.info+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-connaissance-energies",
+        "name": "Connaissance des Énergies — Transition & Climat",
+        "category": "initiatives",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Paris (75)"},
+        "coords": (48.870, 2.310),
+        "urls": [
+            "https://www.connaissancedesenergies.org/rss.xml",
+            "https://news.google.com/rss/search?q=site:connaissancedesenergies.org+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-lareleve-peste",
+        "name": "La Relève et La Peste — Écologie & Vivant",
+        "category": "atteintes",
+        "domain": "faune",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Paris (75)"},
+        "coords": (48.865, 2.360),
+        "urls": [
+            "https://lareleveetlapeste.fr/feed/",
+            "https://news.google.com/rss/search?q=site:lareleveetlapeste.fr+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-geo-env",
+        "name": "GEO — Environnement & Faune Sauvage",
+        "category": "atteintes",
+        "domain": "faune",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Hauts-de-Seine (92)"},
+        "coords": (48.884, 2.269),
+        "urls": [
+            "https://www.geo.fr/environnement/rss",
+            "https://news.google.com/rss/search?q=site:geo.fr/environnement+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-lpo-fne-aspas",
+        "name": "Associations Biodiversité France — LPO, FNE, ASPAS & Surfrider",
+        "category": "initiatives",
+        "domain": "faune",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 14,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Nouvelle-Aquitaine", "departement": "Charente-Maritime (17)"},
+        "coords": (45.942, -0.960),
+        "urls": [
+            "https://news.google.com/rss/search?q=(site:lpo.fr+OR+site:fne.asso.fr+OR+site:aspas-nature.org+OR+site:surfrider.eu+OR+site:reseauactionclimat.org)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+            "https://fne.asso.fr/rss.xml",
+        ],
+    },
+    {
+        "id": "rss-onf-forets",
+        "name": "ONF — Forêts, Sylviculture & Biodiversité (France)",
+        "category": "initiatives",
+        "domain": "flore",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "France", "region": "Île-de-France", "departement": "Val-de-Marne (94)"},
+        "coords": (48.804, 2.437),
+        "urls": [
+            "https://news.google.com/rss/search?q=(site:onf.fr+OR+%22Office+national+des+for%C3%AAts%22)+for%C3%AAt+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-euractiv-env",
+        "name": "Euractiv France — Politiques Environnement & Énergie UE",
+        "category": "atteintes",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 10,
+        "geo": {"continent": "Europe", "pays": "Belgique", "region": "", "departement": ""},
+        "coords": (50.846, 4.358),
+        "urls": [
+            "https://www.euractiv.fr/sections/energie-environnement/feed/",
+            "https://news.google.com/rss/search?q=site:euractiv.fr+(climat+OR+environnement+OR+biodiversit%C3%A9+OR+%C3%A9nergie)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-nasa-earth",
+        "name": "NASA Earth Observatory — Climat & Terre (International)",
+        "category": "initiatives",
+        "domain": "ecosystemes",
+        "lang": "en",
+        "grade": "A",
+        "limit": 8,
+        "geo": {"continent": "Amérique du Nord", "pays": "États-Unis", "region": "", "departement": ""},
+        "coords": (38.992, -76.852),
+        "urls": [
+            "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+            "https://news.google.com/rss/search?q=site:earthobservatory.nasa.gov+when:15d&hl=en&gl=US&ceid=US:en",
+        ],
+    },
+
     # --- ÉDITION OPÉRATIONNELLE UNIQUEMENT (PRESSE OUVERTE, FILTRÉE ARTICLE 3) ---
     {
         "id": "rss-gnews-ops-activisme",
-        "name": "Presse Ouverte France — Sabotages, ZAD & Actions Directes (Ops)",
+        "name": "Presse Ouverte France — ZAD, Blocages & Actions Directes (Ops)",
         "category": "activisme",
         "domain": "ecosystemes",
         "lang": "fr",
@@ -594,6 +792,48 @@ RSS_FEEDS: list[dict[str, Any]] = [
         "coords": (46.603, 1.888),
         "urls": [
             "https://news.google.com/rss/search?q=(sabotage+OR+ZAD+OR+%22action+directe%22+OR+d%C3%A9gradation+OR+blocage+OR+intrusion)+(environnement+OR+m%C3%A9gabassine+OR+autoroute+OR+cimenterie+OR+barrage+OR+for%C3%AAt+OR+%22site+industriel%22+OR+agricole)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-gnews-ops-sabotages",
+        "name": "Presse Ouverte France — Sabotages & Dégradations d'Infrastructures (Ops)",
+        "category": "activisme",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "B",
+        "limit": 18,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (46.603, 1.888),
+        "urls": [
+            "https://news.google.com/rss/search?q=(sabotage+OR+%22incendie+volontaire%22+OR+%22d%C3%A9gradation+volontaire%22)+(pyl%C3%B4ne+OR+antenne+OR+chantier+OR+carri%C3%A8re+OR+usine+OR+bassin+OR+r%C3%A9seau+%C3%A9lectrique+OR+engins)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-gnews-ops-penal-env",
+        "name": "Veille Pénale Environnementale — Braconnage, Trafics & OFB/Douanes (Ops)",
+        "category": "activisme",
+        "domain": "faune",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 18,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (46.603, 1.888),
+        "urls": [
+            "https://news.google.com/rss/search?q=(braconnage+OR+%22trafic+d%27esp%C3%A8ces%22+OR+%22d%C3%A9p%C3%B4t+sauvage%22+OR+%22pollution+ill%C3%A9gale%22+OR+%22d%C3%A9lit+environnemental%22)+(OFB+OR+douanes+OR+parquet+OR+tribunal+OR+gendarmerie+OR+condamn%C3%A9)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
+        ],
+    },
+    {
+        "id": "rss-gnews-ops-industriel",
+        "name": "Risques Industriels & Pollutions Majeures — SEVESO / ICPE / CEDRE (Ops)",
+        "category": "activisme",
+        "domain": "ecosystemes",
+        "lang": "fr",
+        "grade": "A",
+        "limit": 16,
+        "geo": {"continent": "Europe", "pays": "France", "region": "", "departement": ""},
+        "coords": (46.603, 1.888),
+        "urls": [
+            "https://news.google.com/rss/search?q=(SEVESO+OR+ICPE+OR+%22pollution+chimique%22+OR+%22pollution+aux+hydrocarbures%22+OR+%22fuite+toxique%22+OR+%22accident+industriel%22)+France+when:15d&hl=fr&gl=FR&ceid=FR:fr",
         ],
     },
 ]
@@ -921,6 +1161,15 @@ def fetch_with_backoff(url: str, max_retries: int = 3, timeout: int = 12, strong
     return None, latency_ms, last_err
 
 
+def is_valid_rss_xml(raw_xml: bytes) -> bool:
+    try:
+        root = ET.fromstring(raw_xml)
+    except ET.ParseError:
+        return False
+    tag = (root.tag or "").lower()
+    return any(tok in tag for tok in ("rss", "feed", "rdf"))
+
+
 def parse_rss_items(raw_xml: bytes, feed: dict[str, Any], cutoff_date: dt.date) -> list[dict[str, Any]]:
     items: list[dict[str, Any]] = []
     try:
@@ -1044,145 +1293,205 @@ def parse_rss_items(raw_xml: bytes, feed: dict[str, Any], cutoff_date: dt.date) 
     return items
 
 
+def _process_single_feed(
+    feed: dict[str, Any],
+    prev: dict[str, Any],
+    now: dt.datetime,
+    cutoff_date: dt.date,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    fid = feed["id"]
+    cooldown_until = prev.get("cooldown_until")
+    retry_after = prev.get("retry_after")
+    prev_fails = int(prev.get("consecutive_failures", 0))
+
+    if cooldown_until:
+        try:
+            cd_dt = dt.datetime.strptime(cooldown_until, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+            if now < cd_dt:
+                return [], [], {
+                    **prev,
+                    "status": "paused_until_tomorrow",
+                    "note": f"3 tentatives forcées (toutes les {RETRY_INTERVAL_HOURS}h) échouées — nouvelle tentative prévue le lendemain ({cooldown_until}).",
+                }
+            prev_fails = 0
+        except ValueError:
+            pass
+
+    if retry_after and prev_fails > 0:
+        try:
+            ra_dt = dt.datetime.strptime(retry_after, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
+            if now < ra_dt:
+                return [], [], {
+                    **prev,
+                    "status": "retry_scheduled",
+                    "note": f"Tentative forcée {prev_fails}/{MAX_FORCED_RETRIES} programmée à {retry_after} (intervalle {RETRY_INTERVAL_HOURS}h).",
+                }
+        except ValueError:
+            pass
+
+    fetched_items: list[dict[str, Any]] = []
+    used_url = feed["urls"][0]
+    status = "error"
+    latency_ms = 0
+    last_err = ""
+    reachable_empty = False
+
+    # Bascule miroir immédiate : on ajoute d'emblée le relais Google News de domaine en secours ultime
+    is_strong_force = prev_fails >= 1
+    candidate_urls = list(feed["urls"])
+    dom_match = re.match(r"https?://(?:www\.)?([^/]+)", feed["urls"][0])
+    if dom_match and "news.google.com" not in dom_match.group(1):
+        dom = dom_match.group(1)
+        lang = feed.get("lang", "fr")
+        if lang == "en":
+            mirror = f"https://news.google.com/rss/search?q=site:{dom}+(climate+OR+environment+OR+biodiversity)+when:14d&hl=en&gl=US&ceid=US:en"
+        else:
+            mirror = f"https://news.google.com/rss/search?q=site:{dom}+(climat+OR+environnement+OR+biodiversit%C3%A9)+when:14d&hl=fr&gl=FR&ceid=FR:fr"
+        if mirror not in candidate_urls:
+            candidate_urls.append(mirror)
+
+    for idx, candidate_url in enumerate(candidate_urls):
+        body, latency_ms, err = fetch_with_backoff(candidate_url, strong_force=is_strong_force)
+        if body and is_valid_rss_xml(body):
+            parsed = parse_rss_items(body, feed, cutoff_date)
+            if parsed:
+                fetched_items = parsed
+                used_url = candidate_url
+                status = "ok" if idx == 0 else "fallback"
+                break
+            reachable_empty = True
+            used_url = candidate_url
+            last_err = f"Flux sain (0 nouvel article dans les {RETENTION_DAYS} derniers jours)"
+        else:
+            last_err = err or "Réponse XML/RSS invalide"
+
+    pub_items: list[dict[str, Any]] = []
+    ops_items: list[dict[str, Any]] = []
+
+    if fetched_items:
+        for item in fetched_items:
+            if item["category"] == "activisme":
+                ops_items.append(item)
+            else:
+                pub_items.append(item)
+        return pub_items, ops_items, {
+            "id": fid,
+            "name": feed["name"],
+            "primary_url": feed["urls"][0],
+            "active_url": used_url,
+            "status": status,
+            "consecutive_failures": 0,
+            "retry_after": None,
+            "latency_ms": latency_ms,
+            "last_success": utc_now_iso(),
+            "cooldown_until": None,
+            "items_fetched": len(fetched_items),
+            "note": "Bascule automatique sur miroir réussie." if status == "fallback" else "Nominal",
+        }
+
+    # Ne pas compter comme une panne un flux parfaitement joignable mais calme sur 15 jours
+    if reachable_empty:
+        return [], [], {
+            "id": fid,
+            "name": feed["name"],
+            "primary_url": feed["urls"][0],
+            "active_url": used_url,
+            "status": "ok",
+            "consecutive_failures": 0,
+            "retry_after": None,
+            "latency_ms": latency_ms,
+            "last_success": utc_now_iso(),
+            "cooldown_until": None,
+            "items_fetched": 0,
+            "note": last_err,
+        }
+
+    fails = prev_fails + 1
+    cd_str = None
+    ra_str = None
+    if fails <= MAX_FORCED_RETRIES:
+        ra_str = (now + dt.timedelta(hours=RETRY_INTERVAL_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        final_status = "retry_scheduled"
+        note = f"Échec ({last_err[:80]}) — tentative forcée {fails}/{MAX_FORCED_RETRIES} dans {RETRY_INTERVAL_HOURS}h ({ra_str})."
+    elif fails == MAX_FORCED_RETRIES + 1:
+        ra_str = (now + dt.timedelta(hours=RETRY_INTERVAL_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
+        final_status = "strong_retry_scheduled"
+        note = f"3 tentatives échouées — forçage renforcé + relais miroir programmé dans {RETRY_INTERVAL_HOURS}h ({ra_str})."
+    else:
+        tomorrow = (now + dt.timedelta(days=1)).replace(hour=6, minute=0, second=0, microsecond=0)
+        cd_str = tomorrow.strftime("%Y-%m-%dT%H:%M:%SZ")
+        final_status = "paused_until_tomorrow"
+        note = f"Échec après forçage renforcé ({last_err[:70]}) — reprise automatique le lendemain ({cd_str})."
+
+    return [], [], {
+        "id": fid,
+        "name": feed["name"],
+        "primary_url": feed["urls"][0],
+        "active_url": used_url,
+        "status": final_status,
+        "consecutive_failures": fails,
+        "retry_after": ra_str,
+        "latency_ms": latency_ms,
+        "last_success": prev.get("last_success"),
+        "cooldown_until": cd_str,
+        "items_fetched": 0,
+        "note": note,
+    }
+
+
 def collect_rss_with_self_healing() -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
     prev_health = load_json(DATA_DIR / "rss_health.json", {"feeds": []})
     prev_by_id = {f["id"]: f for f in prev_health.get("feeds", [])}
 
     public_collected: list[dict[str, Any]] = []
     ops_collected: list[dict[str, Any]] = []
-    health_entries: list[dict[str, Any]] = []
 
     now = utc_now()
     cutoff_date = (now - dt.timedelta(days=RETENTION_DAYS)).date()
     all_feeds = list(RSS_FEEDS) + load_custom_ops_feeds()
+    results_by_id: dict[str, tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]] = {}
 
+    # Collecte parallèle (8 workers) pour une stabilité et une vitesse optimales
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        future_map = {
+            pool.submit(_process_single_feed, feed, prev_by_id.get(feed["id"], {}), now, cutoff_date): feed["id"]
+            for feed in all_feeds
+        }
+        for fut in as_completed(future_map):
+            fid = future_map[fut]
+            try:
+                results_by_id[fid] = fut.result()
+            except Exception as exc:
+                results_by_id[fid] = ([], [], {
+                    "id": fid,
+                    "name": fid,
+                    "primary_url": "",
+                    "active_url": "",
+                    "status": "retry_scheduled",
+                    "consecutive_failures": 1,
+                    "retry_after": (now + dt.timedelta(hours=RETRY_INTERVAL_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                    "latency_ms": 0,
+                    "last_success": prev_by_id.get(fid, {}).get("last_success"),
+                    "cooldown_until": None,
+                    "items_fetched": 0,
+                    "note": f"Exception collecteur : {str(exc)[:80]}",
+                })
+
+    health_entries: list[dict[str, Any]] = []
     for feed in all_feeds:
-        fid = feed["id"]
-        prev = prev_by_id.get(fid, {})
-        cooldown_until = prev.get("cooldown_until")
-        retry_after = prev.get("retry_after")
-        prev_fails = int(prev.get("consecutive_failures", 0))
-
-        # Si le flux est en pause jusqu'au lendemain (après 3 tentatives forcées toutes les 2h)
-        if cooldown_until:
-            try:
-                cd_dt = dt.datetime.strptime(cooldown_until, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
-                if now < cd_dt:
-                    health_entries.append({
-                        **prev,
-                        "status": "paused_until_tomorrow",
-                        "note": f"3 tentatives forcées (toutes les {RETRY_INTERVAL_HOURS}h) échouées — nouvelle tentative prévue le lendemain ({cooldown_until}).",
-                    })
-                    continue
-                # Le lendemain est arrivé : on remet le compteur à 0 pour retenter proprement
-                prev_fails = 0
-            except ValueError:
-                pass
-
-        # Si une tentative forcée est planifiée dans 2h et que le délai n'est pas encore écoulé
-        if retry_after and prev_fails > 0:
-            try:
-                ra_dt = dt.datetime.strptime(retry_after, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=dt.timezone.utc)
-                if now < ra_dt:
-                    health_entries.append({
-                        **prev,
-                        "status": "retry_scheduled",
-                        "note": f"Tentative forcée {prev_fails}/{MAX_FORCED_RETRIES} programmée à {retry_after} (intervalle {RETRY_INTERVAL_HOURS}h).",
-                    })
-                    continue
-            except ValueError:
-                pass
-
-        fetched_items: list[dict[str, Any]] = []
-        used_url = feed["urls"][0]
-        status = "error"
-        latency_ms = 0
-        last_err = ""
-
-        # Mode de forçage renforcé si le flux a déjà échoué 3 fois (tentative solide + relais Google News domaine)
-        is_strong_force = prev_fails >= MAX_FORCED_RETRIES
-        candidate_urls = list(feed["urls"])
-        if is_strong_force:
-            dom_match = re.match(r"https?://(?:www\.)?([^/]+)", feed["urls"][0])
-            if dom_match and "news.google.com" not in dom_match.group(1):
-                dom = dom_match.group(1)
-                candidate_urls.append(
-                    f"https://news.google.com/rss/search?q=site:{dom}+(climat+OR+environnement+OR+biodiversit%C3%A9)+when:14d&hl=fr&gl=FR&ceid=FR:fr"
-                )
-
-        for idx, candidate_url in enumerate(candidate_urls):
-            body, latency_ms, err = fetch_with_backoff(candidate_url, strong_force=is_strong_force)
-            if body:
-                parsed = parse_rss_items(body, feed, cutoff_date)
-                if parsed:
-                    fetched_items = parsed
-                    used_url = candidate_url
-                    status = "ok" if idx == 0 else "fallback"
-                    break
-                last_err = f"Flux accessible mais 0 article dans les {RETENTION_DAYS} derniers jours"
-            else:
-                last_err = err
-
-        if fetched_items:
-            for item in fetched_items:
-                if item["category"] == "activisme":
-                    ops_collected.append(item)
-                else:
-                    public_collected.append(item)
-            health_entries.append({
-                "id": fid,
-                "name": feed["name"],
-                "primary_url": feed["urls"][0],
-                "active_url": used_url,
-                "status": status,
-                "consecutive_failures": 0,
-                "retry_after": None,
-                "latency_ms": latency_ms,
-                "last_success": utc_now_iso(),
-                "cooldown_until": None,
-                "items_fetched": len(fetched_items),
-                "note": "Bascule automatique sur miroir réussie." if status == "fallback" else "Nominal",
-            })
-        else:
-            fails = prev_fails + 1
-            cd_str = None
-            ra_str = None
-            if fails <= MAX_FORCED_RETRIES:
-                ra_str = (now + dt.timedelta(hours=RETRY_INTERVAL_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-                final_status = "retry_scheduled"
-                note = f"Échec ({last_err[:80]}) — tentative forcée {fails}/{MAX_FORCED_RETRIES} dans {RETRY_INTERVAL_HOURS}h ({ra_str})."
-            elif fails == MAX_FORCED_RETRIES + 1:
-                ra_str = (now + dt.timedelta(hours=RETRY_INTERVAL_HOURS)).strftime("%Y-%m-%dT%H:%M:%SZ")
-                final_status = "strong_retry_scheduled"
-                note = f"3 tentatives échouées — forçage renforcé + relais miroir programmé dans {RETRY_INTERVAL_HOURS}h ({ra_str})."
-            else:
-                tomorrow = (now + dt.timedelta(days=1)).replace(hour=6, minute=0, second=0, microsecond=0)
-                cd_str = tomorrow.strftime("%Y-%m-%dT%H:%M:%SZ")
-                final_status = "paused_until_tomorrow"
-                note = f"Échec après forçage renforcé ({last_err[:70]}) — reprise automatique le lendemain ({cd_str})."
-            health_entries.append({
-                "id": fid,
-                "name": feed["name"],
-                "primary_url": feed["urls"][0],
-                "active_url": used_url,
-                "status": final_status,
-                "consecutive_failures": fails,
-                "retry_after": ra_str,
-                "latency_ms": latency_ms,
-                "last_success": prev.get("last_success"),
-                "cooldown_until": cd_str,
-                "items_fetched": 0,
-                "note": note,
-            })
+        pub, ops, h = results_by_id[feed["id"]]
+        public_collected.extend(pub)
+        ops_collected.extend(ops)
+        health_entries.append(h)
 
     summary = {
         "total_feeds": len(health_entries),
         "healthy": sum(1 for f in health_entries if f["status"] == "ok"),
         "fallback_active": sum(1 for f in health_entries if f["status"] == "fallback"),
-        "retry_scheduled": sum(1 for f in health_entries if f["status"] == "retry_scheduled"),
+        "retry_scheduled": sum(1 for f in health_entries if f["status"] in ("retry_scheduled", "strong_retry_scheduled")),
         "paused_cooldown": sum(1 for f in health_entries if f["status"] in ("paused_cooldown", "paused_until_tomorrow")),
         "retention_days": RETENTION_DAYS,
-        "retry_policy": f"{MAX_FORCED_RETRIES} tentatives forcées toutes les {RETRY_INTERVAL_HOURS}h, puis reprise le lendemain",
+        "retry_policy": f"Collecte parallèle (8 workers) + bascule miroir immédiate + {MAX_FORCED_RETRIES} tentatives toutes les {RETRY_INTERVAL_HOURS}h",
     }
     health_payload = {
         "generated_at": utc_now_iso(),
@@ -1325,7 +1634,7 @@ def update_archives(public_items: list[dict[str, Any]], ops_items: list[dict[str
             "tags": it.get("tags", []),
         }
 
-    records = sorted(by_id.values(), key=lambda x: x.get("date", ""), reverse=True)[:1500]
+    records = sorted(by_id.values(), key=lambda x: x.get("date", ""), reverse=True)[:5000]
     save_json(arch_path, {"generated_at": utc_now_iso(), "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)", "records": records})
 
 
@@ -1344,7 +1653,7 @@ def main() -> int:
 
     pub_path = DATA_DIR / "veille_data.json"
     pub_cur = load_json(pub_path, {"generated_at": utc_now_iso(), "edition": "citoyen", "items": []})
-    pub_merged = merge_and_purge_15d(pub_cur.get("items", []), pub_new, max_items=350)
+    pub_merged = merge_and_purge_15d(pub_cur.get("items", []), pub_new, max_items=500)
     pub_payload = {
         "generated_at": utc_now_iso(),
         "edition": "citoyen",
@@ -1356,7 +1665,7 @@ def main() -> int:
 
     ops_path = DATA_DIR / "veille_ops.json"
     ops_cur = load_json(ops_path, {"generated_at": utc_now_iso(), "edition": "operationnel", "items": []})
-    ops_merged = merge_and_purge_15d(ops_cur.get("items", []), ops_new, max_items=120)
+    ops_merged = merge_and_purge_15d(ops_cur.get("items", []), ops_new, max_items=150)
     ops_payload = {
         "generated_at": utc_now_iso(),
         "edition": "operationnel",

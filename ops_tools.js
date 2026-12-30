@@ -708,12 +708,16 @@ window.BegiOpsTools = (() => {
       <div class="modal-card" style="max-width:620px;">
         <div class="modal-header">
           <div>
-            <span class="badge badge-cyan">RECHERCHE INSTANTANÉE • CTRL+K</span>
-            <h2>Accès rapide : ville, département ou mot-clé</h2>
+            <span class="badge badge-cyan">RECHERCHE & ARCHIVES • CTRL+K / H</span>
+            <h2>Recherche rapide : ville, département ou mot-clé</h2>
           </div>
           <button type="button" class="btn-icon" id="closeSpotBtn">✕</button>
         </div>
         <div class="modal-body">
+          <div class="btn-row" style="margin-top:0;margin-bottom:10px;">
+            <button type="button" class="btn btn-sm btn-cyan" disabled aria-current="page">⚡ Recherche rapide <kbd>Ctrl+K</kbd></button>
+            <button type="button" id="spotSwitchToArchivesBtn" class="btn btn-sm btn-secondary">📚 Archives complètes <kbd>H</kbd></button>
+          </div>
           <div class="inline-form">
             <input type="text" id="spotlightInput" placeholder="Tapez 64, Bayonne, Nive, sabotage, GIEC..." autofocus>
             <button type="button" id="spotlightVoiceBtn" class="btn btn-secondary" title="Dicter à la voix">🎙️</button>
@@ -726,6 +730,11 @@ window.BegiOpsTools = (() => {
     const close = () => modal.remove();
     modal.querySelector("#closeSpotBtn").addEventListener("click", close);
     modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+    modal.querySelector("#spotSwitchToArchivesBtn")?.addEventListener("click", () => {
+      close();
+      const ed = window.BegiAuth?.getCurrentUser?.()?.edition || window.BEGIBERDE_CONFIG?.edition || "citoyen";
+      window.BegiSearch?.openModal(ed);
+    });
 
     const input = modal.querySelector("#spotlightInput");
     const resEl = modal.querySelector("#spotlightResults");

@@ -184,18 +184,31 @@ window.BegiDossiers = (() => {
         ${active ? `
           <div class="dossier-editor card">
             <div class="section-header-row">
-              <h4>${escapeHtml(active.title)}</h4>
-              <span class="muted small">Créé le ${escapeHtml(active.createdAt)}</span>
+              <div>
+                <h4 style="margin:0;">${escapeHtml(active.title)}</h4>
+                <span class="muted small">Créé le ${escapeHtml(active.createdAt)}</span>
+              </div>
+              <div class="btn-row" style="margin-top:0;">
+                <button type="button" id="renameDossierBtn" class="btn btn-xs btn-secondary" title="Renommer ce dossier">✏️ Renommer</button>
+                <button type="button" id="deleteDossierBtn" class="btn btn-xs btn-secondary danger-text" title="Supprimer ce dossier">🗑️ Suppr.</button>
+              </div>
             </div>
-            <label for="dossierNotesInput" class="small muted">Notes privées (contrôlées par safety_guard.js) :</label>
+            <div class="section-header-row" style="margin-top:6px;">
+              <label for="dossierNotesInput" class="small muted">Notes privées (contrôlées par safety_guard.js) :</label>
+              <span id="dossierAutoSaveBadge" class="small muted">✓ Sauvegarde auto</span>
+            </div>
             <textarea id="dossierNotesInput" rows="4">${escapeHtml(active.notes || "")}</textarea>
             <div class="btn-row">
-              <button type="button" id="draftDossierOllamaBtn" class="btn btn-sm btn-emerald" title="Rédiger automatiquement un rapport sourcé via Ollama (Llama 3)">🤖 Rédiger rapport (Ollama)</button>
-              <button type="button" id="saveDossierNotesBtn" class="btn btn-sm btn-primary">Enregistrer les notes</button>
-              <button type="button" id="speakDossierReportBtn" class="btn btn-sm btn-cyan" title="Lire ce dossier et ses fiches à voix haute">🔊 Lire le rapport</button>
+              <button type="button" id="draftDossierOllamaBtn" class="btn btn-sm btn-emerald" title="Rédiger automatiquement un rapport sourcé via Ollama (Llama 3)">🤖 Rédiger rapport</button>
+              <button type="button" id="speakDossierReportBtn" class="btn btn-sm btn-cyan" title="Lire ce dossier et ses fiches à voix haute">🔊 Lire</button>
               <button type="button" id="dictateDossierNotesBtn" class="btn btn-sm btn-secondary" title="Dicter une note à la voix">🎙️ Dicter</button>
-              <button type="button" id="exportDossierHtmlBtn" class="btn btn-sm btn-secondary">Exporter Rapport (.html / PDF)</button>
-              <button type="button" id="printDossierPdfBtn" class="btn btn-sm btn-secondary">🖨️ Imprimer / PDF</button>
+              <div class="settings-menu-wrap" id="dossierExportWrap">
+                <button type="button" id="dossierExportMenuBtn" class="btn btn-sm btn-primary" aria-haspopup="menu" aria-expanded="false">📤 Exporter / Imprimer ▾</button>
+                <div id="dossierExportMenu" class="settings-dropdown" role="menu" hidden style="min-width:210px;">
+                  <button type="button" id="exportDossierHtmlBtn" class="settings-dropdown-item" role="menuitem">💾 Télécharger (.html)</button>
+                  <button type="button" id="printDossierPdfBtn" class="settings-dropdown-item" role="menuitem">🖨️ Imprimer / PDF</button>
+                </div>
+              </div>
             </div>
             ${active.aiDraft?.text ? `
               <div class="card" style="margin-top:10px;border-left-color:#38BDF8;background:#0F172A;">
@@ -255,14 +268,89 @@ window.BegiDossiers = (() => {
     });
 
     if (active) {
+      const notesTa = container.querySelector("#dossierNotesInput");
+      const autoSaveBadge = container.querySelector("#dossierAutoSaveBadge");
+      let autoSaveTimer = null;
+
+      const persistNotesSafe = async (interactiveOnBlock = false) => {
+        if (!notesTa) return false;
+        const rawNotes = notesTa.value;
+        if (window.SafetyGuard) {
+          if (interactiveOnBlock) {
+            const check = await window.SafetyGuard.inspectAndEnforce(rawNotes, "notes de dossier");
+            if (!check.approved) return false;
+            notesTa.value = check.text;
+          } else {
+            const report = window.SafetyGuard.analyze(rawNotes, "notes de dossier");
+            if (!report.allowed) {
+              if (autoSaveBadge) autoSaveBadge.textContent = "⚠️ Vérification sécurité requise";
+              return false;
+            }
+          }
+        }
+        const list = getAllDossiers();
+        const found = list.find((d) => d.id === active.id);
+        if (found) {
+          found.notes = notesTa.value;
+          active.notes = notesTa.value;
+          saveAllDossiers(list);
+          if (autoSaveBadge) autoSaveBadge.textContent = "✓ Enregistré";
+        }
+        return true;
+      };
+
+      notesTa?.addEventListener("input", () => {
+        if (autoSaveBadge) autoSaveBadge.textContent = "Enregistrement...";
+        clearTimeout(autoSaveTimer);
+        autoSaveTimer = setTimeout(() => { persistNotesSafe(false); }, 600);
+      });
+      notesTa?.addEventListener("blur", () => {
+        clearTimeout(autoSaveTimer);
+        persistNotesSafe(true);
+      });
+
+      container.querySelector("#renameDossierBtn")?.addEventListener("click", async () => {
+        const proposed = window.prompt("Nouveau nom du dossier :", active.title);
+        if (!proposed || !proposed.trim() || proposed.trim() === active.title) return;
+        const check = await window.SafetyGuard.inspectAndEnforce(proposed.trim(), "renommage de dossier");
+        if (!check.approved) return;
+        const list = getAllDossiers();
+        const found = list.find((d) => d.id === active.id);
+        if (found) {
+          found.title = check.text;
+          saveAllDossiers(list);
+          window.BegiUI?.toast("Dossier renommé.", "success");
+          render();
+        }
+      });
+
+      container.querySelector("#deleteDossierBtn")?.addEventListener("click", () => {
+        if (!window.confirm(`Supprimer le dossier « ${active.title} » et ses notes locales ?`)) return;
+        const list = getAllDossiers().filter((d) => d.id !== active.id);
+        saveAllDossiers(list);
+        activeDossierId = list[0]?.id || null;
+        window.BegiUI?.toast("Dossier supprimé.", "info");
+        render();
+      });
+
+      const exportMenuBtn = container.querySelector("#dossierExportMenuBtn");
+      const exportMenu = container.querySelector("#dossierExportMenu");
+      exportMenuBtn?.addEventListener("click", (ev) => {
+        ev.stopPropagation();
+        if (!exportMenu) return;
+        const open = exportMenu.hidden;
+        exportMenu.hidden = !open;
+        exportMenuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
+
       container.querySelector("#draftDossierOllamaBtn")?.addEventListener("click", async (ev) => {
         const btn = ev.currentTarget;
         if (!window.BegiOllama) return;
-        const rawNotes = container.querySelector("#dossierNotesInput").value;
+        const ok = await persistNotesSafe(true);
+        if (!ok) return;
         const list = getAllDossiers();
         const found = list.find((d) => d.id === active.id);
         if (!found) return;
-        found.notes = rawNotes;
         btn.disabled = true;
         btn.textContent = "⏳ Rédaction Ollama en cours...";
         try {
@@ -275,7 +363,7 @@ window.BegiDossiers = (() => {
         } catch (err) {
           window.BegiUI?.toast("Ollama : " + err.message, "warning");
           btn.disabled = false;
-          btn.textContent = "🤖 Rédiger rapport (Ollama)";
+          btn.textContent = "🤖 Rédiger rapport";
         }
       });
 
@@ -303,34 +391,25 @@ window.BegiDossiers = (() => {
       container.querySelector("#dictateDossierNotesBtn")?.addEventListener("click", () => {
         window.BegiOpsTools?.startVoiceDictation((txt) => {
           const ta = container.querySelector("#dossierNotesInput");
-          ta.value = (ta.value ? ta.value + "\n" : "") + txt;
+          if (ta) {
+            ta.value = (ta.value ? ta.value + "\n" : "") + txt;
+            ta.dispatchEvent(new Event("input"));
+          }
         });
       });
 
-      container.querySelector("#saveDossierNotesBtn").addEventListener("click", async () => {
-        const rawNotes = container.querySelector("#dossierNotesInput").value;
-        const check = await window.SafetyGuard.inspectAndEnforce(rawNotes, "notes de dossier");
-        if (!check.approved) return;
-        const list = getAllDossiers();
-        const found = list.find((d) => d.id === active.id);
-        if (found) {
-          found.notes = check.text;
-          saveAllDossiers(list);
-          window.BegiUI?.toast("Notes du dossier sauvegardées.", "success");
-          render();
-        }
-      });
-
-      container.querySelector("#exportDossierHtmlBtn").addEventListener("click", async () => {
-        const check = await window.SafetyGuard.inspectAndEnforce(active.notes || "", "export de rapport");
-        if (!check.approved) return;
+      container.querySelector("#exportDossierHtmlBtn")?.addEventListener("click", async () => {
+        if (exportMenu) exportMenu.hidden = true;
+        const ok = await persistNotesSafe(true);
+        if (!ok) return;
         const slug = active.title.toLowerCase().replace(/[^a-z0-9]+/g, "_").slice(0, 32);
         await saveTextToLocalFolder(`BegiBerde_Rapport_${slug}.html`, buildReportHtml(active));
       });
 
-      container.querySelector("#printDossierPdfBtn").addEventListener("click", async () => {
-        const check = await window.SafetyGuard.inspectAndEnforce(active.notes || "", "impression PDF");
-        if (!check.approved) return;
+      container.querySelector("#printDossierPdfBtn")?.addEventListener("click", async () => {
+        if (exportMenu) exportMenu.hidden = true;
+        const ok = await persistNotesSafe(true);
+        if (!ok) return;
         const w = window.open("", "_blank");
         if (!w) return window.BegiUI?.toast("Autorisez les fenêtres pop-up pour générer le PDF.", "warning");
         w.document.write(buildReportHtml(active));

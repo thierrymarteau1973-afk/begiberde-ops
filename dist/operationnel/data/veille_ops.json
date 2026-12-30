@@ -1,10 +1,297 @@
 {
-  "generated_at": "2026-12-30T12:03:12Z",
+  "generated_at": "2026-12-30T22:05:30Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
   "source_policy": "Sources ouvertes uniquement (presse, communiqués). Purge automatique des cartes > 15 jours. Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
   "items": [
+    {
+      "id": "osint-b929be4bf293",
+      "category": "activisme",
+      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
+      "lat": 46.563,
+      "lng": 1.958,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-3353475ecc9d",
+      "category": "activisme",
+      "title": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
+      "title_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
+      "summary": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
+      "summary_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "horticulture-abadie-pyrenees.com (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WdEROUXZJX09ia2lNRGU4Tmt5aGRJcWlNcTNRdmcyREZScGJvN3pDYm5SVHloOVpRY0JwTHBqVDd5OFg4dnpEUjZHeU1Ec04tWFFVZS1sYU50bmU0VE4wcmlsSXNjV29sZnU5WkNBOHQwS241Y1pqMTRn?oc=5",
+      "lat": 46.527,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-05726514d673",
+      "category": "activisme",
+      "title": "Trafic d’espèces sauvages : les douanes françaises alertent sur un phénomène « en expansion » - guadeloupe.franceantilles.fr",
+      "title_fr": "Trafic d’espèces sauvages : les douanes françaises alertent sur un phénomène « en expansion » - guadeloupe.franceantilles.fr",
+      "summary": "Trafic d’espèces sauvages : les douanes françaises alertent sur un phénomène « en expansion » guadeloupe.franceantilles.fr",
+      "summary_fr": "Trafic d’espèces sauvages : les douanes françaises alertent sur un phénomène « en expansion » guadeloupe.franceantilles.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "guadeloupe.franceantilles.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPRE9PbEQ0VExyUk4tb1g1VnpoNVpuX3JUR3NsaDRyX0J4U05SX0FwYlA4QktGaDEteE93UzRGMk41T2Rmb3N5MU9JRnpJdnNSaFBEdFo1LWZLdVNTTU9yeGNxYUlGelFzYVJmem44QU9hdU96bHZXbTNzWEpBUm04TDlKUmJrNWlTNWdIeDR0M3VYZlpOWE85SFRpTTJ0OTI4dUZCdlF4c3VlN0JPdGc2MXdHWE9LY3lHcWNxRUIzanFhb2ZGWGhlWHYyMUM0b1ZpNlJQTTNDUVB1TWg5TzVzQkxuS0dqekxaRmNaQkw4M1dVZFNT?oc=5",
+      "lat": 16.232,
+      "lng": -61.5215,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-a084e6405a64",
+      "category": "activisme",
+      "title": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises - 30 Millions d'Amis",
+      "title_fr": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises - 30 Millions d'Amis",
+      "summary": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises 30 Millions d'Amis",
+      "summary_fr": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises 30 Millions d'Amis",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "30 Millions d'Amis (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZWlwZ1hlckQwSXl4TEZsaDFyel9CVG5teXBPTk1BZ3hXTHQ5bWg5S3ZXR2RpV3hKOUVNRnRKc2tuWkduSzM0aUxEbkUwZ1hkc0dCQ2ZWdFpDRlpyUk9PZ3I4UXp5VjJTUmhoVmJDZUpjV3lJMGEtY3k2di0xSU95VEdWVEpXT0wyY2lFVld1cTFaZEVwNTdVc3Q2enlqaWcxWkJRNXB0Zko2akxRdzM5YTYybjNYdWs?oc=5",
+      "lat": 46.627,
+      "lng": 1.908,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-72e424125f9f",
+      "category": "activisme",
+      "title": "À l’aéroport d’Orly, les douaniers découvrent 28 geckos vivants cachés dans des chaussettes - Ouest-France",
+      "title_fr": "À l’aéroport d’Orly, les douaniers découvrent 28 geckos vivants cachés dans des chaussettes - Ouest-France",
+      "summary": "À l’aéroport d’Orly, les douaniers découvrent 28 geckos vivants cachés dans des chaussettes Ouest-France",
+      "summary_fr": "À l’aéroport d’Orly, les douaniers découvrent 28 geckos vivants cachés dans des chaussettes Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMkZaREFGQml6dEdnQWg0T3pKQmVjQXdQNXR1WVZYaEpGNWJfUmZ0SUd1MVROa1dSdk1zN2ViRzlmcUJVY3RWbG1Za2xPczE5em90V3hyZ29KM3RCc2dRZlJ0VUZmUDZqcXVkaVZ2MlVmWnVsYVA0b1RNVGVsSEI2S054THdXYVp5X0lac0pjdkN3ZkhrbzYtU2t2S19yOWZtWl9YVGxJczVGR3M3VHBTd0lCbGlRMmVfTTVxaGR2Y1FQVWt2Tm13V29WclMzYjJna1Y0aGs4LVA3LTBURkU3U2FWazc4YU9ocDVuV1c1Xy1nX1ExZ2xHWC1fTjRVQQ?oc=5",
+      "lat": 48.7938,
+      "lng": 2.4915,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-de8cdcc5cb1d",
+      "category": "activisme",
+      "title": "Appel à témoins après la disparition inquiétante de Rudmy Salomon, 16 ans, au Moule - guadeloupe.franceantilles.fr",
+      "title_fr": "Appel à témoins après la disparition inquiétante de Rudmy Salomon, 16 ans, au Moule - guadeloupe.franceantilles.fr",
+      "summary": "Appel à témoins après la disparition inquiétante de Rudmy Salomon, 16 ans, au Moule guadeloupe.franceantilles.fr",
+      "summary_fr": "Appel à témoins après la disparition inquiétante de Rudmy Salomon, 16 ans, au Moule guadeloupe.franceantilles.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "guadeloupe.franceantilles.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdWNlUm9sRUxROGhPNXd4WV9nc3I0OGtWUlFuVGlyQjNfMXp2cEVJM2pDWno5TFVmUEpSRkhvWWdqMlQ4ZjM3NkVRTHJjYXhoaHI1Q0pDZHUzbUpGdjVhbXhIeUdyNVA0Rnc3Z3VlMlpMY21kUG0tbVN6STJUMnpSVjJobnU5ZE0wTkdkajFhSmhIY0YwZzVDQjJLd0NWTjVKTk9lRWVwMVRfZXJsUGVNU3ZJdURMSFZfa19PYjVLa1hxZFN2N3NhMmFxVnlrVkhqZDlTTFlKVV96djJnU3NJcVc2YTZIa1ZOWXUtVGlR?oc=5",
+      "lat": 16.2668,
+      "lng": -61.562,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-6263191e117f",
+      "category": "activisme",
+      "title": "“Damascus Gate”, l’ambitieux projet pilote de la reconstruction à marche forcée de la Syrie - Head Topics",
+      "title_fr": "“Damascus Gate”, l’ambitieux projet pilote de la reconstruction à marche forcée de la Syrie - Head Topics",
+      "summary": "“Damascus Gate”, l’ambitieux projet pilote de la reconstruction à marche forcée de la Syrie Head Topics",
+      "summary_fr": "“Damascus Gate”, l’ambitieux projet pilote de la reconstruction à marche forcée de la Syrie Head Topics",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Head Topics (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbjNqY1A0TFh3MnZvZWhmSTRVaXdKRmYyY0hFRjhOb3l1NWNyY0dqOXMwTFJBVmdZam92ZjBhc2lwTDlNYXdKSmVaRVlIYVpxRHRHNG0tcldpM19QRFBabE1ybXhyYVRkQUdsX2NBN0t1NUEyOWxIZVZ0QkdLRHNoVWhUREp0NVZFZnlSTll3?oc=5",
+      "lat": 46.587,
+      "lng": 1.858,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
     {
       "id": "osint-b56c75f6a029",
       "category": "activisme",
@@ -47,37 +334,324 @@
       }
     },
     {
-      "id": "osint-b929be4bf293",
+      "id": "osint-de6d1547143f",
       "category": "activisme",
-      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
-      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
-      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
-      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
+      "title": "Perroquets, geckos, cactus rares: les douanes françaises alertent sur l'essor du trafic d'espèces sauvages - magazine GEO",
+      "title_fr": "Perroquets, geckos, cactus rares: les douanes françaises alertent sur l'essor du trafic d'espèces sauvages - magazine GEO",
+      "summary": "Perroquets, geckos, cactus rares: les douanes françaises alertent sur l'essor du trafic d'espèces sauvages magazine GEO",
+      "summary_fr": "Perroquets, geckos, cactus rares: les douanes françaises alertent sur l'essor du trafic d'espèces sauvages magazine GEO",
       "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
-      "lat": 44.814,
-      "lng": -0.555,
+      "date": "2026-12-29",
+      "source": "magazine GEO (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcGdXQzNraWVqQmpOT2dQZVl3SE5pbC0xSzdpTVAwLWJST29DR3FhdGRZXzluOUZYREVVZlBBREk2XzBCdjN6dm1QZHdrQXNVaG1MQ0hPT1lfUFV0ZWxoeUNxUXdBM0RwSlBtZEZTNUktSkI4dDFnR01xMFpWb1hpWHR2enBNNGQzNVU4SEhBczd3aUtucWVXZ1lrcWhibVEwVl80U0pZMkZqNFFtSHNDc2RUUXRQYVczbEFMLUpyTjFxQW5hM25NR09yYTY1eGllZG10bEJqeHBzZjQ?oc=5",
+      "lat": 46.651,
+      "lng": 1.928,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-67f476ed2b82",
+      "category": "activisme",
+      "title": "Douanes françaises : le trafic d’animaux sauvages est en expansion - Nice-Matin",
+      "title_fr": "Douanes françaises : le trafic d’animaux sauvages est en expansion - Nice-Matin",
+      "summary": "Douanes françaises : le trafic d’animaux sauvages est en expansion Nice-Matin",
+      "summary_fr": "Douanes françaises : le trafic d’animaux sauvages est en expansion Nice-Matin",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Nice-Matin (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQczBXdE9qV1BkY2ZHZE5Rb1pzOHJyWng4TnI0dzhMeTR6eGFvSzNDejZ5bkdEdTlOM3dGd0FEaXRSdzdidkZucEljUE91ZUZvNzU0dnVFY2hVdk9pRTktOC1nY3ItelhMTTNqaHZwNkw1eDU0R19XUWNBNnh4LTdDWGc0aGNPaDk5U1RKR2s5cFBLeUkydnVDYXlHaDAyc0pub21ONkQtLTQ3VlUwbDhFMGd5TlU2NTZDQ1Y1VWM2WWhZdEd2UHliREhVVHVXZGp2bTJGWWktNVNOT1hvbGszRG83R2U3SUE0OWZQQlRPX2JDcEVVUzBBakE1OUx5V21yWXNMU3QxYWtNbnpoR0lEeEJSRnZreERIYnNxdGpJOUhKV1I0OTFr?oc=5",
+      "lat": 43.9406,
+      "lng": 7.1385,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Alpes-Maritimes (06)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-6d166cc456f9",
+      "category": "activisme",
+      "title": "Trafic d’espèces protégées : 28 geckos vivants trouvés cachés dans les chaussettes de passagers à Orly - Le Parisien",
+      "title_fr": "Trafic d’espèces protégées : 28 geckos vivants trouvés cachés dans les chaussettes de passagers à Orly - Le Parisien",
+      "summary": "Trafic d’espèces protégées : 28 geckos vivants trouvés cachés dans les chaussettes de passagers à Orly Le Parisien",
+      "summary_fr": "Trafic d’espèces protégées : 28 geckos vivants trouvés cachés dans les chaussettes de passagers à Orly Le Parisien",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Le Parisien (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPUGdoMzE1eS1pU2E0R0IwZFFmckhCbUo0MVVNanF4VVAxRDhMQ2VfNGE0enNxVktXazRtYlpBRXI3NjQ4ZFhkWmdoRjlhMF9maWR1U1FRcXQxeWdFLWlTelNGV1dOUVZaQ0RfT0J1dkQxTV9UNjFyV0VtTU10OG16RkxsVUR1Y0JnOHNBR25fSmhoNGRLbF9OUW1QMEN4ekN0SWxHTkJfNUFRcXRQcVljR2F6OTdNNXhHeTYxS0xWSUlFZmxYbVJOVk5mektnTGJsV2ZGZVlOWURMZUhEbXBXaWl0blM0em5CN2pyVVZoMGhQZWNkR0ltWFZHR0hab0dIVjI4bVFzX2p6Vlh1?oc=5",
+      "lat": 48.7806,
+      "lng": 2.445,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-2a05a34bc6de",
+      "category": "activisme",
+      "title": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - franceinfo",
+      "title_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - franceinfo",
+      "summary": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion franceinfo",
+      "summary_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion franceinfo",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2R2RjBGbTc3eDEwc2xBR1lSZU1IaWs4S1QwRWIwWGRVdXhwQWtncXdQaWlMNzk4bTBibnpoejdwcDBLRUY0UVdUNF81aDRxOXY1Nkhvd0hfeGxyMnJaNGFnWF9XTGp6QW9zS05zeHk1SlJESVIyZHJiTHFzellWRkZNbEh1eEtwVWY2cm1EdzhZTWpwbk5SZTJaSzFHcldUU2RVZ2ItUzFyU0xGYkpTbVotQ3h3R1VIeWZFbDAxbjhPVXdRdDBka1Z4bUFaNmFBT3drYWNJT0lnNHBhRGNSUVBvT3c?oc=5",
+      "lat": 46.587,
+      "lng": 1.828,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-aec9868e7172",
+      "category": "activisme",
+      "title": "Perroquets, geckos, cactus rares... Plus de 1.200 spécimens saisis en France dans le cadre d'une opération contre le trafic d'espèces sauvages - Head Topics",
+      "title_fr": "Perroquets, geckos, cactus rares... Plus de 1.200 spécimens saisis en France dans le cadre d'une opération contre le trafic d'espèces sauvages - Head Topics",
+      "summary": "Perroquets, geckos, cactus rares... Plus de 1.200 spécimens saisis en France dans le cadre d'une opération contre le trafic d'espèces sauvages Head Topics",
+      "summary_fr": "Perroquets, geckos, cactus rares... Plus de 1.200 spécimens saisis en France dans le cadre d'une opération contre le trafic d'espèces sauvages Head Topics",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Head Topics (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjlUVWFkRDlZY1N3QVVVU2ZMbThkOTlxVmdMcUt0RVRrV3EyLVlLMm1fLVRJcjNiRy1YcFVSTnJKRFJxMk1JYzhIUkFfUnZ4V0NCM2gzYmE3SWNmOENaeDQzeGVJMElIaElwS0hNV2huRVUwYVc0bktiZV9lbFhhUDRlellJRXVlRF9iaUVkZ3NVQ1RGYkpEOGt3?oc=5",
+      "lat": 46.555,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-34aee714c8f4",
+      "category": "activisme",
+      "title": "La Grande Loge de France visée par une cyberattaque, le parquet de Paris ouvre une enquête après la revendication d’un pirate - Nice-Matin",
+      "title_fr": "La Grande Loge de France visée par une cyberattaque, le parquet de Paris ouvre une enquête après la revendication d’un pirate - Nice-Matin",
+      "summary": "La Grande Loge de France visée par une cyberattaque, le parquet de Paris ouvre une enquête après la revendication d’un pirate Nice-Matin",
+      "summary_fr": "La Grande Loge de France visée par une cyberattaque, le parquet de Paris ouvre une enquête après la revendication d’un pirate Nice-Matin",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Nice-Matin (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPRTRfN1EtLTM2N0NCeDhZTmFMTTYxUjA3c1FGYUNNQkhsbjVUMGNlemhCNjg0QWxMbnQ3anJoTW1FZGlHZUxmWWZtOEZQckU2YTY5VExsYWthR0l2R2RWYm41Vlh6ZVFNbXZJN1Nua3dxaUZvTU8yYkJWUHVNSHJkajZIdkZTeW1zOGdFaEczUF9SUlNnQnVvUXo1UVEwRDh2akdYc0V2c21kcmZaVHZuSVJtZTlyR0dPcWVpUUJBdEFlSHZIM215TXJsdVg4NXlFbWFudEp6c1hUSjIxa3phWFZnUVZDdEJEQUt0SnYwNFZWZjNiMGFhaWdzMA?oc=5",
+      "lat": 43.9394,
+      "lng": 7.089,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Alpes-Maritimes (06)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-cc96ab1ed8f7",
+      "category": "activisme",
+      "title": "Opération Thunder 2026: Saisie de spécimens d'animaux et de plantes sauvages - Head Topics",
+      "title_fr": "Opération Thunder 2026: Saisie de spécimens d'animaux et de plantes sauvages - Head Topics",
+      "summary": "Opération Thunder 2026: Saisie de spécimens d'animaux et de plantes sauvages Head Topics",
+      "summary_fr": "Opération Thunder 2026: Saisie de spécimens d'animaux et de plantes sauvages Head Topics",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Head Topics (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSlRJWURPUmo3c0dFR2JRT2ZnQzdDRFdSX29Oa3kzRTg5eldDV0tvb29WZV8tZzQxSmg1V2pkZDJzY0ZYa2tMaF9mb21QRXlOQ1NKNFpURFBpa2ZtZkJDSkkxOFk2RHd6QlJ5Um01djZKNjRUbWVYbDhScWpwc2M2VlprZHJUVTh3VXVlR1NWRWNMVDlBTDh1UkZZZG5XYjA?oc=5",
+      "lat": 46.659,
+      "lng": 1.918,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-2e37fdf57986",
+      "category": "activisme",
+      "title": "Explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel - France 24",
+      "title_fr": "Explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel - France 24",
+      "summary": "Explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel France 24",
+      "summary_fr": "Explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel France 24",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOYUJzV3U5dGNxWDVOUTVXYmFzUTdoVXZ1S0tSR21uNWlDd25aR0tWSG9TSnpDN29feDlobjVLbURaRFFzMVR6SjNZdGZ0dFhWWTFUcXg0OWNNZlY2VlZoUzVPc0tvVkF1Z2pjUU9mQmNab2FQTHBWMHR6cW0wRGVuMGVSaWlqNEt1VHRBcnYzdWRQbXpHV01JbXFCSVBWMHBsTEtLX21RaTRjU19DUXZMeFpaWk91QQ?oc=5",
+      "lat": 46.527,
+      "lng": 1.968,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "gnews-pqr-ouest-sud",
+        "gnews-ops-industriel",
         "activisme",
         "ecosystemes"
       ],
-      "tactical_type": "zad",
+      "tactical_type": "action_directe",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -117,6 +691,47 @@
         "gnews-ops-activisme",
         "activisme",
         "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-e35ac8460004",
+      "category": "activisme",
+      "title": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue - guadeloupe.franceantilles.fr",
+      "title_fr": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue - guadeloupe.franceantilles.fr",
+      "summary": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue guadeloupe.franceantilles.fr",
+      "summary_fr": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue guadeloupe.franceantilles.fr",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "source": "guadeloupe.franceantilles.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNOFVXemU4VFcxc2VSUTNyNmVEV0djb3c5UEo1ZXVmMzhSUjEtbHU5TkhTcXhHSXQyRkhNd3hEUEFYeUZaZ3BtQnFWZHBiZ2F4am45VWpSTGY2OUQzRnVjZnVwOWFCaXVVSWJuQ29VYTlvWlgwb2U3M3NpdmFJTkV4Q2x5NU5BaVdtUjZPWHlCdkhqcG1VVmJ2dVBUeG4tcW5POWpJUllvRHAwdUsyZGxrXzNqMl83VmRTa0s0YkFkeHN3ZlRGUGFZVmlhUThrSGVLb3dlQXBhbWQ?oc=5",
+      "lat": 48.7968,
+      "lng": 6.1545,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
       ],
       "tactical_type": "action_directe",
       "modus_operandi": {
@@ -197,6 +812,949 @@
       },
       "tags": [
         "gnews-ops-activisme",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-0982857aff42",
+      "category": "activisme",
+      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - tv5monde",
+      "title_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - tv5monde",
+      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus tv5monde",
+      "summary_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus tv5monde",
+      "lang": "fr",
+      "date": "2026-12-23",
+      "source": "tv5monde (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0ozYVJiRm44ZmV1Q3BSQWxGY1dVTUF5cjF5cGRDUGZJbUx5cEl3bzNxY0tuTFBsYXJZLVdRVUxBbXRlTWl5MFotVHRvZDQzYW4zS3pRQW9QNy1PWVpvX3FlMVphdWl6NU1MdUZTMnJYRFNsd2xWMEFNa3hBUHdDM2lqRDAyUlVIMWxfcGtQYk1HRTFveTdld0FmNVgteVMxRlVQQzYxOXZRRzFvMFlLTU50MkItVkNlcUVHOTVB?oc=5",
+      "lat": 46.639,
+      "lng": 1.938,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-c0203d1d0369",
+      "category": "activisme",
+      "title": "Une \"Secte machiavélique contre la connerie\" revendique le sabotage d'un engin forestier sur un site concerné par une coupe rase - France 3 Régions",
+      "title_fr": "Une \"Secte machiavélique contre la connerie\" revendique le sabotage d'un engin forestier sur un site concerné par une coupe rase - France 3 Régions",
+      "summary": "Une \"Secte machiavélique contre la connerie\" revendique le sabotage d'un engin forestier sur un site concerné par une coupe rase France 3 Régions",
+      "summary_fr": "Une \"Secte machiavélique contre la connerie\" revendique le sabotage d'un engin forestier sur un site concerné par une coupe rase France 3 Régions",
+      "lang": "fr",
+      "date": "2026-12-21",
+      "source": "France 3 Régions (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPMXlsWGJONE5qSHktTUpZc3ZfbGFZNm96NGw5Q0RZcVQ4Ukxncnh4T21FaFJVMS1mdjBxbkVVb19vUmZIY1NmbmRVZl9ldUh2UTI3N0cteXdyRjZ0MmxqaUNhWDQyMFVYSmVKVmtMU3hFai1FUHU1WjNscFlLZWx3OWdGczNDMGlDS2Z6eno1dkJBTnJvYy01bnJNazF3UU1iYkxyQjBEOW52WlMyS1lPTWtWT0VZTDNNRHlmVm5pYWJpMHgyZy05Tzg4bmNoS0hUN3k4bUljN09scTk0cmZvNVAtTnFFek1ncHRHblB5QWZRa0NSVi1sOVJXNDlLak8tSDJlQVM5ck1wc3FzcGZob1NiOEhyQU5yRUVoRUF6dW1tcTJUMVZTcUF1ekxLWGs1VXRvWg?oc=5",
+      "lat": 46.683,
+      "lng": 1.888,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "sabotage",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 4
+      }
+    },
+    {
+      "id": "osint-810c8a22962c",
+      "category": "activisme",
+      "title": "La « stratégie des mille entailles » : quand l’extrême gauche veut nous désarmer - Valeurs actuelles",
+      "title_fr": "La « stratégie des mille entailles » : quand l’extrême gauche veut nous désarmer - Valeurs actuelles",
+      "summary": "La « stratégie des mille entailles » : quand l’extrême gauche veut nous désarmer Valeurs actuelles",
+      "summary_fr": "La « stratégie des mille entailles » : quand l’extrême gauche veut nous désarmer Valeurs actuelles",
+      "lang": "fr",
+      "date": "2026-12-21",
+      "source": "Valeurs actuelles (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaEJIYzJ1NU1JV2ZDdjh0SHRCaFdvMlZaNkxnazdCRjNQa2Niclc2SVp1cDRwNXJ1R0dUTi1ZbWxDZ1RFUlBPdFotcVhKdkI3LU5VeENwcG94RFRFVmd4X0ZaOWZoMHlKUE1VUlh6Q3dFX2UyaWdDY0lJaS04VGk3LWptbFlNbGZUd3NmTHN4VHM5NElUSW1iU004WnJydHR1M1kyOXNJMnRUbExPR0NLclU5TG4?oc=5",
+      "lat": 46.579,
+      "lng": 1.848,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-045d3eab0140",
+      "category": "activisme",
+      "title": "Journal de l'Afrique - En Côte d'Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA - France 24",
+      "title_fr": "Journal de l'Afrique - En Côte d'Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA - France 24",
+      "summary": "Journal de l'Afrique - En Côte d'Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA France 24",
+      "summary_fr": "Journal de l'Afrique - En Côte d'Ivoire, la justice invalide la réélection de Tidjane Thiam à la tête du PDCI-RDA France 24",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWXBRQmE0a2YzWEhtR1prS3VoeEZqNHFoWUtyWG8zUldudWtqd1BMT0l0MHAzb3BreWRrSUpWbE1fNkJRSTVzQTA0Tkc2YlJtWVRZMzRXYlN5VEpiSFpDMXY1bGpUSUlPbm9VV0NVckVaTEZXUF9sVkZ3Rm5DQ2t0NkNXSFBiX0ZrWmNOTG5McDc1RXdWQUhENlktQWtaM241ak5VYUJqcFZoUmE4bjlyUmxmWUdSMlptN0JhSHlPNXF1Y01tdmEwNEYtN0dCVzRYcW5BWVotX290cHJCWFp0alpRamROQ0NoaGdLZ2pkMHRuQjhFSnQwX2JzcWI1VzBYXzkyQjYxc3l4dWNIQ1ZvU3Y5Ri0zZw?oc=5",
+      "lat": 46.635,
+      "lng": 1.928,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-526ef0b0a689",
+      "category": "activisme",
+      "title": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf - AOL.co.uk",
+      "title_fr": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf - AOL.co.uk",
+      "summary": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf AOL.co.uk",
+      "summary_fr": "Ukraine: soupçonnée de braconnage, une influenceuse chasse française visée par une enquête après la mort d'un cerf AOL.co.uk",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "AOL.co.uk (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQnZTSnhPMXZGM2RxY1ZJNEZkSWNqUjZNNWRIM1pGUFZvTEtoYVNSV19FUU1iMDFybXBhYnhTQkhhWHluVXgzQ1ZYeXctZktleUtlOGl0bHhTZEZvekxnYXhrUzJFa1p6MklUT0xPNFFSOUFLVmNkNnYzaFRVOWhnR0J6eUVNMXhkNmtfN0lHQ1VBd0FDcWpMNjlpMkpvbURkWGpuOGZjN1U?oc=5",
+      "lat": 53.29,
+      "lng": -2.662,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-91b20e288cb8",
+      "category": "activisme",
+      "title": "Incendie dans un site Seveso en Alsace : comment les risques industriels sont-ils gérés en France - TF1 Info",
+      "title_fr": "Incendie dans un site Seveso en Alsace : comment les risques industriels sont-ils gérés en France - TF1 Info",
+      "summary": "Incendie dans un site Seveso en Alsace : comment les risques industriels sont-ils gérés en France TF1 Info",
+      "summary_fr": "Incendie dans un site Seveso en Alsace : comment les risques industriels sont-ils gérés en France TF1 Info",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "TF1 Info (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNY1R4N3JHNldVWWdUZ0pOa01iUU9rZk1uY3RUMUhXeE1MQl94dXlvSlJhYWdGN19MSGM4TktJV1lRS2tXRGplZGhPSXRLQnozaWs4MEZPbHp5QmNrSGlJSW9CVHFJdWdBX1FTNmstXy01LTdNdE42RjVrQlkxSDRQdVI1ZWtSbk9kZXhscGNsMlJESU8yOVhxNDd2U1ZYY2pkUHQyNk9BeWpkMmc5Zkh3NjItc0Q2NkFHeXpJTkxfRm52TFFiUzNteUtHbmhDenJmYmlrbXRuaVZuV0VmR1FORmU4eHZQdnFvd0txVlhMRUtfemk2Tmc?oc=5",
+      "lat": 46.663,
+      "lng": 1.958,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-89e54bcf8181",
+      "category": "activisme",
+      "title": "Un incendie sur un site industriel classé Seveso seuil haut fait cinq blessés légers - franceinfo",
+      "title_fr": "Un incendie sur un site industriel classé Seveso seuil haut fait cinq blessés légers - franceinfo",
+      "summary": "Un incendie sur un site industriel classé Seveso seuil haut fait cinq blessés légers franceinfo",
+      "summary_fr": "Un incendie sur un site industriel classé Seveso seuil haut fait cinq blessés légers franceinfo",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmNfWXdhRzZHU2lXMWRoWm85c25WN0tXT2pkTGI2dkJpOXBuTnhuVVdQN05PMXlmSXl2c0tITm8xRzhVRko4dzJZQXZpSG5lSlladUNVeWd4MEZzOWkwYzd6S0ljZjhJeDZObnZxbHRNZG84OEVFczFwTHZWOEhsUXRkSVR2Mk5rMXdqalFQekJaQk5jS2llMzkyRzA0V3FhUlVlVzZELWhPdXlJYms2a2ljZkNjek9GYlE2a1FJVV96UFdlTmlTQlVCRnh0TGZZTm8wam0zQjlYb1l0UVE?oc=5",
+      "lat": 46.655,
+      "lng": 1.798,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-a927ec9ce37f",
+      "category": "activisme",
+      "title": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
+      "title_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
+      "summary": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
+      "summary_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVmtmc3Q5a2J2cmkxcDJRNl9GaWxUWHhNZzllSDhNZS11MDNGS1lHalpPbVJqbHkwQzVlR29LSnJVbmo0bXIyQU5BeDdJak5yM09ZVlBLTnJWVXljS08yMkctMThaTF82b2JtNlBYeFl4VXBsVVJ5U3NGek1VOGwtVU00OVRVdE0tX1hrRlBfNFBYSmtqbGxpQmxCdjduNE5hdnoxaEc3cmhJamVfS3UwM2h0SHdhcnFoVVBnQlpYVUZyLXZn?oc=5",
+      "lat": 46.523,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-7daaf167abee",
+      "category": "activisme",
+      "title": "France : un incendie se déclare sur le site industriel Seveso de Safran à Molsheim - Anadolu Ajansı",
+      "title_fr": "France : un incendie se déclare sur le site industriel Seveso de Safran à Molsheim - Anadolu Ajansı",
+      "summary": "France : un incendie se déclare sur le site industriel Seveso de Safran à Molsheim Anadolu Ajansı",
+      "summary_fr": "France : un incendie se déclare sur le site industriel Seveso de Safran à Molsheim Anadolu Ajansı",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Anadolu Ajansı (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmdVRWlmd2FjVlFob3NwMUo4QmlNa3U0Tkg1MFdvbk1xTU5EYlgtbURpRkMzOG1MNEFBczNnX1VHaXM2QmF3N1NxZWtWbTdRNmluLVJ0dTEtY280NGloR3JseXdGcUJoMUFpZjMwSzRkZ1FNZ1RLNXk3azZsVWRSMEVaVGVkazNaSWdSM2haZ21KMHdxak1wcnJpVmw2MTJQX2ExWGItbFctTktkRGFjU3E5NWNSWlg3eWZBLUQyWGp1VkZROGwtaUpR?oc=5",
+      "lat": 46.527,
+      "lng": 1.853,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-3bd3984341a4",
+      "category": "activisme",
+      "title": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim - Le Monde.fr",
+      "title_fr": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim - Le Monde.fr",
+      "summary": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim Le Monde.fr",
+      "summary_fr": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNMi1lZjF5U3VtWUNsRURNTTF0UXE0bnUteHJUaHBwNG5EczhXc1dKZ2d2S2RMY0wyek5uTTBJdl9kYWl0ZVk2TDJ1dTl1M2puNUdRZUsxaTlLcXdsNGZtWnpqSWtwbXNZVHduQWwyUGFwVUhQeU80OEVtTDhvZjRtYVBQTGFGSHA4Y1VZSUFmcWRiU1pVX3ZCQnFuQk0zZDZFSzY0MGFZbEJRWGhpSFI4aGQzNG95NzUtNWJBNFE3QTFaVW1fM2c0WGtJNHVXX3pGMnB4eWdxeW9tdzNTSU5DNUFrWEFKVDdKa3YycEd4dUFQTFdOSjJPV3BwQ1pHLUhUemZtMkhSUWVfa1RCeldKLXJ0WGp5UQ?oc=5",
+      "lat": 46.579,
+      "lng": 1.878,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-57e7f4efb2df",
+      "category": "activisme",
+      "title": "Incendie sur le site Seveso de Safran en Alsace : quatre blessés légers - 20 Minuten",
+      "title_fr": "Incendie sur le site Seveso de Safran en Alsace : quatre blessés légers - 20 Minuten",
+      "summary": "Incendie sur le site Seveso de Safran en Alsace : quatre blessés légers 20 Minuten",
+      "summary_fr": "Incendie sur le site Seveso de Safran en Alsace : quatre blessés légers 20 Minuten",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "20 Minuten (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcTlHR25DWDEyMEZYMmVjVnJIbzNTVUZwY25ObFpZWC1aWmxmMGhuckJHZWxUZ1JMbm5QVUNNaXc5S1dINFlPSndfWk1ueVVRR2E3Vkd0ZmZEOHdISFBYQlZGcl9WOWtwelc1OUFWVVg2ZnQtMnRpbFplMkZhZE84ZTdZVjU0T3kzU3JWdzU2R1dMRmFaVVM3dENqTHB3ZlVNaFFKazhyNDNsVExsYUtJ?oc=5",
+      "lat": 46.571,
+      "lng": 1.923,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-2fa48230fa8c",
+      "category": "activisme",
+      "title": "Incendie sur un site industriel de Safran classé Seveso en Alsace : le foyer principal maîtrisé, au moins quatre blessés légers - Ouest-France",
+      "title_fr": "Incendie sur un site industriel de Safran classé Seveso en Alsace : le foyer principal maîtrisé, au moins quatre blessés légers - Ouest-France",
+      "summary": "Incendie sur un site industriel de Safran classé Seveso en Alsace : le foyer principal maîtrisé, au moins quatre blessés légers Ouest-France",
+      "summary_fr": "Incendie sur un site industriel de Safran classé Seveso en Alsace : le foyer principal maîtrisé, au moins quatre blessés légers Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNTTV6ZzFLZXpfTGpFRGRuemNuQldjdldFX19mRHpTNnhqOHVILTVwZmRvamZJNEw2ZTQxc3NkVlBYSnJQOVNCUy13RTFPZEVNajlNbG5heGhfRFF4dEtudTE0eG52Q3pQOGFCU29fUEZGdklIcXd5WkFfQV94YXNDQnp2Q1R2ajgtd1RrS0xubGdZUXpSSmd4Z0dtOUE5bGpjaEVsdDVwN2s1Wi1FYzNITjRGWll3X183alFxeUNWem1VdkhhOXdaVkF1bElUU3JXc01HYlVCRmFUczhMX3BqVllRVVRubDBaLU5Gd21fbXEtZFE0azlv?oc=5",
+      "lat": 46.619,
+      "lng": 1.818,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-5f80fd02a6ca",
+      "category": "activisme",
+      "title": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé - Libération",
+      "title_fr": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé - Libération",
+      "summary": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé Libération",
+      "summary_fr": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé Libération",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Libération (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQN0tUWDV3OEttQ01scTFTUmRNTlRPN2M2VkJmb3VCTlJUNHNwcURGSTJHVERxeVFRZzVoTGlyNFMydHR4REVWZWkxSkxHRmhsNU5RZzZvRURJS2k4NG42T0RpeTRiMmI4UHM4RDk4eEtvVHl3amhSMW5TNTE1cDBoQ3RwV1pTd0ptNFhxNFVUVWhtaEp0d0VFbkt2bVFfZHdaZGxneVNYNGRSR183SnFDUkMzUDdrSXZoUm5BSE90Q1c0MUE1SEFPU1l3MlV5WTZvcldkNG0ycDFlSEx0TmRsMnZGVWQyQUFUQ0V3N1NUV180RTBNdEJRMVp1al92VUwzUVU4MExKVnMzajNvLVBEM29TUVluZw?oc=5",
+      "lat": 46.567,
+      "lng": 1.823,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-a411fa74a522",
+      "category": "activisme",
+      "title": "Incendie maîtrisé sur le site classé Seveso de Safran à Molsheim, en Alsace - 20 Minutes",
+      "title_fr": "Incendie maîtrisé sur le site classé Seveso de Safran à Molsheim, en Alsace - 20 Minutes",
+      "summary": "Incendie maîtrisé sur le site classé Seveso de Safran à Molsheim, en Alsace 20 Minutes",
+      "summary_fr": "Incendie maîtrisé sur le site classé Seveso de Safran à Molsheim, en Alsace 20 Minutes",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "20 Minutes (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeWRwSmtjbWVZeHpTS3RGMTRfMVFlNmJzTUJKamNTM0tyUVdMUk9JeDhEN3pHRUh3YjlYQVFHOXkyZFRMeVBRUXBUMV92MTNzc0ticW9SVVo4ajc4N0NpXzNOYUx2dFlFZHVoQ1FFV3pZYUlJaFRyb2lEbUo1ejdoTkRZaGFHRUFxc3hOVmpPcXlITkdwUGE0QjI4TzZ4MW90SnA5V1BFTkV0R1VMS0Rsdi1Zb2xkQWdsWEtmcUc2ZTM?oc=5",
+      "lat": 46.527,
+      "lng": 1.858,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-4635d6539683",
+      "category": "activisme",
+      "title": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "title_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "summary": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "summary_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "lanouvellerepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcE81Mmx3c05QbUkwZnF2MzZyWXFmZDJCOHlpOUpWR1pkbkJ4Q3FoVFd6R19rY2ZDc0p3TkxWU3JoX3VGUnVxV0YwNEFKeURtaHQ3RTBMWGIzSGlpZ2Y3X2pkblNrZVBuRS1TbWhlVWs5TnpjUl8tcmpwcjJPZTVFX2hrVjhDMWlFWTJjRnZaXzE4LXdIZFpIcFdjcjRWQlNnd1hpMjJmUS1jMldVYk00d3Y4ZVNHbkM5SUdkNzhwcEpVME9Sb1hqQWNPelYtT0s5bE9fTHlzcVJvTVQ4a2pqSXVMcmZ1dVdkMU9Ic05xTEZRM1hB?oc=5",
+      "lat": 46.587,
+      "lng": 1.878,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-377c2bed27ce",
+      "category": "activisme",
+      "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
+      "title_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
+      "summary": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
+      "summary_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Yahoo Actualités (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFRbXJVdWdCLXM3Yk44ZHJqRmdCTDJkXzliS3hmOVlSZXdsQWR6YWd6TV9hZGdRSTFQQzlMeldsSEo1Z2pFd1NUU3VCbmJfc1c1Z0FZV1pKQjhYdTBmUEhSSlh0QU9UYVJ2TjdGVENkMmtDTTIzaVRubGZGTE5pRy0xMDNneElnQXdMVkpTa2p1RGpkUnc?oc=5",
+      "lat": 46.627,
+      "lng": 1.988,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b2e4c39088ae",
+      "category": "activisme",
+      "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
+      "title_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
+      "summary": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
+      "summary_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSWhydzRRZkdhX3c3Y1A5YkhJODZqY3kwTTJGSjhqZkxpY056VEVJcnYwNWZLa09ydEVwSUEzS1dhdHVMTjZLOUNQaWc5ckVNWml6Vzd0VTdzN1ctNGVESklfQXc0TVJ1SnhSRmp4SVo4eHlMV0hKUU9FUTRmQ09kNUxuZzFwWjh5SFBqZmRDMzRKbkkyc28wdHE3UUw1akRWb1E4aWs2bE9senJVNVhjTG5DYmp6Qk5ySjJtYlpjbVFaZVR0R0pCNHh5TlJjMUVDSjdBOE5hVjQxM1VwMGRfbFhOYmhOVkVfUnFfZ1RLYTJRZEkxUFdZS3l6N0xlYXIzZVFkRlk5a2Y3bVJSWkpJYjFQSmhOck1QTnhSVlczT3VrMlU0YTMtbnNzYUIwUGdaV3RESQ?oc=5",
+      "lat": 46.655,
+      "lng": 1.938,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-5fc0905b9120",
+      "category": "activisme",
+      "title": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "title_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "summary": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
+      "summary_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "TF1 Info (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRklhM0pHZlFOWk5hbWdBMURJMm1FNjNNMDBZWlZQTHlVQXJicFY5Q3kxekt1UXUzckdqa0piSG9RNkp1VmczQndvVEQ0TThhWDVoYUlSVGVieGoxVWVPMDVsS1l0dWpFcWhpN3Axblc2czI2YTJINlFkSWQ3ckhYX20tYndTZVgyQWtLV1hLRHFwNWgxUmVNSVZfLUx5QXZhZ0EybGxMdlg1TUtwa2w2Q3ZLUl81M1JjbF9CYnlEX0tNNTM2ODdTaEhMR05wMVpETmJ4Y3VMamszRHNLQktjaVd6SXNyNUoyRkhoOTZOelUyRUx4UXVXWkNIc2RUUmc?oc=5",
+      "lat": 48.665,
+      "lng": 7.5525,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-58f701bf7d9e",
+      "category": "activisme",
+      "title": "Au Nigeria, les pannes géantes d’électricité attisent la frustration envers Bola Tinubu - Courrier international",
+      "title_fr": "Au Nigeria, les pannes géantes d’électricité attisent la frustration envers Bola Tinubu - Courrier international",
+      "summary": "Au Nigeria, les pannes géantes d’électricité attisent la frustration envers Bola Tinubu Courrier international",
+      "summary_fr": "Au Nigeria, les pannes géantes d’électricité attisent la frustration envers Bola Tinubu Courrier international",
+      "lang": "fr",
+      "date": "2026-12-18",
+      "source": "Courrier international (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ0tobXA2MmVaM21QaVpfZzVVaHptVXotOFFtN19kVVdCb2RkT2s0TnkyUzRnSXp1NEF0SWJ3TjRMTm1yUVltNzEyOXJvUG9BTzFCWUpIMjh5M0xOOFJ5dHI3bk9rcDR5Ulpjem9qTHdyTE1wdnZ3NXlZQ04zNzRUYm4xZDVtX1NwTTRXdzJEQ3Z2dXZteXNabnFuT3dMaHB0N2g3WXpoaVFpRG95eGNNN0JKcVFWY0luUU9VaGJPY2VDMWhNUGJWeXdpQXNGTl9pbHRzX1R1ODQxaFlwa1pDdw?oc=5",
+      "lat": 46.639,
+      "lng": 1.938,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-7c194c0b0550",
+      "category": "activisme",
+      "title": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche - Courrier picard",
+      "title_fr": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche - Courrier picard",
+      "summary": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche Courrier picard",
+      "summary_fr": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche Courrier picard",
+      "lang": "fr",
+      "date": "2026-12-17",
+      "source": "Courrier picard (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaW5kLThCZzgtUURoMkhfclFHZWxtbUVPcUJlWVY1U2JUX1V0U0JDRHVmLW1hcDV5OS1MSGFzTFkwenFVU1UtbW9MWXVmQlByR3dVcjFLLWNJT2dUSW5QQnVlQlRBai1lZzFyT1lqdWpHeUNwNVlJeVFSVVd4YVhaNWFXY0l1RGxxN1pBVDJpd2wyRG5YOXYxT284YWJ0ZkdzbEROS21EMmdhSjFOLXRmbDJHRGNIRUFNUkdTSjJYRE1wM3dzVFR1am96YkZ1YmFkX3U3Tg?oc=5",
+      "lat": 46.591,
+      "lng": 1.798,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "sabotage",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 4
+      }
+    },
+    {
+      "id": "osint-b6e66ba62116",
+      "category": "activisme",
+      "title": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder - RFI",
+      "title_fr": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder - RFI",
+      "summary": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder RFI",
+      "summary_fr": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder RFI",
+      "lang": "fr",
+      "date": "2026-12-17",
+      "source": "RFI (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWhYcDB2NklHZGtEYWJtcm5RcUFxRDZOUDZaUFJHRF9RYzZKR0VkN1BwR3FUMG94YkpqNkozcFE3dDR4aFBWTHNqdmRQMThmVDdJV2pXNEhOTUFJcGlXMHNoTlhTU0tRTzZMN285WG1vMXBqRW4tUm4zaEdJc1Z2MV8tU0pheUE0UDVnNjJ3M1p6TlotaC1xemVELVF1bWxFOTVoNlhqWXRudWk3TGhBUDExS25Ub1JBRS1uVVpyUWJpUlB4aUMyckRUVXM3RV9abEo2azBmaG5zb2MyY29pLUZ1NmdhZ1A2Y25nTnBFSTdzS3pGangxZ3p0WWZxWEtwSXhEU2ZR?oc=5",
+      "lat": 46.583,
+      "lng": 1.803,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-9f0267790baa",
+      "category": "activisme",
+      "title": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces - Yahoo Actualités",
+      "title_fr": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces - Yahoo Actualités",
+      "summary": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces Yahoo Actualités",
+      "summary_fr": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces Yahoo Actualités",
+      "lang": "fr",
+      "date": "2026-12-17",
+      "source": "Yahoo Actualités (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWks2SEtzNlBQNTRuNVBYb3JMSUxXbmlOMHAxZXFGSkpFQWg1dWFfN0lJYjRPZjhKWERIUS1QRlpwaktSckNjellZRDZVU0dqVU1ua1FwQnZRSEoxX3NUaTBiZExDMGhXMWpjeTRNU0M3TnM3eUY5OGV1ZzlVc2JOeg?oc=5",
+      "lat": 46.531,
+      "lng": 1.788,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-3467aeb3188c",
+      "category": "activisme",
+      "title": "Attaques \"hybrides\" russes en Europe : une menace réelle pour quels objectifs ? - France 24",
+      "title_fr": "Attaques \"hybrides\" russes en Europe : une menace réelle pour quels objectifs ? - France 24",
+      "summary": "Attaques \"hybrides\" russes en Europe : une menace réelle pour quels objectifs ? France 24",
+      "summary_fr": "Attaques \"hybrides\" russes en Europe : une menace réelle pour quels objectifs ? France 24",
+      "lang": "fr",
+      "date": "2026-12-16",
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdmNWNWlYLXdmWTdKM0N2am0xcXVHWFBDemFnSU13aUpXeGpKME9JYnhLOTBwOWtLZFpITXZhZTZRQzBzV3NQSS1YZmZpMUtBcGlNMHVuZFNaNlZZdUpTVzJ0SWd3U1prV29acU5aRDFNQ2FxT1J6eENlTkNOYmxub1RTSkVBcEM5WnBSMlh2b2otQ0FJczN2d2NKemh0bWxNLU9JWXRUNWpoZDQtSXRscFN3QmZidw?oc=5",
+      "lat": 46.595,
+      "lng": 1.983,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
         "activisme",
         "ecosystemes"
       ],

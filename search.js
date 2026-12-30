@@ -27,6 +27,11 @@ window.BegiSearch = (() => {
     if (existing) existing.remove();
 
     const isOps = edition === "operationnel";
+    const toLocalIso = (d) =>
+      `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    const todayDate = new Date();
+    const defaultEndDate = toLocalIso(todayDate);
+    const defaultStartDate = "2010-01-01";
     const modal = document.createElement("div");
     modal.id = "searchArchivesModal";
     modal.className = "modal-backdrop open";
@@ -34,20 +39,24 @@ window.BegiSearch = (() => {
       <div class="modal-card" style="max-width: 820px;">
         <div class="modal-header">
           <div>
-            <span class="badge badge-cyan">ARCHIVES OSINT • RACCOURCI H</span>
-            <h2>Recherche et Archives BegiBerde</h2>
+            <span class="badge badge-cyan">RECHERCHE & ARCHIVES • H / CTRL+K</span>
+            <h2>Archives OSINT BegiBerde</h2>
           </div>
           <button type="button" class="btn-icon" id="closeSearchModalBtn" aria-label="Fermer">✕</button>
         </div>
         <div class="modal-body">
+          <div class="btn-row" style="margin-top:0;margin-bottom:10px;">
+            <button type="button" id="archSwitchToSpotlightBtn" class="btn btn-sm btn-secondary">⚡ Recherche rapide <kbd>Ctrl+K</kbd></button>
+            <button type="button" class="btn btn-sm btn-cyan" disabled aria-current="page">📚 Archives complètes <kbd>H</kbd></button>
+          </div>
           <form id="archiveSearchForm" class="search-grid">
             <div class="form-group">
-              <label for="archStartDate">Date de début</label>
-              <input type="date" id="archStartDate" value="2026-01-01">
+              <label for="archStartDate">Date de début (dès 2010)</label>
+              <input type="date" id="archStartDate" min="2010-01-01" max="${defaultEndDate}" value="${defaultStartDate}">
             </div>
             <div class="form-group">
-              <label for="archEndDate">Date de fin</label>
-              <input type="date" id="archEndDate" value="2026-12-31">
+              <label for="archEndDate">Date de fin (automatique)</label>
+              <input type="date" id="archEndDate" min="2010-01-01" max="${defaultEndDate}" value="${defaultEndDate}">
             </div>
             <div class="form-group">
               <label for="archCategory">Thématique</label>
@@ -78,6 +87,10 @@ window.BegiSearch = (() => {
     const close = () => modal.remove();
     modal.querySelector("#closeSearchModalBtn").addEventListener("click", close);
     modal.addEventListener("click", (e) => { if (e.target === modal) close(); });
+    modal.querySelector("#archSwitchToSpotlightBtn")?.addEventListener("click", () => {
+      close();
+      document.getElementById("btnSpotlightSearch")?.click();
+    });
 
     const runSearch = async (e) => {
       if (e) e.preventDefault();
