@@ -1,51 +1,10 @@
 {
-  "generated_at": "2026-12-30T20:38:25Z",
+  "generated_at": "2026-12-30T12:03:12Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
   "source_policy": "Sources ouvertes uniquement (presse, communiqués). Purge automatique des cartes > 15 jours. Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
   "items": [
-    {
-      "id": "osint-b929be4bf293",
-      "category": "activisme",
-      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
-      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
-      "lat": 46.563,
-      "lng": 1.958,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "zad",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
     {
       "id": "osint-b56c75f6a029",
       "category": "activisme",
@@ -74,6 +33,47 @@
       },
       "tags": [
         "ledauphine-env",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b929be4bf293",
+      "category": "activisme",
+      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
+      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne - ladepeche.fr",
+      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
+      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué cette partie du Lot-et-Garonne ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
+      "lat": 44.814,
+      "lng": -0.555,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
         "activisme",
         "ecosystemes"
       ],

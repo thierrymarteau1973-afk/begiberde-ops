@@ -1,2 +1,5 @@
+# BegiBerde — Configuration robots.txt
+# Pour le déploiement Édition Opérationnelle, l'indexation est strictement bloquée.
+# Pour le déploiement Édition Citoyen (généré par scripts/build_editions.py), l'indexation publique peut être autorisée.
 User-agent: *
 Disallow: /

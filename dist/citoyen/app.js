@@ -255,13 +255,183 @@ window.BegiApp = (() => {
     tickerPaused: false,
     heatmapActive: false,
     contoursActive: true,
+    basemapId: "dark",
+    mapCustom: {
+      brightness: 100,
+      contrast: 100,
+      saturate: 100,
+      tileOpacity: 100,
+      contourColor: "#22D3EE",
+      contourWeight: 1.0,
+      maskOpacity: 66,
+      markerRadius: 8,
+      showSatelliteLabels: true
+    },
     highlightedItemId: null,
     translatedCards: {},
     deferredInstallPrompt: null
   };
 
+  const MAP_PREFS_STORAGE_KEY = "begiberde_map_prefs_v1";
+  const DEFAULT_MAP_CUSTOM = {
+    brightness: 100,
+    contrast: 100,
+    saturate: 100,
+    tileOpacity: 100,
+    contourColor: "#22D3EE",
+    contourWeight: 1.0,
+    maskOpacity: 66,
+    markerRadius: 8,
+    showSatelliteLabels: true
+  };
+
+  // Catalogue de fonds de carte 100 % gratuits (sans clé API) avec aperçus et miroirs de secours automatiques
+  const MAP_BASEMAPS = [
+    {
+      id: "dark",
+      name: "Obsidienne Sombre",
+      desc: "Mode nuit haute lisibilité",
+      isDark: true,
+      previewBg: "linear-gradient(135deg, #0b1325 0%, #16243d 52%, #08101f 100%)",
+      previewUrl: "https://a.basemaps.cartocdn.com/dark_all/5/16/11.png",
+      previewFallbackUrl: "https://b.basemaps.cartocdn.com/dark_all/5/16/11.png",
+      sources: [
+        {
+          url: "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+          options: { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 20, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+          options: { attribution: "&copy; OpenStreetMap contributors", maxZoom: 19, crossOrigin: "anonymous" },
+          baseFilter: "invert(100%) hue-rotate(180deg) brightness(95%) contrast(98%) saturate(85%)"
+        },
+        {
+          url: "https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png",
+          options: { attribution: "&copy; OpenStreetMap France", subdomains: "abc", maxZoom: 19 },
+          baseFilter: "invert(100%) hue-rotate(180deg) brightness(95%) contrast(98%) saturate(85%)"
+        }
+      ]
+    },
+    {
+      id: "voyager",
+      name: "Voyager Couleur",
+      desc: "Routes, villes et reliefs clairs",
+      isDark: false,
+      previewBg: "linear-gradient(135deg, #d7e7f2 0%, #ebe7d8 55%, #c5dfb8 100%)",
+      previewUrl: "https://a.basemaps.cartocdn.com/rastertiles/voyager/5/16/11.png",
+      previewFallbackUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/5/11/16",
+      sources: [
+        {
+          url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+          options: { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 20, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+          options: { attribution: "Tiles &copy; Esri", maxZoom: 19, crossOrigin: "anonymous" },
+          baseFilter: ""
+        }
+      ]
+    },
+    {
+      id: "light",
+      name: "Clair Épuré",
+      desc: "Fond clair sobre (jour / export)",
+      isDark: false,
+      previewBg: "linear-gradient(135deg, #e2e8f0 0%, #f8fafc 55%, #cbd5e1 100%)",
+      previewUrl: "https://a.basemaps.cartocdn.com/light_all/5/16/11.png",
+      previewFallbackUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/5/11/16",
+      sources: [
+        {
+          url: "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+          options: { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 20, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}",
+          options: { attribution: "Tiles &copy; Esri", maxZoom: 16, crossOrigin: "anonymous" },
+          baseFilter: ""
+        }
+      ]
+    },
+    {
+      id: "satellite",
+      name: "Satellite HD",
+      desc: "Imagerie aérienne & repères",
+      isDark: true,
+      previewBg: "linear-gradient(135deg, #1b3626 0%, #284734 45%, #12263a 100%)",
+      previewUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/5/11/16",
+      previewFallbackUrl: "https://a.basemaps.cartocdn.com/rastertiles/voyager/5/16/11.png",
+      labelOverlayUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}",
+      sources: [
+        {
+          url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+          options: { attribution: "Tiles &copy; Esri &mdash; World Imagery", maxZoom: 19, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+          options: { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 20, crossOrigin: "anonymous" },
+          baseFilter: ""
+        }
+      ]
+    },
+    {
+      id: "topo",
+      name: "Relief & Topo",
+      desc: "Montagnes, forêts & cours d'eau",
+      isDark: false,
+      previewBg: "linear-gradient(135deg, #c9d9be 0%, #dfd7bf 50%, #9ec2d8 100%)",
+      previewUrl: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/5/11/16",
+      previewFallbackUrl: "https://a.tile.opentopomap.org/5/16/11.png",
+      sources: [
+        {
+          url: "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",
+          options: { attribution: "Tiles &copy; Esri &mdash; World Topo", maxZoom: 19, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+          options: { attribution: "&copy; OpenTopoMap (CC-BY-SA)", subdomains: "abc", maxZoom: 17, crossOrigin: "anonymous" },
+          baseFilter: ""
+        }
+      ]
+    },
+    {
+      id: "osm",
+      name: "OpenStreetMap",
+      desc: "Carte routière et locale détaillée",
+      isDark: false,
+      previewBg: "linear-gradient(135deg, #d8e5c8 0%, #f2efe9 55%, #aad3df 100%)",
+      previewUrl: "https://tile.openstreetmap.org/5/16/11.png",
+      previewFallbackUrl: "https://a.basemaps.cartocdn.com/rastertiles/voyager/5/16/11.png",
+      sources: [
+        {
+          url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+          options: { attribution: "&copy; OpenStreetMap contributors", maxZoom: 19, crossOrigin: "anonymous" },
+          baseFilter: ""
+        },
+        {
+          url: "https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png",
+          options: { attribution: "&copy; OpenStreetMap France", subdomains: "abc", maxZoom: 19 },
+          baseFilter: ""
+        },
+        {
+          url: "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png",
+          options: { attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 20, crossOrigin: "anonymous" },
+          baseFilter: ""
+        }
+      ]
+    }
+  ];
+
   // Moteur carte (Leaflet par défaut, Google Maps si clé fournie)
   let leafletMap = null;
+  let currentTileLayer = null;
+  let currentLabelOverlayLayer = null;
+  let activeSourceBaseFilter = "";
+  let basemapLoadToken = 0;
   let markersLayer = null;
   let heatmapLayer = null;
   let maskLayer = null;
@@ -272,6 +442,49 @@ window.BegiApp = (() => {
   let googleMap = null;
   let googleMarkers = [];
   let useGoogleMaps = false;
+
+  function loadMapPreferences() {
+    try {
+      const raw = localStorage.getItem(MAP_PREFS_STORAGE_KEY);
+      if (!raw) return;
+      const saved = JSON.parse(raw);
+      if (saved && typeof saved.basemapId === "string" && MAP_BASEMAPS.some((b) => b.id === saved.basemapId)) {
+        state.basemapId = saved.basemapId;
+      }
+      if (saved && saved.mapCustom && typeof saved.mapCustom === "object") {
+        const merged = Object.assign({}, DEFAULT_MAP_CUSTOM, saved.mapCustom);
+        const clampNum = (v, min, max, fb) => {
+          const n = Number(v);
+          return Number.isFinite(n) ? Math.max(min, Math.min(max, n)) : fb;
+        };
+        merged.brightness = clampNum(merged.brightness, 60, 150, 100);
+        merged.contrast = clampNum(merged.contrast, 60, 160, 100);
+        merged.saturate = clampNum(merged.saturate, 0, 180, 100);
+        merged.tileOpacity = clampNum(merged.tileOpacity, 35, 100, 100);
+        merged.contourWeight = clampNum(merged.contourWeight, 0.5, 3.0, 1.0);
+        merged.maskOpacity = clampNum(merged.maskOpacity, 0, 85, 66);
+        merged.markerRadius = clampNum(merged.markerRadius, 5, 14, 8);
+        state.mapCustom = merged;
+      }
+    } catch {
+      // ignore
+    }
+  }
+
+  function saveMapPreferences() {
+    try {
+      localStorage.setItem(MAP_PREFS_STORAGE_KEY, JSON.stringify({
+        basemapId: state.basemapId,
+        mapCustom: state.mapCustom
+      }));
+    } catch {
+      // ignore
+    }
+  }
+
+  function getActiveBasemapMeta() {
+    return MAP_BASEMAPS.find((b) => b.id === state.basemapId) || MAP_BASEMAPS[0];
+  }
 
   // ---------- INITIALISATION ----------
   async function boot() {
@@ -298,9 +511,12 @@ window.BegiApp = (() => {
   async function onAuthReady(user) {
     state.user = user;
     state.edition = user.edition || "citoyen";
+    loadMapPreferences();
     applyRoleVisibility();
     bindUIEvents();
     populateGeoDropdowns();
+    renderBasemapMenu();
+    renderMapCustomizePanel();
 
     // Tenter de restaurer la session figée (sans rafraîchissement auto si présente)
     const restored = restoreFrozenSession();
@@ -534,7 +750,6 @@ window.BegiApp = (() => {
 
     const script = document.createElement("script");
     script.src = "https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js";
-    script.crossOrigin = "";
     script.onload = () => {
       leafletFallbackLoading = false;
       initLeafletMap();
@@ -589,7 +804,7 @@ window.BegiApp = (() => {
     // Gestionnaire de molette dédié (zoom avant ET dézoom arrière garantis à chaque cran sous Chrome Windows)
     let lastWheelZoomAt = 0;
     mapEl.addEventListener("wheel", (ev) => {
-      if (ev.target.closest?.(".leaflet-popup-content, .map-legend")) return;
+      if (ev.target.closest?.(".leaflet-popup-content, .map-legend, .basemap-dropdown, .map-customize-panel")) return;
       ev.preventDefault();
       ev.stopPropagation();
       const now = Date.now();
@@ -605,34 +820,7 @@ window.BegiApp = (() => {
       leafletMap.setZoomAround(latLng, nextZoom, { animate: true });
     }, { passive: false, capture: true });
 
-    // Tuiles OpenStreetMap 100 % gratuites sans clé API (CARTO exige désormais une clé API payante)
-    mapEl.classList.add("osm-dark-fallback");
-    const primaryOsmLayer = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: "&copy; OpenStreetMap contributors",
-      maxZoom: 19
-    }).addTo(leafletMap);
-
-    // Bascule automatique vers le miroir OpenStreetMap France si le serveur OSM principal échoue
-    let osmLoaded = 0;
-    let osmErrors = 0;
-    let switchedToOsmFr = false;
-    primaryOsmLayer.on("tileload", () => { osmLoaded += 1; });
-    primaryOsmLayer.on("tileerror", () => {
-      osmErrors += 1;
-      if (!switchedToOsmFr && osmLoaded === 0 && osmErrors >= 4) {
-        switchedToOsmFr = true;
-        leafletMap.removeLayer(primaryOsmLayer);
-        L.tileLayer("https://{s}.tile.openstreetmap.fr/osmfr/{z}/{x}/{y}.png", {
-          attribution: "&copy; OpenStreetMap France",
-          subdomains: "abc",
-          maxZoom: 19
-        }).addTo(leafletMap);
-        const badge = document.getElementById("mapEngineBadge");
-        if (badge) badge.textContent = "Moteur : OpenStreetMap France Sombre";
-      }
-    });
-
-    // Clustering intelligent si Leaflet.markercluster est chargé, sinon LayerGroup standard
+    // Couches vectorielles & marqueurs (avant chargement du fond actif)
     markersLayer = (typeof L.markerClusterGroup === "function")
       ? L.markerClusterGroup({ maxClusterRadius: 42, spiderfyOnMaxZoom: true }).addTo(leafletMap)
       : L.layerGroup().addTo(leafletMap);
@@ -640,7 +828,9 @@ window.BegiApp = (() => {
     contoursLayer = L.layerGroup().addTo(leafletMap);
     selectedBorderLayer = L.layerGroup().addTo(leafletMap);
     maskLayer = L.layerGroup().addTo(leafletMap);
-    document.getElementById("mapEngineBadge").textContent = "Moteur : OpenStreetMap Sombre (Gratuit)";
+
+    // Chargement du fond de carte sélectionné (avec miroirs automatiques sans clé API)
+    applyBasemapLayer(state.basemapId, { silent: true });
 
     if (typeof ResizeObserver === "function" && !mapResizeObserver) {
       mapResizeObserver = new ResizeObserver(() => {
@@ -654,6 +844,347 @@ window.BegiApp = (() => {
     renderMapMarkers();
     updateGeoJsonMask();
     scheduleMapSizeRefresh();
+  }
+
+  function applyBasemapLayer(basemapId, options = {}) {
+    const meta = MAP_BASEMAPS.find((b) => b.id === basemapId) || MAP_BASEMAPS[0];
+    state.basemapId = meta.id;
+    saveMapPreferences();
+
+    const badge = document.getElementById("mapEngineBadge");
+    if (badge) badge.textContent = `Fond : ${meta.name}`;
+    const btnMenu = document.getElementById("btnBasemapMenu");
+    if (btnMenu) btnMenu.textContent = `🗺️ ${meta.name} ▾`;
+
+    renderBasemapMenu();
+    updateCustomizePanelHeader();
+
+    if (!leafletMap) return;
+
+    const mapEl = document.getElementById("mapCanvas");
+    if (mapEl) {
+      mapEl.classList.remove("osm-dark-fallback");
+      mapEl.style.background = meta.isDark ? "#060B16" : "#CBD5E1";
+    }
+
+    const token = ++basemapLoadToken;
+    const isHttpOrigin = location.protocol === "http:" || location.protocol === "https:";
+
+    const mountSource = (srcIdx, allowCors = isHttpOrigin) => {
+      if (token !== basemapLoadToken || !leafletMap) return;
+      const src = meta.sources[srcIdx];
+      if (!src) {
+        // Si tous les miroirs de ce fond ont échoué, basculer automatiquement sur un autre fond disponible
+        const fallbackBasemap = MAP_BASEMAPS.find((b) => b.id !== meta.id && (b.id === "voyager" || b.id === "dark" || b.id === "topo"));
+        if (fallbackBasemap && !options.isEmergencyFallback) {
+          window.BegiUI.toast(`Le serveur « ${meta.name} » ne répond pas — bascule automatique vers ${fallbackBasemap.name}.`, "warning");
+          applyBasemapLayer(fallbackBasemap.id, { silent: true, isEmergencyFallback: true });
+        }
+        return;
+      }
+
+      if (currentTileLayer) {
+        try { leafletMap.removeLayer(currentTileLayer); } catch { /* ignore */ }
+        currentTileLayer = null;
+      }
+      if (currentLabelOverlayLayer) {
+        try { leafletMap.removeLayer(currentLabelOverlayLayer); } catch { /* ignore */ }
+        currentLabelOverlayLayer = null;
+      }
+
+      activeSourceBaseFilter = src.baseFilter || "";
+      const tileOpts = Object.assign({ maxZoom: 19 }, src.options || {});
+      if (!allowCors) {
+        delete tileOpts.crossOrigin;
+      }
+      const layer = L.tileLayer(src.url, tileOpts);
+      let loadedCount = 0;
+      let errorCount = 0;
+      let switched = false;
+
+      const advanceFallback = () => {
+        if (token !== basemapLoadToken || switched) return;
+        switched = true;
+        // Si le blocage vient du mode CORS (crossOrigin), retenter la même source sans CORS avant de changer de miroir
+        if (allowCors && src.options && src.options.crossOrigin) {
+          mountSource(srcIdx, false);
+        } else {
+          mountSource(srcIdx + 1, isHttpOrigin);
+        }
+      };
+
+      const stallTimer = setTimeout(() => {
+        if (token === basemapLoadToken && !switched && loadedCount === 0) {
+          advanceFallback();
+        }
+      }, 6500);
+
+      layer.on("tileload", () => {
+        if (token !== basemapLoadToken) return;
+        loadedCount += 1;
+        clearTimeout(stallTimer);
+      });
+      layer.on("tileerror", () => {
+        if (token !== basemapLoadToken || switched) return;
+        errorCount += 1;
+        if ((loadedCount === 0 && errorCount >= 3) || (loadedCount < 2 && errorCount >= 7)) {
+          clearTimeout(stallTimer);
+          advanceFallback();
+        }
+      });
+      layer.on("remove", () => clearTimeout(stallTimer));
+
+      layer.addTo(leafletMap);
+      layer.bringToBack();
+      currentTileLayer = layer;
+
+      // Surcouche optionnelle des noms et frontières sur le fond Satellite
+      syncSatelliteLabelsOverlay();
+      // Appliquer immédiatement la personnalisation en cours sur le fond sélectionné
+      applyMapCustomization(false);
+    };
+
+    mountSource(0, isHttpOrigin);
+
+    if (!options.silent) {
+      window.BegiUI.toast(`🗺️ Fond de carte actif : ${meta.name} (personnalisation conservée).`, "success");
+    }
+  }
+
+  function syncSatelliteLabelsOverlay() {
+    if (!leafletMap) return;
+    const meta = getActiveBasemapMeta();
+    const shouldShow = meta.id === "satellite" && Boolean(meta.labelOverlayUrl) && Boolean(state.mapCustom.showSatelliteLabels);
+    if (shouldShow) {
+      if (!currentLabelOverlayLayer) {
+        const labelOpts = { maxZoom: 19, opacity: 0.9 };
+        if (location.protocol === "http:" || location.protocol === "https:") {
+          labelOpts.crossOrigin = "anonymous";
+        }
+        currentLabelOverlayLayer = L.tileLayer(meta.labelOverlayUrl, labelOpts).addTo(leafletMap);
+      }
+    } else if (currentLabelOverlayLayer) {
+      try { leafletMap.removeLayer(currentLabelOverlayLayer); } catch { /* ignore */ }
+      currentLabelOverlayLayer = null;
+    }
+  }
+
+  function applyMapCustomization(redrawVectorLayers = true) {
+    const c = state.mapCustom || DEFAULT_MAP_CUSTOM;
+    const mapEl = document.getElementById("mapCanvas");
+    if (mapEl) {
+      const tilePane = mapEl.querySelector(".leaflet-tile-pane");
+      if (tilePane) {
+        const userFilter = `brightness(${c.brightness}%) contrast(${c.contrast}%) saturate(${c.saturate}%)`;
+        tilePane.style.filter = activeSourceBaseFilter ? `${activeSourceBaseFilter} ${userFilter}` : userFilter;
+        tilePane.style.opacity = String(Math.max(0.35, Math.min(1, Number(c.tileOpacity || 100) / 100)));
+      }
+    }
+    syncSatelliteLabelsOverlay();
+    if (redrawVectorLayers) {
+      renderAdministrativeContours();
+      updateGeoJsonMask(false);
+      renderMapMarkers();
+    }
+    saveMapPreferences();
+  }
+
+  function renderBasemapMenu() {
+    const menu = document.getElementById("basemapDropdownMenu");
+    if (!menu) return;
+    menu.innerHTML = `
+      <div class="basemap-dropdown-header">
+        <span>🗺️ Choisir un fond de carte</span>
+        <span class="small muted">${MAP_BASEMAPS.length} styles</span>
+      </div>
+      <div class="basemap-grid">
+        ${MAP_BASEMAPS.map((b) => {
+          const isActive = b.id === state.basemapId;
+          return `
+            <button type="button" class="basemap-option ${isActive ? "active" : ""}" role="menuitemradio" aria-checked="${isActive}" data-basemap-id="${escapeHtml(b.id)}">
+              <div class="basemap-thumb" style="background:${b.previewBg};">
+                <img src="${escapeHtml(b.previewUrl)}" alt="Aperçu ${escapeHtml(b.name)}" loading="lazy" onerror="if(!this.dataset.fb){this.dataset.fb='1';this.src='${escapeHtml(b.previewFallbackUrl || "")}';}else{this.style.display='none';}">
+                ${isActive ? `<span class="basemap-thumb-badge">Actif ✓</span>` : ""}
+              </div>
+              <div class="basemap-meta">
+                <span class="basemap-name">${escapeHtml(b.name)}</span>
+                <span class="basemap-desc">${escapeHtml(b.desc)}</span>
+              </div>
+            </button>
+          `;
+        }).join("")}
+      </div>
+    `;
+    menu.querySelectorAll("[data-basemap-id]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const chosenId = btn.dataset.basemapId;
+        applyBasemapLayer(chosenId, { silent: false });
+        closeBasemapMenu();
+      });
+    });
+  }
+
+  function closeBasemapMenu() {
+    const menu = document.getElementById("basemapDropdownMenu");
+    const btn = document.getElementById("btnBasemapMenu");
+    if (menu) menu.hidden = true;
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  }
+
+  function closeMapCustomizePanel() {
+    const panel = document.getElementById("mapCustomizePanel");
+    const btn = document.getElementById("btnCustomizeMap");
+    if (panel) panel.hidden = true;
+    if (btn) btn.setAttribute("aria-expanded", "false");
+  }
+
+  function updateCustomizePanelHeader() {
+    const el = document.getElementById("mapCustActiveBasemapName");
+    const meta = getActiveBasemapMeta();
+    if (el) el.textContent = meta.name;
+    const satRow = document.getElementById("mapCustSatLabelsRow");
+    if (satRow) satRow.hidden = meta.id !== "satellite";
+  }
+
+  function renderMapCustomizePanel() {
+    const panel = document.getElementById("mapCustomizePanel");
+    if (!panel) return;
+    const c = state.mapCustom || DEFAULT_MAP_CUSTOM;
+    const meta = getActiveBasemapMeta();
+    panel.innerHTML = `
+      <div class="map-cust-header">
+        <div>
+          <h4>🎨 Personnaliser la carte</h4>
+          <div class="map-cust-active-base">Fond actif : <strong id="mapCustActiveBasemapName">${escapeHtml(meta.name)}</strong></div>
+        </div>
+        <button type="button" id="btnCloseCustomizePanel" class="btn-icon" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><span>Ambiances rapides (sur ce fond)</span></div>
+        <div class="map-cust-presets">
+          <button type="button" class="map-cust-preset-btn" data-cust-preset="normal">Normal</button>
+          <button type="button" class="map-cust-preset-btn" data-cust-preset="vivid">Contraste +</button>
+          <button type="button" class="map-cust-preset-btn" data-cust-preset="night">Nocturne doux</button>
+          <button type="button" class="map-cust-preset-btn" data-cust-preset="mono">Sobre (N&amp;B)</button>
+        </div>
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custBrightness">Luminosité du fond</label><span class="map-cust-val" id="valCustBrightness">${c.brightness}%</span></div>
+        <input type="range" id="custBrightness" min="60" max="150" step="5" value="${c.brightness}">
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custContrast">Contraste du fond</label><span class="map-cust-val" id="valCustContrast">${c.contrast}%</span></div>
+        <input type="range" id="custContrast" min="60" max="160" step="5" value="${c.contrast}">
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custSaturate">Saturation des couleurs</label><span class="map-cust-val" id="valCustSaturate">${c.saturate}%</span></div>
+        <input type="range" id="custSaturate" min="0" max="180" step="5" value="${c.saturate}">
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custTileOpacity">Opacité du fond de carte</label><span class="map-cust-val" id="valCustTileOpacity">${c.tileOpacity}%</span></div>
+        <input type="range" id="custTileOpacity" min="35" max="100" step="5" value="${c.tileOpacity}">
+      </div>
+
+      <div class="map-cust-group" id="mapCustSatLabelsRow" ${meta.id === "satellite" ? "" : "hidden"}>
+        <label class="checkbox-label" style="font-size:12px;">
+          <input type="checkbox" id="custSatLabels" ${c.showSatelliteLabels ? "checked" : ""}>
+          <span>Afficher noms de villes &amp; frontières (Satellite)</span>
+        </label>
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custContourColor">Contours (couleur &amp; épaisseur)</label><span class="map-cust-val" id="valCustContourWeight">${Number(c.contourWeight).toFixed(1)} px</span></div>
+        <div class="map-cust-color-row">
+          <input type="color" id="custContourColor" value="${escapeHtml(c.contourColor)}" title="Couleur des contours administratifs">
+          <input type="range" id="custContourWeight" min="0.5" max="3.0" step="0.25" value="${c.contourWeight}">
+        </div>
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custMaskOpacity">Assombrissement hors-zone</label><span class="map-cust-val" id="valCustMaskOpacity">${c.maskOpacity}%</span></div>
+        <input type="range" id="custMaskOpacity" min="0" max="85" step="5" value="${c.maskOpacity}">
+      </div>
+
+      <div class="map-cust-group">
+        <div class="map-cust-label-row"><label for="custMarkerRadius">Taille des marqueurs</label><span class="map-cust-val" id="valCustMarkerRadius">${c.markerRadius} px</span></div>
+        <input type="range" id="custMarkerRadius" min="5" max="14" step="1" value="${c.markerRadius}">
+      </div>
+
+      <div class="map-cust-footer">
+        <button type="button" id="btnResetMapCustom" class="btn btn-xs btn-secondary">↺ Réinitialiser</button>
+        <button type="button" id="btnSwitchBasemapFromCust" class="btn btn-xs btn-cyan">🗺️ Changer de fond</button>
+      </div>
+    `;
+
+    panel.querySelector("#btnCloseCustomizePanel")?.addEventListener("click", closeMapCustomizePanel);
+
+    const bindRange = (id, key, valId, suffix, redrawVectors = false) => {
+      const inp = panel.querySelector(`#${id}`);
+      const lbl = panel.querySelector(`#${valId}`);
+      inp?.addEventListener("input", () => {
+        const num = Number(inp.value);
+        state.mapCustom[key] = num;
+        if (lbl) lbl.textContent = suffix === " px" && key === "contourWeight" ? `${num.toFixed(1)} px` : `${num}${suffix}`;
+        applyMapCustomization(redrawVectors);
+      });
+    };
+
+    bindRange("custBrightness", "brightness", "valCustBrightness", "%", false);
+    bindRange("custContrast", "contrast", "valCustContrast", "%", false);
+    bindRange("custSaturate", "saturate", "valCustSaturate", "%", false);
+    bindRange("custTileOpacity", "tileOpacity", "valCustTileOpacity", "%", false);
+    bindRange("custContourWeight", "contourWeight", "valCustContourWeight", " px", true);
+    bindRange("custMaskOpacity", "maskOpacity", "valCustMaskOpacity", "%", true);
+    bindRange("custMarkerRadius", "markerRadius", "valCustMarkerRadius", " px", true);
+
+    panel.querySelector("#custContourColor")?.addEventListener("input", (e) => {
+      state.mapCustom.contourColor = e.target.value;
+      applyMapCustomization(true);
+    });
+    panel.querySelector("#custSatLabels")?.addEventListener("change", (e) => {
+      state.mapCustom.showSatelliteLabels = Boolean(e.target.checked);
+      applyMapCustomization(false);
+    });
+
+    const PRESETS = {
+      normal: { brightness: 100, contrast: 100, saturate: 100, tileOpacity: 100 },
+      vivid: { brightness: 105, contrast: 130, saturate: 120, tileOpacity: 100 },
+      night: { brightness: 78, contrast: 112, saturate: 85, tileOpacity: 95 },
+      mono: { brightness: 100, contrast: 115, saturate: 0, tileOpacity: 95 }
+    };
+    panel.querySelectorAll("[data-cust-preset]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = PRESETS[btn.dataset.custPreset];
+        if (!p) return;
+        Object.assign(state.mapCustom, p);
+        applyMapCustomization(false);
+        renderMapCustomizePanel();
+        window.BegiUI.toast(`Ambiance appliquée sur le fond « ${getActiveBasemapMeta().name} ».`, "info");
+      });
+    });
+
+    panel.querySelector("#btnResetMapCustom")?.addEventListener("click", () => {
+      state.mapCustom = Object.assign({}, DEFAULT_MAP_CUSTOM);
+      applyMapCustomization(true);
+      renderMapCustomizePanel();
+      window.BegiUI.toast(`Personnalisation réinitialisée sur « ${getActiveBasemapMeta().name} ».`, "info");
+    });
+
+    panel.querySelector("#btnSwitchBasemapFromCust")?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const menu = document.getElementById("basemapDropdownMenu");
+      const btn = document.getElementById("btnBasemapMenu");
+      if (menu && btn) {
+        menu.hidden = false;
+        btn.setAttribute("aria-expanded", "true");
+      }
+    });
   }
 
   function normalizeGeoName(str) {
@@ -714,13 +1245,17 @@ window.BegiApp = (() => {
     contoursLayer.clearLayers();
     if (!state.contoursActive) return;
 
+    const c = state.mapCustom || DEFAULT_MAP_CUSTOM;
+    const depColor = c.contourColor || "#22D3EE";
+    const wScale = Math.max(0.5, Math.min(3.0, Number(c.contourWeight || 1.0)));
+
     // 1. Contours fins des pays (monde)
     if (geoBordersCache.countries) {
       L.geoJSON(geoBordersCache.countries, {
         style: {
           color: "#94A3B8",
-          weight: 0.9,
-          opacity: 0.48,
+          weight: 0.9 * wScale,
+          opacity: 0.5,
           fill: false
         },
         interactive: false
@@ -731,11 +1266,11 @@ window.BegiApp = (() => {
     if (geoBordersCache.departements) {
       L.geoJSON(geoBordersCache.departements, {
         style: {
-          color: "#22D3EE",
-          weight: 0.75,
-          opacity: 0.52,
+          color: depColor,
+          weight: 0.75 * wScale,
+          opacity: 0.62,
           dashArray: "3 3",
-          fillColor: "#06B6D4",
+          fillColor: depColor,
           fillOpacity: 0.01
         },
         onEachFeature: (feature, layer) => {
@@ -752,9 +1287,9 @@ window.BegiApp = (() => {
     if (geoBordersCache.regions) {
       L.geoJSON(geoBordersCache.regions, {
         style: {
-          color: "#38BDF8",
-          weight: 1.2,
-          opacity: 0.72,
+          color: depColor,
+          weight: 1.2 * wScale,
+          opacity: 0.78,
           fill: false
         },
         interactive: false
@@ -888,22 +1423,26 @@ window.BegiApp = (() => {
             coordinates: [worldRing, ...outerRings]
           }
         };
-        L.geoJSON(invertedMask, {
-          style: {
-            stroke: false,
-            fillColor: "#020617",
-            fillOpacity: 0.66,
-            fillRule: "evenodd"
-          },
-          interactive: false
-        }).addTo(maskLayer);
+        const maskAlpha = Math.max(0, Math.min(0.85, Number(state.mapCustom?.maskOpacity ?? 66) / 100));
+        if (maskAlpha > 0) {
+          L.geoJSON(invertedMask, {
+            style: {
+              stroke: false,
+              fillColor: "#020617",
+              fillOpacity: maskAlpha,
+              fillRule: "evenodd"
+            },
+            interactive: false
+          }).addTo(maskLayer);
+        }
       }
 
       if (selectedBorderLayer) {
+        const c = state.mapCustom || DEFAULT_MAP_CUSTOM;
         const borderLayer = L.geoJSON({ type: "FeatureCollection", features: matchedFeatures }, {
           style: {
-            color: "#38BDF8",
-            weight: 1.35,
+            color: c.contourColor || "#38BDF8",
+            weight: 1.35 * Math.max(0.5, Math.min(3.0, Number(c.contourWeight || 1.0))),
             opacity: 0.95,
             fill: false
           },
@@ -1005,8 +1544,9 @@ window.BegiApp = (() => {
         });
         marker = L.marker([item.lat, item.lng], { icon: triIcon });
       } else {
+        const radius = Math.max(5, Math.min(14, Number(state.mapCustom?.markerRadius || 8)));
         marker = L.circleMarker([item.lat, item.lng], {
-          radius: 8,
+          radius,
           fillColor: color,
           color: "#F8FAFC",
           weight: 1.5,
@@ -2324,6 +2864,50 @@ window.BegiApp = (() => {
         closeSettingsMenu();
       }
     });
+    // Menu déroulant Fond de carte (avec aperçus miniatures cliquables)
+    const basemapBtn = document.getElementById("btnBasemapMenu");
+    const basemapMenu = document.getElementById("basemapDropdownMenu");
+    basemapBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!basemapMenu) return;
+      const willOpen = basemapMenu.hidden;
+      basemapMenu.hidden = !willOpen;
+      basemapBtn.setAttribute("aria-expanded", String(willOpen));
+      if (willOpen && a11yHoverMode) {
+        speakText("Menu des fonds de carte ouvert. Cliquez sur l'aperçu souhaité.", true);
+      }
+    });
+
+    // Panneau flottant Personnaliser carte (appliqué directement sur le fond sélectionné)
+    const customizeBtn = document.getElementById("btnCustomizeMap");
+    const customizePanel = document.getElementById("mapCustomizePanel");
+    customizeBtn?.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (!customizePanel) return;
+      const willOpen = customizePanel.hidden;
+      if (willOpen) {
+        closeBasemapMenu();
+        renderMapCustomizePanel();
+      }
+      customizePanel.hidden = !willOpen;
+      customizeBtn.setAttribute("aria-expanded", String(willOpen));
+      if (willOpen && a11yHoverMode) {
+        speakText(`Panneau personnaliser carte ouvert sur le fond ${getActiveBasemapMeta().name}.`, true);
+      }
+    });
+
+    document.addEventListener("click", (e) => {
+      if (basemapMenu && !basemapMenu.hidden && !e.target.closest?.("#basemapMenuWrap")) {
+        closeBasemapMenu();
+      }
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") {
+        if (basemapMenu && !basemapMenu.hidden) closeBasemapMenu();
+        if (customizePanel && !customizePanel.hidden) closeMapCustomizePanel();
+      }
+    });
+
     document.getElementById("btnToggleHeatmap")?.addEventListener("click", toggleHeatmap);
     document.getElementById("btnExportMapOps")?.addEventListener("click", openMapExport);
     document.getElementById("btnZoomOutMap")?.addEventListener("click", () => {
@@ -2336,7 +2920,7 @@ window.BegiApp = (() => {
     });
     document.getElementById("btnRecenterSector")?.addEventListener("click", () => {
       focusSelectedGeo();
-      const label = currentGeoLabel();
+      const label = getCurrentZoneLabel();
       const targetName = label === "Monde entier" ? "France entière" : label;
       window.BegiUI.toast(`🎯 Carte recentrée sur : ${targetName}`, "info");
       if (a11yHoverMode) {

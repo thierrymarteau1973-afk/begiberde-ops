@@ -14,10 +14,10 @@
   <link rel="apple-touch-icon" href="assets/icon-192.png">
 
   <!-- Leaflet CSS + MarkerCluster (fallback cartographique sombre sans clé API + miroir jsDelivr) -->
-  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
-  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
-  <link rel="stylesheet" href="styles.css?v=1.4.2">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
+  <link rel="stylesheet" href="styles.css?v=1.5.1">
 </head>
 <body>
   <!-- Écran de connexion / inscription / récupération -->
@@ -199,8 +199,24 @@
 
       <!-- Barre flottante carte -->
       <div class="map-overlay-top">
-        <span id="mapEngineBadge" class="map-pill">Moteur : Leaflet Dark OSM</span>
+        <span id="mapEngineBadge" class="map-pill">Fond : Obsidienne Sombre</span>
         <span id="mapCounterBadge" class="map-pill">0 événement affiché</span>
+
+        <!-- Menu déroulant Fond de carte avec aperçus cliquables -->
+        <div class="map-dropdown-wrap" id="basemapMenuWrap">
+          <button type="button" id="btnBasemapMenu" class="map-pill map-pill-btn map-pill-basemap" aria-haspopup="menu" aria-expanded="false" aria-controls="basemapDropdownMenu" title="Choisir le fond de carte avec aperçu visuel">
+            🗺️ Fond de carte ▾
+          </button>
+          <div id="basemapDropdownMenu" class="basemap-dropdown" role="menu" aria-label="Choisir un fond de carte" hidden></div>
+        </div>
+
+        <!-- Panneau Personnaliser carte (appliqué directement sur le fond sélectionné) -->
+        <div class="map-dropdown-wrap" id="customizeMapWrap">
+          <button type="button" id="btnCustomizeMap" class="map-pill map-pill-btn map-pill-customize" aria-expanded="false" aria-controls="mapCustomizePanel" title="Personnaliser le rendu sur le fond de carte sélectionné">
+            🎨 Personnaliser carte
+          </button>
+        </div>
+
         <button type="button" id="btnZoomOutMap" class="map-pill map-pill-btn" title="Dézoomer / Réduire la carte (Touche -)">➖ Réduire</button>
         <button type="button" id="btnZoomInMap" class="map-pill map-pill-btn" title="Zoomer / Agrandir la carte (Touche +)">➕ Agrandir</button>
         <button type="button" id="btnRecenterSector" class="map-pill map-pill-btn map-pill-recenter" title="Recentrer la carte sur le secteur sélectionné (Département, Région, Pays ou France — Touche Z)">🎯 Recentrer</button>
@@ -210,6 +226,9 @@
         <button type="button" id="btnToggleHeatmap" class="map-pill map-pill-btn ops-only" hidden title="Carte de chaleur des risques (Ops)">🔥 Heatmap</button>
         <button type="button" id="btnExportMapOps" class="map-pill map-pill-btn map-pill-ops ops-only" hidden title="Exporter la carte vers un document au choix (PNG, PDF, Word, GeoJSON, CSV)">🗺️ Exporter la carte</button>
       </div>
+
+      <!-- Panneau flottant de personnalisation en direct sur le fond sélectionné -->
+      <aside id="mapCustomizePanel" class="map-customize-panel" aria-label="Personnaliser le fond de carte sélectionné" hidden></aside>
 
       <!-- Garantie éthique carte -->
       <div class="map-ethics-note">
@@ -279,18 +298,18 @@
   <!-- Input caché pour import JSON synchronisation -->
   <input type="file" id="hiddenSyncFileInput" accept=".json,application/json" hidden>
 
-  <!-- Scripts Leaflet + MarkerCluster + modules BegiBerde -->
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin=""></script>
-  <script src="config.js?v=1.4.0"></script>
-  <script src="safety_guard.js?v=1.4.0"></script>
-  <script src="ollama_writer.js?v=1.4.0"></script>
-  <script src="auth.js?v=1.4.0"></script>
-  <script src="ops_tools.js?v=1.4.0"></script>
-  <script src="dossiers.js?v=1.4.0"></script>
-  <script src="newsletter.js?v=1.4.0"></script>
-  <script src="search.js?v=1.4.0"></script>
-  <script src="idees_recues.js?v=1.4.0"></script>
-  <script src="app.js?v=1.4.2"></script>
+  <!-- Scripts Leaflet + MarkerCluster (avec miroirs automatiques jsDelivr) + modules BegiBerde -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';document.head.appendChild(s);"></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" onerror="this.onerror=null;var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js';document.head.appendChild(s);"></script>
+  <script src="config.js?v=1.5.1"></script>
+  <script src="safety_guard.js?v=1.5.1"></script>
+  <script src="ollama_writer.js?v=1.5.1"></script>
+  <script src="auth.js?v=1.5.1"></script>
+  <script src="ops_tools.js?v=1.5.1"></script>
+  <script src="dossiers.js?v=1.5.1"></script>
+  <script src="newsletter.js?v=1.5.1"></script>
+  <script src="search.js?v=1.5.1"></script>
+  <script src="idees_recues.js?v=1.5.1"></script>
+  <script src="app.js?v=1.5.1"></script>
 </body>
 </html>

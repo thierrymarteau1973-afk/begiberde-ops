@@ -251,9 +251,15 @@ window.BegiOpsTools = (() => {
     let tilesDrawn = 0;
 
     if (mapEl && mapRect && mapRect.width > 0 && mapRect.height > 0) {
+      const tilePane = mapEl.querySelector(".leaflet-tile-pane");
+      const tileFilter = tilePane?.style?.filter || "none";
+      const tileOpacity = tilePane?.style?.opacity ? Number(tilePane.style.opacity) : 1;
       const tileImgs = mapEl.querySelectorAll("img.leaflet-tile-loaded");
       const scaleX = W / mapRect.width;
       const scaleY = (H - 110) / mapRect.height;
+      ctx.save();
+      ctx.filter = tileFilter || "none";
+      ctx.globalAlpha = Number.isFinite(tileOpacity) ? Math.max(0.2, Math.min(1, tileOpacity)) : 1;
       for (const img of tileImgs) {
         try {
           const r = img.getBoundingClientRect();
@@ -267,6 +273,7 @@ window.BegiOpsTools = (() => {
           // Tuile sans CORS : on bascule proprement sur le fond vectoriel sombre
         }
       }
+      ctx.restore();
     }
 
     // Repli grille géodésique si hors-ligne ou tuiles non dessinées
