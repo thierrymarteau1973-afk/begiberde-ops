@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-30T04:52:07Z",
+  "generated_at": "2026-12-30T06:57:31Z",
   "summary": {
     "total_feeds": 5,
     "healthy": 3,
-    "fallback_active": 1,
+    "fallback_active": 0,
     "paused_cooldown": 1
   },
   "feeds": [
@@ -14,8 +14,8 @@
       "active_url": "https://infos.ademe.fr/feed/",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 1725,
-      "last_success": "2026-12-30T04:51:53Z",
+      "latency_ms": 6780,
+      "last_success": "2026-12-30T06:57:24Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -31,7 +31,7 @@
       "last_success": "2026-12-29T07:58:14Z",
       "cooldown_until": "2026-12-30T10:51:52Z",
       "items_fetched": 0,
-      "note": "Échec collecte : HTTP Error 404: Not Found"
+      "note": "Flux en veille temporaire jusqu'au 2026-12-30T10:51:52Z après 3 échecs consécutifs."
     },
     {
       "id": "rss-copernicus",
@@ -40,8 +40,8 @@
       "active_url": "https://climate.copernicus.eu/rss.xml",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 913,
-      "last_success": "2026-12-30T04:52:01Z",
+      "latency_ms": 746,
+      "last_success": "2026-12-30T06:57:25Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -53,8 +53,8 @@
       "active_url": "https://science.feedback.org/feed/",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 1462,
-      "last_success": "2026-12-30T04:52:03Z",
+      "latency_ms": 1360,
+      "last_success": "2026-12-30T06:57:26Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -63,14 +63,14 @@
       "id": "rss-unep",
       "name": "UNEP Environment News",
       "primary_url": "https://www.unep.org/news-and-stories/rss.xml",
-      "active_url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
-      "status": "fallback",
-      "consecutive_failures": 0,
-      "latency_ms": 87,
+      "active_url": "https://www.unep.org/news-and-stories/rss.xml",
+      "status": "degraded",
+      "consecutive_failures": 1,
+      "latency_ms": 38,
       "last_success": "2026-12-30T04:52:07Z",
       "cooldown_until": null,
-      "items_fetched": 6,
-      "note": "Bascule automatique sur miroir réussie."
+      "items_fetched": 0,
+      "note": "Échec collecte : XML valide mais aucun item exploitable"
     }
   ]
 }
