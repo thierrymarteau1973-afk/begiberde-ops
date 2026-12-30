@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:42:21Z",
+  "generated_at": "2026-12-30T19:45:07Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -389,6 +389,38 @@
       ]
     },
     {
+      "id": "osint-890d62e629c8",
+      "category": "atteintes",
+      "title": "Tempête Eric : trains supprimés en Normandie et en Bretagne, vent jusqu’à 130 km/h et pluies abondantes au menu du réveillon",
+      "title_fr": "Tempête Eric : trains supprimés en Normandie et en Bretagne, vent jusqu’à 130 km/h et pluies abondantes au menu du réveillon",
+      "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé.",
+      "summary_fr": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
+      "lat": 48.858,
+      "lng": 2.38,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-99c9bd0c1906",
       "category": "atteintes",
       "title": "En Gironde, un «supermarché inversé» pour réduire l’enfouissement des déchets",
@@ -433,38 +465,6 @@
       "url": "https://www.liberation.fr/economie/deux-tiers-de-nos-poubelles-noires-ne-devraient-pas-sy-trouver-ces-dechets-a-mieux-aiguiller-20261230_QHTMENEOBFBATF5XPNINGIKGRI/",
       "lat": 48.85,
       "lng": 2.285,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-890d62e629c8",
-      "category": "atteintes",
-      "title": "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon",
-      "title_fr": "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon",
-      "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé.",
-      "summary_fr": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
-      "lat": 48.858,
-      "lng": 2.38,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1893,18 +1893,18 @@
       ]
     },
     {
-      "id": "osint-7ed080afdbec",
+      "id": "osint-8c5f0694e7ec",
       "category": "atteintes",
-      "title": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
-      "title_fr": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
-      "summary": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
-      "summary_fr": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
+      "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
+      "title_fr": "Écully. Déposer son sapin de Noël à partir de ce samedi",
+      "summary": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
+      "summary_fr": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
       "lang": "fr",
       "date": "2026-12-30",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/epandage-la-loi-europeenne-pourrait-empecher-de-savoir-quels-produits-sont-deverses-pres-de-chez-soi",
-      "lat": 45.764,
-      "lng": 4.76,
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/deposer-son-sapin-de-noel-a-partir-de-ce-samedi",
+      "lat": 45.808,
+      "lng": 4.9,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1925,18 +1925,18 @@
       ]
     },
     {
-      "id": "osint-8c5f0694e7ec",
+      "id": "osint-7ed080afdbec",
       "category": "atteintes",
-      "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
-      "title_fr": "Écully. Déposer son sapin de Noël à partir de ce samedi",
-      "summary": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
-      "summary_fr": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
+      "title": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
+      "title_fr": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
+      "summary": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
+      "summary_fr": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
       "lang": "fr",
       "date": "2026-12-30",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/deposer-son-sapin-de-noel-a-partir-de-ce-samedi",
-      "lat": 45.808,
-      "lng": 4.9,
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/epandage-la-loi-europeenne-pourrait-empecher-de-savoir-quels-produits-sont-deverses-pres-de-chez-soi",
+      "lat": 45.764,
+      "lng": 4.76,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -2208,6 +2208,166 @@
       },
       "tags": [
         "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c3dd2b29c472",
+      "category": "atteintes",
+      "title": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
+      "title_fr": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
+      "summary": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
+      "summary_fr": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-chantier-de-la-ricandelle-avance",
+      "lat": 45.7234,
+      "lng": 4.1485,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Loire (42)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3a1cc7d21722",
+      "category": "atteintes",
+      "title": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
+      "title_fr": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
+      "summary": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
+      "summary_fr": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/deux-enclos-ephemeres-pour-jeter-son-sapin-de-noel-apres-les-fetes",
+      "lat": 45.216,
+      "lng": 5.784,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9c3bbe66a7c4",
+      "category": "atteintes",
+      "title": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
+      "title_fr": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
+      "summary": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
+      "summary_fr": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/une-collecte-de-sapins-pres-de-la-caserne-des-pompiers-a-partir-du-9-janvier",
+      "lat": 45.264,
+      "lng": 5.689,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5259236a125d",
+      "category": "atteintes",
+      "title": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
+      "title_fr": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
+      "summary": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
+      "summary_fr": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-projet-alimentaire-territorial-passe-par-le-tiers-lieu-la-popote",
+      "lat": 45.459,
+      "lng": 6.416,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-eec4cffecc6a",
+      "category": "atteintes",
+      "title": "Nyons. Des permanences pour accompagner les projets de rénovation",
+      "title_fr": "Nyons. Des permanences pour accompagner les projets de rénovation",
+      "summary": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
+      "summary_fr": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/des-permanences-pour-accompagner-les-projets-de-renovation",
+      "lat": 45.136,
+      "lng": 5.629,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -3141,38 +3301,6 @@
       ]
     },
     {
-      "id": "osint-98436a9153c7",
-      "category": "atteintes",
-      "title": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
-      "title_fr": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
-      "summary": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle ladepeche.fr",
-      "summary_fr": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM3RPVUttYVZEOTN3Q2UtT0F5RzdqUXBmbHlod3FnaFN6XzJVYVBYaGhjR1l3dDhDeXpNLVlJRERGZGNNVU1iS21JRWF0QnV3Nk1DUFlpbEMtMkVDSkk0RmZqek1LV2N5ZWlvTTJ1aXg5U0pWYXhac3oyMEpiZ3A5WG4zNTFjbUJydWFUWU1rZGVvQ2hKMU10R0JIbGVlX2tEZGdlSmxHTVpXcndoaDNWVlotVGpOb0V4YVRMVDFodnZTMFBndURNdDZ2YkZTUkp5NmoyNWdIbjRqRHpl?oc=5",
-      "lat": 44.8224,
-      "lng": -0.5865,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-5d8e7e117f36",
       "category": "atteintes",
       "title": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? - Ouest-France",
@@ -3719,8 +3847,8 @@
     {
       "id": "osint-35460ee18359",
       "category": "atteintes",
-      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
-      "title_fr": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
+      "title_fr": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
       "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
       "summary_fr": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
       "lang": "en",
@@ -4161,6 +4289,38 @@
       "tags": [
         "gnews-fakenews-climat",
         "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-98436a9153c7",
+      "category": "atteintes",
+      "title": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
+      "title_fr": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
+      "summary": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle ladepeche.fr",
+      "summary_fr": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM3RPVUttYVZEOTN3Q2UtT0F5RzdqUXBmbHlod3FnaFN6XzJVYVBYaGhjR1l3dDhDeXpNLVlJRERGZGNNVU1iS21JRWF0QnV3Nk1DUFlpbEMtMkVDSkk0RmZqek1LV2N5ZWlvTTJ1aXg5U0pWYXhac3oyMEpiZ3A5WG4zNTFjbUJydWFUWU1rZGVvQ2hKMU10R0JIbGVlX2tEZGdlSmxHTVpXcndoaDNWVlotVGpOb0V4YVRMVDFodnZTMFBndURNdDZ2YkZTUkp5NmoyNWdIbjRqRHpl?oc=5",
+      "lat": 44.8224,
+      "lng": -0.5865,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
         "ecosystemes"
       ]
     },
@@ -6149,6 +6309,38 @@
       ]
     },
     {
+      "id": "osint-8ea41a7f78a0",
+      "category": "atteintes",
+      "title": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval - Ouest-France",
+      "title_fr": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval - Ouest-France",
+      "summary": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval Ouest-France",
+      "summary_fr": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSGg1bXlfaVB4U2xXeUZaTFd2dHdfVkk1QTlGd3lpX2N1cWY0c0hNWWNtMGl4QnRWcmdvR3h4NVAzazQyNFJSbzFHM0Q2RDBlT1FsQ1A4NnkyVGtnd1BHYmVFeHBhY2dMdXlOcEgwMV9VX3R4N1VFUjU1cmtfUWttM29zSG1oVnJTVnd6WjlQY0U3bC01SXFqTVE1NXNZOHFMN3lSZXBMekRoSWZTTDBQQTdUdjNhVXp2R3pTSm5UYm52WFc5MmpBMVZsOVJnbGc4V0VDa1JRMWYyVXNJZFRsakZMeVdfV0kzWUpMSUFubXM0NmJaMl9TaHd4SXZYQWpURFZ6bDQ3Y2NtVWN6bGw0eEh2ck1WZlgxREttSDFrbk1GLUdfMkQtR1F6R19uT1E1TmJSVXh3MF9TWV9ZRzhJUHMwTC1DRzlfTk42Sy1iUmU1ZnQteXlYRlc2UUllV1U?oc=5",
+      "lat": 48.1544,
+      "lng": -0.6505,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Pays de la Loire",
+        "departement": "Mayenne (53)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-2750d0f1a5eb",
       "category": "atteintes",
       "title": "Insolite: une enquête en cours pour comprendre pourquoi des colis postaux ont été largués en pleine forêt en Guyane - Outre-mer La 1ère",
@@ -6166,38 +6358,6 @@
         "pays": "France",
         "region": "Guyane (DOM)",
         "departement": "Guyane (973)"
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
-      "id": "osint-e96eb2c8eff7",
-      "category": "atteintes",
-      "title": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt - franceguyane.fr",
-      "title_fr": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt - franceguyane.fr",
-      "summary": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt franceguyane.fr",
-      "summary_fr": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt franceguyane.fr",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "franceguyane.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNGcxeTdGTFJReFNWWHBfZ25JeUN1Q296eVNMWURyZ3dXVm95clVvX1BFblRYRmVvYnpOZnIzT2RBOTJ4NEpYTW96OHpnTVhNdVZxYnlLd05JTmxPNEtoNU1IR0YxbGdaUFB0M3ZyME9oQTNBRjhWWHNaZFhLVlpQd09IY1ZuSHJmcmVhdi1ObDFhRW9BdFh6TGxmWFgtQjdsaDNKck8wS3puUk9nMWhrQ0M4VGFPU3N5M29PTGcwWUFYX2JvUmFGUFk4cTdJQ2tQN0VqNlBKcGoxUQ?oc=5",
-      "lat": -21.183,
-      "lng": 55.591,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
       },
       "domain": "flore",
       "severity": "moyenne",
@@ -6242,6 +6402,38 @@
         "gnews-drom-com",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e96eb2c8eff7",
+      "category": "atteintes",
+      "title": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt - franceguyane.fr",
+      "title_fr": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt - franceguyane.fr",
+      "summary": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt franceguyane.fr",
+      "summary_fr": "Un incident contraint un hélicoptère à larguer des colis postaux en pleine forêt franceguyane.fr",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "franceguyane.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNGcxeTdGTFJReFNWWHBfZ25JeUN1Q296eVNMWURyZ3dXVm95clVvX1BFblRYRmVvYnpOZnIzT2RBOTJ4NEpYTW96OHpnTVhNdVZxYnlLd05JTmxPNEtoNU1IR0YxbGdaUFB0M3ZyME9oQTNBRjhWWHNaZFhLVlpQd09IY1ZuSHJmcmVhdi1ObDFhRW9BdFh6TGxmWFgtQjdsaDNKck8wS3puUk9nMWhrQ0M4VGFPU3N5M29PTGcwWUFYX2JvUmFGUFk4cTdJQ2tQN0VqNlBKcGoxUQ?oc=5",
+      "lat": -21.183,
+      "lng": 55.591,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -7589,38 +7781,6 @@
       ]
     },
     {
-      "id": "osint-8ea41a7f78a0",
-      "category": "atteintes",
-      "title": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval - Ouest-France",
-      "title_fr": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval - Ouest-France",
-      "summary": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval Ouest-France",
-      "summary_fr": "Passoires thermiques en Mayenne : les propriétaires payent « 100 à 130 € de chauffage en trop chaque année » selon cette entreprise de Laval Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOSGg1bXlfaVB4U2xXeUZaTFd2dHdfVkk1QTlGd3lpX2N1cWY0c0hNWWNtMGl4QnRWcmdvR3h4NVAzazQyNFJSbzFHM0Q2RDBlT1FsQ1A4NnkyVGtnd1BHYmVFeHBhY2dMdXlOcEgwMV9VX3R4N1VFUjU1cmtfUWttM29zSG1oVnJTVnd6WjlQY0U3bC01SXFqTVE1NXNZOHFMN3lSZXBMekRoSWZTTDBQQTdUdjNhVXp2R3pTSm5UYm52WFc5MmpBMVZsOVJnbGc4V0VDa1JRMWYyVXNJZFRsakZMeVdfV0kzWUpMSUFubXM0NmJaMl9TaHd4SXZYQWpURFZ6bDQ3Y2NtVWN6bGw0eEh2ck1WZlgxREttSDFrbk1GLUdfMkQtR1F6R19uT1E1TmJSVXh3MF9TWV9ZRzhJUHMwTC1DRzlfTk42Sy1iUmU1ZnQteXlYRlc2UUllV1U?oc=5",
-      "lat": 48.1544,
-      "lng": -0.6505,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Pays de la Loire",
-        "departement": "Mayenne (53)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-fa8f0f8f7def",
       "category": "atteintes",
       "title": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
@@ -8002,6 +8162,70 @@
         "inst-recherche-publique",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-7ab9a41f079c",
+      "category": "initiatives",
+      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "title_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "summary_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Portail Emploi CNRS (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
+      "lat": 48.906,
+      "lng": 2.296,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-f8539026a1cd",
+      "category": "atteintes",
+      "title": "giec - Plein Air",
+      "title_fr": "giec - Plein Air",
+      "summary": "giec Plein Air",
+      "summary_fr": "giec Plein Air",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Plein Air (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
+      "lat": 50.918,
+      "lng": 4.302,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -8517,38 +8741,6 @@
       ]
     },
     {
-      "id": "osint-e967d1f71fbb",
-      "category": "atteintes",
-      "title": "La marque Alpine lance un rappel de près de 1 200 véhicules A390 assemblés à Dieppe, à cause d'un risque d'incendie",
-      "title_fr": "La marque Alpine lance un rappel de près de 1 200 véhicules A390 assemblés à Dieppe, à cause d'un risque d'incendie",
-      "summary": "Nouveau coup dur pour l'usine Alpine de Dieppe. Après la mise en place d'un mois de chômage technique depuis la mi-décembre, un défaut potentiel sur l'A390 nécessite un rappel de près de 1 200 véhicules assemblés dans l'usine historique.",
-      "summary_fr": "Nouveau coup dur pour l'usine Alpine de Dieppe. Après la mise en place d'un mois de chômage technique depuis la mi-décembre, un défaut potentiel sur l'A390 nécessite un rappel de près de 1 200 véhicules assemblés dans l'usine historique.",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "France 3 — Normandie & Hauts-de-France",
-      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/dieppe/la-marque-alpine-lance-un-rappel-de-pres-de-1-200-vehicules-a390-assembles-a-dieppe-a-cause-d-un-risque-d-incendie-3472388.html",
-      "lat": 49.6346,
-      "lng": 1.0455,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Normandie",
-        "departement": "Seine-Maritime (76)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-normandie-hdf",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-8b722336f5b8",
       "category": "atteintes",
       "title": "De Saint-Tropez à Cannes en jet privé : on vous explique la polémique Eva Longoria sur les réseaux sociaux, l’actrice est critiquée pour son bilan carbone",
@@ -8896,6 +9088,38 @@
       },
       "tags": [
         "inside-climate",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e967d1f71fbb",
+      "category": "atteintes",
+      "title": "La marque Alpine lance un rappel de près de 1 200 véhicules A390 assemblés à Dieppe, à cause d'un risque d'incendie",
+      "title_fr": "La marque Alpine lance un rappel de près de 1 200 véhicules A390 assemblés à Dieppe, à cause d'un risque d'incendie",
+      "summary": "Nouveau coup dur pour l'usine Alpine de Dieppe. Après la mise en place d'un mois de chômage technique depuis la mi-décembre, un défaut potentiel sur l'A390 nécessite un rappel de près de 1 200 véhicules assemblés dans l'usine historique.",
+      "summary_fr": "Nouveau coup dur pour l'usine Alpine de Dieppe. Après la mise en place d'un mois de chômage technique depuis la mi-décembre, un défaut potentiel sur l'A390 nécessite un rappel de près de 1 200 véhicules assemblés dans l'usine historique.",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/dieppe/la-marque-alpine-lance-un-rappel-de-pres-de-1-200-vehicules-a390-assembles-a-dieppe-a-cause-d-un-risque-d-incendie-3472388.html",
+      "lat": 49.6346,
+      "lng": 1.0455,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-normandie-hdf",
         "atteintes",
         "ecosystemes"
       ]
@@ -10976,230 +11200,6 @@
       },
       "tags": [
         "liberation-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-beb2845a93f7",
-      "category": "atteintes",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "title_fr": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "summary_fr": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "lang": "en",
-      "date": "2026-12-25",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "lat": 56.085,
-      "lng": -106.184,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "Canada",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-91078c5e8c2c",
-      "category": "atteintes",
-      "title": "Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»",
-      "title_fr": "Appellations d’origine protégées : les Etats-Unis accusés de «voler» la France aux «mille fromages»",
-      "summary": "Le président de la Fédération française des producteurs de lait s’érige contre un plan d’aide aux agriculteurs annoncé par Donald Trump, visant à défendre l’utilisation aux Etats-Unis d’au moins 53 dénominations alimentaires.",
-      "summary_fr": "Le président de la Fédération française des producteurs de lait s’érige contre un plan d’aide aux agriculteurs annoncé par Donald Trump, visant à défendre l’utilisation aux Etats-Unis d’au moins 53 dénominations alimentaires.",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/environnement/agriculture/appellations-dorigine-protegees-les-etats-unis-accuses-de-voler-la-france-aux-mille-fromages-20261225_IRLAND5K3JHWBGYPJUFHVWDD5E/",
-      "lat": 39.888,
-      "lng": -98.849,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-dae24b3cdac5",
-      "category": "atteintes",
-      "title": "Non Tibo InShape, caresser un tigre, même pour la bonne cause, n’est pas un geste anodin",
-      "title_fr": "Non Tibo InShape, caresser un tigre, même pour la bonne cause, n’est pas un geste anodin",
-      "summary": "Les papouilles effectuées par le youtubeur dans une vidéo postée le 22 décembre ont l’effet néfaste de banaliser les contacts entre l’homme et les félins auprès d’un large public, qui n’est pas forcément sensibilisé au bien-être animal.",
-      "summary_fr": "Les papouilles effectuées par le youtubeur dans une vidéo postée le 22 décembre ont l’effet néfaste de banaliser les contacts entre l’homme et les félins auprès d’un large public, qui n’est pas forcément sensibilisé au bien-être animal.",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/lifestyle/hightech/non-tibo-inshape-caresser-un-tigre-meme-pour-la-bonne-cause-nest-pas-un-geste-anodin-20261225_S6CWGPLDOZELLASDCUTQE6KX7Q/",
-      "lat": 48.85,
-      "lng": 2.33,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-4b85a773f4cd",
-      "category": "initiatives",
-      "title": "Polynésie française : vents violents, pluies intenses, mer dangereuse au passage de ZITA - meteo france",
-      "title_fr": "Polynésie française : vents violents, pluies intenses, mer dangereuse au passage de ZITA - meteo france",
-      "summary": "Polynésie française : vents violents, pluies intenses, mer dangereuse au passage de ZITA meteo france",
-      "summary_fr": "Polynésie française : vents violents, pluies intenses, mer dangereuse au passage de ZITA meteo france",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQWl2UWlfRVF4VkhIZU5iT0NyVllyWGV1Q0J0c2hlMGhQWEVyMjV5NWdPcnF4SzdvMzNDdElWeC10bXBxdnUzMlFnUGFITWRDaE1oZXU3TVRpWFkyb3hSYm5LLVFuY0hjb3RnT1RZcFBLS1hGcUR4aHB4Nkx6LVlzUHRsVUswZE1kdTQ0VHQyVjJSNXBNcm9qWjdRQjFyMTNRYzFIclZTS2R2U2ZHN1FNOGJCZkRqbEx5eDlz?oc=5",
-      "lat": -17.6812,
-      "lng": -149.422,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Outre-mer — Collectivités (COM / TOM)",
-        "departement": "Polynésie française (987)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-96b1a22c7ada",
-      "category": "initiatives",
-      "title": "Météo : un Noël calme dans l'Hexagone - meteo france",
-      "title_fr": "Météo : un Noël calme dans l'Hexagone - meteo france",
-      "summary": "Météo : un Noël calme dans l'Hexagone meteo france",
-      "summary_fr": "Météo : un Noël calme dans l'Hexagone meteo france",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PTlJ4Sk92cVhCQ09pOG5QOC1RUlZhU056WWZQV0xfWHhVN0FkSmp6cWlmN2tBaUtZMmRfVnV2bXExRy13N3BicExZQ3RGcVFwOVZuUXhZX3NRZGthTlBIZUxTbW8wNkFnRERlR0NyM3ZfOHNXaThKTA?oc=5",
-      "lat": 48.894,
-      "lng": 2.296,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-cef631ffe279",
-      "category": "atteintes",
-      "title": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
-      "title_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
-      "summary": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
-      "summary_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "La Gazette France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY01Ubmw5emg4bkoxa1NVWU9JMGVTLWptWTBONHRMenVMd1lpcmpody16NGx4TlR5VHlTWUY1TFMwRUhnNlBfRzFpYnhpMUtuQ0huVHhjdHJrT0FUTlNkeUpQb1owQjR5S0R4bm5ZNmNHWUdMRmkxNWNmQXpaeDg5NUZjbzRIN0hvc010OHg0ZW92Ui1HNFA1ZzVkV2gxOXFyOE1meA?oc=5",
-      "lat": 49.6682,
-      "lng": 1.0365,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Normandie",
-        "departement": "Seine-Maritime (76)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-eeab595f862f",
-      "category": "atteintes",
-      "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-      "title_fr": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
-      "summary": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à dialoguer sans s’engueuler… et peut-être convaincre de ne pas voter pour l’extrême droite. Il […]",
-      "summary_fr": "Défaite de famille. À mesure que le vote pour le Rassemblement national progresse, vous avez plus de risques de retrouver un ou une de ses électeur·ices dans votre famille ou parmi vos proches. Vert vous donne cinq astuces pour apprendre à dialoguer sans s’engueuler… et peut-être convaincre de ne pas voter pour l’extrême droite. Il […]",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "Vert — Média Écologie",
-      "url": "https://vert.eco/chaleurs-actuelles/comment-convaincre-vos-proches-de-ne-pas-voter-pour-lextreme-droite-notre-guide-ultime-2/",
-      "lat": 48.79,
-      "lng": 2.415,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "vert-eco",
         "atteintes",
         "ecosystemes"
       ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T18:42:21Z",
+  "generated_at": "2026-12-30T19:45:07Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -368,7 +368,7 @@
       "visibility": "citoyen",
       "domain": "faune",
       "date": "2026-12-30",
-      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off Canada",
+      "title": "Millions of skate eggs reveal remarkable deep-sea nurseries off western Canada",
       "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and how a collaborative project is uncovering the secrets of the deep. VICTORIA, Canada — Cherisse Du Preez, a marine biologist with Fisheries and Oceans Canada, […]",
       "source": "Mongabay — Biodiversité Mondiale",
       "url": "https://news.mongabay.com/2026/12/millions-of-skate-eggs-reveal-remarkable-deep-sea-nurseries-off-canada/",
@@ -2258,8 +2258,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-30",
-      "title": "Tempête Eric : vent jusqu’à 130 km/h, pluies abondantes et neige dès 700 m d’altitude au menu du réveillon",
-      "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera perturbé.",
+      "title": "Tempête Eric : trains supprimés en Normandie et en Bretagne, vent jusqu’à 130 km/h et pluies abondantes au menu du réveillon",
+      "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
       "geo": {
@@ -3858,6 +3858,126 @@
         "mongabay",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-c3dd2b29c472",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
+      "summary": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-chantier-de-la-ricandelle-avance",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Loire (42)"
+      },
+      "lat": 45.7234,
+      "lng": 4.1485,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3a1cc7d21722",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Seyssins. Deux enclos éphémères pour jeter son sapin de Noël après les fêtes",
+      "summary": "Noël est derrière nous et comme chaque année, se pose la même épineuse question.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/deux-enclos-ephemeres-pour-jeter-son-sapin-de-noel-apres-les-fetes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.216,
+      "lng": 5.784,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9c3bbe66a7c4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Saint-André-le-Gaz. Une collecte de sapins près de la caserne des pompiers à partir du 9 janvier",
+      "summary": "La municipalité organise du 9 au 16 janvier une collecte de sapins de Noël pour faire du broyat.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/une-collecte-de-sapins-pres-de-la-caserne-des-pompiers-a-partir-du-9-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.264,
+      "lng": 5.689,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5259236a125d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Cœur de Savoie. Le projet alimentaire territorial passe par le tiers-lieu La Popote",
+      "summary": "Lors du dernier conseil communautaire, les élus de Cœur de Savoie ont renouvelé la convention avec le tiers-lieu nourricier La Popote, de Terre solidaire, à Planaise. Cet espace est un acteur local du mieux manger pour tous et de la transition alimentaire.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-projet-alimentaire-territorial-passe-par-le-tiers-lieu-la-popote",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.459,
+      "lng": 6.416,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-eec4cffecc6a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Nyons. Des permanences pour accompagner les projets de rénovation",
+      "summary": "Les habitants des Baronnies peuvent bénéficier de plusieurs permanences consacrées à la rénovation de leur logement, à l’amélioration de leur habitat ainsi qu’aux projets d’aménagement.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/des-permanences-pour-accompagner-les-projets-de-renovation",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.136,
+      "lng": 5.629,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -7024,6 +7144,54 @@
       "lng": -0.207,
       "tags": [
         "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7ab9a41f079c",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-28",
+      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "source": "Portail Emploi CNRS (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.906,
+      "lng": 2.296,
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-f8539026a1cd",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-28",
+      "title": "giec - Plein Air",
+      "summary": "giec Plein Air",
+      "source": "Plein Air (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 50.918,
+      "lng": 4.302,
+      "tags": [
+        "inst-europe-onu",
         "atteintes",
         "ecosystemes"
       ]
