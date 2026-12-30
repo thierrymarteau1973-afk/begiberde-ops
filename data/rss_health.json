@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:47:35Z",
+  "generated_at": "2026-12-30T02:46:41Z",
   "summary": {
     "total_feeds": 5,
     "healthy": 3,
@@ -14,8 +14,8 @@
       "active_url": "https://infos.ademe.fr/feed/",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 6736,
-      "last_success": "2026-12-30T00:47:28Z",
+      "latency_ms": 3392,
+      "last_success": "2026-12-30T02:46:34Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -40,8 +40,8 @@
       "active_url": "https://climate.copernicus.eu/rss.xml",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 1166,
-      "last_success": "2026-12-30T00:47:29Z",
+      "latency_ms": 964,
+      "last_success": "2026-12-30T02:46:35Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -53,8 +53,8 @@
       "active_url": "https://science.feedback.org/feed/",
       "status": "ok",
       "consecutive_failures": 0,
-      "latency_ms": 1650,
-      "last_success": "2026-12-30T00:47:31Z",
+      "latency_ms": 1526,
+      "last_success": "2026-12-30T02:46:37Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Nominal"
@@ -66,8 +66,8 @@
       "active_url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
       "status": "fallback",
       "consecutive_failures": 0,
-      "latency_ms": 107,
-      "last_success": "2026-12-30T00:47:35Z",
+      "latency_ms": 75,
+      "last_success": "2026-12-30T02:46:41Z",
       "cooldown_until": null,
       "items_fetched": 6,
       "note": "Bascule automatique sur miroir réussie."
