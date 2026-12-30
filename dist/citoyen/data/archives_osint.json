@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T17:38:46Z",
+  "generated_at": "2026-12-30T18:42:21Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -3336,6 +3336,462 @@
         "gnews-fakenews-climat",
         "fakenews",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-99c9bd0c1906",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "En Gironde, un «supermarché inversé» pour réduire l’enfouissement des déchets",
+      "summary": "Près de Libourne, le Smicval market expérimente depuis dix ans une déchetterie nouvelle génération où chacun peut aussi bien déposer les objets dont il souhaite se débarrasser que repartir gratuitement avec ceux dont d’autres n’ont plus l’utilité.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/societe/en-gironde-un-supermarche-inverse-pour-reduire-lenfouissement-des-dechets-20261230_LCRZNFUOANE3XGIEH2F6TMCLB4/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.802,
+      "lng": -0.5565,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3e97ddb30759",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Deux tiers du contenu de nos poubelles ménagères ne devraient pas s’y trouver : ces déchets à mieux aiguiller",
+      "summary": "Malgré les efforts, le volume des «poubelles noires» diminue trop lentement et chaque Français jette en moyenne chaque année 223,5 kg de déchets. Acheter moins, réparer, reconditionner… Nos pistes pour moins jeter.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/economie/deux-tiers-de-nos-poubelles-noires-ne-devraient-pas-sy-trouver-ces-dechets-a-mieux-aiguiller-20261230_QHTMENEOBFBATF5XPNINGIKGRI/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.85,
+      "lng": 2.285,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f4174b0595f5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "MÉTÉO. Plages fermées, alerte submersion et rafales de vent à 100 km/h : comment la tempête Éric, attendue pour le Nouvel An, menace déjà le littoral aquitain",
+      "summary": "Alors que la tempête Éric doit frapper la France vendredi avec des rafales atteignant 130 km/h, la Gironde, les Landes et les Pyrénées-Atlantiques sont placées dès cette nuit en vigilance jaune pour vents violents, orages et vagues-submersion. Par précaution face à ce phénomène hivernal et au réveil redouté de la vague Belharra, plusieurs communes côtières c",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/meteo-plages-fermees-alerte-submersion-et-rafales-de-vent-a-100-km-h-comment-la-tempete-eric-attendue-pour-le-nouvel-an-menace-deja-le-littoral-aquitain-3473543.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.814,
+      "lng": -0.573,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7ed080afdbec",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
+      "summary": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/epandage-la-loi-europeenne-pourrait-empecher-de-savoir-quels-produits-sont-deverses-pres-de-chez-soi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.764,
+      "lng": 4.76,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8c5f0694e7ec",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
+      "summary": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/deposer-son-sapin-de-noel-a-partir-de-ce-samedi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.808,
+      "lng": 4.9,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-052d371d11b5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Saint-Victor-sur-Rhins. Reins ou Rhins ? L’un des rares cours d’eau dont le nom change",
+      "summary": "Après plusieurs mois de sécheresse, au retour des fortes pluies comme en ce moment, le Rhins sort de son lit à différents endroits.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/reins-ou-rhins-l-un-des-rares-cours-d-eau-dont-le-nom-change",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.684,
+      "lng": 4.84,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-88a5659e1bae",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Briennon. Un nouveau kiosque au port de plaisance vient de voir le jour dans la commune",
+      "summary": "En cette fin d’année, la municipalité a fait installer un nouveau kiosque à l’emplacement de l’ancien qui n’était plus aux normes des bâtiments de France.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/un-nouveau-kiosque-au-port-de-plaisance-vient-de-voir-le-jour-dans-la-commune",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.736,
+      "lng": 4.875,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7c51a0003f41",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Une inquiétude : l’eau",
+      "summary": "Comme de nombreux responsables de commerces, petits ou grands, Nicolas André, directeur du centre commercial Leclerc à Saint-Louis, se dit inquiet au sujet de l’eau : « Je m’en rends déjà compte à titre personnel.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/economie/2026/12/30/une-inquietude-l-eau",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.577,
+      "lng": 7.682,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-27332edfeed8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-30",
+      "title": "Doubs. « C’est l’horreur » : deux charniers découverts dans des gouffres choquent des spéléologues",
+      "summary": "Dans le Doubs, deux spéléologues ont découvert deux charniers, où des carcasses d'animaux ont été jetées dans un gouffre, rapporte L'Est Républicain. Le président du comité de spéléologie du Doubs déplore des risques d'une pollution d'une source d'eau récemment découverte.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2026/12/30/c-est-l-horreur-deux-charniers-decouverts-dans-des-gouffres-choquent-des-speleologues",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1564,
+      "lng": 6.3845,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-4551ac5f6b93",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-30",
+      "title": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe",
+      "summary": "Les entreprises qui veulent commercialiser certains produits dans l'Union européenne devront fournir des coordonnées GPS et des images satellites pour prouver qu'il n'y a pas eu de déforestation récente dans les terres de production.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2026/12/30/cacao-cafe-soja-les-produits-issus-de-terres-deforestees-desormais-interdit-a-la-vente-en-europe",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.501,
+      "lng": 7.742,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-93b490553d3b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
+      "summary": "Une unité de méthanisation agricole est prévue entre Pagney-derrière-Barine et Bruley. Le projet, validé par la préfecture, soulève certaines inquiétudes parmi la population qui vient d’en avoir connaissance. Une pétition a tourné. L’un des agriculteurs associés dit « ne rien avoir à cacher » et répondra aux questions lors d’une réunion publique.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2026/12/30/methanisation-polemique-autour-d-une-future-unite-dans-la-campagne-touloise",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "lat": -21.1078,
+      "lng": 55.536,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c4f796983190",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Bar-le-Duc. Après Noël, la collecte des sapins commence, leur deuxième vie aussi",
+      "summary": "Les fêtes sont passées et vous souhaitez vous débarrasser de votre sapin ? Sur le parking de l’ancien Leclerc, rue André-Lallemand, la Ville ouvre une nouvelle fois un espace dédié au dépôt de sapins naturels, jusqu’au 18 janvier.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/apres-noel-la-collecte-des-sapins-commence-leur-deuxieme-vie-aussi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "lat": 49.007,
+      "lng": 5.3745,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c5555fbb0163",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Belleville-sur-Meuse. Une zone interdite à la circulation pour cause de battue aux sangliers le 2 janvier 2027",
+      "summary": "L’étang du Wameau sera notamment interdit dans la matinée de ce samedi 2 janvier 2027, en raison de l’organisation d’une battue aux sangliers dans ce secteur, entre Verdun et Bras-sur-Meuse. La circulation sera aussi restreinte.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/30/une-zone-interdite-a-la-circulation-pour-cause-de-battue-aux-sangliers-le-2-janvier-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "lat": 48.965,
+      "lng": 5.385,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ad42fc03d2c6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Saulieu-Morvan. La communauté de communes va acheter deux climatiseurs mobiles pour les écoles et le périscolaire",
+      "summary": "Joël Soilly, le président de la communauté de communes Saulieu-Morvan a profité de la tenue de la dernière réunion du conseil organisée à Champeau-en-Morvan le 8 décembre pour informer les délégués communautaires qu’au regard de la vague de chaleur subie l’été dernier en France, l’État allait aider les collectivités qui le souhaitaient à financer l’achat de ",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/education/2026/12/30/la-communaute-de-communes-va-acheter-deux-climatiseurs-mobiles-pour-les-ecoles-et-le-periscolaire",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Nièvre (58)"
+      },
+      "lat": 47.121,
+      "lng": 3.513,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ba867b85af46",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Pouilly-en-Auxois. L’intercommunalité a une nouvelle directrice générale des services",
+      "summary": "Vacant depuis presque trois mois, le poste de directeur général des services à la communauté de communes Pouilly-Bligny a été repris le 30 novembre par Pascale Fell, une Bourguignonne d’adoption aujourd’hui Arnétoise qui souhaite mettre son expérience au service du territoire.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/economie/2026/12/30/l-intercommunalite-a-une-nouvelle-directrice-generale-des-services",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.37,
+      "lng": 5.036,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-98436a9153c7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle - ladepeche.fr",
+      "summary": "Canicule et sécheresse : 34 communes du Lot-et-Garonne reconnues en état de catastrophe naturelle ladepeche.fr",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM3RPVUttYVZEOTN3Q2UtT0F5RzdqUXBmbHlod3FnaFN6XzJVYVBYaGhjR1l3dDhDeXpNLVlJRERGZGNNVU1iS21JRWF0QnV3Nk1DUFlpbEMtMkVDSkk0RmZqek1LV2N5ZWlvTTJ1aXg5U0pWYXhac3oyMEpiZ3A5WG4zNTFjbUJydWFUWU1rZGVvQ2hKMU10R0JIbGVlX2tEZGdlSmxHTVpXcndoaDNWVlotVGpOb0V4YVRMVDFodnZTMFBndURNdDZ2YkZTUkp5NmoyNWdIbjRqRHpl?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8224,
+      "lng": -0.5865,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d0b2a89cc2f7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Hundreds of manatees take refuge from cold snap in waters of Florida state park",
+      "summary": "More than 500 of the marine mammals throng Blue Spring state park as temperatures in St Johns River plummet A cold snap in Florida has prompted a seasonal record of more than 500 manatees to pack into the waters of a popular state park that wildlife advocates call their “hot tub”. Temperatures in the St Johns River plunged to 60.3F (15.7C) on Monday, causing",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/us-news/2026/dec/30/manatees-florida-cold-snap-state-park",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.499,
+      "lng": -0.107,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bdd3dad133c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.534,
+      "lng": -0.108,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f79f7794d326",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-30",
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 39.903,
+      "lng": -98.525,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {

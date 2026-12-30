@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.css';">
   <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css" crossorigin="" onerror="this.onerror=null;this.href='https://cdn.jsdelivr.net/npm/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css';">
-  <link rel="stylesheet" href="styles.css?v=1.4.1">
+  <link rel="stylesheet" href="styles.css?v=1.4.2">
 </head>
 <body>
   <!-- Écran de connexion / inscription / récupération -->
@@ -203,6 +203,7 @@
         <span id="mapCounterBadge" class="map-pill">0 événement affiché</span>
         <button type="button" id="btnZoomOutMap" class="map-pill map-pill-btn" title="Dézoomer / Réduire la carte (Touche -)">➖ Réduire</button>
         <button type="button" id="btnZoomInMap" class="map-pill map-pill-btn" title="Zoomer / Agrandir la carte (Touche +)">➕ Agrandir</button>
+        <button type="button" id="btnRecenterSector" class="map-pill map-pill-btn map-pill-recenter" title="Recentrer la carte sur le secteur sélectionné (Département, Région, Pays ou France — Touche Z)">🎯 Recentrer</button>
         <button type="button" id="btnCenterFrance" class="map-pill map-pill-btn" title="Recentrer sur la France entière">🇫🇷 France</button>
         <button type="button" id="btnToggleContours" class="map-pill map-pill-btn active-contours" title="Afficher / masquer les contours des pays, régions et départements">🗺️ Contours</button>
         <button type="button" id="btnToggleMapFocus" class="map-pill map-pill-btn" title="Basculer taille carte (M)">⇄ Mode carte (M)</button>
@@ -290,6 +291,6 @@
   <script src="newsletter.js?v=1.4.0"></script>
   <script src="search.js?v=1.4.0"></script>
   <script src="idees_recues.js?v=1.4.0"></script>
-  <script src="app.js?v=1.4.1"></script>
+  <script src="app.js?v=1.4.2"></script>
 </body>
 </html>
