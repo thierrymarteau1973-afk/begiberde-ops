@@ -1,9 +1,41 @@
 {
-  "generated_at": "2026-12-31T22:33:51Z",
+  "generated_at": "2026-12-31T23:29:28Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
   "items": [
+    {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "lat": 48.936,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
     {
       "id": "osint-a70a03335ec8",
       "category": "atteintes",
@@ -1408,6 +1440,198 @@
       },
       "tags": [
         "theconversation-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e9f9a2133ee1",
+      "category": "initiatives",
+      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
+      "lat": 16.2404,
+      "lng": -61.571,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f660d0fd5b7a",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
+      "lat": 48.79,
+      "lng": 2.289,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9d61ebd6ebf9",
+      "category": "initiatives",
+      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
+      "lat": 48.834,
+      "lng": 2.474,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5684b5d7292e",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
+      "lat": 48.89,
+      "lng": 2.354,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-477bf6117b63",
+      "category": "initiatives",
+      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
+      "lat": 48.91,
+      "lng": 2.414,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0670fea746d5",
+      "category": "initiatives",
+      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
+      "lat": 48.85,
+      "lng": 2.314,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
         "initiatives",
         "ecosystemes"
       ]
@@ -3077,6 +3301,38 @@
       ]
     },
     {
+      "id": "osint-1c5451394854",
+      "category": "atteintes",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "title_fr": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassado",
+      "summary_fr": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassado",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "lat": 51.435,
+      "lng": -0.032,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-b142ca13165f",
       "category": "atteintes",
       "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
@@ -3941,6 +4197,38 @@
       ]
     },
     {
+      "id": "osint-a98063e7ad69",
+      "category": "fakenews",
+      "title": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "title_fr": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "summary": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "summary_fr": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
+      "lat": 48.8,
+      "lng": 2.337,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-8b10112c0a8c",
       "category": "atteintes",
       "title": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
@@ -4325,38 +4613,6 @@
       ]
     },
     {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "lat": 48.936,
-      "lng": 2.437,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-a74f574b93e7",
       "category": "initiatives",
       "title": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end - meteo france",
@@ -4386,198 +4642,6 @@
         "inst-recherche-publique",
         "initiatives",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-e9f9a2133ee1",
-      "category": "initiatives",
-      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
-      "lat": 16.2404,
-      "lng": -61.571,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guadeloupe (DOM)",
-        "departement": "Guadeloupe (971)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f660d0fd5b7a",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
-      "lat": 48.79,
-      "lng": 2.289,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9d61ebd6ebf9",
-      "category": "initiatives",
-      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
-      "lat": 48.834,
-      "lng": 2.474,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5684b5d7292e",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
-      "lat": 48.89,
-      "lng": 2.354,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-477bf6117b63",
-      "category": "initiatives",
-      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
-      "lat": 48.91,
-      "lng": 2.414,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0670fea746d5",
-      "category": "initiatives",
-      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
-      "lat": 48.85,
-      "lng": 2.314,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
       ]
     },
     {
@@ -6533,6 +6597,38 @@
       ]
     },
     {
+      "id": "osint-c5a6bf938036",
+      "category": "atteintes",
+      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Humanité (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
+      "lat": 50.79,
+      "lng": 4.277,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-61a71dffb67f",
       "category": "atteintes",
       "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
@@ -7237,6 +7333,102 @@
       ]
     },
     {
+      "id": "osint-32caf4acca36",
+      "category": "initiatives",
+      "title": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
+      "title_fr": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
+      "summary": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
+      "summary_fr": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/rep-emballages-contrats-performance-collectivites-48971.php4#xtor=RSS-6",
+      "lat": 48.898,
+      "lng": 2.354,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b22709ea12fc",
+      "category": "initiatives",
+      "title": "Le chiffre du jour : 136 milliards de dollars",
+      "title_fr": "Le chiffre du jour : 136 milliards de dollars",
+      "summary": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
+      "summary_fr": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
+      "lat": 39.843,
+      "lng": -98.255,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-acd76d149bcc",
+      "category": "initiatives",
+      "title": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
+      "title_fr": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
+      "summary": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
+      "summary_fr": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
+      "lat": 48.838,
+      "lng": 2.349,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e509e2afa5d8",
       "category": "atteintes",
       "title": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
@@ -7909,6 +8101,38 @@
       ]
     },
     {
+      "id": "osint-0da9b7de1b70",
+      "category": "fakenews",
+      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Radio France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
+      "lat": -9.295,
+      "lng": -74.889,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Pérou",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-d8175f17d24b",
       "category": "initiatives",
       "title": "Montagne : enneigement contrasté, de nouvelles chutes attendues - meteo france",
@@ -7970,134 +8194,6 @@
         "inst-recherche-publique",
         "initiatives",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-c5a6bf938036",
-      "category": "atteintes",
-      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Humanité (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
-      "lat": 50.79,
-      "lng": 4.277,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-32caf4acca36",
-      "category": "initiatives",
-      "title": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
-      "title_fr": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
-      "summary": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
-      "summary_fr": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/rep-emballages-contrats-performance-collectivites-48971.php4#xtor=RSS-6",
-      "lat": 48.898,
-      "lng": 2.354,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b22709ea12fc",
-      "category": "initiatives",
-      "title": "Le chiffre du jour : 136 milliards de dollars",
-      "title_fr": "Le chiffre du jour : 136 milliards de dollars",
-      "summary": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
-      "summary_fr": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
-      "lat": 39.843,
-      "lng": -98.255,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-acd76d149bcc",
-      "category": "initiatives",
-      "title": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
-      "title_fr": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
-      "summary": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
-      "summary_fr": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
-      "lat": 48.838,
-      "lng": 2.349,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
       ]
     },
     {
@@ -8353,38 +8449,6 @@
       "tags": [
         "gnews-pqr-ouest-sud",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0da9b7de1b70",
-      "category": "fakenews",
-      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Radio France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
-      "lat": -9.295,
-      "lng": -74.889,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Pérou",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
@@ -11941,6 +12005,102 @@
       ]
     },
     {
+      "id": "osint-61b36dfe533a",
+      "category": "initiatives",
+      "title": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique - Ministère de la Transition écologique",
+      "title_fr": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique - Ministère de la Transition écologique",
+      "summary": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique Ministère de la Transition écologique",
+      "summary_fr": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHh5bFQzc2JxYi1qTXNxcGtyS1pHaFRXZ0hrVl9xVU5vYmVKREdFbXJSZzJKMVBOMGNpSE4xNy12WkpXX0FlcV9SMU5lTnNVQlg5R1dVOHdzUjY4bmp3bDFiNU9STzFucW4yaHVhWmlrZkdLUzJ5SHFZQklsWGtNb0N4WDdCbmpfWUxEbXU2SVJySGZkRGFETDVJTQ?oc=5",
+      "lat": 48.796,
+      "lng": 2.332,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b447a6821f61",
+      "category": "initiatives",
+      "title": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 - Ministère de la Transition écologique",
+      "title_fr": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 Ministère de la Transition écologique",
+      "summary_fr": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOHhXMDRwUUNHaW9FbE1oTUNram9RN2ZISmJRaENXUTd1amtSUDZVZzdxeTRISDlGb0pQREFUWHUycHpBNnFGQmdwUlgxOFhWY2FfSm1qY0Z6YWF0cmU1a0MtYWt2dzN2aklJWE1mUFh6Q2hpQ0o2SVlxX0lqV3JscW9penVZS1BkcDRVVkF4WWFVOG5pS1lMNnVXcTB4eG84RVFDZVRpZzRXYUZCXzhvMUpNb2xvVlE0Ujhpbm5KeDl2T1k4RXc?oc=5",
+      "lat": 48.832,
+      "lng": 2.407,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3a867f905a57",
+      "category": "atteintes",
+      "title": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers - Les Echos",
+      "title_fr": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers - Les Echos",
+      "summary": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
+      "summary_fr": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Les Echos (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWdzRmxjSGdpd3BwVUF4eHlVa01fMHZ0YkZBQWx3bkY5X0hsSnd1TzBXTUpwSm11X29sNjlBQ0dPQ0g0UHZyaDA2LWprOGRKYXJIMG04X1VJZzBFS3BJNTYwc0d0NnZaUHVqUUNtaU1WQ3kxQjhXejhZdWZndkEzOFFOTWg2U1lFRkxfS1F3OHhYSmlMaXN5eTJSUmlzbDIxeWFIYThnWkhhMWI5RmwwMjhIMUtVZE9KM1RnUkR2Y0VtdnI0RVR6VGFyZGpHVUxuUk5nUDRXSVQ5Y2lTcUxjTml3U1JLRG96VGZJenZaX1ZIeF96MGZxelNNcXQ?oc=5",
+      "lat": 50.906,
+      "lng": 4.367,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-14479d1623ef",
       "category": "atteintes",
       "title": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
@@ -12901,18 +13061,18 @@
       ]
     },
     {
-      "id": "osint-61b36dfe533a",
-      "category": "initiatives",
-      "title": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique - Ministère de la Transition écologique",
-      "title_fr": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique - Ministère de la Transition écologique",
-      "summary": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique Ministère de la Transition écologique",
-      "summary_fr": "Ce qui change au 1er janvier 2027 en faveur de la transition écologique Ministère de la Transition écologique",
+      "id": "osint-f568c76eae0d",
+      "category": "fakenews",
+      "title": "Parlons changement climatique avec le géologue Charles Frankel - Mr Mondialisation",
+      "title_fr": "Parlons changement climatique avec le géologue Charles Frankel - Mr Mondialisation",
+      "summary": "Parlons changement climatique avec le géologue Charles Frankel Mr Mondialisation",
+      "summary_fr": "Parlons changement climatique avec le géologue Charles Frankel Mr Mondialisation",
       "lang": "fr",
       "date": "2026-12-29",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOHh5bFQzc2JxYi1qTXNxcGtyS1pHaFRXZ0hrVl9xVU5vYmVKREdFbXJSZzJKMVBOMGNpSE4xNy12WkpXX0FlcV9SMU5lTnNVQlg5R1dVOHdzUjY4bmp3bDFiNU9STzFucW4yaHVhWmlrZkdLUzJ5SHFZQklsWGtNb0N4WDdCbmpfWUxEbXU2SVJySGZkRGFETDVJTQ?oc=5",
-      "lat": 48.796,
-      "lng": 2.332,
+      "source": "Mr Mondialisation (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2NtQmN6MEI2ZkxyUXRtaWFya2FEN1Q3WEhiZWllVzJrNjR0M1ZTSi1IbVhURzhCU1IzYWJRZXdNRGpsMWRjNjc0eUdmU29waXg4VXlpTzJrWV82M2xBZTEwLUF0YzIzQ200Qkc4d0JjX1RKYUNxUS14akRjNUhvOEVR?oc=5",
+      "lat": 48.9,
+      "lng": 2.417,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -12920,79 +13080,47 @@
         "departement": "Paris (75)"
       },
       "domain": "ecosystemes",
-      "severity": "positif",
+      "severity": "desinfo",
       "priority_watch": false,
       "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "inst-etat-france",
-        "initiatives",
+        "gnews-fakenews-climat",
+        "fakenews",
         "ecosystemes"
       ]
     },
     {
-      "id": "osint-b447a6821f61",
-      "category": "initiatives",
-      "title": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 - Ministère de la Transition écologique",
-      "title_fr": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 Ministère de la Transition écologique",
-      "summary_fr": "Anciennes cartes d’invalidité, de priorité et de stationnement : le Gouvernement prend des mesures pour éviter toute rupture de droits au 1er janvier 2027 Ministère de la Transition écologique",
+      "id": "osint-97f04abcfd06",
+      "category": "fakenews",
+      "title": "COP30 au Brésil : une réunion pour enfin changer les choses ? - TF1 Info",
+      "title_fr": "COP30 au Brésil : une réunion pour enfin changer les choses ? - TF1 Info",
+      "summary": "COP30 au Brésil : une réunion pour enfin changer les choses ? TF1 Info",
+      "summary_fr": "COP30 au Brésil : une réunion pour enfin changer les choses ? TF1 Info",
       "lang": "fr",
       "date": "2026-12-29",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOOHhXMDRwUUNHaW9FbE1oTUNram9RN2ZISmJRaENXUTd1amtSUDZVZzdxeTRISDlGb0pQREFUWHUycHpBNnFGQmdwUlgxOFhWY2FfSm1qY0Z6YWF0cmU1a0MtYWt2dzN2aklJWE1mUFh6Q2hpQ0o2SVlxX0lqV3JscW9penVZS1BkcDRVVkF4WWFVOG5pS1lMNnVXcTB4eG84RVFDZVRpZzRXYUZCXzhvMUpNb2xvVlE0Ujhpbm5KeDl2T1k4RXc?oc=5",
-      "lat": 48.832,
-      "lng": 2.407,
+      "source": "TF1 Info (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2dmY2Q4YmRYWWxUUjNfcnVodDJESWNZR3JwLVFrcFJ5RGRWajk4N0JJVExac2FMYmZ0SWl4ODkwdkdiRTI1QWoydXZnd1FKVFRjOENJNl9ldnVTTnhwdDVKYWJZelBpcjNjRXhOR3gwYjlPdlIwV21xT3JzSDdhWTdacDBIcnVzZVJISHdnUV9DVVdlbTRRQ09ydi16QQ?oc=5",
+      "lat": -21.1246,
+      "lng": 55.5555,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
       },
       "domain": "ecosystemes",
-      "severity": "positif",
+      "severity": "desinfo",
       "priority_watch": false,
       "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-3a867f905a57",
-      "category": "atteintes",
-      "title": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers - Les Echos",
-      "title_fr": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers - Les Echos",
-      "summary": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
-      "summary_fr": "2026, l'année où les raffineries mal aimées sont devenues les poules aux oeufs d'or des pétroliers Les Echos",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Les Echos (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNLWdzRmxjSGdpd3BwVUF4eHlVa01fMHZ0YkZBQWx3bkY5X0hsSnd1TzBXTUpwSm11X29sNjlBQ0dPQ0g0UHZyaDA2LWprOGRKYXJIMG04X1VJZzBFS3BJNTYwc0d0NnZaUHVqUUNtaU1WQ3kxQjhXejhZdWZndkEzOFFOTWg2U1lFRkxfS1F3OHhYSmlMaXN5eTJSUmlzbDIxeWFIYThnWkhhMWI5RmwwMjhIMUtVZE9KM1RnUkR2Y0VtdnI0RVR6VGFyZGpHVUxuUk5nUDRXSVQ5Y2lTcUxjTml3U1JLRG96VGZJenZaX1ZIeF96MGZxelNNcXQ?oc=5",
-      "lat": 50.906,
-      "lng": 4.367,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
+        "gnews-fakenews-climat",
+        "fakenews",
         "ecosystemes"
       ]
     },
@@ -13314,70 +13442,6 @@
         "gnews-drom-com",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-f568c76eae0d",
-      "category": "fakenews",
-      "title": "Parlons changement climatique avec le géologue Charles Frankel - Mr Mondialisation",
-      "title_fr": "Parlons changement climatique avec le géologue Charles Frankel - Mr Mondialisation",
-      "summary": "Parlons changement climatique avec le géologue Charles Frankel Mr Mondialisation",
-      "summary_fr": "Parlons changement climatique avec le géologue Charles Frankel Mr Mondialisation",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Mr Mondialisation (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNb2NtQmN6MEI2ZkxyUXRtaWFya2FEN1Q3WEhiZWllVzJrNjR0M1ZTSi1IbVhURzhCU1IzYWJRZXdNRGpsMWRjNjc0eUdmU29waXg4VXlpTzJrWV82M2xBZTEwLUF0YzIzQ200Qkc4d0JjX1RKYUNxUS14akRjNUhvOEVR?oc=5",
-      "lat": 48.9,
-      "lng": 2.417,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-97f04abcfd06",
-      "category": "fakenews",
-      "title": "COP30 au Brésil : une réunion pour enfin changer les choses ? - TF1 Info",
-      "title_fr": "COP30 au Brésil : une réunion pour enfin changer les choses ? - TF1 Info",
-      "summary": "COP30 au Brésil : une réunion pour enfin changer les choses ? TF1 Info",
-      "summary_fr": "COP30 au Brésil : une réunion pour enfin changer les choses ? TF1 Info",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "TF1 Info (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY2dmY2Q4YmRYWWxUUjNfcnVodDJESWNZR3JwLVFrcFJ5RGRWajk4N0JJVExac2FMYmZ0SWl4ODkwdkdiRTI1QWoydXZnd1FKVFRjOENJNl9ldnVTTnhwdDVKYWJZelBpcjNjRXhOR3gwYjlPdlIwV21xT3JzSDdhWTdacDBIcnVzZVJISHdnUV9DVVdlbTRRQ09ydi16QQ?oc=5",
-      "lat": -21.1246,
-      "lng": 55.5555,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
       ]
     },
     {
@@ -15493,6 +15557,38 @@
       ]
     },
     {
+      "id": "osint-f8539026a1cd",
+      "category": "atteintes",
+      "title": "giec - Plein Air",
+      "title_fr": "giec - Plein Air",
+      "summary": "giec Plein Air",
+      "summary_fr": "giec Plein Air",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Plein Air (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
+      "lat": 50.918,
+      "lng": 4.302,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e42ec0d9780c",
       "category": "atteintes",
       "title": "Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phénomène El Niño fait des centaines de morts",
@@ -15845,38 +15941,6 @@
       ]
     },
     {
-      "id": "osint-0ecbb57790df",
-      "category": "atteintes",
-      "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-      "title_fr": "Seven pieces of good US environment news that defied Trump’s rollbacks",
-      "summary": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safegu",
-      "summary_fr": "Researchers and activists have secured important victories despite a president set on removing protections Despite a year of political turmoil in the US, environmental activists have secured important victories at state and local levels. While the Trump administration has continued to roll back a range of environmental protections – including removing safegu",
-      "lang": "en",
-      "date": "2026-12-28",
-      "source": "The Guardian — Environment (International)",
-      "url": "https://www.theguardian.com/environment/2026/dec/28/good-environment-news-trump-rollbacks",
-      "lat": 51.551,
-      "lng": -0.207,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "guardian-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-608a98d1e399",
       "category": "atteintes",
       "title": "Life Near America’s Deadliest Coal Plant",
@@ -15938,70 +16002,6 @@
         "inside-climate",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c56d10bf3180",
-      "category": "atteintes",
-      "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
-      "title_fr": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
-      "summary": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $7,500. Nearly five years later, county officials estimate that connecting a home to a centralized sewer system now costs between $15,000 and $25,000. “How are you going to pay $15,000?” said Camilo […]",
-      "summary_fr": "When Miami-Dade County launched its effort to replace septic systems with sewer connections in January 2022, the average cost to residents was about $7,500. Nearly five years later, county officials estimate that connecting a home to a centralized sewer system now costs between $15,000 and $25,000. “How are you going to pay $15,000?” said Camilo […]",
-      "lang": "en",
-      "date": "2026-12-28",
-      "source": "Inside Climate News (Amériques / Monde)",
-      "url": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
-      "lat": 40.636,
-      "lng": -73.991,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "inside-climate",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9516d6ed53f8",
-      "category": "initiatives",
-      "title": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle - Jardin des Plantes",
-      "title_fr": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle - Jardin des Plantes",
-      "summary": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle Jardin des Plantes",
-      "summary_fr": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle Jardin des Plantes",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Jardin des Plantes (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTJCdHJ0a3Ywc0hoRThiYTdxTktWUmpRbEZIbS1ibFdEN2pTdnJUclJBT3AzWnpXQXZYUURRSXlWV09wMjdpYVRNQS1nR0F3YTdoVVNjbUEwUm84d0xNM1hvdXB3MHlLUTlfZFVqRkh0ampod1A4cVExeXBXSnhDUl9SSVBCclE5cUV2RmtiT2JNbmJERFNJU0JMWXJvNDlPaVlSaElrS0g5UQ?oc=5",
-      "lat": 48.79,
-      "lng": 2.396,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
       ]
     }
   ]

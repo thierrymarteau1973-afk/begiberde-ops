@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:33:51Z",
+  "generated_at": "2026-12-31T23:29:28Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -5063,6 +5063,54 @@
       "tags": [
         "ledauphine-env",
         "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1c5451394854",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
+      "summary": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassado",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.435,
+      "lng": -0.032,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a98063e7ad69",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "summary": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.8,
+      "lng": 2.337,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
         "ecosystemes"
       ]
     },
