@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T03:45:18Z",
+  "generated_at": "2026-12-31T04:49:44Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -581,6 +581,70 @@
       ]
     },
     {
+      "id": "osint-5f7637fbe94e",
+      "category": "atteintes",
+      "title": "Humour. Le dessin du jour : « Allez présenter vos voeux... »",
+      "title_fr": "Humour. Le dessin du jour : « Allez présenter vos voeux... »",
+      "summary": "Notre dessinateur Lindingre s'amuse de la tradition des voeux du 1er de l'an, dans la perspective de la future Présidentielle. Alors que d'aucuns lancent un appel au boycott de cette tradition, il croque, un Macron bougon qui ne se prêterait pas à l'exercice de bonne grâce.",
+      "summary_fr": "Notre dessinateur Lindingre s'amuse de la tradition des voeux du 1er de l'an, dans la perspective de la future Présidentielle. Alors que d'aucuns lancent un appel au boycott de cette tradition, il croque, un Macron bougon qui ne se prêterait pas à l'exercice de bonne grâce.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/actualite/2026/12/31/le-dessin-du-jour-allez-presenter-vos-voeux",
+      "lat": 48.652,
+      "lng": 6.249,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ea856adad4f7",
+      "category": "atteintes",
+      "title": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
+      "title_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
+      "summary": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
+      "summary_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1NEdmlHdUlpSUdPaTJlbFF3SXg5OWlySk9FcnV2VEtGRWxkLVpIYmxHdmQ1Njc4d1dKVGhhR3ZuV1NyeTVOOUx4YlUwcWV3akJLRkk0Q05HMmVfVzhCVEUwRGh1QjRKZ1VlR1J1NWFMSHllUnRVa1RsZXBEdDhudWQ3TFRqYVBzQlA2dlpTTHpndHktQTNUMGpoX0pTYURmdTQzQQ?oc=5",
+      "lat": 46.607,
+      "lng": 1.953,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-4bdd3dad133c",
       "category": "atteintes",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -642,6 +706,38 @@
         "bbc-sci-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-25d32d9024fd",
+      "category": "atteintes",
+      "title": "The year in insects: New species described and emerging conservation challenges",
+      "title_fr": "The year in insects: New species described and emerging conservation challenges",
+      "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+      "summary_fr": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+      "lat": -3.075,
+      "lng": -59.951,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -3333,38 +3429,6 @@
       ]
     },
     {
-      "id": "osint-f0b855e7a545",
-      "category": "atteintes",
-      "title": "Dieue-sur-Meuse. De nouvelles plantations pour embellir la commune",
-      "title_fr": "Dieue-sur-Meuse. De nouvelles plantations pour embellir la commune",
-      "summary": "La municipalité poursuit ses actions en faveur de la végétalisation et de l’amélioration du cadre de vie.",
-      "summary_fr": "La municipalité poursuit ses actions en faveur de la végétalisation et de l’amélioration du cadre de vie.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/de-nouvelles-plantations-pour-embellir-la-commune",
-      "lat": 49.0106,
-      "lng": 5.3535,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Meuse (55)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-ad42fc03d2c6",
       "category": "atteintes",
       "title": "Saulieu-Morvan. La communauté de communes va acheter deux climatiseurs mobiles pour les écoles et le périscolaire",
@@ -4389,38 +4453,6 @@
       ]
     },
     {
-      "id": "osint-e40e54a9a899",
-      "category": "atteintes",
-      "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
-      "title_fr": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
-      "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
-      "summary_fr": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
-      "lat": 56.43,
-      "lng": -106.364,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "Canada",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-44122eca18c9",
       "category": "initiatives",
       "title": "How climate change is complicating lending to some of the world's poorest",
@@ -4901,6 +4933,102 @@
       ]
     },
     {
+      "id": "osint-aa200138059c",
+      "category": "initiatives",
+      "title": "Forêt domaniale de Moyeuvre - Office national des forêts",
+      "title_fr": "Forêt domaniale de Moyeuvre - Office national des forêts",
+      "summary": "Forêt domaniale de Moyeuvre Office national des forêts",
+      "summary_fr": "Forêt domaniale de Moyeuvre Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkZNVkVkbjdFd0o5NmdTWmdMSHpNTkNzN082cF9JQXRaZk1MV3dUUUo1QW1vSjVKVWJrTWw4c3V4akJQbkRBc3pqLTJQRV9KY1VuMTVWZDNfSDN0SVlIRkN6dm9FYVJBbTdyS1N0T096bE9lOXQxM3VuQmdCU2JuLW4yQXZwRGtobnYzVmtjUE91T0ZOU2NMZHVPX1R4cFphMER2REtHaWhTVW80b2dUVG5pNUFQZkhNcjNiUXRaVDA?oc=5",
+      "lat": 48.788,
+      "lng": 2.342,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-f0b855e7a545",
+      "category": "atteintes",
+      "title": "Dieue-sur-Meuse. De nouvelles plantations pour embellir la commune",
+      "title_fr": "Dieue-sur-Meuse. De nouvelles plantations pour embellir la commune",
+      "summary": "La municipalité poursuit ses actions en faveur de la végétalisation et de l’amélioration du cadre de vie.",
+      "summary_fr": "La municipalité poursuit ses actions en faveur de la végétalisation et de l’amélioration du cadre de vie.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/de-nouvelles-plantations-pour-embellir-la-commune",
+      "lat": 49.0106,
+      "lng": 5.3535,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e40e54a9a899",
+      "category": "atteintes",
+      "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+      "title_fr": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+      "summary": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
+      "summary_fr": "This story is one in a three-part series on deep-sea discoveries off Canada’s west coast. Read the other stories about an ancient reef threatened by fishing and climate change and deep-sea nurseries holding millions of skate eggs. VICTORIA, Canada — You never know what you’ll find when you drop a remotely operated vehicle a couple […]",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+      "lat": 56.43,
+      "lng": -106.364,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "Canada",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-f8da63ea44dd",
       "category": "atteintes",
       "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
@@ -5026,38 +5154,6 @@
         "mongabay",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-aa200138059c",
-      "category": "initiatives",
-      "title": "Forêt domaniale de Moyeuvre - Office national des forêts",
-      "title_fr": "Forêt domaniale de Moyeuvre - Office national des forêts",
-      "summary": "Forêt domaniale de Moyeuvre Office national des forêts",
-      "summary_fr": "Forêt domaniale de Moyeuvre Office national des forêts",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Office national des forêts (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMkZNVkVkbjdFd0o5NmdTWmdMSHpNTkNzN082cF9JQXRaZk1MV3dUUUo1QW1vSjVKVWJrTWw4c3V4akJQbkRBc3pqLTJQRV9KY1VuMTVWZDNfSDN0SVlIRkN6dm9FYVJBbTdyS1N0T096bE9lOXQxM3VuQmdCU2JuLW4yQXZwRGtobnYzVmtjUE91T0ZOU2NMZHVPX1R4cFphMER2REtHaWhTVW80b2dUVG5pNUFQZkhNcjNiUXRaVDA?oc=5",
-      "lat": 48.788,
-      "lng": 2.342,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Val-de-Marne (94)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "onf-forets",
-        "initiatives",
-        "flore"
       ]
     },
     {
@@ -9253,38 +9349,6 @@
       ]
     },
     {
-      "id": "osint-7ab9a41f079c",
-      "category": "initiatives",
-      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
-      "title_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
-      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
-      "summary_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Portail Emploi CNRS (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
-      "lat": 48.906,
-      "lng": 2.296,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-be5356278b9c",
       "category": "atteintes",
       "title": "EN INFOGRAPHIES - Incendies et canicules… 2026, l’année de la fournaise",
@@ -10309,6 +10373,38 @@
       ]
     },
     {
+      "id": "osint-7ab9a41f079c",
+      "category": "initiatives",
+      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "title_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "summary_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Portail Emploi CNRS (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
+      "lat": 48.906,
+      "lng": 2.296,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-f8539026a1cd",
       "category": "atteintes",
       "title": "giec - Plein Air",
@@ -11173,38 +11269,6 @@
       ]
     },
     {
-      "id": "osint-0d8934e244f0",
-      "category": "atteintes",
-      "title": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal - Sud Ouest",
-      "title_fr": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal - Sud Ouest",
-      "summary": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal Sud Ouest",
-      "summary_fr": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal Sud Ouest",
-      "lang": "fr",
-      "date": "2026-12-27",
-      "source": "Sud Ouest (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSmpIMFlNNEE0ZDFyNXVaVmMyandHckhNeEJIejhudUk1YXRQUHdZZFBkX0VXa09vX2VYU2t1VjQ3UHNWRURTdmE2WlFiY2tOQ08tM2lLdzFfdzBURXdwLWNLWlBGYzgtdG1rRlVORGpfQzd6Vi1fZ1RGUVpEQ2p2bUdtS0xNUG5sN1VoWFJEbmtWR1BCQ2JnQkdnZml6NTJTUkdnaWo2eFlyOV9ScDBucHctZGN4WVVqWUdfTmFTc1VYamU5R3c4aUZTQzBTMmRFdWl2Z2U5bzU0U1pWUEFNOVJneDJZZ1pTUDlaWEk1ZzMzZUdlNjNZNTM1UFdLZkFIaURnck1YajF1cGFXRFdCSlhn?oc=5",
-      "lat": 3.9222,
-      "lng": -53.1265,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guyane (DOM)",
-        "departement": "Guyane (973)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-dc8ffc2c5ae9",
       "category": "atteintes",
       "title": "L’ONF veut exploiter 20.000 hectares de forêt primaire en Guyane française dès 2027, malgré les conséquences écologiques - Le Figaro",
@@ -11682,6 +11746,38 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-0d8934e244f0",
+      "category": "atteintes",
+      "title": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal - Sud Ouest",
+      "title_fr": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal - Sud Ouest",
+      "summary": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal Sud Ouest",
+      "summary_fr": "Sébastien Lecornu passera le réveillon du Nouvel An en Guyane, auprès des militaires luttant contre l’orpaillage illégal Sud Ouest",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "Sud Ouest (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNSmpIMFlNNEE0ZDFyNXVaVmMyandHckhNeEJIejhudUk1YXRQUHdZZFBkX0VXa09vX2VYU2t1VjQ3UHNWRURTdmE2WlFiY2tOQ08tM2lLdzFfdzBURXdwLWNLWlBGYzgtdG1rRlVORGpfQzd6Vi1fZ1RGUVpEQ2p2bUdtS0xNUG5sN1VoWFJEbmtWR1BCQ2JnQkdnZml6NTJTUkdnaWo2eFlyOV9ScDBucHctZGN4WVVqWUdfTmFTc1VYamU5R3c4aUZTQzBTMmRFdWl2Z2U5bzU0U1pWUEFNOVJneDJZZ1pTUDlaWEk1ZzMzZUdlNjNZNTM1UFdLZkFIaURnck1YajF1cGFXRFdCSlhn?oc=5",
+      "lat": 3.9222,
+      "lng": -53.1265,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guyane (DOM)",
+        "departement": "Guyane (973)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -13093,38 +13189,6 @@
       ]
     },
     {
-      "id": "osint-cef631ffe279",
-      "category": "atteintes",
-      "title": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
-      "title_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
-      "summary": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
-      "summary_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "La Gazette France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY01Ubmw5emg4bkoxa1NVWU9JMGVTLWptWTBONHRMenVMd1lpcmpody16NGx4TlR5VHlTWUY1TFMwRUhnNlBfRzFpYnhpMUtuQ0huVHhjdHJrT0FUTlNkeUpQb1owQjR5S0R4bm5ZNmNHWUdMRmkxNWNmQXpaeDg5NUZjbzRIN0hvc010OHg0ZW92Ui1HNFA1ZzVkV2gxOXFyOE1meA?oc=5",
-      "lat": 49.6682,
-      "lng": 1.0365,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Normandie",
-        "departement": "Seine-Maritime (76)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-eeab595f862f",
       "category": "atteintes",
       "title": "Comment convaincre vos proches de ne pas voter pour l’extrême droite ? Notre guide ultime",
@@ -13573,6 +13637,38 @@
       ]
     },
     {
+      "id": "osint-cef631ffe279",
+      "category": "atteintes",
+      "title": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
+      "title_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre - La Gazette France",
+      "summary": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
+      "summary_fr": "Rouen : l’exposition sur le climat se visite jusqu’au 31 décembre La Gazette France",
+      "lang": "fr",
+      "date": "2026-12-24",
+      "source": "La Gazette France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY01Ubmw5emg4bkoxa1NVWU9JMGVTLWptWTBONHRMenVMd1lpcmpody16NGx4TlR5VHlTWUY1TFMwRUhnNlBfRzFpYnhpMUtuQ0huVHhjdHJrT0FUTlNkeUpQb1owQjR5S0R4bm5ZNmNHWUdMRmkxNWNmQXpaeDg5NUZjbzRIN0hvc010OHg0ZW92Ui1HNFA1ZzVkV2gxOXFyOE1meA?oc=5",
+      "lat": 49.6682,
+      "lng": 1.0365,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-223241661f5d",
       "category": "atteintes",
       "title": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
@@ -13745,38 +13841,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1mMUlyRGk0dWQ2ejItUVdDUUxSeW5jNVhiVTNKeEIzU3pCMHpPRGwtT1MtNGVTeHFVbkVfVDJnbHFhSFJPMlhzcENsZXoxRFlNb2c2a3FOSmtKY1RBMTNsS1lfd1NxNHoxUGIyNmY5Xy1tWDRLdERzaGlEdkpkbjFHTjFKZjBl?oc=5",
       "lat": 48.788,
       "lng": 2.342,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a0c12c28fc3b",
-      "category": "initiatives",
-      "title": "Bonifications Véhicules Electriques - Ministère de la Transition écologique",
-      "title_fr": "Bonifications Véhicules Electriques - Ministère de la Transition écologique",
-      "summary": "Bonifications Véhicules Electriques Ministère de la Transition écologique",
-      "summary_fr": "Bonifications Véhicules Electriques Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXNJNG1TR0xMVlpPVUlLQkgwdUlVUGlvdmJMb3JfUlo4YmVZMG9YNGdLa0tSN2wyT3NvVENhYkJnaW9zOVZ3NklGWWNyQ1BYVEJEZGEzcXRoZEdzT2pERjdJQ3dUcGhpOEJJejhXVGh4MEVjQTc1cnIxQlh1N0tsRTZ6bHRuSjZWR1IyN3Rn?oc=5",
-      "lat": 48.896,
-      "lng": 2.317,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -14437,6 +14501,38 @@
       ]
     },
     {
+      "id": "osint-a0c12c28fc3b",
+      "category": "initiatives",
+      "title": "Bonifications Véhicules Electriques - Ministère de la Transition écologique",
+      "title_fr": "Bonifications Véhicules Electriques - Ministère de la Transition écologique",
+      "summary": "Bonifications Véhicules Electriques Ministère de la Transition écologique",
+      "summary_fr": "Bonifications Véhicules Electriques Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-23",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZXNJNG1TR0xMVlpPVUlLQkgwdUlVUGlvdmJMb3JfUlo4YmVZMG9YNGdLa0tSN2wyT3NvVENhYkJnaW9zOVZ3NklGWWNyQ1BYVEJEZGEzcXRoZEdzT2pERjdJQ3dUcGhpOEJJejhXVGh4MEVjQTc1cnIxQlh1N0tsRTZ6bHRuSjZWR1IyN3Rn?oc=5",
+      "lat": 48.896,
+      "lng": 2.317,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-40b1500799b8",
       "category": "initiatives",
       "title": "S'étonner avec la science - CNRS Le journal",
@@ -15015,13 +15111,13 @@
     {
       "id": "osint-0dfa555c909a",
       "category": "fakenews",
-      "title": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte - franceinfo",
-      "title_fr": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte - franceinfo",
-      "summary": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte franceinfo",
-      "summary_fr": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte franceinfo",
+      "title": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte - Franceinfo",
+      "title_fr": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte - Franceinfo",
+      "summary": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte Franceinfo",
+      "summary_fr": "\"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte Franceinfo",
       "lang": "fr",
       "date": "2026-12-22",
-      "source": "franceinfo (OSINT)",
+      "source": "Franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQQnRTR3M1V3BKdEhuMUctT1M2Y0RvdkZIdmJneGJEV3h4NXBlcUd1M0RPZThhbXNlVGFNdFc0cWtzWmJ3bmZZLWljenFJRVNHSWlrNkZzcXo1MjBBOXJWT1Vhcmgwc0NUeTlZbWFsQXlob0JEeEo2RGhkdUFUOUVhVDdCQ21oSHJ6ZVJ1Z0RJT1BrWF9aOW9HRnlYT0oxa2tyUzMzSE43bDNrdVNZbFYwZlB3OTd0cERWX2Y3VFJXOUg0ejlVX3NFNWxWek5Nek1EZWFNZlFvTDNjb1E4bWhreGNCNEtsWGxWeWMzTWJJS0tac0xqeVFNY05WRnNVLXlpRnRPZmJGR251ajlQcEd4MVVKZkNaQ3JaUjJQb3JvbEIwUkplMmZFam9od2JpMHhnak53VjFWemV0emFjdHc?oc=5",
       "lat": 48.848,
       "lng": 2.357,
@@ -15525,70 +15621,6 @@
       ]
     },
     {
-      "id": "osint-ffc43ed28bea",
-      "category": "atteintes",
-      "title": "Réseaux de chaleur et de froid - ecologie.gouv.fr",
-      "title_fr": "Réseaux de chaleur et de froid - ecologie.gouv.fr",
-      "summary": "Réseaux de chaleur et de froid ecologie.gouv.fr",
-      "summary_fr": "Réseaux de chaleur et de froid ecologie.gouv.fr",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "ecologie.gouv.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tbElWLW1YMDNHbGNPSlI0MHRlSm85M3hid2tTanZScW9sV2VZVHNnckJubm1NeDd4ODFWN2UyZGFwZGJxX0dfS2tMSDJmenhmOHBIWTRoX2FpbjZqcF9nR2FGLVFQR1BWYklpNXEtVFNfeG5zdGtNSmtxRQ?oc=5",
-      "lat": 48.908,
-      "lng": 2.352,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f4d9f19c0ba2",
-      "category": "atteintes",
-      "title": "Comprendre le GIEC - www.ecologie.gouv.fr",
-      "title_fr": "Comprendre le GIEC - www.ecologie.gouv.fr",
-      "summary": "Comprendre le GIEC www.ecologie.gouv.fr",
-      "summary_fr": "Comprendre le GIEC www.ecologie.gouv.fr",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "www.ecologie.gouv.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUnhtenRvME1kSlBYelNSQjJ0c21OTnd5dXg0MWpTcjdDOEdIRDRXZWIzQ1haTDN5V1ZvRUFiQmk0cUYtYUFNRjBIM2I1N1VjckFnWUwzSmZLLUJrYUJ6Ukc0V3JEMWZVcGM0R01KUHJaTGc?oc=5",
-      "lat": 48.864,
-      "lng": 2.267,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-814918222835",
       "category": "initiatives",
       "title": "Les bulles d'air de l'Antarctique révèlent un décalage de 500 ans entre les pics de température et CO₂ au cours des réchauffements du passé - Centre national de la recherche scientifique (CNRS)",
@@ -15601,6 +15633,38 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3hKTWFvWFY3S2RGblQ2Ri1YZWNYNVR3VVZUcDBFQnZ0ZzRqY1NHUlNiT0hpd3FENnJkOTlHTDZIYVNJN3ZMOVR5cDFKTUxlcF8waXFxbE5tTFk3dC1YdHlnNGhaV1hPNVVJQ09raEJqSXdsSTRnc1U5eXB5bjRZdTlUS3B0V0VseGo3QlU4a095NGdyeDVVSnNwRExaQ19rcEl0cVgyWjhMbk9NcDBlZQ?oc=5",
       "lat": 48.834,
       "lng": 2.416,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-c3e336007d79",
+      "category": "initiatives",
+      "title": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
+      "title_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique - Ifremer",
+      "summary": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
+      "summary_fr": "Conférence : L'autre océan, à la découverte du jumeau numérique Ifremer",
+      "lang": "fr",
+      "date": "2026-12-21",
+      "source": "Ifremer (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNk9fVm41SjJGWi1fblItWFZqR0xJM3YzMWZIbDMtUzdXbHdTSnNMMG1zb212Y2pqdnJ3T0hteWk1MXNPN0hPRXM4Z0dTMjJIMl9pb3VXU3VDek5oOEp0MHR0TG1OQzRXbnhwYXR3ZDZGNWJyTERudzZkQ216UEV3aUtGTUVMODA1RU9IS29HS0N1SVBnMkE?oc=5",
+      "lat": 48.834,
+      "lng": 2.266,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15653,18 +15717,18 @@
       ]
     },
     {
-      "id": "osint-32d330a93c6b",
+      "id": "osint-4b6dde00b0b7",
       "category": "atteintes",
-      "title": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre - magazine GEO",
-      "title_fr": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre - magazine GEO",
-      "summary": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre magazine GEO",
-      "summary_fr": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre magazine GEO",
+      "title": "Comprendre le GIEC - www.ecologie.gouv.fr",
+      "title_fr": "Comprendre le GIEC - www.ecologie.gouv.fr",
+      "summary": "Comprendre le GIEC www.ecologie.gouv.fr",
+      "summary_fr": "Comprendre le GIEC www.ecologie.gouv.fr",
       "lang": "fr",
       "date": "2026-12-21",
-      "source": "magazine GEO (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNnRFTU1yeDhFLUpGcnkzSEx0Z0stelhkNWhCbS1VbUpwR1NDRGRfU253SVZ5RU1FbFdOSEd1SlBXak4xRUd4SEN3Nzlkbms2MHliTXlKQ1Fxb3l0ZWI5UC1QZUdTcnNVLVlMN1ZCMVRJMWh2YkF6TWRXYXQ5RVpHSTFPa05BXzZRbHQ3eGVnSkJVbDQtZVllWUc2T2pTbE51X200b2RmWXEybzhzT1ZNM3BtREF2YktIR2I4SW03SExqTW1Bc29ERl9aTWNuYmRMRmVnMFpQOA?oc=5",
-      "lat": 50.906,
-      "lng": 4.437,
+      "source": "www.ecologie.gouv.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xUnhtenRvME1kSlBYelNSQjJ0c21OTnd5dXg0MWpTcjdDOEdIRDRXZWIzQ1haTDN5V1ZvRUFiQmk0cUYtYUFNRjBIM2I1N1VjckFnWUwzSmZLLUJrYUJ6Ukc0V3JEMWZVcGM0R01KUHJaTGc?oc=5",
+      "lat": 50.838,
+      "lng": 4.372,
       "geo": {
         "continent": "Europe",
         "pays": "Belgique",
@@ -15713,6 +15777,38 @@
       "tags": [
         "inst-europe-onu",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-32d330a93c6b",
+      "category": "atteintes",
+      "title": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre - magazine GEO",
+      "title_fr": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre - magazine GEO",
+      "summary": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre magazine GEO",
+      "summary_fr": "Pourquoi les scientifiques ont du inventer de nouvelles couleurs pour leurs cartes météo en novembre magazine GEO",
+      "lang": "fr",
+      "date": "2026-12-21",
+      "source": "magazine GEO (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNNnRFTU1yeDhFLUpGcnkzSEx0Z0stelhkNWhCbS1VbUpwR1NDRGRfU253SVZ5RU1FbFdOSEd1SlBXak4xRUd4SEN3Nzlkbms2MHliTXlKQ1Fxb3l0ZWI5UC1QZUdTcnNVLVlMN1ZCMVRJMWh2YkF6TWRXYXQ5RVpHSTFPa05BXzZRbHQ3eGVnSkJVbDQtZVllWUc2T2pTbE51X200b2RmWXEybzhzT1ZNM3BtREF2YktIR2I4SW03SExqTW1Bc29ERl9aTWNuYmRMRmVnMFpQOA?oc=5",
+      "lat": 50.906,
+      "lng": 4.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
         "ecosystemes"
       ]
     },
@@ -15906,102 +16002,6 @@
         "gnews-initiatives-fr",
         "initiatives",
         "flore"
-      ]
-    },
-    {
-      "id": "osint-6e771a324cfd",
-      "category": "initiatives",
-      "title": "La ministre de la Transition écologique n’en veut pas, indignation de la filière - Le Betteravier français",
-      "title_fr": "La ministre de la Transition écologique n’en veut pas, indignation de la filière - Le Betteravier français",
-      "summary": "La ministre de la Transition écologique n’en veut pas, indignation de la filière Le Betteravier français",
-      "summary_fr": "La ministre de la Transition écologique n’en veut pas, indignation de la filière Le Betteravier français",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "Le Betteravier français (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRU9jcXlnM1B5RzkzajFVWWo5RlhDcmo1SjZhRjFiRmktUVk3bC1TVm9jb1VYb0tyYld4Wkc0ZmJMankyQ09MV3VKbHhJY3BfX05WYmhKZXp3QkMtbWI0ekpxcEZnanMxRkhmNlJrZFhvcjNmMWdrNGc4MUJZbEpYeC1ja3RHeGNKWl92OS1QaWZmRlFvNzE4ZEtiN09Dd3JEQUp4alhWVG4tS2NwNHdtYU5ZUWJCNnlvNkxF?oc=5",
-      "lat": 46.539,
-      "lng": 1.858,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-initiatives-fr",
-        "initiatives",
-        "flore"
-      ]
-    },
-    {
-      "id": "osint-680c18df5c3a",
-      "category": "atteintes",
-      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "title_fr": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
-      "summary": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "summary_fr": "Antarctica’s ozone hole has ballooned to one of its largest sizes in nearly half a century, driven by an unusually powerful and persistent polar vortex. Yet satellite observations reveal reassuring news: the ozone layer’s long-term recovery remains on track.",
-      "lang": "en",
-      "date": "2026-12-21",
-      "source": "ScienceDaily — Environmental Issues (International)",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
-      "lat": 39.1,
-      "lng": -77.147,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "sciencedaily-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-442dca916430",
-      "category": "atteintes",
-      "title": "Météo : la recharge des nappes phréatiques démarre seulement et dépendra des pluies à venir - L'Est éclair",
-      "title_fr": "Météo : la recharge des nappes phréatiques démarre seulement et dépendra des pluies à venir - L'Est éclair",
-      "summary": "Météo : la recharge des nappes phréatiques démarre seulement et dépendra des pluies à venir L'Est éclair",
-      "summary_fr": "Météo : la recharge des nappes phréatiques démarre seulement et dépendra des pluies à venir L'Est éclair",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "L'Est éclair (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVWV3VGl2MmVjWENTbW1ZejhuZ3Y4TXAtZndfODZleXBPUmo0M3BVVV9Pb1VraEJuSWpHTkQyUFI1UGVDNC1MRUhWemlMV0lkYTNJMkE0MlA2dEhWU1F3RFNfQTAyRTVUZ0tPUFl5SlpPMHBEN2ZqcmxTdWJmSWJkdlY1RkZTRDNaWExnV21veEtSdkRoXzZMME1JNnY0Mmg5R2Q2eU1aQjV6OWxNRS15akpUdGtlcjVyRDNrY0VORHZ1LTJtWWxuRw?oc=5",
-      "lat": 46.619,
-      "lng": 1.808,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigieau-secheresse-fr",
-        "atteintes",
-        "ecosystemes"
       ]
     }
   ]
