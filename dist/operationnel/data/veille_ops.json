@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:53:09Z",
+  "generated_at": "2026-12-31T02:44:41Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -459,13 +459,13 @@
     {
       "id": "osint-2a05a34bc6de",
       "category": "activisme",
-      "title": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - franceinfo",
-      "title_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - franceinfo",
-      "summary": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion franceinfo",
-      "summary_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion franceinfo",
+      "title": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - Franceinfo",
+      "title_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion - Franceinfo",
+      "summary": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion Franceinfo",
+      "summary_fr": "VIDEO. Geckos, perroquets, félins… Le trafic d'espèces sauvage est en pleine expansion Franceinfo",
       "lang": "fr",
       "date": "2026-12-29",
-      "source": "franceinfo (OSINT)",
+      "source": "Franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQY2R2RjBGbTc3eDEwc2xBR1lSZU1IaWs4S1QwRWIwWGRVdXhwQWtncXdQaWlMNzk4bTBibnpoejdwcDBLRUY0UVdUNF81aDRxOXY1Nkhvd0hfeGxyMnJaNGFnWF9XTGp6QW9zS05zeHk1SlJESVIyZHJiTHFzellWRkZNbEh1eEtwVWY2cm1EdzhZTWpwbk5SZTJaSzFHcldUU2RVZ2ItUzFyU0xGYkpTbVotQ3h3R1VIeWZFbDAxbjhPVXdRdDBka1Z4bUFaNmFBT3drYWNJT0lnNHBhRGNSUVBvT3c?oc=5",
       "lat": 46.587,
       "lng": 1.828,
@@ -1482,47 +1482,6 @@
       }
     },
     {
-      "id": "osint-ad11287f3675",
-      "category": "activisme",
-      "title": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
-      "title_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
-      "summary": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
-      "summary_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZk01c1hNWUNzNUlBSV84UlN4YVNpNW5wT0xjeGNTamw0ak85V2k4dmE5eENJZzEyV1F3QWJFY0hxc1UwNVV6TGRiekR5dFhyZldfZTFhSXc5QzYwWnNKOXRxczdaMnJFbjZHc2tSVHR1M1FOUmFrNGNJbElFZVc0eHl1VHF0OTNZOVJoQ1pCc2NDaUdYMUFzcFdyVEdlelg0Yno3MkFDcUgtNG9CSmYzeGQzSl9pSHlOOGtpbXBPd2ZmSmN1eERzR1FtLXVUb2ktVU9CZndOeVJ3QW1FWEZtTVd1ZDhzZVBCWjJfMlpZLVRZRU9kMGxJWXh3?oc=5",
-      "lat": 46.611,
-      "lng": 1.833,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
       "id": "osint-b2e4c39088ae",
       "category": "activisme",
       "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
@@ -1581,6 +1540,47 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-ad11287f3675",
+      "category": "activisme",
+      "title": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "title_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "summary": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "summary_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZk01c1hNWUNzNUlBSV84UlN4YVNpNW5wT0xjeGNTamw0ak85V2k4dmE5eENJZzEyV1F3QWJFY0hxc1UwNVV6TGRiekR5dFhyZldfZTFhSXc5QzYwWnNKOXRxczdaMnJFbjZHc2tSVHR1M1FOUmFrNGNJbElFZVc0eHl1VHF0OTNZOVJoQ1pCc2NDaUdYMUFzcFdyVEdlelg0Yno3MkFDcUgtNG9CSmYzeGQzSl9pSHlOOGtpbXBPd2ZmSmN1eERzR1FtLXVUb2ktVU9CZndOeVJ3QW1FWEZtTVd1ZDhzZVBCWjJfMlpZLVRZRU9kMGxJWXh3?oc=5",
+      "lat": 46.611,
+      "lng": 1.833,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
