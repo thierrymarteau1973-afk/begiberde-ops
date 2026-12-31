@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T11:40:39Z",
+  "generated_at": "2026-12-31T12:45:09Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1112,7 +1112,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
+      "title": "Météo. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
       "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
@@ -1976,7 +1976,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Alsace. La neige devrait faire son retour sur le massif vosgien ces prochains jours",
+      "title": "Alsace. Tempête Éric : la neige de retour sur le massif, le Haut-Rhin en vigilance orange pour vents violents",
       "summary": "La tempête Eric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Ces conditions hivernales qui vont perdurer tout le week-end.",
       "source": "DNA — Environnement (Grand Est / Alsace)",
       "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
@@ -1984,10 +1984,10 @@
         "continent": "Europe",
         "pays": "France",
         "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
+        "departement": "Haut-Rhin (68)"
       },
-      "lat": 48.525,
-      "lng": 7.667,
+      "lat": 47.8446,
+      "lng": 7.2485,
       "tags": [
         "dna-env",
         "atteintes",
@@ -2024,8 +2024,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Franche-Comté. Tempête Éric : des rafales jusqu’à 110 km/h attendues dans le Doubs le 1er janvier",
-      "summary": "La tempête Éric devrait balayer le Doubs ce vendredi 1er janvier. Des rafales de vent sont attendues localement, jusqu’à 110 km/h dans l’après-midi. La préfecture appelle les communes à prendre des mesures préventives.",
+      "title": "Franche-Comté. Tempête Éric : le Doubs placé en vigilance orange, des rafales à plus de 110 km/h possibles",
+      "summary": "Le Doubs sera placé en vigilance orange pour vents violents ce vendredi 1er janvier, de 14 h à 22 h. Des rafales dépassant localement les 110 km/h sont possibles. Des chutes de neige sont également attendues sur les reliefs.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-des-rafales-jusqu-a-110-km-h-attendues-dans-le-doubs-le-1er-janvier",
       "geo": {
@@ -2369,8 +2369,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Transports. Tempête Éric : routes, trains, avions... A quoi faut-il s'attendre le 1er janvier ?",
-      "summary": "56 départements sont placés en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
+      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
+      "summary": "56 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempetes-eric-routes-trains-avions-quelles-sont-les-recommandations-du-gouvernement",
       "geo": {
@@ -2801,6 +2801,246 @@
       "tags": [
         "gnews-ops-penal-env",
         "activisme",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-a74f574b93e7",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end - meteo france",
+      "summary": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end meteo france",
+      "source": "meteo france (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnBfM21zNGRDRUtpZThfeWFnclRfUVFqekkwbGNiT3dscldXanpNSnNFQlJrSkc5RE9IdFlqRDItRmpmNWN3S1hVMFdNcnR5SmgzZUlvNGJHcGpRU0V4YW9nUk9ScG5kcEFlOV9FREhUOHRWN3J5RTZNaV9acUhoZXFXRkhJZGQ0ZEI2UkNpTURVclV3RUZMWUFBZU9VSTdJZEZLQWRaSTVCaFgtdlhqUDB3Sm9ZS29pMHZN?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.806,
+      "lng": 2.416,
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-a44bfe1cc0f3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Avalanche dans le Cachemire : au moins 65 personnes sont mortes, selon le ministre des sciences indien",
+      "summary": "L’avalanche aurait frappé un village dimanche, mais une coupure des communications a retardé la transmission aux autorités indiennes. Cette région himalayenne est en proie à une intense tempête hivernale, qui avait déjà causé 30 morts.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/avalanche-dans-le-cachemire-au-moins-65-personnes-sont-mortes-selon-le-ministre-des-sciences-indien_6826978_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.792,
+      "lng": 2.432,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-477bf6117b63",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.91,
+      "lng": 2.414,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-88b879618d59",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : attention aux pluies et risques d’inondation, le Lot est placé en vigilance jaune par Météo France - Actu.fr",
+      "summary": "Tempête Eric : attention aux pluies et risques d’inondation, le Lot est placé en vigilance jaune par Météo France Actu.fr",
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOThHaHpQQlNUWXVxbjUxM05xVXhPM2lRX0FaWjJNN0R2a1hMVFR0TUdPVkw1T0RGeFpKbnpfRXEyVDlUaUVDNXAzNUFVNmo2Wm9tbXcwbmxKeFNyVTNBb1hIaHJJZDJsS3M1Wmh5R0pTb3Y1emFUdnBzQ1F4Vmlsbl9QWnVUX0Y3YjJieVhxNWljTnI5bDN3alFXWWxmV1htOUk3VDN5Uk40Q1JJSzI2ZUNiS1ltMlppSE5LTUtfZkxDdngtTzV0MnZKZXBTWVAtWHN3amlCSnVPZS12OFo4NQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.579,
+      "lng": 1.973,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-08dbfb12873a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Ain. La commune de Marboz touchée par des vents violents, plusieurs foyers se retrouvent sans électricité",
+      "summary": "À l'approche de la tempête Eric, en provenance de l’Atlantique, le vent se fait déjà bien sentir dans l’Ain. À Marboz, plusieurs foyers sont touchés par une coupure d’électricité depuis mercredi soir.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/marboz-touchee-par-des-vents-violents-plusieurs-foyers-se-retrouvent-sans-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.0966,
+      "lng": 5.3685,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5b28be58cc63",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Ain. Tempête Eric : le département est placé en vigilance jaune neige-verglas",
+      "summary": "Le département de l’Ain vient d’être placé en vigilance jaune neige-verglas. Des rafales de vent jusqu’à 90 km/h, des averses et de la neige en montagne sont attendues dès ce vendredi soir et tout au long du week-end.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-le-departement-est-place-en-vigilance-jaune-neige-verglas",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.1026,
+      "lng": 5.355,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5e5fe90e2dbd",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Rétrospective. Éclipse, 17 octobre, incendies, cyberattaques... Ces mots et expressions qui ont fait l’année 2026",
+      "summary": "Un début de campagne présidentielle en France, le déclenchement d’une guerre en Iran, une colère sociale qui gronde, des conséquences du réchauffement climatique de plus en plus visibles… Difficile de résumer 2026. Mais des mots ont tout de même façonné l’actualité cette année. Voici ceux que nous avons retenus.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2026/12/31/eclipse-17-octobre-incendies-cyberattaques-ces-mots-et-expressions-qui-ont-fait-l-annee-2026",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.625,
+      "lng": 7.722,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-020474e6cfba",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Franche-Comté. Tempête Éric : Fortes perturbations attendues sur le réseau des trains Mobigo les 1er et 2 janvier",
+      "summary": "La tempête Éric qui devrait arriver en Bourgogne-Franche-Comté le vendredi 1er janvier pourrait fortement affecter la circulation des trains Mobigo dans la région.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-fortes-perturbations-attendues-sur-le-reseau-des-trains-mobigo-les-1er-et-2-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.74,
+      "lng": 6.249,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1986b4afbf0e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.785,
+      "lng": -2.23,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b6caba2e8fff",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+      "summary": "Around the world, the “project finance for permanence” model has begun to catch on in support of conservation projects. The PFP model, as it’s known, aims to pull together long-term public and private funding to support community- and Indigenous-led conservation, instead of relying on a collection of small grants that expire every few years. But […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "Canada",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 56.025,
+      "lng": -105.986,
+      "tags": [
+        "mongabay",
+        "atteintes",
         "faune"
       ]
     },
@@ -7245,6 +7485,30 @@
       ]
     },
     {
+      "id": "osint-fb67a6040db9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Beaumont-de-Lomagne. Un lingotin d’or remporté dans un bocal de foie gras à Intermarché - ladepeche.fr",
+      "summary": "Beaumont-de-Lomagne. Un lingotin d’or remporté dans un bocal de foie gras à Intermarché ladepeche.fr",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdjRiQkJlZ2dJbDBsaWNRa2JMelllYVlHc1NKdzVsZk9lLWxjU2cxcFQ1dUpBUzFVSEFvVVl5QjBrMmFNZzdLWHRmWTRaZzY0X284aUllQWtyOW11X2w4Sk9wSmxzMFluUTVKUGlmelhzZ3lxdzgyUFZENlJHWjhyTnZ3dnkzbEY4anRoZW9VNEtpZ0dKamFSYjBkVjNMMTE0OFlCdlp5RnV2Z2VkZjAxcDV4SGM?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.539,
+      "lng": 1.943,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-3f8ce5338964",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -11469,30 +11733,6 @@
       ]
     },
     {
-      "id": "osint-a74f574b93e7",
-      "category": "initiatives",
-      "visibility": "citoyen",
-      "domain": "faune",
-      "date": "2026-12-28",
-      "title": "Météo très venteuse et pluvieuse pour le changement d’année - meteo france",
-      "summary": "Météo très venteuse et pluvieuse pour le changement d’année meteo france",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnBfM21zNGRDRUtpZThfeWFnclRfUVFqekkwbGNiT3dscldXanpNSnNFQlJrSkc5RE9IdFlqRDItRmpmNWN3S1hVMFdNcnR5SmgzZUlvNGJHcGpRU0V4YW9nUk9ScG5kcEFlOV9FREhUOHRWN3J5RTZNaV9acUhoZXFXRkhJZGQ0ZEI2UkNpTURVclV3RUZMWUFBZU9VSTdJZEZLQWRaSTVCaFgtdlhqUDB3Sm9ZS29pMHZN?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.806,
-      "lng": 2.416,
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-1b0d8bbad2d4",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -11538,6 +11778,30 @@
         "fr3-paca-corse",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ecd46cf2da2e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-28",
+      "title": "Pollution atmosphérique: une baisse du dioxyde d’azote observée au Royaume-Uni. Quid de la France? - magazine GEO",
+      "summary": "Pollution atmosphérique: une baisse du dioxyde d’azote observée au Royaume-Uni. Quid de la France? magazine GEO",
+      "source": "magazine GEO (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0VISkFsZ21mSzJuZ0R3Q25QRmp3TkRuNmlEeTZaenh0bTF2SWFmRTNHMzVzY1VfTXZKRGRyeVZ6NmFiaTBudkIxZmVFVDlKVXJLSjhtcVQ5SDRkdndiVEpiQndKTi1XZzV1QVJPTVJpa0piOGlhaFVNWTBZbDBCd2d5dEQxcFo4ZDlieDFzYWlvM3NuN2M1eE5ROWRfMHlsRzlLNXpmMmdjUlVLYWo0bWJrNEp6bVNDbzFCZGlFcVJweC0tRndYak1DOVRBa3M?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.455,
+      "lng": -2.41,
+      "tags": [
+        "geo-env",
+        "atteintes",
+        "faune"
       ]
     },
     {
