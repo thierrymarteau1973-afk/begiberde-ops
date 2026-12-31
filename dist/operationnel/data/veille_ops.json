@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:42:00Z",
+  "generated_at": "2026-12-31T16:43:09Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -35,6 +35,47 @@
         "gnews-ops-sabotages",
         "activisme",
         "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-dcddcd0fbd75",
+      "category": "activisme",
+      "title": "Soupçons de braconnage dans le parc national du Stelvio : 3 arrestations - Wild beim Wild",
+      "title_fr": "Soupçons de braconnage dans le parc national du Stelvio : 3 arrestations - Wild beim Wild",
+      "summary": "Soupçons de braconnage dans le parc national du Stelvio : 3 arrestations Wild beim Wild",
+      "summary_fr": "Soupçons de braconnage dans le parc national du Stelvio : 3 arrestations Wild beim Wild",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Wild beim Wild (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbjdUQ043b213MUJMVzZ4NXBTNlI0U0FSXzhmY0Zfby14VC1xY25RdXZJdWxzdDlfUFlsRWVNTHJGdGdHTlJTemgxZGs1aHprbm5SSDdTZEJHN3lLTFRlV1YtdVVtYWdxeGRtbzR0aXN0TEdyZnVpSFJIODdEbEx2LVd6T0ltenVpSm5mWjdBRnZMWmM?oc=5",
+      "lat": 46.551,
+      "lng": 1.823,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
       ],
       "tactical_type": "action_directe",
       "modus_operandi": {

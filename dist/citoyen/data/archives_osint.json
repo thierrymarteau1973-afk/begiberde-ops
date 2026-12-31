@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:42:00Z",
+  "generated_at": "2026-12-31T16:43:09Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1328,7 +1328,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Tempête Eric : 56 départements placés en vigilance orange et des trains supprimés en Normandie et en Bretagne vendredi",
+      "title": "Tempête Eric : 63 départements désormais placés en vigilance orange, des trains supprimés en Normandie et en Bretagne vendredi",
       "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
@@ -2264,7 +2264,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "La nouvelle année va commencer avec une tempête en Normandie et des rafales jusqu'à 130km/h sur le littoral",
+      "title": "La nouvelle année va commencer par une tempête en Normandie et des rafales jusqu'à 130km/h sur le littoral",
       "summary": "La tempête Eric va balayer la Normandie ce vendredi 1er janvier 2027. Les cinq départements normands ont été placés en vigilance orange pour le vent avec des rafales attendues jusqu'à 130km/h sur la côte. La SNCF a déjà prévenu qu'aucun train ne circulerait pour cette journée du nouvel an dans la région.",
       "source": "France 3 — Normandie & Hauts-de-France",
       "url": "https://france3-regions.franceinfo.fr/normandie/la-nouvelle-annee-va-commencer-avec-une-tempete-en-normandie-et-des-rafales-jusqu-a-130km-h-sur-le-littoral-3473663.html",
@@ -3705,7 +3705,7 @@
       "domain": "ecosystemes",
       "date": "2026-12-31",
       "title": "Photos. Premier petit coup de neige sur le Haut-Doubs : assez pour profiter, pas pour skier",
-      "summary": "Des chutes de neiges étaient attendues dans le Haut-Doubs, ce jeudi. Elles ont bien eu lieu... timidement. Dans le Val de Morteau et à Métabief, surtout, la neige a tenu et donné de l'espoir aux skieurs pour les prochaines semaines.",
+      "summary": "Des chutes de neige étaient attendues dans le Haut-Doubs, ce jeudi. Elles ont bien eu lieu... timidement. Dans le Val de Morteau et à Métabief, surtout, la neige a tenu et donné de l'espoir aux skieurs pour les prochaines semaines.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2026/12/31/premier-petit-coup-de-neige-sur-le-haut-doubs-assez-pour-profiter-pas-pour-skier",
       "geo": {
@@ -3752,7 +3752,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Indian farmers threaten to take their own lives as El Niño ruins crops",
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
       "summary": "More than 50 Maharashtra farmers beg minister for help over failed soya, cotton and black gram More than 50 farmers in India have threatened to kill themselves as El Niño devastates crops. The record-breaking El Niño, a periodic climatic event in which the eastern reaches of the Pacific heat up causing weather extremities globally, has had an impact on weath",
       "source": "The Guardian — Environment (International)",
       "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
@@ -3984,6 +3984,438 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-a70a03335ec8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-tempete-eric-va-balayer-une-grande-partie-de-la-france-63-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9904,
+      "lng": 5.1795,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3a852dcff72c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Jusqu’à 21 % des loups présents en France pourront être tués en 2027, malgré une diminution des attaques de troupeaux",
+      "summary": "285 loups pourront être abattus en France l’an prochain pour faire face notamment à une nette hausse de la population en 2026, selon un arrêté publié ce jeudi 31 décembre.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/animaux/jusqua-21-des-loups-presents-en-france-pourront-etre-tues-en-2027-malgre-une-diminution-des-attaques-de-troupeaux-20261231_IYNJN4LSMZE3ZLP2JLKWF7SENU/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.918,
+      "lng": 2.33,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0565111d1b84",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Pollution du Mapocho au Chili: le géant minier Anglo American crée un fonds pour indemniser les victimes",
+      "summary": "Au Chili, le géant minier Anglo American crée un fonds doté de 100 millions de dollars pour indemniser les victimes de déversements toxiques qui a contaminé la rivière Mapocho. Les rejets dans un affluent de ce cours d’eau qui traverse la capitale Santiago ont provoqué l’un des incidents environnementaux les plus graves du pays depuis des décennies.",
+      "source": "© Pablo Sanhueza / Reuters (OSINT)",
+      "url": "https://www.rfi.fr/fr/environnement/20261231-pollution-du-mapocho-au-chili-le-g%C3%A9ant-minier-anglo-american-cr%C3%A9e-un-fonds-pour-indemniser-les-victimes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Hauts-de-Seine (92)"
+      },
+      "lat": 48.76,
+      "lng": 2.303,
+      "tags": [
+        "rfi-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e9f9a2133ee1",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "lat": 16.2404,
+      "lng": -61.571,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a26201ed7a38",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0,
+      "lng": 5.1795,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0a2b9ecb45c0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0288,
+      "lng": 5.181,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-5f9bf6a8f0f3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Plus de loups, mais moins d'attaques : on vous explique les raisons de cette tendance observée sur le plateau de Millevaches",
+      "summary": "La population du loup en France aurait augmenté de 25% en 2026. C’est également le cas sur le Plateau de Millevaches. En Corrèze, le massif comprendrait aujourd’hui une meute de sept loups, selon l’Office français de la biodiversité. Ils étaient cinq en 2025. Pourtant, le nombre d’attaques sur les troupeaux est en baisse.",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/correze/brive/plus-de-loups-mais-moins-d-attaques-on-vous-explique-les-raisons-de-cette-tendance-observee-sur-le-plateau-de-millevaches-3473690.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Corrèze (19)"
+      },
+      "lat": 45.3474,
+      "lng": 1.889,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-cfb7fda994a9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Reconversion écologique : la tourbière de Baupte en passe de devenir le plus grand réservoir de carbone français",
+      "summary": "Pendant près de 80 ans, la tourbe de Baupte, utilisée comme combustible pour le chauffage ou encore comme terreau horticole, aura été l'or noir du Cotentin. Cette page industrielle se tourne définitivement.",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/manche/reconversion-ecologique-la-tourbiere-de-baupte-en-passe-de-devenir-le-plus-grand-reservoir-de-carbone-francais-3473714.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "lat": 49.371,
+      "lng": 1.179,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-318bc6544081",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "MÉTÉO. Vigilance orange pour vent pour notre 1er janvier en Normandie, il pourrait atteindre 130 km par heure",
+      "summary": "Vents très forts, pluies parfois marquées et orageuses et mer localement grosse, le premier jour de l'année 2027 sera agité sur les cinq départements normands",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/meteo-vigilance-orange-pour-vent-pour-notre-1er-janvier-en-normandie-il-pourrait-atteindre-130-km-par-heure-3473918.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9976,
+      "lng": 5.1795,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-53960369970f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Métropole de Lyon. Vents violents : Villeurbanne ferme ses parcs jusqu’au 2 janvier",
+      "summary": "Alors que Météo-France a placé, mercredi 30 décembre, le département du Rhône en vigilance jaune en raison du risque de vents violents, la Ville de Villeurbanne a pris la décision de fermer ses parcs, jardins et cimetières au public.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/vents-violents-villeurbanne-ferme-ses-parcs-jusqu-au-2-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.876,
+      "lng": 4.644,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7405c53805b1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Jura. Tempête Eric : neige, vents violents… à quelle météo s’attendre pour ce début d’année 2027 ?",
+      "summary": "Le passage de la tempête Eric devrait secouer le département pour ce premier jour de l’année 2027. Le département a été placé en vigilance orange « vent violent » par Météo-France. De fortes précipitations sont attendues en plaine et de la neige en montagne : à quel temps s’attendre ce week-end ?",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2026/12/31/tempete-eric-neige-vents-violents-a-quelle-meteo-s-attendre-pour-ce-debut-d-annee-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7182,
+      "lng": 5.6695,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-59d315ce2f1c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Rhône. Six mois après l’incendie de ses ruches, cet apiculteur de 89 ans reprend du service",
+      "summary": "Le 19 juin, un incendie a détruit 27 des 31 ruches d'Alexandre Savy, apiculteur de 89 ans. Six mois plus tard, aidé par ses proches et par une cagnotte, l'ancien pompier volontaire a tout reconstruit de ses mains. Quatre essaims viennent d'être commandés : il espère que 2027 aura le goût du miel.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/six-mois-apres-l-incendie-de-ses-ruches-cet-apiculteur-de-89-ans-reprend-du-service",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.8484,
+      "lng": 4.626,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f1a77b292112",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Environnement. Tempête Éric : l’Isère placé en vigilance orange neige-verglas et avalanches, ce vendredi",
+      "summary": "Le département de l’Isère est placé en vigilance orange neige-verglas à compter de vendredi 1er janvier à 12 h et avalanches à partir de 20 h, annonce la préfecture dans un communiqué ce jeudi 31 décembre.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/31/tempete-eric-l-isere-place-en-vigilance-orange-neige-verglas-et-avalanches-ce-vendredi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2534,
+      "lng": 5.5895,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d37408f0922c",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Heiligenstein. Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore",
+      "summary": "Le Collectif heiligensteinois d’initiative citoyenne (Chic) a lancé fin 2026 son projet d’Atlas de la biodiversité communale. L’objectif est de sensibiliser à la diversité de la faune et de la flore présentes sur la commune pour mieux les préserver. Un travail titanesque pour lequel chaque contribution est la bienvenue.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/01/le-collectif-heiligenstein-d-initiative-citoyenne-lance-un-atlas-participatif-pour-recenser-la-faune-et-la-flore",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.577,
+      "lng": 7.687,
+      "tags": [
+        "dna-env",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-346797cae9f4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Haut-Doubs. Tempête Eric : la station de Métabief reporte la descente givrée et déguisée à dimanche",
+      "summary": "La traditionnelle descente givrée et déguisée du 1er janvier à Métabief n’aura pas lieu.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/insolite/2026/12/31/tempete-eric-la-station-de-metabief-reporte-la-descente-givree-et-deguisee-a-dimanche",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1636,
+      "lng": 6.356,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dc09c749b120",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Météo. De la neige commence à tomber en Côte-d'Or : les sols blanchissent, des opérations de déneigement en cours",
+      "summary": "Depuis environ 16 heures ce jeudi 31 décembre, des chutes de neige ont fait leur apparition en Côte-d'Or, notamment dans les environs de Sombernon.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/de-la-neige-commence-a-tomber-en-cote-d-or-les-sols-blanchissent-dans-plusieurs-secteurs",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.443,
+      "lng": 4.745,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a95229df9ec0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+      "summary": "KATHMANDU — Human-wildlife conflict has become a day-to-day reality for many in Nepal as the country confronts challenges posed by mass migration, natural disasters, and a changing climate. Throughout 2026, reports rolled in of conflicts involving a wide range of wildlife: from monkeys and antelopes and boars, to leopards, tigers, and even snow leopards. The",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.187,
+      "lng": -60.021,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-7ec561b046ba",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "« On a appelé notre première fille “Soline” » : Max et Axel, un amour né dans la lutte contre les mégabassines",
+      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Axel et Max, qui ont depuis deux enfants, détaillent leur rencontre lors d'une manifestation contre les mégabassines. Reporterre raconte une histoire d'amour née d'une lutte pour l'eau. Axel et Max se sont rencontrés au sein du collectif Ba",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/On-a-appele-notre-premiere-fille-Soline-Max-et-Axel-un-amour-ne-dans-la-lutte-contre-les",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.852,
+      "lng": 2.372,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
