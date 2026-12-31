@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:47:50Z",
+  "generated_at": "2026-12-31T06:56:58Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -512,8 +512,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
-      "summary": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "title": "La Californie secouée par de violentes intempéries, qui contrarient déjà les célébrations du Nouvel An",
+      "summary": "Le risque de crues soudaines et d’inondations urbaines « à même de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
       "geo": {
@@ -632,7 +632,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "En 2026, l’océan a connu des températures record, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
+      "title": "En 2026, l’océan a connu des températures inédites, en intensité et en durée : « Le stress thermique s’est accumulé tout au long de l’année »",
       "summary": "Reflets de la crise climatique et aggravées par le phénomène « super El Niño » en cours depuis mai, les anomalies de température à la surface de l’océan ont grimpé durant l’année, affectant à la fois les écosystèmes marins et les sociétés humaines.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/31/en-2026-l-ocean-a-connu-des-temperatures-record-en-intensite-et-en-duree-le-stress-thermique-s-est-accumule-tout-au-long-de-l-annee_6826849_3244.html",
@@ -982,6 +982,342 @@
       "lng": -60.016,
       "tags": [
         "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0869b4ef9f0a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays » tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-et-inondations_6826948_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9952,
+      "lng": 5.184,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-81bb80660478",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
+      "summary": "Affreux d’artifice. De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureusement, des solutions existent.",
+      "source": "Vert — Média Écologie",
+      "url": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.87,
+      "lng": 2.405,
+      "tags": [
+        "vert-eco",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0825d12f5759",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Premier ourson né en vallée d'Aspe depuis 2004 : son père serait aussi son grand-père",
+      "summary": "Plus de vingt ans après la dernière naissance recensée en vallée d’Aspe, un ourson a été filmé aux côtés de sa mère. Mais derrière cette bonne nouvelle se dessine une réalité préoccupante pour l’avenir des ours dans les Pyrénées.",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/planete/actualites/ours-premier-ourson-ne-vallee-aspe-depuis-2004-son-pere-serait-aussi-son-grand-pere-prf21-140258/#xtor%3DRSS-8",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Var (83)"
+      },
+      "lat": 43.373,
+      "lng": 6.733,
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-5d752b208dee",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "\"Les entreprises s'engagent\" : après la dissolution, le mouvement change de modèle",
+      "summary": "C’est l’un des principaux réseaux français de mobilisation des entreprises sur les enjeux sociaux et sociétaux. \"Les entreprises s’engagent\" revendique aujourd’hui 110 000 entreprises adhérentes et 101 clubs départementaux. Son objectif : inciter les employeurs à agir sur l’emploi des jeunes, l’inclusion des personnes éloignées du marché du travail, la lutte",
+      "source": "Novethic — Transition Écologique",
+      "url": "https://www.novethic.fr/economie-et-social/transformation-de-leconomie/les-entreprises-sengagent-apres-la-dissolution-le-mouvement-change-de-modele",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.3,
+      "tags": [
+        "novethic",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dd4014f1096a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Loire. $content.TitleNoTags",
+      "summary": "Retour sur les temps forts de l’année 2026 qui ont rythmé Saint-Étienne, le Gier, le Forez, le Roannais et l'Ondaine. Une sélection non exhaustive pour revivre les actualités qui ont rythmé ces douze derniers mois.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://c.leprogres.fr/d/retour-sur-l-annee-2026-dans-la-loire-9bc7b3e3-cdc2-4569-93e9-5b4c450c3e52",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Loire (42)"
+      },
+      "lat": 45.7198,
+      "lng": 4.165,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-94701b50729e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Météo. Tempête Eric : six départements placés en vigilance orange pour la première journée de l'année 2027",
+      "summary": "A partir de vendredi matin, la vigilance orange concernera le Finistère, les Côtes-d'Armor et la Manche pour le vent, tandis que la Gironde, la Dordogne et la Corrèze sont en vigilance pluie-inondation.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Corrèze (19)"
+      },
+      "lat": 45.3786,
+      "lng": 1.8875,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-14217e3ce3d7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Strasbourg. Où déposer son sapin de Noël sans recevoir une amende ? On fait le point sur les collectes",
+      "summary": "C’est la fin des fêtes et l’heure de se séparer du sapin qui a trôné dans l’entrée ou dans le salon tout le mois de décembre. Voici une liste non exhaustive des lieux strasbourgeois où déposer votre roi des forêts, en toute légalité.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2026/12/31/ou-deposer-son-sapin-etiole-sans-prendre-une-amende-on-fait-le-point-sur-les-collectes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.689,
+      "lng": 7.5405,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f173d8dd2933",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Thur et Doller. Élection et polémique municipales, Tour de France, chantiers terminés, l’année 2026 de juillet à décembre",
+      "summary": "La seconde partie de notre rétrospective de l’année 2026 dans le secteur Thur et Doller explore les mois de juillet à décembre, marqués par une actualité particulièrement dense, entre canicule, événements politiques, sport ou encore patrimoine.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2026/12/31/election-et-polemique-municipales-tour-de-france-chantiers-termines-l-annee-2026-de-juillet-a-decembre",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.529,
+      "lng": 7.652,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3598d7a71fc4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Incroyables histoires de Noël. De Noël à Nouvel An, les crues de 1947 plongent la Lorraine sous les eaux",
+      "summary": "Durant les fêtes, L’Est Républicain vous invite à découvrir ou redécouvrir, au fil d’une série d’articles, ces histoires hors du commun qui ont marqué les fins d’année en Lorraine. Aujourd’hui, retour sur les crues historiques de décembre 1947, qui ont contraint de nombreux Lorrains à passer les fêtes de fin d’année les pieds dans l’eau.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/societe/2026/12/31/de-noel-a-nouvel-an-les-crues-de-1947-plongent-la-lorraine-sous-les-eaux",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.76,
+      "lng": 6.124,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-226b56054d70",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Rock dust could remove millions of tonnes of CO2 from UK every year",
+      "summary": "Several field trials are under way to explore potential of enhanced rock weathering for carbon storage Enhanced rock weathering is a CO 2 storage technique that has been talked about for many years. Rock is ground into fine particles, increasing the surface area, and it is then spread over land. Rainwater falls on the rock dust and the chemicals produced by ",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/news/2026/dec/31/enhanced-rock-weathering-co2-carbon-capture",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.455,
+      "lng": -2.284,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0ca04a358bdc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Record rainfall and summer heatwaves, Northern Ireland's weather in 2026",
+      "summary": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.59,
+      "lng": -0.078,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-117819beb44a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Satellites are getting better at telling forests from plantations",
+      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with thes",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.067,
+      "lng": -60.006,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-afbfb714be4e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "« Le poisson des riches est nourri par celui des pauvres » : comment l'élevage de bars et de daurades vendus en France vide les océans du Sénégal",
+      "summary": "Reporterre et DeSmog révèlent que des bars et des daurades que nous consommons en France ont été nourris à la farine de poisson. Ce produit contribue à l'érosion de la vie marine et au chômage au Sénégal. Cet article est publié en partenariat avec DeSmog. Mariné aux agrumes, en sashimi, en croûte de sel… Prisés pour leur chair blanche et leur goût délicat, l",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Le-poisson-des-riches-est-nourri-par-celui-des-pauvres-comment-l-elevage-de-bars-et-de",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.868,
+      "lng": 2.277,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-a8c9d2e7c837",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Les tornades aux États-Unis pourraient augmenter de 30 % d'ici 2050 - magazine GEO",
+      "summary": "Les tornades aux États-Unis pourraient augmenter de 30 % d'ici 2050 magazine GEO",
+      "source": "magazine GEO (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOenhDREJJSlZVRGxLMTAwelN4T1lzWFNJOEc3SFZwNlJhVzIyXzVkTUJyOTFIbHRnQ010NHRiU19odDlwakM5UnBaM0tRTUhuWllRN2VIaVRNRGNsRWVsdEZmdF9DLVBvRFAyWTdPN1dIdVZSbXAyTk5rS0ZkSkVzWWxnS0Vya2JmZDZ3ZXlVZU9iNmllTWdrajBDLTRSenZwbEFsOC1DeFA?oc=5",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 40.053,
+      "lng": -98.705,
+      "tags": [
+        "geo-env",
         "atteintes",
         "faune"
       ]
@@ -4899,6 +5235,54 @@
       ]
     },
     {
+      "id": "osint-7a2346802749",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-30",
+      "title": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
+      "summary": "Capneidae Gosse, 1860 Muséum national d'Histoire naturelle",
+      "source": "Muséum national d'Histoire naturelle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yUGYtS2tDdXlleGZRcThteWpMUzVfZFYyclB1SFhQT0I5d0dfTTJ1RUo2TW8zclh4TXRYM2t4NzVMOFVvLXN0dzBrSDZDVXRCZjdZM0RFTEVhMnAyNFoxNklIcEM?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.87,
+      "lng": 2.346,
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-1b4a15ba4ce0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-30",
+      "title": "Doubs. « C’est l’horreur » : deux charniers découverts dans des gouffres choquent des spéléologues",
+      "summary": "Dans le Doubs, deux spéléologues ont découvert deux charniers, où des carcasses d'animaux ont été jetées dans un gouffre, rapporte L'Est Républicain. Le président du comité de spéléologie du Doubs déplore des risques d'une pollution d'une source d'eau récemment découverte.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/societe/2026/12/30/c-est-l-horreur-deux-charniers-decouverts-dans-des-gouffres-choquent-des-speleologues",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1732,
+      "lng": 6.3905,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-3f8ce5338964",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -8744,9 +9128,9 @@
       "visibility": "citoyen",
       "domain": "faune",
       "date": "2026-12-27",
-      "title": "\"C'est lamentable, c'est choquant\" : face à la sécheresse, les vols d'eau se multiplient et indignent les habitants - franceinfo",
-      "summary": "\"C'est lamentable, c'est choquant\" : face à la sécheresse, les vols d'eau se multiplient et indignent les habitants franceinfo",
-      "source": "franceinfo (OSINT)",
+      "title": "\"C'est lamentable, c'est choquant\" : face à la sécheresse, les vols d'eau se multiplient et indignent les habitants - Franceinfo",
+      "summary": "\"C'est lamentable, c'est choquant\" : face à la sécheresse, les vols d'eau se multiplient et indignent les habitants Franceinfo",
+      "source": "Franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNWkJ3dS1wMGJkMk9uMHJEUVBMRHdXMktCejZ0Z1Rybm9jbkxRMzlKaC1kTXZkcW0tOUE2cF9jQ29IWUNjTzBOSEg0eHU4bW4xWFlOQ3RjQjVhTEZZS2JpMXRQR29id1RzN1BGbk9rQUx3dERMUDZVNWlRdzlBWWlmS0tsY2EtWVV6VHR5ZFliVzlQRXFKRlFGNjZyTTk0YU5vbzNkQkZpTWNTNjZKTVQ4dDl6QlNGTmhIM3hXQUhmRzltNldQYURhYUstcDBBdzdJbDFUdHpseGpZVi12ZXdiNFU5T1pXN3BlTVhfd3ZiLXZRczBibFloQ18zMnRCQ00zREdZSmhjWDQzSGtIYUE?oc=5",
       "geo": {
         "continent": "Europe",
