@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:42:03Z",
+  "generated_at": "2026-12-31T01:53:09Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -383,6 +383,126 @@
       "tags": [
         "bbc-sci-env",
         "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.936,
+      "lng": 2.437,
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bdd3dad133c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.534,
+      "lng": -0.108,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4a4e3de9f372",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "summary": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.936,
+      "lng": 2.437,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1efff99ab349",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "summary": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override environmental protections, public participation, and the rights of affected communities. Civil society groups have welcom",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+      "geo": {
+        "continent": "Asie",
+        "pays": "Indonésie",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -1.044,
+      "lng": 114.101,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-7f0f9e6211db",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "source": "Phys.org — Earth & Environment (International)",
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 38.919,
+      "lng": -77.031,
+      "tags": [
+        "physorg-earth",
+        "initiatives",
         "ecosystemes"
       ]
     },
@@ -886,30 +1006,6 @@
       "lng": 2.255,
       "tags": [
         "novethic",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-30",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.936,
-      "lng": 2.437,
-      "tags": [
-        "inst-etat-france",
         "initiatives",
         "ecosystemes"
       ]
@@ -3723,30 +3819,6 @@
       ]
     },
     {
-      "id": "osint-4bdd3dad133c",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-30",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 51.534,
-      "lng": -0.108,
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-bd3d5e734a9c",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -4244,6 +4316,54 @@
       },
       "lat": 48.788,
       "lng": 2.342,
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-ab62284c8e3a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-30",
+      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.055,
+      "lng": -60.026,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-bdccb77c1829",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-30",
+      "title": "Forêt domaniale de Villers-La-Montagne - Office national des forêts",
+      "summary": "Forêt domaniale de Villers-La-Montagne Office national des forêts",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmpKSkFZalRWclNEdHRaRGVGMHg1YVNkMXlvUnJabDFsazlMMzZTQzhmcmdhM0wzR0hXQzhCeUNLTG9qUHh6S1ZIaURndVpZTEEyeHpnZzdmMVlUbWdoSFJId0dzdGVGREQtZDJJR2dWT3pPTTdPTnpVYWQxTXVaWFUtZGRLa3h5NzkxWGNqNWlMeWt1WW5tQ1BmRVZtOC0tUzU0YlNuVTZ2a19oUDNkekdUdktOZ09Qc1A1ZWgyLTZvUVQtZlQweDA4RTdMSTg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "lat": 48.732,
+      "lng": 2.417,
       "tags": [
         "onf-forets",
         "initiatives",
@@ -7942,6 +8062,30 @@
       "lng": -0.207,
       "tags": [
         "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3863b163b4a0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-28",
+      "title": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
+      "summary": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHNzZHFnYUJjbUNhaWpKZm8tXzVBS2d0YUk5TlJqMDY0TTZoT2ZjYkhMVlYtX0NxcTdKazNoT3RQVWh4UkE1S1pwaW9ZYzNxMThxZ01seklyWG1TZHk1ekpPaG8xSmE3c3EtT2JieGNUN204cTJlM0VKOHREX25kLVVuWUpPX1VwdWt4NWFLQkgzalZUdDR0RmNxUEkwLWtDbk94N0lwRXd2cS1QZ1BuaFBUZWxiWDd5WWdUTzBaYl9SNjVzZmptSUpQaS1mVDlFMzEyYmh6WjBLRWpZbmdHZ2xrcHIxWjFyY1Mzbg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "lat": -21.195,
+      "lng": 55.446,
+      "tags": [
+        "gnews-drom-com",
         "atteintes",
         "ecosystemes"
       ]

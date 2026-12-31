@@ -1,9 +1,73 @@
 {
-  "generated_at": "2026-12-31T00:42:03Z",
+  "generated_at": "2026-12-31T01:53:09Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
   "items": [
+    {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "lat": 48.936,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4a4e3de9f372",
+      "category": "atteintes",
+      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "title_fr": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "summary": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "summary_fr": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
+      "lat": 48.936,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
     {
       "id": "osint-abc2268975b9",
       "category": "atteintes",
@@ -485,6 +549,38 @@
       ]
     },
     {
+      "id": "osint-4bdd3dad133c",
+      "category": "atteintes",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "title_fr": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "summary_fr": "It marked the first time the popular New Year's Day parade with flower-covered floats was halted due to weather in it's 137-year history.",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "lat": 51.534,
+      "lng": -0.108,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-d17a80b6cacf",
       "category": "atteintes",
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
@@ -517,23 +613,55 @@
       ]
     },
     {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "lat": 48.936,
-      "lng": 2.437,
+      "id": "osint-1efff99ab349",
+      "category": "atteintes",
+      "title": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "title_fr": "Indonesia court rules strategic projects cannot override environmental, community protections",
+      "summary": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override environmental protections, public participation, and the rights of affected communities. Civil society groups have welcom",
+      "summary_fr": "JAKARTA — Indonesia’s Constitutional Court has restricted the use of a fast-track legal mechanism for development projects that the government claims are of strategic national importance, saying this designation cannot be used to override environmental protections, public participation, and the rights of affected communities. Civil society groups have welcom",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/indonesia-court-rules-strategic-projects-cannot-override-environmental-community-protections/",
+      "lat": -1.044,
+      "lng": 114.101,
       "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "continent": "Asie",
+        "pays": "Indonésie",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-7f0f9e6211db",
+      "category": "initiatives",
+      "title": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "title_fr": "Study identifies invasive plants that can intensify wildfires in Chile",
+      "summary": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "summary_fr": "Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Phys.org — Earth & Environment (International)",
+      "url": "https://phys.org/news/2026-12-invasive-wildfires-chile.html",
+      "lat": 38.919,
+      "lng": -77.031,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "positif",
@@ -543,7 +671,7 @@
         "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "inst-etat-france",
+        "physorg-earth",
         "initiatives",
         "ecosystemes"
       ]
@@ -3461,18 +3589,18 @@
       ]
     },
     {
-      "id": "osint-804656430bd8",
+      "id": "osint-d8bfca4b03de",
       "category": "atteintes",
-      "title": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 - ladepeche.fr",
-      "title_fr": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 - ladepeche.fr",
-      "summary": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 ladepeche.fr",
-      "summary_fr": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 ladepeche.fr",
+      "title": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée - Sud Ouest",
+      "title_fr": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée - Sud Ouest",
+      "summary": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée Sud Ouest",
+      "summary_fr": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée Sud Ouest",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSEpMQ0x4a0hTUEFBdkc2ZG52b1ZoT1V0UlFoX1pDbUR3Tl9VU1RzOFlwSlpxUmtIbHdFM3B5MDJacUZncjF3NEo3bDN4ZE9CSzZEUmowUG1ZUkNVUXZISFF2TGVwbmNZdGo0TUdmU2ZMbGFnX2VKbWZ1MU9OM3N6bW5ac1MzQWdyb1R3RjRVNHdvRC1tRkNLaEVRcHJQY1NLejZaZXRlZnh6dDNickh0MnNpM3dtYnFaMi1JSWFadUZtc1dsekN0b0tSbEpSRUNqVHQ5VFN2RjFPeEVYZkY5UWkzSTAwaExEMVRSaWZpd1V2dzNIenVwdw?oc=5",
-      "lat": 46.531,
-      "lng": 1.903,
+      "source": "Sud Ouest (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEVkZTdnVVFMaTdpTEhneHFhbEhIZkRGNVRtd29mSm5qelE4SkRxa255ZFNZeGl2OUhGcnIzYUx5NTdUVmtGZ3ZrZlZUQW9Od0J3Wlc2dGtlSFZCNzRVNGt6dDlBOE9lV29SNWhkU0ZuX3ZUN25YaDBMWnpSRzJGNUlOay1DaTZNcG1ia1Eza3NuUS1mcmxfNmY5MTdQbEc1RjN1N2wxdDFmbU85Q3A3Z1o3T2l3VWdBY1VBX0dkWXNiRnBvd2YxTkVtSFhqVXM?oc=5",
+      "lat": 46.615,
+      "lng": 1.908,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -3493,18 +3621,18 @@
       ]
     },
     {
-      "id": "osint-d8bfca4b03de",
+      "id": "osint-804656430bd8",
       "category": "atteintes",
-      "title": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée - Sud Ouest",
-      "title_fr": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée - Sud Ouest",
-      "summary": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée Sud Ouest",
-      "summary_fr": "Déchets d’emballages : le gouvernement veut une prise en charge plus ciblée Sud Ouest",
+      "title": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 - ladepeche.fr",
+      "title_fr": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 - ladepeche.fr",
+      "summary": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 ladepeche.fr",
+      "summary_fr": "Une carte magnétique pour désormais accéder aux déchetteries de Decazeville Communauté à compter du 1er janvier 2027 ladepeche.fr",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Sud Ouest (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZEVkZTdnVVFMaTdpTEhneHFhbEhIZkRGNVRtd29mSm5qelE4SkRxa255ZFNZeGl2OUhGcnIzYUx5NTdUVmtGZ3ZrZlZUQW9Od0J3Wlc2dGtlSFZCNzRVNGt6dDlBOE9lV29SNWhkU0ZuX3ZUN25YaDBMWnpSRzJGNUlOay1DaTZNcG1ia1Eza3NuUS1mcmxfNmY5MTdQbEc1RjN1N2wxdDFmbU85Q3A3Z1o3T2l3VWdBY1VBX0dkWXNiRnBvd2YxTkVtSFhqVXM?oc=5",
-      "lat": 46.615,
-      "lng": 1.908,
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNSEpMQ0x4a0hTUEFBdkc2ZG52b1ZoT1V0UlFoX1pDbUR3Tl9VU1RzOFlwSlpxUmtIbHdFM3B5MDJacUZncjF3NEo3bDN4ZE9CSzZEUmowUG1ZUkNVUXZISFF2TGVwbmNZdGo0TUdmU2ZMbGFnX2VKbWZ1MU9OM3N6bW5ac1MzQWdyb1R3RjRVNHdvRC1tRkNLaEVRcHJQY1NLejZaZXRlZnh6dDNickh0MnNpM3dtYnFaMi1JSWFadUZtc1dsekN0b0tSbEpSRUNqVHQ5VFN2RjFPeEVYZkY5UWkzSTAwaExEMVRSaWZpd1V2dzNIenVwdw?oc=5",
+      "lat": 46.531,
+      "lng": 1.903,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -3749,38 +3877,6 @@
       ]
     },
     {
-      "id": "osint-4bdd3dad133c",
-      "category": "atteintes",
-      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "title_fr": "California reels from another winter storm as New Year's parade faces uncertainty",
-      "summary": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "summary_fr": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "lat": 51.534,
-      "lng": -0.108,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-e812dd7e115d",
       "category": "atteintes",
       "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
@@ -3938,6 +4034,38 @@
         "inside-climate",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ab62284c8e3a",
+      "category": "atteintes",
+      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "title_fr": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "summary": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological",
+      "summary_fr": "CHIANG MAI, Thailand — For Southeast Asia, 2026 was often a year of grappling with external uncertainties. Against a backdrop of wars, disruptive artificial intelligence (AI) advances and a deepening climate crisis, the U.N.’s 31st annual round of climate negotiations, known as COP 31, failed to reach an agreement. These continued conflicts and technological",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+      "lat": -3.055,
+      "lng": -60.026,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -4246,70 +4374,6 @@
         "pays": "Brésil",
         "region": "",
         "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-6c013a8dd025",
-      "category": "atteintes",
-      "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-      "title_fr": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-      "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
-      "summary_fr": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
-      "lat": -3.175,
-      "lng": -59.986,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-e6c9e98881c0",
-      "category": "atteintes",
-      "title": "An Australian lizard finds allies in Indigenous rangers",
-      "title_fr": "An Australian lizard finds allies in Indigenous rangers",
-      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures ",
-      "summary_fr": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures ",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
-      "lat": 43.9844,
-      "lng": 5.202,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
       },
       "domain": "faune",
       "severity": "moyenne",
@@ -4768,6 +4832,102 @@
       },
       "tags": [
         "geo-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-bdccb77c1829",
+      "category": "initiatives",
+      "title": "Forêt domaniale de Villers-La-Montagne - Office national des forêts",
+      "title_fr": "Forêt domaniale de Villers-La-Montagne - Office national des forêts",
+      "summary": "Forêt domaniale de Villers-La-Montagne Office national des forêts",
+      "summary_fr": "Forêt domaniale de Villers-La-Montagne Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQmpKSkFZalRWclNEdHRaRGVGMHg1YVNkMXlvUnJabDFsazlMMzZTQzhmcmdhM0wzR0hXQzhCeUNLTG9qUHh6S1ZIaURndVpZTEEyeHpnZzdmMVlUbWdoSFJId0dzdGVGREQtZDJJR2dWT3pPTTdPTnpVYWQxTXVaWFUtZGRLa3h5NzkxWGNqNWlMeWt1WW5tQ1BmRVZtOC0tUzU0YlNuVTZ2a19oUDNkekdUdktOZ09Qc1A1ZWgyLTZvUVQtZlQweDA4RTdMSTg?oc=5",
+      "lat": 48.732,
+      "lng": 2.417,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-6c013a8dd025",
+      "category": "atteintes",
+      "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+      "title_fr": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+      "summary": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
+      "summary_fr": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but remains far off track to reach the critical biodiversity target. By the end of 2025, 9.9% of the world’s oceans […]",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+      "lat": -3.175,
+      "lng": -59.986,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-e6c9e98881c0",
+      "category": "atteintes",
+      "title": "An Australian lizard finds allies in Indigenous rangers",
+      "title_fr": "An Australian lizard finds allies in Indigenous rangers",
+      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures ",
+      "summary_fr": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that, rather unusually for a reptile, lives in family groups. Parents and offspring from successive years share a burrow. When predators approach, the father ventures ",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+      "lat": 43.9844,
+      "lng": 5.202,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
         "atteintes",
         "faune"
       ]
@@ -5829,38 +5989,6 @@
       ]
     },
     {
-      "id": "osint-a78612e486e9",
-      "category": "atteintes",
-      "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-      "title_fr": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
-      "summary": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de retraite.",
-      "summary_fr": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de retraite.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
-      "lat": 48.836,
-      "lng": 2.437,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-14479d1623ef",
       "category": "atteintes",
       "title": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
@@ -6885,38 +7013,6 @@
       ]
     },
     {
-      "id": "osint-fa8f0f8f7def",
-      "category": "atteintes",
-      "title": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
-      "title_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
-      "summary": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
-      "summary_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Outre-mer La 1ère (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcXZKUm1xTUNuVGJYbGJ2UzBLMmRlYklmSkEzOVlpOEs3azhlX2NfMF8zbVVad3hmaGtadktKR0dYdHpGazZ5andLUmZPSXEwRXFsbnNmUktnUmtxSHNaNm9VTzdIYkNQdXY0bVhBckVKOHNLalRlYmNDWmd0SGhSWC1fQjlQMVdSQ2R4RDZwdl9TU25BeE1ZMVVvZnlfLWZzS1pOR1BOY1IxV18yc3ZoU1ZzMkJVTjBzclVUZnlDcy1BY09FeF9OcVFpUFBMR0JUeko5WVM2a3VMbHBBdjItNk9Ua0VmdkdnazZyMmxkQklmYVBwajJKMGRITUZXNG5TeWdOLVBiNF9hVVB4TVZ3a3hXYXdQMTNlSm91Z216Z1NyZmk1Uy1TUk1seWF3aFRieGdmMQ?oc=5",
-      "lat": 16.2632,
-      "lng": -61.5785,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guadeloupe (DOM)",
-        "departement": "Guadeloupe (971)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-096364543afb",
       "category": "atteintes",
       "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
@@ -7397,38 +7493,6 @@
       ]
     },
     {
-      "id": "osint-b198a77d8806",
-      "category": "initiatives",
-      "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
-      "title_fr": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
-      "summary": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air po",
-      "summary_fr": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air po",
-      "lang": "en",
-      "date": "2026-12-29",
-      "source": "Phys.org — Earth & Environment (International)",
-      "url": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
-      "lat": 38.875,
-      "lng": -77.131,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "physorg-earth",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-f568c76eae0d",
       "category": "fakenews",
       "title": "Parlons changement climatique avec le géologue Charles Frankel - Mr Mondialisation",
@@ -7569,38 +7633,6 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPbHdJYUlKdW43UTBNWGFYeEd0MEdSUTZ3TlhZNFNKLVVBOWRMMmhMNEtTQnRWcml0RHBSTEZKbnFQaVdVb0NWQjk5UG11dzBTcm1Ja0M5S1hmUGZlaUFlRmdRR3E5R1E4bERNQzItb2R2QmkyNFhlSTVESkQ5N29XdmNvTTFGQWlMMTZGdmFWU19jdktVbTZrcTJBQTBrZGFTNHFiYmR6aGVnWHJqS3BIYXhDbnRRNm5VZU1rb2J6cElaWWQxX0NpTDB2Q1l6Y1BhampDbVBYQmRtTFpySUNpZmNoVFI2eU1mR1hIZ3pEVnRVdw?oc=5",
       "lat": 45.954,
       "lng": -0.935,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Charente-Maritime (17)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lpo-fne-aspas",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-cddae530fd0c",
-      "category": "initiatives",
-      "title": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls - LPO (Ligue pour la Protection des Oiseaux)",
-      "title_fr": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls - LPO (Ligue pour la Protection des Oiseaux)",
-      "summary": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls LPO (Ligue pour la Protection des Oiseaux)",
-      "summary_fr": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls LPO (Ligue pour la Protection des Oiseaux)",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "LPO (Ligue pour la Protection des Oiseaux) (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObmxDdjhSd01mR1puR0FCSEFTclBNdzBxV0xod2NDMGwybXl5TXpNOTFDUEZkNlB4eDVqdUxBd243WFRMV2trVmd1RkEzajA2OEVDSjZPS1VlTFVQS0tvY1B0NHZVcjA2VlktQTMzMjlBRTBZQW5IN1V2SldyenZyQjEycmZHS0lfdW5NSlNGb1JtMVJNbVRrcjFQd1pkOGRRSWp6VzVFMkdDampnU05JX1FNNEdhajFKQVFmUkFqMHJCeXk5RE5EY2E3V095dklZMEFfZEFlTEJuZl90c3c1NEhnWkxiSEFBa0htM0hxbzVjanRwdFRzWXZyWU9SSHpOWGdV?oc=5",
-      "lat": 45.914,
-      "lng": -1.055,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -7874,6 +7906,134 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-a78612e486e9",
+      "category": "atteintes",
+      "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+      "title_fr": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+      "summary": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de retraite.",
+      "summary_fr": "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de retraite.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+      "lat": 48.836,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fa8f0f8f7def",
+      "category": "atteintes",
+      "title": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
+      "title_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
+      "summary": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
+      "summary_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcXZKUm1xTUNuVGJYbGJ2UzBLMmRlYklmSkEzOVlpOEs3azhlX2NfMF8zbVVad3hmaGtadktKR0dYdHpGazZ5andLUmZPSXEwRXFsbnNmUktnUmtxSHNaNm9VTzdIYkNQdXY0bVhBckVKOHNLalRlYmNDWmd0SGhSWC1fQjlQMVdSQ2R4RDZwdl9TU25BeE1ZMVVvZnlfLWZzS1pOR1BOY1IxV18yc3ZoU1ZzMkJVTjBzclVUZnlDcy1BY09FeF9OcVFpUFBMR0JUeko5WVM2a3VMbHBBdjItNk9Ua0VmdkdnazZyMmxkQklmYVBwajJKMGRITUZXNG5TeWdOLVBiNF9hVVB4TVZ3a3hXYXdQMTNlSm91Z216Z1NyZmk1Uy1TUk1seWF3aFRieGdmMQ?oc=5",
+      "lat": 16.2632,
+      "lng": -61.5785,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b198a77d8806",
+      "category": "initiatives",
+      "title": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+      "title_fr": "New mapping method helps cities pinpoint sources of neighborhood air pollution",
+      "summary": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air po",
+      "summary_fr": "Almost everyone on the planet is exposed to polluted air of some sort, whether from cooking over a gas stove or traveling in a city packed with fuel-burning cars, according to the World Health Organization. That exposure increases the risk of cancer, heart disease, stroke and other serious health conditions. But one major challenge to addressing urban air po",
+      "lang": "en",
+      "date": "2026-12-29",
+      "source": "Phys.org — Earth & Environment (International)",
+      "url": "https://phys.org/news/2026-12-method-cities-sources-neighborhood-air.html",
+      "lat": 38.875,
+      "lng": -77.131,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "physorg-earth",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cddae530fd0c",
+      "category": "initiatives",
+      "title": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls - LPO (Ligue pour la Protection des Oiseaux)",
+      "title_fr": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls - LPO (Ligue pour la Protection des Oiseaux)",
+      "summary": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls LPO (Ligue pour la Protection des Oiseaux)",
+      "summary_fr": "16-1 Les oiseaux migrateurs et les hivernants à Aiguamolls LPO (Ligue pour la Protection des Oiseaux)",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "LPO (Ligue pour la Protection des Oiseaux) (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObmxDdjhSd01mR1puR0FCSEFTclBNdzBxV0xod2NDMGwybXl5TXpNOTFDUEZkNlB4eDVqdUxBd243WFRMV2trVmd1RkEzajA2OEVDSjZPS1VlTFVQS0tvY1B0NHZVcjA2VlktQTMzMjlBRTBZQW5IN1V2SldyenZyQjEycmZHS0lfdW5NSlNGb1JtMVJNbVRrcjFQd1pkOGRRSWp6VzVFMkdDampnU05JX1FNNEdhajFKQVFmUkFqMHJCeXk5RE5EY2E3V095dklZMEFfZEFlTEJuZl90c3c1NEhnWkxiSEFBa0htM0hxbzVjanRwdFRzWXZyWU9SSHpOWGdV?oc=5",
+      "lat": 45.914,
+      "lng": -1.055,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente-Maritime (17)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lpo-fne-aspas",
+        "initiatives",
+        "faune"
       ]
     },
     {
@@ -9733,6 +9893,38 @@
       ]
     },
     {
+      "id": "osint-3863b163b4a0",
+      "category": "atteintes",
+      "title": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
+      "title_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
+      "summary": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
+      "summary_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHNzZHFnYUJjbUNhaWpKZm8tXzVBS2d0YUk5TlJqMDY0TTZoT2ZjYkhMVlYtX0NxcTdKazNoT3RQVWh4UkE1S1pwaW9ZYzNxMThxZ01seklyWG1TZHk1ekpPaG8xSmE3c3EtT2JieGNUN204cTJlM0VKOHREX25kLVVuWUpPX1VwdWt4NWFLQkgzalZUdDR0RmNxUEkwLWtDbk94N0lwRXd2cS1QZ1BuaFBUZWxiWDd5WWdUTzBaYl9SNjVzZmptSUpQaS1mVDlFMzEyYmh6WjBLRWpZbmdHZ2xrcHIxWjFyY1Mzbg?oc=5",
+      "lat": -21.195,
+      "lng": 55.446,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-0ecbb57790df",
       "category": "atteintes",
       "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
@@ -10981,38 +11173,6 @@
       ]
     },
     {
-      "id": "osint-630b8e10904b",
-      "category": "atteintes",
-      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
-      "title_fr": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
-      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
-      "summary_fr": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
-      "lang": "fr",
-      "date": "2026-12-27",
-      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
-      "lat": -21.1078,
-      "lng": 55.515,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-dc8ffc2c5ae9",
       "category": "atteintes",
       "title": "L’ONF veut exploiter 20.000 hectares de forêt primaire en Guyane française dès 2027, malgré les conséquences écologiques - Le Figaro",
@@ -11042,6 +11202,38 @@
         "gnews-drom-com",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-630b8e10904b",
+      "category": "atteintes",
+      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
+      "title_fr": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
+      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
+      "summary_fr": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
+      "lat": -21.1078,
+      "lng": 55.515,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -13157,38 +13349,6 @@
       ]
     },
     {
-      "id": "osint-223241661f5d",
-      "category": "atteintes",
-      "title": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
-      "title_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
-      "summary": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
-      "summary_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "La France Agricole (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjFsQThQXzB4Wm9VZnJhT1dBMW1MdTFENHZXa2VQdXVlUlVubDRVNjI3X1lnQnBpOEppRnhFT2M2SkpjaU94bnFNSzlnbTRQbktUQk4wcFQxd0JuVDNmdUpaQ3BBMkVMR2E1S29wU2t2QkxHSVVkV1BoZk9uZFQzeEJ6Mk9tcVYxWDBtTlJTVVJzYWRJWDFESXBqTmwtdGl6U3doeFpHbVJ5TXh5OE9WdlJWVUtDaElyY1NFWXpHWlM1YUZTZUJuTVV5dko0d9IB0wFBVV95cUxNSENHM1RiNm5SUG15bWlid0JYdkxIYVNtWVlSTTFKSk5EVWpwdUpWRnNUbXg2VzRRdjYxbTFkbkR1UHRlNFlWTDYzWFVkdGFpa3E5UHo0YWVQM1k0MzBtYWZTUG9vVjhLMUJXMmNDNTRPRUlyNVBTSnlYTVNBb1dxYUJxMm9PYWppSWhoMVNuYUxSajRrMUxrQUh6b1JsZm9IVFFrX1RfOTRiaGdoWjVjelNVczBzeDZwNjJkZVZuVEREM2lveVptSWVLdm1fVDhRd0JB?oc=5",
-      "lat": 46.579,
-      "lng": 1.803,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigicrues-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-d138d859819a",
       "category": "atteintes",
       "title": "Crues : voici le seul département placé en vigilance jaune ce jeudi - CNews",
@@ -13314,6 +13474,38 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-223241661f5d",
+      "category": "atteintes",
+      "title": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
+      "title_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
+      "summary": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
+      "summary_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
+      "lang": "fr",
+      "date": "2026-12-24",
+      "source": "La France Agricole (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjFsQThQXzB4Wm9VZnJhT1dBMW1MdTFENHZXa2VQdXVlUlVubDRVNjI3X1lnQnBpOEppRnhFT2M2SkpjaU94bnFNSzlnbTRQbktUQk4wcFQxd0JuVDNmdUpaQ3BBMkVMR2E1S29wU2t2QkxHSVVkV1BoZk9uZFQzeEJ6Mk9tcVYxWDBtTlJTVVJzYWRJWDFESXBqTmwtdGl6U3doeFpHbVJ5TXh5OE9WdlJWVUtDaElyY1NFWXpHWlM1YUZTZUJuTVV5dko0d9IB0wFBVV95cUxNSENHM1RiNm5SUG15bWlid0JYdkxIYVNtWVlSTTFKSk5EVWpwdUpWRnNUbXg2VzRRdjYxbTFkbkR1UHRlNFlWTDYzWFVkdGFpa3E5UHo0YWVQM1k0MzBtYWZTUG9vVjhLMUJXMmNDNTRPRUlyNVBTSnlYTVNBb1dxYUJxMm9PYWppSWhoMVNuYUxSajRrMUxrQUh6b1JsZm9IVFFrX1RfOTRiaGdoWjVjelNVczBzeDZwNjJkZVZuVEREM2lveVptSWVLdm1fVDhRd0JB?oc=5",
+      "lat": 46.579,
+      "lng": 1.803,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -15810,198 +16002,6 @@
         "reporterre",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-300f8f51907d",
-      "category": "atteintes",
-      "title": "Avec la conquête spatiale, Musk veut « éradiquer le wokisme » de l’espèce humaine",
-      "title_fr": "Avec la conquête spatiale, Musk veut « éradiquer le wokisme » de l’espèce humaine",
-      "summary": "En clair : Musk agit pour l'ensemble des êtres vivants qui vivront un jour dans l'univers. Et s'il faut tuer quelques millions d’humains actuels pour y parvenir, c’est moralement acceptable pour lui. Cet article Avec la conquête spatiale, Musk veut « éradiquer le wokisme » de l’espèce humaine est apparu en premier sur La Relève et La Peste .",
-      "summary_fr": "En clair : Musk agit pour l'ensemble des êtres vivants qui vivront un jour dans l'univers. Et s'il faut tuer quelques millions d’humains actuels pour y parvenir, c’est moralement acceptable pour lui. Cet article Avec la conquête spatiale, Musk veut « éradiquer le wokisme » de l’espèce humaine est apparu en premier sur La Relève et La Peste .",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "La Relève et La Peste — Écologie & Vivant",
-      "url": "https://lareleveetlapeste.fr/avec-la-conquete-spatiale-musk-veut-eradiquer-le-wokisme-de-lespece-humaine/",
-      "lat": 48.905,
-      "lng": 2.29,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lareleve-peste",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-c4c73ed8c22d",
-      "category": "atteintes",
-      "title": "Les miroirs en orbite de Reflect Orbital veulent transformer la nuit en jour",
-      "title_fr": "Les miroirs en orbite de Reflect Orbital veulent transformer la nuit en jour",
-      "summary": "Selon les simulations des chercheurs Miroslav Kocifaj, Gáspár Bakos et František Kundracik, ce miroir pourrait altérer l’environnement nocturne jusqu’à 30 kilomètres autour de la zone éclairée. Cet article Les miroirs en orbite de Reflect Orbital veulent transformer la nuit en jour est apparu en premier sur La Relève et La Peste .",
-      "summary_fr": "Selon les simulations des chercheurs Miroslav Kocifaj, Gáspár Bakos et František Kundracik, ce miroir pourrait altérer l’environnement nocturne jusqu’à 30 kilomètres autour de la zone éclairée. Cet article Les miroirs en orbite de Reflect Orbital veulent transformer la nuit en jour est apparu en premier sur La Relève et La Peste .",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "La Relève et La Peste — Écologie & Vivant",
-      "url": "https://lareleveetlapeste.fr/les-miroirs-en-orbite-de-reflect-orbital-veulent-transformer-la-nuit-en-jour/",
-      "lat": 48.913,
-      "lng": 2.305,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lareleve-peste",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-5e1f9ca00e25",
-      "category": "atteintes",
-      "title": "L’État va abattre plus de loups alors que les attaques de troupeaux stagnent",
-      "title_fr": "L’État va abattre plus de loups alors que les attaques de troupeaux stagnent",
-      "summary": "Dans l’arc alpin, où les éleveurs cohabitent depuis plusieurs décennies avec le loup, les attaques diminuent « malgré une forte concentration de loups », relève FERUS. Cet article L’État va abattre plus de loups alors que les attaques de troupeaux stagnent est apparu en premier sur La Relève et La Peste .",
-      "summary_fr": "Dans l’arc alpin, où les éleveurs cohabitent depuis plusieurs décennies avec le loup, les attaques diminuent « malgré une forte concentration de loups », relève FERUS. Cet article L’État va abattre plus de loups alors que les attaques de troupeaux stagnent est apparu en premier sur La Relève et La Peste .",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "La Relève et La Peste — Écologie & Vivant",
-      "url": "https://lareleveetlapeste.fr/letat-va-abattre-plus-de-loups-alors-que-les-attaques-de-troupeaux-stagnent/",
-      "lat": 48.901,
-      "lng": 2.355,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lareleve-peste",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-f50ed84ec086",
-      "category": "initiatives",
-      "title": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
-      "title_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité - CNRS Écologie & Environnement",
-      "summary": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
-      "summary_fr": "La diversité comportementale, la pièce manquante du puzzle de la conservation de la biodiversité CNRS Écologie & Environnement",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "CNRS Écologie & Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcGYtQ3RMcWxveUgxYVhqYjhJMXdILTc1cWdVa1FPUlBIM2NlVTNKMTVZX2R6cVp4dXYwRTh4ZWczSndKQjFxemF1Rlh1dXlvMThHRWJndzF1OC1VZkVVZkkxOTRWSEpTbDNqNlM5S09LTjI3UVQ0djkwYW83Szk0SnZ5ZTQ1cVF3R1J2YWwwM3VQVDkzelFZck11QmlyTHZiRUVWTlE0NmVsRzlvdEJxcGsxVVRUOU9RVkhV?oc=5",
-      "lat": 48.862,
-      "lng": 2.396,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0beeecc74b34",
-      "category": "initiatives",
-      "title": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backlash",
-      "title_fr": "Aux Etats-Unis, les investisseurs responsables organisent la résistance au backlash",
-      "summary": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnementaux, sociaux et de gouvernance (ESG) ont plafonné à 5 300 milliards de dollars en 2026, soit 8,3% du montant total […] L",
-      "summary_fr": "A première vue, les chiffres ne sont pas bons. Selon une étude du forum de l’investissement responsable américain (US SIF, United States sustainable investment forum), les montants d’actifs sous gestion investis dans des fonds environnementaux, sociaux et de gouvernance (ESG) ont plafonné à 5 300 milliards de dollars en 2026, soit 8,3% du montant total […] L",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "Novethic — Transition Écologique",
-      "url": "https://www.novethic.fr/finance-durable/finance-verte/etats-unis-investisseurs-responsables-organisent-resistance-backlash",
-      "lat": 39.918,
-      "lng": -98.813,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "novethic",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5e4a711764d4",
-      "category": "initiatives",
-      "title": "La politique industrielle des technologies de la transition écologique. Direction générale du Trésor. Novembre 2026. - SES ENS Lyon",
-      "title_fr": "La politique industrielle des technologies de la transition écologique. Direction générale du Trésor. Novembre 2026. - SES ENS Lyon",
-      "summary": "La politique industrielle des technologies de la transition écologique. Direction générale du Trésor. Novembre 2026. SES ENS Lyon",
-      "summary_fr": "La politique industrielle des technologies de la transition écologique. Direction générale du Trésor. Novembre 2026. SES ENS Lyon",
-      "lang": "fr",
-      "date": "2026-12-20",
-      "source": "SES ENS Lyon (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPN0MwaGF5NFYxci1VUjZXMFNZUndSYmxDTElUMDVKSG50VzlldXFjZHNnc0xQRmJWRjNUMHpuM3k5NXI0dFVWVk92bm1icTVWZk5vUWd2d1FMMEJWb054UkJ5T2kyREdXZjFuQWRuZThoY2hjX05TdWdjYzdDWTcxVDk3Q3AtMEZyeW5XVFRoZEV1b19VVWs5bUpkRkhVVEF3Rkx1Ql9GbTllWWlDRVgtbEsxWWhwak9YRUtRdnBLMzBWQWtzaGtRM3lLX1kwbWJ2am13QXlhSkxScmFUUjBBMVlmbFZYTWs2OWhOUHpHbF9GOWRtc0YwZk1FM0xORWZBSVNhdVJ3?oc=5",
-      "lat": 45.8844,
-      "lng": 4.623,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-initiatives-fr",
-        "initiatives",
-        "flore"
       ]
     }
   ]

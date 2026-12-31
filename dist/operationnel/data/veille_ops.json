@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:42:03Z",
+  "generated_at": "2026-12-31T01:53:09Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -1453,6 +1453,47 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFRbXJVdWdCLXM3Yk44ZHJqRmdCTDJkXzliS3hmOVlSZXdsQWR6YWd6TV9hZGdRSTFQQzlMeldsSEo1Z2pFd1NUU3VCbmJfc1c1Z0FZV1pKQjhYdTBmUEhSSlh0QU9UYVJ2TjdGVENkMmtDTTIzaVRubGZGTE5pRy0xMDNneElnQXdMVkpTa2p1RGpkUnc?oc=5",
       "lat": 46.627,
       "lng": 1.988,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-ad11287f3675",
+      "category": "activisme",
+      "title": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "title_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "summary": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "summary_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZk01c1hNWUNzNUlBSV84UlN4YVNpNW5wT0xjeGNTamw0ak85V2k4dmE5eENJZzEyV1F3QWJFY0hxc1UwNVV6TGRiekR5dFhyZldfZTFhSXc5QzYwWnNKOXRxczdaMnJFbjZHc2tSVHR1M1FOUmFrNGNJbElFZVc0eHl1VHF0OTNZOVJoQ1pCc2NDaUdYMUFzcFdyVEdlelg0Yno3MkFDcUgtNG9CSmYzeGQzSl9pSHlOOGtpbXBPd2ZmSmN1eERzR1FtLXVUb2ktVU9CZndOeVJ3QW1FWEZtTVd1ZDhzZVBCWjJfMlpZLVRZRU9kMGxJWXh3?oc=5",
+      "lat": 46.611,
+      "lng": 1.833,
       "geo": {
         "continent": "Europe",
         "pays": "France",
