@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:49:44Z",
+  "generated_at": "2026-12-31T05:47:50Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -826,18 +826,18 @@
       }
     },
     {
-      "id": "osint-0982857aff42",
+      "id": "osint-8024d8443aa7",
       "category": "activisme",
-      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - tv5monde",
-      "title_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - tv5monde",
-      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus tv5monde",
-      "summary_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus tv5monde",
+      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - La Gazette France",
+      "title_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - La Gazette France",
+      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus La Gazette France",
+      "summary_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus La Gazette France",
       "lang": "fr",
       "date": "2026-12-23",
-      "source": "tv5monde (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOd0ozYVJiRm44ZmV1Q3BSQWxGY1dVTUF5cjF5cGRDUGZJbUx5cEl3bzNxY0tuTFBsYXJZLVdRVUxBbXRlTWl5MFotVHRvZDQzYW4zS3pRQW9QNy1PWVpvX3FlMVphdWl6NU1MdUZTMnJYRFNsd2xWMEFNa3hBUHdDM2lqRDAyUlVIMWxfcGtQYk1HRTFveTdld0FmNVgteVMxRlVQQzYxOXZRRzFvMFlLTU50MkItVkNlcUVHOTVB?oc=5",
-      "lat": 46.639,
-      "lng": 1.938,
+      "source": "La Gazette France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2FhWDBULVRIR3Fwb1hSOVVlTXkzYmdMbFdOWllaVE1wb19hU3pBZWp5cjFhMkdsYk9TWnV3VjkyY1pyTGVRTGhrYUU2WUNiTWQtRllyclc1Z1NuRUNSQW43YVFxR2M5b0drSmV4aFE5X1praWRPbm1XNlN3ZTRFb0VDeG53dzNqZ0RVTm9oMEZ0MWpGY3JqZ3FvcXFKMFhMR0JDX1N6cjFqLUNzNzhQOTRB?oc=5",
+      "lat": 46.523,
+      "lng": 1.838,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1482,6 +1482,47 @@
       }
     },
     {
+      "id": "osint-ad11287f3675",
+      "category": "activisme",
+      "title": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "title_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
+      "summary": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "summary_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZk01c1hNWUNzNUlBSV84UlN4YVNpNW5wT0xjeGNTamw0ak85V2k4dmE5eENJZzEyV1F3QWJFY0hxc1UwNVV6TGRiekR5dFhyZldfZTFhSXc5QzYwWnNKOXRxczdaMnJFbjZHc2tSVHR1M1FOUmFrNGNJbElFZVc0eHl1VHF0OTNZOVJoQ1pCc2NDaUdYMUFzcFdyVEdlelg0Yno3MkFDcUgtNG9CSmYzeGQzSl9pSHlOOGtpbXBPd2ZmSmN1eERzR1FtLXVUb2ktVU9CZndOeVJ3QW1FWEZtTVd1ZDhzZVBCWjJfMlpZLVRZRU9kMGxJWXh3?oc=5",
+      "lat": 46.611,
+      "lng": 1.833,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
       "id": "osint-b2e4c39088ae",
       "category": "activisme",
       "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
@@ -1540,47 +1581,6 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-ad11287f3675",
-      "category": "activisme",
-      "title": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
-      "title_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien - ladepeche.fr",
-      "summary": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
-      "summary_fr": "Cinq blessés, confinement, \"aucune toxicité\"... ce que l'on sait sur l'incendie survenu sur un site industriel Seveso alsacien ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPZk01c1hNWUNzNUlBSV84UlN4YVNpNW5wT0xjeGNTamw0ak85V2k4dmE5eENJZzEyV1F3QWJFY0hxc1UwNVV6TGRiekR5dFhyZldfZTFhSXc5QzYwWnNKOXRxczdaMnJFbjZHc2tSVHR1M1FOUmFrNGNJbElFZVc0eHl1VHF0OTNZOVJoQ1pCc2NDaUdYMUFzcFdyVEdlelg0Yno3MkFDcUgtNG9CSmYzeGQzSl9pSHlOOGtpbXBPd2ZmSmN1eERzR1FtLXVUb2ktVU9CZndOeVJ3QW1FWEZtTVd1ZDhzZVBCWjJfMlpZLVRZRU9kMGxJWXh3?oc=5",
-      "lat": 46.611,
-      "lng": 1.833,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
