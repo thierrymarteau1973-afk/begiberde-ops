@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T02:44:41Z",
+  "generated_at": "2026-12-31T03:45:18Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -33,6 +33,38 @@
       "tags": [
         "inst-etat-france",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-971fa2ae9fc4",
+      "category": "atteintes",
+      "title": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+      "title_fr": "La Californie secouée par de violentes intempéries qui contrarient déjà les célébrations du Nouvel An",
+      "summary": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "summary_fr": "Le risque de crues soudaines et d’inondations urbaines « susceptibles de mettre des vies en danger » sera particulièrement élevé vendredi, ont précisé les services météorologiques américains.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/la-californie-secouee-par-de-violentes-intemperies-qui-contrarient-deja-les-celebrations-du-nouvel-an_6826714_3244.html",
+      "lat": 40.113,
+      "lng": -98.489,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
         "ecosystemes"
       ]
     },
@@ -610,6 +642,38 @@
         "bbc-sci-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e93dee95a549",
+      "category": "atteintes",
+      "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+      "title_fr": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+      "summary": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese [",
+      "summary_fr": "TAIPEI — Off Taiwan’s west coast, spotting a white dolphin has become something of a miracle. The reason is the number. First identified in 2002, the Taiwanese white dolphin (Sousa chinensis taiwanensis) is a subspecies of the Indo-Pacific humpback dolphin (Sousa chinensis). At the time, scientists estimated that at least 100 individuals lived in Taiwanese [",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "lat": -3.199,
+      "lng": -59.921,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -4357,38 +4421,6 @@
       ]
     },
     {
-      "id": "osint-f8da63ea44dd",
-      "category": "atteintes",
-      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-      "title_fr": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-      "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to ",
-      "summary_fr": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to ",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
-      "lat": -11.04,
-      "lng": -52.93,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-44122eca18c9",
       "category": "initiatives",
       "title": "How climate change is complicating lending to some of the world's poorest",
@@ -4866,6 +4898,38 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-f8da63ea44dd",
+      "category": "atteintes",
+      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+      "title_fr": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+      "summary": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to ",
+      "summary_fr": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of people stormed the land in August 2026, according to official documents obtained by Mongabay through a Freedom of Information request. In correspondence dating to ",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+      "lat": -11.04,
+      "lng": -52.93,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -5957,38 +6021,6 @@
       ]
     },
     {
-      "id": "osint-04271844c716",
-      "category": "atteintes",
-      "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-      "title_fr": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
-      "summary": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
-      "summary_fr": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
-      "lat": 48.876,
-      "lng": 2.312,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-14479d1623ef",
       "category": "atteintes",
       "title": "Alessandro Pignocchi : «En cas de victoire de la gauche, nous devons tout faire pour que 2027 ressemble plus à 1936 qu’à 1981»",
@@ -7013,6 +7045,38 @@
       ]
     },
     {
+      "id": "osint-fa8f0f8f7def",
+      "category": "atteintes",
+      "title": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
+      "title_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
+      "summary": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
+      "summary_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcXZKUm1xTUNuVGJYbGJ2UzBLMmRlYklmSkEzOVlpOEs3azhlX2NfMF8zbVVad3hmaGtadktKR0dYdHpGazZ5andLUmZPSXEwRXFsbnNmUktnUmtxSHNaNm9VTzdIYkNQdXY0bVhBckVKOHNLalRlYmNDWmd0SGhSWC1fQjlQMVdSQ2R4RDZwdl9TU25BeE1ZMVVvZnlfLWZzS1pOR1BOY1IxV18yc3ZoU1ZzMkJVTjBzclVUZnlDcy1BY09FeF9OcVFpUFBMR0JUeko5WVM2a3VMbHBBdjItNk9Ua0VmdkdnazZyMmxkQklmYVBwajJKMGRITUZXNG5TeWdOLVBiNF9hVVB4TVZ3a3hXYXdQMTNlSm91Z216Z1NyZmk1Uy1TUk1seWF3aFRieGdmMQ?oc=5",
+      "lat": 16.2632,
+      "lng": -61.5785,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-096364543afb",
       "category": "atteintes",
       "title": "California’s most scenic highway is crumbling into the Pacific. Can it survive?",
@@ -7909,6 +7973,38 @@
       ]
     },
     {
+      "id": "osint-04271844c716",
+      "category": "atteintes",
+      "title": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
+      "title_fr": "Le réchauffement d’origine humaine est responsable des catastrophes climatiques de 2026, davantage que le « super El Niño »",
+      "summary": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
+      "summary_fr": "Vagues de chaleur, inondations, tempêtes, sécheresses… Dans son rapport annuel, le réseau World Weather Attribution, qui rassemble des scientifiques de diverses institutions, rappelle l’urgence à réduire la consommation d’énergies fossiles pour lutter contre les événements extrêmes.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html",
+      "lat": 48.876,
+      "lng": 2.312,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-a78612e486e9",
       "category": "atteintes",
       "title": "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
@@ -7936,38 +8032,6 @@
       },
       "tags": [
         "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-fa8f0f8f7def",
-      "category": "atteintes",
-      "title": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
-      "title_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe - Outre-mer La 1ère",
-      "summary": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
-      "summary_fr": "Rétrospective 2026 : chute d'Ary Chalus, inauguration du CHU par Emmanuel Macron et congrès sur l'eau… attentes fortes et désillusions en politique en Guadeloupe Outre-mer La 1ère",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Outre-mer La 1ère (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNcXZKUm1xTUNuVGJYbGJ2UzBLMmRlYklmSkEzOVlpOEs3azhlX2NfMF8zbVVad3hmaGtadktKR0dYdHpGazZ5andLUmZPSXEwRXFsbnNmUktnUmtxSHNaNm9VTzdIYkNQdXY0bVhBckVKOHNLalRlYmNDWmd0SGhSWC1fQjlQMVdSQ2R4RDZwdl9TU25BeE1ZMVVvZnlfLWZzS1pOR1BOY1IxV18yc3ZoU1ZzMkJVTjBzclVUZnlDcy1BY09FeF9OcVFpUFBMR0JUeko5WVM2a3VMbHBBdjItNk9Ua0VmdkdnazZyMmxkQklmYVBwajJKMGRITUZXNG5TeWdOLVBiNF9hVVB4TVZ3a3hXYXdQMTNlSm91Z216Z1NyZmk1Uy1TUk1seWF3aFRieGdmMQ?oc=5",
-      "lat": 16.2632,
-      "lng": -61.5785,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guadeloupe (DOM)",
-        "departement": "Guadeloupe (971)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
         "atteintes",
         "ecosystemes"
       ]
@@ -9189,35 +9253,35 @@
       ]
     },
     {
-      "id": "osint-f8539026a1cd",
-      "category": "atteintes",
-      "title": "giec - Plein Air",
-      "title_fr": "giec - Plein Air",
-      "summary": "giec Plein Air",
-      "summary_fr": "giec Plein Air",
+      "id": "osint-7ab9a41f079c",
+      "category": "initiatives",
+      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "title_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
+      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "summary_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
       "lang": "fr",
       "date": "2026-12-28",
-      "source": "Plein Air (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
-      "lat": 50.918,
-      "lng": 4.302,
+      "source": "Portail Emploi CNRS (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
+      "lat": 48.906,
+      "lng": 2.296,
       "geo": {
         "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
       },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
+      "domain": "flore",
+      "severity": "positif",
       "priority_watch": false,
       "source_reliability": {
         "grade": "A",
         "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
+        "inst-recherche-publique",
+        "initiatives",
+        "flore"
       ]
     },
     {
@@ -9925,38 +9989,6 @@
       ]
     },
     {
-      "id": "osint-3863b163b4a0",
-      "category": "atteintes",
-      "title": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
-      "title_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
-      "summary": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
-      "summary_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Outre-mer La 1ère (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHNzZHFnYUJjbUNhaWpKZm8tXzVBS2d0YUk5TlJqMDY0TTZoT2ZjYkhMVlYtX0NxcTdKazNoT3RQVWh4UkE1S1pwaW9ZYzNxMThxZ01seklyWG1TZHk1ekpPaG8xSmE3c3EtT2JieGNUN204cTJlM0VKOHREX25kLVVuWUpPX1VwdWt4NWFLQkgzalZUdDR0RmNxUEkwLWtDbk94N0lwRXd2cS1QZ1BuaFBUZWxiWDd5WWdUTzBaYl9SNjVzZmptSUpQaS1mVDlFMzEyYmh6WjBLRWpZbmdHZ2xrcHIxWjFyY1Mzbg?oc=5",
-      "lat": -21.195,
-      "lng": 55.446,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-0ecbb57790df",
       "category": "atteintes",
       "title": "Seven pieces of good US environment news that defied Trump’s rollbacks",
@@ -10277,35 +10309,67 @@
       ]
     },
     {
-      "id": "osint-7ab9a41f079c",
-      "category": "initiatives",
-      "title": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
-      "title_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain - Portail Emploi CNRS",
-      "summary": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
-      "summary_fr": "Ingénieur d’étude H/F écologie-biodiversité-renaturation espace urbain Portail Emploi CNRS",
+      "id": "osint-f8539026a1cd",
+      "category": "atteintes",
+      "title": "giec - Plein Air",
+      "title_fr": "giec - Plein Air",
+      "summary": "giec Plein Air",
+      "summary_fr": "giec Plein Air",
       "lang": "fr",
       "date": "2026-12-28",
-      "source": "Portail Emploi CNRS (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1qVmhYbE1MZmc3T21kZVRuSmZPUnZWRl9xamRUemZWaHlhdXNoUWNmcHJoQmhad2VDSnZDQjZjOGVRWE1uVjRrT1JsUERGV3hGVkRBWDFCOGFHRlhrcV90SnNDRUZxd3ptMjJGSm1KOE4xZzA?oc=5",
-      "lat": 48.906,
-      "lng": 2.296,
+      "source": "Plein Air (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
+      "lat": 50.918,
+      "lng": 4.302,
       "geo": {
         "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
       },
-      "domain": "flore",
-      "severity": "positif",
+      "domain": "ecosystemes",
+      "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
         "grade": "A",
         "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "flore"
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3863b163b4a0",
+      "category": "atteintes",
+      "title": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
+      "title_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité - Outre-mer La 1ère",
+      "summary": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
+      "summary_fr": "Attaques d'abeilles : les dispositifs en place pour protéger la population tout en préservant la biodiversité Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPdHNzZHFnYUJjbUNhaWpKZm8tXzVBS2d0YUk5TlJqMDY0TTZoT2ZjYkhMVlYtX0NxcTdKazNoT3RQVWh4UkE1S1pwaW9ZYzNxMThxZ01seklyWG1TZHk1ekpPaG8xSmE3c3EtT2JieGNUN204cTJlM0VKOHREX25kLVVuWUpPX1VwdWt4NWFLQkgzalZUdDR0RmNxUEkwLWtDbk94N0lwRXd2cS1QZ1BuaFBUZWxiWDd5WWdUTzBaYl9SNjVzZmptSUpQaS1mVDlFMzEyYmh6WjBLRWpZbmdHZ2xrcHIxWjFyY1Mzbg?oc=5",
+      "lat": -21.195,
+      "lng": 55.446,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -11973,6 +12037,38 @@
       ]
     },
     {
+      "id": "osint-bf69cd9842ee",
+      "category": "atteintes",
+      "title": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France - Franceinfo",
+      "title_fr": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France - Franceinfo",
+      "summary": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France Franceinfo",
+      "summary_fr": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France Franceinfo",
+      "lang": "fr",
+      "date": "2026-12-26",
+      "source": "Franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOQ194V09jRjJNdm1NZUJpTEgtMTFqRzl3ZUg5UjlFRnNxOUtkMmR0VUlTajZQZjhVdnBIaWVJRHBKd0d1UXFRdDBkTkZ4b3MyWG81elhUT05tX1dlbTdFMVJ1WTVyeGsxVUNzUlpjQWtObWNvWWw2aUs0Q2NjMzdaVHVDTW1PcHRCN3NMWHQ2T0RhZnVrWHJKY3FFNVpsVlBZZmUxbmF1eHBrZjRETnhjV0I5OURxaHF6bHZ3Q21Id2twN1FpT1N2WVRkWDVENm8tdDE2ay1Tb2hrdElSc2xwcWtWanYxUzEzRXJUUXFDMWRDTWVCeV9hNjlLVGhlY1ZUcDVXWTdWa2pUMnNVbzJLdmRSNU9IRVBDLXkxUExyVFBCMDdGYnQtVElxMWhlUkg3M0FyQkJ6R25JUTV1bWVBYWs1WHk?oc=5",
+      "lat": 46.635,
+      "lng": 1.828,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-6592c027b43f",
       "category": "atteintes",
       "title": "CARTE. Plus de 300 communes reconnues en catastrophe naturelle pour retrait-gonflement des argiles en Centre-Val de Loire",
@@ -12226,38 +12322,6 @@
         "bbc-sci-env",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bf69cd9842ee",
-      "category": "atteintes",
-      "title": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France - Franceinfo",
-      "title_fr": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France - Franceinfo",
-      "summary": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France Franceinfo",
-      "summary_fr": "L'état de catastrophe naturelle en raison de la sécheresse de 2026 reconnu pour plus de 2 000 nouvelles communes en France Franceinfo",
-      "lang": "fr",
-      "date": "2026-12-26",
-      "source": "Franceinfo (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOQ194V09jRjJNdm1NZUJpTEgtMTFqRzl3ZUg5UjlFRnNxOUtkMmR0VUlTajZQZjhVdnBIaWVJRHBKd0d1UXFRdDBkTkZ4b3MyWG81elhUT05tX1dlbTdFMVJ1WTVyeGsxVUNzUlpjQWtObWNvWWw2aUs0Q2NjMzdaVHVDTW1PcHRCN3NMWHQ2T0RhZnVrWHJKY3FFNVpsVlBZZmUxbmF1eHBrZjRETnhjV0I5OURxaHF6bHZ3Q21Id2twN1FpT1N2WVRkWDVENm8tdDE2ay1Tb2hrdElSc2xwcWtWanYxUzEzRXJUUXFDMWRDTWVCeV9hNjlLVGhlY1ZUcDVXWTdWa2pUMnNVbzJLdmRSNU9IRVBDLXkxUExyVFBCMDdGYnQtVElxMWhlUkg3M0FyQkJ6R25JUTV1bWVBYWs1WHk?oc=5",
-      "lat": 46.635,
-      "lng": 1.828,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
@@ -13765,38 +13829,6 @@
       ]
     },
     {
-      "id": "osint-40b1500799b8",
-      "category": "initiatives",
-      "title": "S'étonner avec la science - CNRS Le journal",
-      "title_fr": "S'étonner avec la science - CNRS Le journal",
-      "summary": "S'étonner avec la science CNRS Le journal",
-      "summary_fr": "S'étonner avec la science CNRS Le journal",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "CNRS Le journal (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2QkRyZ2pjN2ZSeTgyOGFkVlpmYlR0RmJUNi03Q2pvNWpyMXE4WjVNaHZpeXJXc0wyTHFBTElMb2xTS3J3ckdjUG5KVzRXZmE4RER3c24yQTJWRE5RZGlxa2Z2bUhIdTZKNWJ3?oc=5",
-      "lat": 48.802,
-      "lng": 2.296,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-a8f5fd0f8d78",
       "category": "initiatives",
       "title": "Comprendre le climat - meteo france",
@@ -14082,38 +14114,6 @@
         "theconversation-env",
         "initiatives",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-67b0e6177f33",
-      "category": "atteintes",
-      "title": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
-      "title_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
-      "summary": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
-      "summary_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORFRwVEFRY2ozbnR4Zy1fV05KQ1YwQk9PalNsRWt4UExfMHV3bGM0ZHEyRW9CTThkdEVpY0ttUWdXTkJIUmtTYXRUNno5LU5RN0xjcWRvN2o0Ym1PS3NiM2pFbHJHQ19GcGd2emNnSm1CX0taZ05hZFQ5c2pMc0FwMGVFcERvNkhtMzJ5S3BWeUxKMlVkMlBBVXhfbzJMcGZUckV2eHJfS1otNS1yVlhyQktBTnZibUVORnItTXB6WEZmVV9iaUp4SXRQd0ZPTjhEOGJLWHFMMHc3djZQZ1V5YjBjZnkxZzFNcUgwY3YxNUF5WGw4dnVDbXV0aFBaSFZpMnFJX1lXWC0wb1ZBS2Qtbm1SNnZLWHk1ZVY1VkNHYlV5VFR0a0hMOHNyVUFSQQ?oc=5",
-      "lat": 46.599,
-      "lng": 1.913,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
@@ -14434,6 +14434,70 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-40b1500799b8",
+      "category": "initiatives",
+      "title": "S'étonner avec la science - CNRS Le journal",
+      "title_fr": "S'étonner avec la science - CNRS Le journal",
+      "summary": "S'étonner avec la science CNRS Le journal",
+      "summary_fr": "S'étonner avec la science CNRS Le journal",
+      "lang": "fr",
+      "date": "2026-12-23",
+      "source": "CNRS Le journal (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2QkRyZ2pjN2ZSeTgyOGFkVlpmYlR0RmJUNi03Q2pvNWpyMXE4WjVNaHZpeXJXc0wyTHFBTElMb2xTS3J3ckdjUG5KVzRXZmE4RER3c24yQTJWRE5RZGlxa2Z2bUhIdTZKNWJ3?oc=5",
+      "lat": 48.802,
+      "lng": 2.296,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-67b0e6177f33",
+      "category": "atteintes",
+      "title": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
+      "title_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » - Ouest-France",
+      "summary": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
+      "summary_fr": "Un allègement des restrictions d’usage de l’eau sur une partie des Côtes-d’Armor, l’est du département « reste en crise sécheresse » Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-23",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxORFRwVEFRY2ozbnR4Zy1fV05KQ1YwQk9PalNsRWt4UExfMHV3bGM0ZHEyRW9CTThkdEVpY0ttUWdXTkJIUmtTYXRUNno5LU5RN0xjcWRvN2o0Ym1PS3NiM2pFbHJHQ19GcGd2emNnSm1CX0taZ05hZFQ5c2pMc0FwMGVFcERvNkhtMzJ5S3BWeUxKMlVkMlBBVXhfbzJMcGZUckV2eHJfS1otNS1yVlhyQktBTnZibUVORnItTXB6WEZmVV9iaUp4SXRQd0ZPTjhEOGJLWHFMMHc3djZQZ1V5YjBjZnkxZzFNcUgwY3YxNUF5WGw4dnVDbXV0aFBaSFZpMnFJX1lXWC0wb1ZBS2Qtbm1SNnZLWHk1ZVY1VkNHYlV5VFR0a0hMOHNyVUFSQQ?oc=5",
+      "lat": 46.599,
+      "lng": 1.913,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -15013,38 +15077,6 @@
       ]
     },
     {
-      "id": "osint-a982769c84aa",
-      "category": "atteintes",
-      "title": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux - La Relève et La Peste",
-      "title_fr": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux - La Relève et La Peste",
-      "summary": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux La Relève et La Peste",
-      "summary_fr": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux La Relève et La Peste",
-      "lang": "fr",
-      "date": "2026-12-22",
-      "source": "La Relève et La Peste (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFB4Z1hPMG4yMXQ1eTY3ZUdfQ1RXRWRvM1JiS2xPQU9IOXd5REpSSWdUeXF4TnJnRnVBeVJZU0RwaERhRHhyZHVEdnRuM01hYnc1MXlVcG9tS0gtcjQ2LWVkbTdKMXV6cFJlcTJ4a0E4VFhDNUMtODJhR25uUlNaRVZIeTNOVVpUcWZxQXQ3UWRDamlWZjg1VzFvc05nRlMyYk5OdFdUam5ISTliaDhR?oc=5",
-      "lat": 44.8092,
-      "lng": -0.5835,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigie-incendies-fr",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-c13f138ccf8c",
       "category": "atteintes",
       "title": "Violences numériques, feux de forêt… « L'Europe doit s'armer face aux crises, pour protéger quand la tempête éclate - Les Echos",
@@ -15062,6 +15094,38 @@
         "pays": "France",
         "region": "",
         "departement": ""
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-a982769c84aa",
+      "category": "atteintes",
+      "title": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux - La Relève et La Peste",
+      "title_fr": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux - La Relève et La Peste",
+      "summary": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux La Relève et La Peste",
+      "summary_fr": "Après les méga-feux en Gironde, les chênes se régénèrent le plus vite et le mieux La Relève et La Peste",
+      "lang": "fr",
+      "date": "2026-12-22",
+      "source": "La Relève et La Peste (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWFB4Z1hPMG4yMXQ1eTY3ZUdfQ1RXRWRvM1JiS2xPQU9IOXd5REpSSWdUeXF4TnJnRnVBeVJZU0RwaERhRHhyZHVEdnRuM01hYnc1MXlVcG9tS0gtcjQ2LWVkbTdKMXV6cFJlcTJ4a0E4VFhDNUMtODJhR25uUlNaRVZIeTNOVVpUcWZxQXQ3UWRDamlWZjg1VzFvc05nRlMyYk5OdFdUam5ISTliaDhR?oc=5",
+      "lat": 44.8092,
+      "lng": -0.5835,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
       "domain": "flore",
       "severity": "moyenne",
@@ -15936,70 +16000,6 @@
       },
       "tags": [
         "vigieau-secheresse-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c4cd80917612",
-      "category": "atteintes",
-      "title": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
-      "title_fr": "« Il n'est plus possible de faire des actions comme autrefois » : comment Extinction Rebellion réinvente sa lutte",
-      "summary": "Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. Paris, reportage C'est un local militant caché au fond d'une impasse du 12 e arrondissement parisien. Ses murs sont remplis d'étagères grimpant jusqu'au p",
-      "summary_fr": "Extinction Rebellion reprend des couleurs après plusieurs années de creux. Nouveaux membres, formations, soutien et participation à différentes luttes : l'organisation se réinvente pour peser sur l'avenir. Paris, reportage C'est un local militant caché au fond d'une impasse du 12 e arrondissement parisien. Ses murs sont remplis d'étagères grimpant jusqu'au p",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "Reporterre — Le média de l'écologie",
-      "url": "https://reporterre.net/Il-n-est-plus-possible-de-faire-des-actions-comme-autrefois-comment-Extinction-Rebellion-reinvente-sa-lutte",
-      "lat": 48.8704,
-      "lng": 2.34,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "reporterre",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0ba2407364b4",
-      "category": "atteintes",
-      "title": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
-      "title_fr": "« Un acte de résistance » : Ils créent une sécurité sociale de l'alimentation pour permettre à tous de bien manger",
-      "summary": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de vélo fleurie sous le bras, Juliette Staraselski déambule dans les rayons de la Biocoop du Neudorf en scrutant les étiquet",
-      "summary_fr": "La Caisse alsacienne de l'alimentation est financée uniquement par des cotisations. En autogestion, elle rembourse jusqu'à 150 euros de courses par mois à ses membres. Le bien manger pour tous ! Strasbourg (Bas-Rhin), reportage Sacoche de vélo fleurie sous le bras, Juliette Staraselski déambule dans les rayons de la Biocoop du Neudorf en scrutant les étiquet",
-      "lang": "fr",
-      "date": "2026-12-21",
-      "source": "Reporterre — Le média de l'écologie",
-      "url": "https://reporterre.net/Un-acte-de-resistance-Ils-creent-une-securite-sociale-de-l-alimentation-pour-permettre-a-tous-de-bien-manger",
-      "lat": 48.6734,
-      "lng": 7.524,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "reporterre",
         "atteintes",
         "ecosystemes"
       ]
