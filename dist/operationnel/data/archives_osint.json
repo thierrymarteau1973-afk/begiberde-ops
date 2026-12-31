@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T13:54:06Z",
+  "generated_at": "2026-12-31T14:46:21Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1976,8 +1976,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Alsace. Tempête Éric : le Haut-Rhin placé en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
-      "summary": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin a été placé en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la circulation sur c",
+      "title": "Alsace. Tempête Éric : le Haut-Rhin et le Bas-Rhin placés en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
+      "summary": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin et le Bas-Rhin ont été placés en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la",
       "source": "DNA — Environnement (Grand Est / Alsace)",
       "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
       "geo": {
@@ -3074,7 +3074,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Tempête Eric : des trains à l’arrêt et « d’importantes perturbations », prévient le ministre des transports, Philippe Tabarot",
+      "title": "Tempête Eric : des trains à l’arrêt dans plusieurs régions, dont l’Ile-de-France où des RER et Transiliens ne circuleront pas",
       "summary": "Sébastien Lecornu a appelé à « la plus grande prudence, notamment lors des retours de réveillon ». « Il est essentiel de limiter les déplacements dans les départements concernés et de respecter les consignes des autorités », a-t-il ajouté.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-des-trains-a-l-arret-et-d-importantes-perturbations-previent-le-ministre-des-transports-philippe-tabarot_6826983_3244.html",
@@ -3282,6 +3282,318 @@
         "reporterre",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-99b831f6d61c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-31",
+      "title": "Tempête Éric : vents jusqu’à 110 km/h, déracinement d'arbres après la sécheresse, à quoi s’attendre en Centre-Val de Loire ?",
+      "summary": "Pour le premier jour de l'année 2027, des bourrasques de vent estimées entre 90 et 110 km/h sont prévues pour la région Centre-Val de Loire. En cause, une dépression venue de l'Angleterre et du nord de la France selon Météo Centre-Val de Loire.",
+      "source": "France 3 — Centre-Val de Loire",
+      "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre-loire/tours/tempete-eric-vents-jusqu-a-110-km-h-deracinement-d-arbres-apres-la-secheresse-a-quoi-s-attendre-en-centre-val-de-loire-3473348.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.8,
+      "lng": -2.752,
+      "tags": [
+        "fr3-centre-val-de-loire",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-34a0a910323e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
+      "summary": "Les vacanciers « peu ou mal équipés » dans le département alpin sont par conséquent invités « soit à partir vendredi matin, soit à reporter leur départ dimanche, mais surtout pas vendredi après-midi et samedi », a-t-elle insisté.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-en-savoie-l-acces-aux-stations-de-ski-rendu-difficile-par-de-fortes-chutes-de-neige_6826988_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4794,
+      "lng": 6.4205,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d69f6c49e91b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
+      "summary": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/tempete-eric-le-trafic-des-trains-et-des-rer-sera-perturbe-en-ile-de-france-ce-vendredi-1er-janvier-31-12-2026-CXL5TTNRIVC4JMA7WOZ5MLUMVY.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.88,
+      "lng": 2.24,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c6a7da1c4089",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Après le Super El Niño de 2026, trois phénomènes pourraient faire de 2027 une année folle pour le climat : voici ce qui se prépare",
+      "summary": "Nous savons déjà ce qui va marquer l'année 2027 au niveau climatique dans le monde : il n'est évidemment pas possible de prévoir les futures catastrophes météo qui marqueront cette nouvelle année, mais plusieurs phénomènes lourds de conséquences sont malgré tout quasiment certains.",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/planete/actualites/climat-apres-super-el-nino-2026-trois-phenomenes-pourraient-faire-2027-annee-folle-climat-voici-ce-prepare-140582/#xtor%3DRSS-8",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Var (83)"
+      },
+      "lat": 43.429,
+      "lng": 6.673,
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5684b5d7292e",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.89,
+      "lng": 2.354,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f660d0fd5b7a",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.79,
+      "lng": 2.289,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-71cc67228232",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Inde. « Une immense tragédie » : une avalanche meurtrière ravage le Cachemire, des dizaines de morts et disparus",
+      "summary": "Au moins 28 personnes ont péri et 60 autres sont portées disparues après une avalanche survenue le 27 décembre dans le village de Gurez, au Cachemire indien. La région est frappée depuis plusieurs jours par une tempête hivernale d'une intensité inédite.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/une-immense-tragedie-des-dizaines-de-morts-et-disparus-une-avalanche-meurtriere-ravage-le-cachemire",
+      "geo": {
+        "continent": "Asie",
+        "pays": "Inde",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 20.533,
+      "lng": 78.926,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8591aabfe635",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Savoie. La tempête Eric fait craindre le pire sur les routes des stations : comment les autorités vont faire face",
+      "summary": "Départ anticipé vendredi matin recommandé, chaînes obligatoires pour l’accès aux stations, gros moyens humains et matériels engagés… la Savoie est en alerte pour éviter un nouvel épisode de naufragés de la route.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2026/12/31/la-tempete-eric-fait-craindre-le-pire-sur-les-routes-des-stations-comment-les-autorites-vont-faire-face",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.459,
+      "lng": 6.437,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-28962d2003e2",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Beire-le-Châtel. La commune organise une collecte de sapins de Noël",
+      "summary": "La commune de Beire-le-Châtel informe sur sa page Facebook que « la municipalité organise une collecte de sapins de Noël en porte à porte le mardi 12 janvier ».",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/la-commune-organise-une-collecte-de-sapins-de-noel",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.378,
+      "lng": 5.056,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a2feee24984c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Chantier d’usine de dessalement à l’arrêt à Mayotte : « Les conséquences seront désastreuses », selon des associations qui ont porté plainte - Ouest-France",
+      "summary": "Chantier d’usine de dessalement à l’arrêt à Mayotte : « Les conséquences seront désastreuses », selon des associations qui ont porté plainte Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNRmo3LUtITlc1WDJDaEEzUWs0Y1VRNE9iUmNXNEk5VWpqRk1fMTdSRDRqSmNTc19tRnNLOUNRclE2Z1R1R3NHR1VOaXdkR0U1M2lORzlXR1o4QWdYblJ4STI2cnlvczJWSTRyUUZnSkh2VFhmdndZRXM4clFuSFl3cW1NOW1uakxTeHNVd29RSmtsZDYzeW05cGRtazFoX2hKUnpudXA1RUxSdzBwcHJGYW94dmpjX1VvRE5kS1RvYXNRcF9lM05BRWs2TUhKX2l2bThzZE0wTXR2YVlfa3dST1Z0VzlibjFwZV9IYU9vMnFtMlFqaE1jOF9iUktaWVhkTGpqVjdyVzl6V0NabF9UQlVzcVNCZ0hLanZwakNQMDhJNXZrZXZBUjhZeTVDLTBL?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "lat": -12.8222,
+      "lng": 45.1495,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6b3e002184c0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "« C'est du bio qui n'en est pas » : 9 produits importés placés sous surveillance renforcée",
+      "summary": "La Commission européenne a annoncé un renforcement des contrôles sur les produits bio où ont été repérés de nombreux manquements. Ceux-ci proviennent notamment du Pérou et de Chine. Ces fraudes ne sont toutefois pas une raison de se détourner du bio. Peut-on continuer à acheter les yeux fermés du thé bio chinois et des bananes bio du Pérou ? La question se p",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/C-est-du-bio-qui-n-en-est-pas-9-produits-importes-places-sous-surveillance-renforcee",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Pérou",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -8.98,
+      "lng": -75.069,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a6bb53265305",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "« Un site stratégique pour la France » : cette usine d'armement veut s'agrandir en dépit d'alertes écologiques",
+      "summary": "Dans le Finistère, une usine de poudre pour munitions veut augmenter sa production au nom de la souveraineté militaire. Au risque de réchauffer et de polluer la rivière où elle prélève son eau et malgré de multiples alertes écologiques. Pont-de-Buis-lès-Quimerch (Finistère), reportage Au fond du vallon de la petite commune de 3 663 habitants de Pont-de-Buis-",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Un-site-strategique-pour-la-France-cette-usine-d-armement-veut-s-agrandir-en-depit-d",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Finistère (29)"
+      },
+      "lat": 48.2394,
+      "lng": -4.0455,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3663b4d94db9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "« L'Europe célèbre les oiseaux sur ses billets mais fragilise les politiques qui les protègent »",
+      "summary": "Au grand dam de l'extrême droite, les oiseaux du Vieux Continent ont été choisis comme mascotte de nouveaux billets en euros. Reste pour l'Union Européenne à agir pour protéger leurs écosystèmes. Pour 385 euros, vous pourrez bientôt vous offrir une petite collection ornithologique. Un tichodrome échelette, un martin-pêcheur, un guêpier d'Europe, une cigogne ",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/L-Europe-celebre-les-oiseaux-sur-ses-billets-mais-fragilise-les-politiques-qui-les",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.812,
+      "lng": 2.277,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -5511,30 +5823,6 @@
       ]
     },
     {
-      "id": "osint-99b831f6d61c",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "flore",
-      "date": "2026-12-30",
-      "title": "Tempête Éric : vents jusqu’à 110 km/h, déracinement d'arbres après la sécheresse, à quoi s’attendre en Centre-Val de Loire ?",
-      "summary": "Pour le premier jour de l'année 2027, des bourrasques de vent estimées entre 90 et 110 km/h sont prévues pour la région Centre-Val de Loire. En cause, une dépression venue de l'Angleterre et du nord de la France selon Météo Centre-Val de Loire.",
-      "source": "France 3 — Centre-Val de Loire",
-      "url": "https://france3-regions.franceinfo.fr/centre-val-de-loire/indre-loire/tours/tempete-eric-vents-jusqu-a-110-km-h-deracinement-d-arbres-apres-la-secheresse-a-quoi-s-attendre-en-centre-val-de-loire-3473348.html",
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 53.8,
-      "lng": -2.752,
-      "tags": [
-        "fr3-centre-val-de-loire",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-55f80eec2b12",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -7746,6 +8034,30 @@
         "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f7954f68d733",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-30",
+      "title": "Qualité de l’air : ce qui change en 2027 - www.ecologie.gouv.fr",
+      "summary": "Qualité de l’air : ce qui change en 2027 www.ecologie.gouv.fr",
+      "source": "www.ecologie.gouv.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dENIRjFKQ2Y1QmhoanB4MlZCYWx4aE5IZUpreDN6NVMwNHRVQi1MTDAtQ2pCdzhwcm5MU3RGYXkxV252bFoyeUtpQXpmN09ESHA0YzlFVFRmMEkxTzEyZXkzZkZBQ1hpRGh0bHkxTmNKMXBUb2ttcXpNMA?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.623,
+      "lng": 1.818,
+      "tags": [
+        "gnews-initiatives-fr",
+        "initiatives",
+        "flore"
       ]
     },
     {
