@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:45:24Z",
+  "generated_at": "2026-12-31T10:44:27Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -71,10 +71,10 @@
     {
       "id": "osint-a4e0ffcaa890",
       "category": "atteintes",
-      "title": "Tempête Eric : cinquante-six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "title_fr": "Tempête Eric : cinquante-six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
-      "summary_fr": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "title_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
+      "summary_fr": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
       "lang": "fr",
       "date": "2026-12-31",
       "source": "Le Monde — Planète",
@@ -933,6 +933,38 @@
       ]
     },
     {
+      "id": "osint-f072d6fd04d1",
+      "category": "initiatives",
+      "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+      "title_fr": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+      "summary": "Quatre résolutions climatiques qui peuvent tenir toute l’année, et trois qui échouent presque à coup sûr : le secret n’est pas d’être plus vertueux, mais plus stratégique.",
+      "summary_fr": "Quatre résolutions climatiques qui peuvent tenir toute l’année, et trois qui échouent presque à coup sûr : le secret n’est pas d’être plus vertueux, mais plus stratégique.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "The Conversation FR — Environnement",
+      "url": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
+      "lat": 48.909,
+      "lng": 2.394,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "theconversation-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-d14eb1b0eb42",
       "category": "initiatives",
       "title": "Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent",
@@ -1095,21 +1127,21 @@
     {
       "id": "osint-94701b50729e",
       "category": "atteintes",
-      "title": "Intempéries. Tempête Eric : une « bombe météo », une cinquantaine de départements dont le Jura en alerte orange",
-      "title_fr": "Intempéries. Tempête Eric : une « bombe météo », une cinquantaine de départements dont le Jura en alerte orange",
+      "title": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
+      "title_fr": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
       "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
       "summary_fr": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
       "lang": "fr",
       "date": "2026-12-31",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
-      "lat": 46.7506,
-      "lng": 5.7085,
+      "lat": 44.0276,
+      "lng": 5.1885,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Jura (39)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1349,23 +1381,23 @@
       ]
     },
     {
-      "id": "osint-da83e36739fc",
+      "id": "osint-7db7c1a88932",
       "category": "atteintes",
-      "title": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
-      "title_fr": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
-      "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
-      "summary_fr": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
+      "title": "Haute-loire. Élection, trafic ferroviaire, débroussaillage, concours... Ce qui vous attend en 2027",
+      "title_fr": "Haute-loire. Élection, trafic ferroviaire, débroussaillage, concours... Ce qui vous attend en 2027",
+      "summary": "Prévention des incendies, travaux sur la ligne ferroviaire, événement agricole, concours national et échéance présidentielle : tour d'horizon de ce qui attend le territoire dans les prochains mois.",
+      "summary_fr": "Prévention des incendies, travaux sur la ligne ferroviaire, événement agricole, concours national et échéance présidentielle : tour d'horizon de ce qui attend le territoire dans les prochains mois.",
       "lang": "fr",
       "date": "2026-12-31",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
-      "lat": 43.9952,
-      "lng": 5.1645,
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/election-trafic-ferroviaire-debroussaillage-concours-ce-qui-vous-attend-en-2027",
+      "lat": 45.1064,
+      "lng": 3.8015,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Loire (43)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1375,7 +1407,7 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "ledauphine-env",
+        "leprogres-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1472,6 +1504,38 @@
       },
       "tags": [
         "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4090a746597b",
+      "category": "atteintes",
+      "title": "Alsace. La neige devrait faire son retour sur le massif vosgien ces prochains jours",
+      "title_fr": "Alsace. La neige devrait faire son retour sur le massif vosgien ces prochains jours",
+      "summary": "La tempête Eric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Ces conditions hivernales qui vont perdurer tout le week-end.",
+      "summary_fr": "La tempête Eric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Ces conditions hivernales qui vont perdurer tout le week-end.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
+      "lat": 48.525,
+      "lng": 7.667,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1637,6 +1701,102 @@
       ]
     },
     {
+      "id": "osint-c17fd0c41710",
+      "category": "atteintes",
+      "title": "Toul. Vents forts : les parcs de la ville sont fermés au moins jusqu’à samedi",
+      "title_fr": "Toul. Vents forts : les parcs de la ville sont fermés au moins jusqu’à samedi",
+      "summary": "En raison des fortes rafales de vent en cours et qui devraient persister avec le passage de la tempête Eric sur la France, la Ville a décidé de fermer par sécurité les parcs et jardins à compter de ce jeudi 31 décembre.",
+      "summary_fr": "En raison des fortes rafales de vent en cours et qui devraient persister avec le passage de la tempête Eric sur la France, la Ville a décidé de fermer par sécurité les parcs et jardins à compter de ce jeudi 31 décembre.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/vents-forts-les-parcs-de-la-ville-sont-fermes-au-moins-jusqu-a-samedi",
+      "lat": 48.786,
+      "lng": 6.18,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-07c129ccccc1",
+      "category": "atteintes",
+      "title": "Franche-Comté. Tempête Éric : des rafales jusqu’à 110 km/h attendues dans le Doubs le 1er janvier",
+      "title_fr": "Franche-Comté. Tempête Éric : des rafales jusqu’à 110 km/h attendues dans le Doubs le 1er janvier",
+      "summary": "La tempête Éric devrait balayer le Doubs ce vendredi 1er janvier. Des rafales de vent sont attendues localement, jusqu’à 110 km/h dans l’après-midi. La préfecture appelle les communes à prendre des mesures préventives.",
+      "summary_fr": "La tempête Éric devrait balayer le Doubs ce vendredi 1er janvier. Des rafales de vent sont attendues localement, jusqu’à 110 km/h dans l’après-midi. La préfecture appelle les communes à prendre des mesures préventives.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-des-rafales-jusqu-a-110-km-h-attendues-dans-le-doubs-le-1er-janvier",
+      "lat": 47.1432,
+      "lng": 6.347,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9baa8346d003",
+      "category": "atteintes",
+      "title": "Marnay. Projet d’implantation d’un parc photovoltaïque, route de Burgille : « Il est urgent de le stopper le projet », s'insurge l'association La Fauvanelle",
+      "title_fr": "Marnay. Projet d’implantation d’un parc photovoltaïque, route de Burgille : « Il est urgent de le stopper le projet », s'insurge l'association La Fauvanelle",
+      "summary": "Le dossier du projet d’implantation d’un parc photovoltaïque, situé route de Burgille, alimente encore et toujours les débats. La mairie sera amenée à statuer sur son cas début 2027, là où d’ores et déjà l’association environnementale La Fauvanelle s’y oppose.",
+      "summary_fr": "Le dossier du projet d’implantation d’un parc photovoltaïque, situé route de Burgille, alimente encore et toujours les débats. La mairie sera amenée à statuer sur son cas début 2027, là où d’ores et déjà l’association environnementale La Fauvanelle s’y oppose.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2026/12/30/projet-d-implantation-d-un-parc-photovoltaique-route-de-burgille-il-est-urgent-de-le-stopper-le-projet-s-insurge-l-association-la-fauvanelle",
+      "lat": 48.732,
+      "lng": 6.214,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-3598d7a71fc4",
       "category": "atteintes",
       "title": "Incroyables histoires de Noël. De Noël à Nouvel An, les crues de 1947 plongent la Lorraine sous les eaux",
@@ -1765,6 +1925,38 @@
       ]
     },
     {
+      "id": "osint-ba5a7987f41b",
+      "category": "atteintes",
+      "title": "Marliens. La cour de l’école est en cours de végétalisation",
+      "title_fr": "Marliens. La cour de l’école est en cours de végétalisation",
+      "summary": "Pendant les congés scolaires des élèves du RPI (regroupement pédagogique intercommunal) Marliens - Varanges, la municipalité de Marliens a fait effectuer l’aménagement de la cour de l’école de la commune.",
+      "summary_fr": "Pendant les congés scolaires des élèves du RPI (regroupement pédagogique intercommunal) Marliens - Varanges, la municipalité de Marliens a fait effectuer l’aménagement de la cour de l’école de la commune.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/education/2026/12/31/la-cour-de-l-ecole-est-en-cours-de-vegetalisation",
+      "lat": 47.358,
+      "lng": 5.021,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-8da8bd2a26dd",
       "category": "atteintes",
       "title": "Météo. Tempête Éric : la Côte-d'Or passe à son tour en vigilance orange, voici ce qui vous attend",
@@ -1865,8 +2057,8 @@
       "category": "atteintes",
       "title": "Dozens feared dead after avalanche buries Kashmir village",
       "title_fr": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
-      "summary_fr": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
+      "summary_fr": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
       "lang": "en",
       "date": "2026-12-31",
       "source": "BBC News — Science & Environment (International)",
@@ -1984,6 +2176,38 @@
       },
       "tags": [
         "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-26911fde4890",
+      "category": "atteintes",
+      "title": "The Caviar Industry’s Criminal Underbelly",
+      "title_fr": "The Caviar Industry’s Criminal Underbelly",
+      "summary": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t about pursuing scientific research at all. They were cover for a poaching ring hunting the world’s most exclusive delicacy: wild caviar. In ",
+      "summary_fr": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t about pursuing scientific research at all. They were cover for a poaching ring hunting the world’s most exclusive delicacy: wild caviar. In ",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Inside Climate News (Amériques / Monde)",
+      "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+      "lat": 40.64,
+      "lng": -74.106,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "inside-climate",
         "atteintes",
         "ecosystemes"
       ]
@@ -2309,6 +2533,38 @@
       ]
     },
     {
+      "id": "osint-2d9013abb3f6",
+      "category": "atteintes",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+      "summary": "Nous avons atteint « des limites quasiment infranchissables », alerte le climatologue Christophe Cassou. Il dresse son bilan de 2026, une année marquée par la désinformation sur le climat, et l'absence de remise en cause d'un modèle économique « complètement fou ». En 2026, le chaos climatique a été plus visible que jamais en France. En hiver, le pays a d'ab",
+      "summary_fr": "Nous avons atteint « des limites quasiment infranchissables », alerte le climatologue Christophe Cassou. Il dresse son bilan de 2026, une année marquée par la désinformation sur le climat, et l'absence de remise en cause d'un modèle économique « complètement fou ». En 2026, le chaos climatique a été plus visible que jamais en France. En hiver, le pays a d'ab",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+      "lat": 48.904,
+      "lng": 2.347,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-afbfb714be4e",
       "category": "atteintes",
       "title": "« Le poisson des riches est nourri par celui des pauvres » : comment l'élevage de bars et de daurades vendus en France vide les océans du Sénégal",
@@ -2370,6 +2626,38 @@
         "geo-env",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-96e577dcd4e5",
+      "category": "initiatives",
+      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUlENm02cE1pME1oRnBBU09pdXBoZExSWlE0bEpQYlotUlBnR3JuLVhLc1J5TTJKZUdqY3ZGbGpvWVhQVDhTMEtRbGpQQmZCdnpMN1BaZ2FtY2lzTFRjQmFHemduQ21OTXB1Y0hOM0hPeWk4TzlubHdMRXk2dHd6MG9uMjZQR3FsblhkcGltN1ZiVUlxclAzbzRQVG43a0hiOTZ6YVlVRWxpUEtpVnJObjExblZVN2JoTDM3RGlzdzFSWDBXSmc?oc=5",
+      "lat": 48.868,
+      "lng": 2.362,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
       ]
     },
     {
@@ -3589,6 +3877,70 @@
       ]
     },
     {
+      "id": "osint-4b9bcc8e9f3b",
+      "category": "atteintes",
+      "title": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs - Ouest-France",
+      "title_fr": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs - Ouest-France",
+      "summary": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs Ouest-France",
+      "summary_fr": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNT2pqcjBXNGFUdDlUc1dobXRGTkU3UVN5Y3RwdDhCT29sNThSblBvWG1ZVGV5QVhTdE1oOXZpbldSVGNTX3pDaDhzR0xyejJlMnd3WXB3UDVENHBFRjFlRlVhdlp2M3UtZ2U1QmNHVzVrMVpsN3B4cTVsYU93cFljQmNYV2paRHF5cVBPTzZ2Z3B6MS16bGpBU05FUFppV0tpaXEwelF3bmhpbjFiYmhHY18xSEJlWFZlRE5lWHF0ZnpCcnlra1JEYzJVRjg1aGdsR3FEcFNMU0xfZWVsNmdqekZCcTBJRHZwbDJsWGNfeTBVWXhMbTBTaDJmdVRSZm9TU3JlX2pfRUgzOWpER1F0NkJKdzRvbnJsVzhXSl82d3J1dUJrMnFWcXFESlBGb0VGYjdMSDY4TlI?oc=5",
+      "lat": 48.154,
+      "lng": -1.6285,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Ille-et-Vilaine (35)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-3df941366c0d",
+      "category": "atteintes",
+      "title": "\"J'ai 65 ans, je n'ai jamais vu ça\" : à cause des sécheresses, ces éleveurs manquent de fourrage et vendent leurs vaches maigres",
+      "title_fr": "\"J'ai 65 ans, je n'ai jamais vu ça\" : à cause des sécheresses, ces éleveurs manquent de fourrage et vendent leurs vaches maigres",
+      "summary": "Après l'été caniculaire, les conséquences de la sécheresse sont encore bien visibles, notamment sur le bétail. Des éleveurs bovins s'inquiètent de voir leurs vaches toujours maigres, malgré les achats de fourrage. Le marché s'en trouve affecté.",
+      "summary_fr": "Après l'été caniculaire, les conséquences de la sécheresse sont encore bien visibles, notamment sur le bétail. Des éleveurs bovins s'inquiètent de voir leurs vaches toujours maigres, malgré les achats de fourrage. Le marché s'en trouve affecté.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/poitiers/j-ai-65-ans-je-n-ai-jamais-vu-ca-a-cause-des-secheresses-ces-eleveurs-manquent-de-fourrage-et-vendent-leurs-vaches-maigres-3473465.html",
+      "lat": 44.785,
+      "lng": -0.519,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e509e2afa5d8",
       "category": "atteintes",
       "title": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
@@ -4069,38 +4421,6 @@
       ]
     },
     {
-      "id": "osint-8c5f0694e7ec",
-      "category": "atteintes",
-      "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
-      "title_fr": "Écully. Déposer son sapin de Noël à partir de ce samedi",
-      "summary": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
-      "summary_fr": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/deposer-son-sapin-de-noel-a-partir-de-ce-samedi",
-      "lat": 45.808,
-      "lng": 4.9,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-7c51a0003f41",
       "category": "atteintes",
       "title": "Une inquiétude : l’eau",
@@ -4165,38 +4485,6 @@
       ]
     },
     {
-      "id": "osint-3943350eef27",
-      "category": "atteintes",
-      "title": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
-      "title_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
-      "summary": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
-      "summary_fr": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/30/les-temps-forts-de-l-annee-2026-en-photos-dans-le-secteur-de-wissembourg",
-      "lat": 48.549,
-      "lng": 7.657,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-6a47ba6d00d5",
       "category": "atteintes",
       "title": "Faune sauvage. Lynx boréal dans les Vosges : le salut vient (encore) de l’Allemagne",
@@ -4226,70 +4514,6 @@
         "estrepublicain-env",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-93b490553d3b",
-      "category": "atteintes",
-      "title": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
-      "title_fr": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
-      "summary": "Une unité de méthanisation agricole est prévue entre Pagney-derrière-Barine et Bruley. Le projet, validé par la préfecture, soulève certaines inquiétudes parmi la population qui vient d’en avoir connaissance. Une pétition a tourné. L’un des agriculteurs associés dit « ne rien avoir à cacher » et répondra aux questions lors d’une réunion publique.",
-      "summary_fr": "Une unité de méthanisation agricole est prévue entre Pagney-derrière-Barine et Bruley. Le projet, validé par la préfecture, soulève certaines inquiétudes parmi la population qui vient d’en avoir connaissance. Une pétition a tourné. L’un des agriculteurs associés dit « ne rien avoir à cacher » et répondra aux questions lors d’une réunion publique.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/economie/2026/12/30/methanisation-polemique-autour-d-une-future-unite-dans-la-campagne-touloise",
-      "lat": -21.1078,
-      "lng": 55.536,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c4f796983190",
-      "category": "atteintes",
-      "title": "Bar-le-Duc. Après Noël, la collecte des sapins commence, leur deuxième vie aussi",
-      "title_fr": "Bar-le-Duc. Après Noël, la collecte des sapins commence, leur deuxième vie aussi",
-      "summary": "Les fêtes sont passées et vous souhaitez vous débarrasser de votre sapin ? Sur le parking de l’ancien Leclerc, rue André-Lallemand, la Ville ouvre une nouvelle fois un espace dédié au dépôt de sapins naturels, jusqu’au 18 janvier.",
-      "summary_fr": "Les fêtes sont passées et vous souhaitez vous débarrasser de votre sapin ? Sur le parking de l’ancien Leclerc, rue André-Lallemand, la Ville ouvre une nouvelle fois un espace dédié au dépôt de sapins naturels, jusqu’au 18 janvier.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/apres-noel-la-collecte-des-sapins-commence-leur-deuxieme-vie-aussi",
-      "lat": 49.007,
-      "lng": 5.3745,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Meuse (55)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
       ]
     },
     {
@@ -4438,38 +4662,6 @@
         "pays": "France",
         "region": "Bourgogne-Franche-Comté",
         "departement": "Côte-d'Or (21)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-84cb3fb27c65",
-      "category": "atteintes",
-      "title": "Sainte-Marie-sur-Ouche. Assainissement non collectif : de nouveaux tarifs adoptés à l’unanimité à la com’com",
-      "title_fr": "Sainte-Marie-sur-Ouche. Assainissement non collectif : de nouveaux tarifs adoptés à l’unanimité à la com’com",
-      "summary": "Lors du dernier conseil communautaire Ouche et Montagne organisé à la salle des fêtes de Pont-de-Pany (commune de Sainte-Marie-sur-Ouche) le 17 décembre dernier, les membres du conseil ont évoqué la modification des tarifs du service public d’assainissement non collectif (Spanc), qui avaient déjà fait beaucoup parler lors de la précédente réunion.",
-      "summary_fr": "Lors du dernier conseil communautaire Ouche et Montagne organisé à la salle des fêtes de Pont-de-Pany (commune de Sainte-Marie-sur-Ouche) le 17 décembre dernier, les membres du conseil ont évoqué la modification des tarifs du service public d’assainissement non collectif (Spanc), qui avaient déjà fait beaucoup parler lors de la précédente réunion.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Bien Public — Environnement (Bourgogne)",
-      "url": "https://www.bienpublic.com/environnement/2026/12/30/assainissement-non-collectif-de-nouveaux-tarifs-adoptes-a-l-unanimite-a-la-com-com",
-      "lat": -21.0994,
-      "lng": 55.5195,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -5541,38 +5733,6 @@
       ]
     },
     {
-      "id": "osint-c109e9283d48",
-      "category": "initiatives",
-      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Office national des forêts (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0FlZ1g1NmdBdDJSQ0lrX0VobnF0ek1KRmU2S2VjUzRaQ09qdnFObE43enJ3UmUxMzNNTlg3ZzVDdmZTeGZXdHd2VFR6THVCNWR5LTZqRmFlRS1MUUJIdWF5Z05OeWF2MmhnbzVHWE5KQVE3VGlkXzBFMHlQQ3lHRlNKY2hYVkpjajhPVUdEQkVQdEpPRnBtaWZWZVg0S3d0WjRkRWVuMnNHSUZfZlJTZWZUdVRreTBQbFg1bGFKRUtWQms?oc=5",
-      "lat": 48.776,
-      "lng": 2.517,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Val-de-Marne (94)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "onf-forets",
-        "initiatives",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-aa200138059c",
       "category": "initiatives",
       "title": "Forêt domaniale de Moyeuvre - Office national des forêts",
@@ -5605,6 +5765,166 @@
       ]
     },
     {
+      "id": "osint-8c5f0694e7ec",
+      "category": "atteintes",
+      "title": "Écully. Déposer son sapin de Noël à partir de ce samedi",
+      "title_fr": "Écully. Déposer son sapin de Noël à partir de ce samedi",
+      "summary": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
+      "summary_fr": "Les boules décoratives du sapin ont été soigneusement rangées dans leur boîte pour les onze prochains mois.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/30/deposer-son-sapin-de-noel-a-partir-de-ce-samedi",
+      "lat": 45.808,
+      "lng": 4.9,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3943350eef27",
+      "category": "atteintes",
+      "title": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
+      "title_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
+      "summary": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
+      "summary_fr": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2026/12/30/les-temps-forts-de-l-annee-2026-en-photos-dans-le-secteur-de-wissembourg",
+      "lat": 48.549,
+      "lng": 7.657,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-93b490553d3b",
+      "category": "atteintes",
+      "title": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
+      "title_fr": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
+      "summary": "Une unité de méthanisation agricole est prévue entre Pagney-derrière-Barine et Bruley. Le projet, validé par la préfecture, soulève certaines inquiétudes parmi la population qui vient d’en avoir connaissance. Une pétition a tourné. L’un des agriculteurs associés dit « ne rien avoir à cacher » et répondra aux questions lors d’une réunion publique.",
+      "summary_fr": "Une unité de méthanisation agricole est prévue entre Pagney-derrière-Barine et Bruley. Le projet, validé par la préfecture, soulève certaines inquiétudes parmi la population qui vient d’en avoir connaissance. Une pétition a tourné. L’un des agriculteurs associés dit « ne rien avoir à cacher » et répondra aux questions lors d’une réunion publique.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2026/12/30/methanisation-polemique-autour-d-une-future-unite-dans-la-campagne-touloise",
+      "lat": -21.1078,
+      "lng": 55.536,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c4f796983190",
+      "category": "atteintes",
+      "title": "Bar-le-Duc. Après Noël, la collecte des sapins commence, leur deuxième vie aussi",
+      "title_fr": "Bar-le-Duc. Après Noël, la collecte des sapins commence, leur deuxième vie aussi",
+      "summary": "Les fêtes sont passées et vous souhaitez vous débarrasser de votre sapin ? Sur le parking de l’ancien Leclerc, rue André-Lallemand, la Ville ouvre une nouvelle fois un espace dédié au dépôt de sapins naturels, jusqu’au 18 janvier.",
+      "summary_fr": "Les fêtes sont passées et vous souhaitez vous débarrasser de votre sapin ? Sur le parking de l’ancien Leclerc, rue André-Lallemand, la Ville ouvre une nouvelle fois un espace dédié au dépôt de sapins naturels, jusqu’au 18 janvier.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/30/apres-noel-la-collecte-des-sapins-commence-leur-deuxieme-vie-aussi",
+      "lat": 49.007,
+      "lng": 5.3745,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-84cb3fb27c65",
+      "category": "atteintes",
+      "title": "Sainte-Marie-sur-Ouche. Assainissement non collectif : de nouveaux tarifs adoptés à l’unanimité à la com’com",
+      "title_fr": "Sainte-Marie-sur-Ouche. Assainissement non collectif : de nouveaux tarifs adoptés à l’unanimité à la com’com",
+      "summary": "Lors du dernier conseil communautaire Ouche et Montagne organisé à la salle des fêtes de Pont-de-Pany (commune de Sainte-Marie-sur-Ouche) le 17 décembre dernier, les membres du conseil ont évoqué la modification des tarifs du service public d’assainissement non collectif (Spanc), qui avaient déjà fait beaucoup parler lors de la précédente réunion.",
+      "summary_fr": "Lors du dernier conseil communautaire Ouche et Montagne organisé à la salle des fêtes de Pont-de-Pany (commune de Sainte-Marie-sur-Ouche) le 17 décembre dernier, les membres du conseil ont évoqué la modification des tarifs du service public d’assainissement non collectif (Spanc), qui avaient déjà fait beaucoup parler lors de la précédente réunion.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/30/assainissement-non-collectif-de-nouveaux-tarifs-adoptes-a-l-unanimite-a-la-com-com",
+      "lat": -21.0994,
+      "lng": 55.5195,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-7a2346802749",
       "category": "initiatives",
       "title": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
@@ -5633,38 +5953,6 @@
       "tags": [
         "inst-recherche-publique",
         "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-4b9bcc8e9f3b",
-      "category": "atteintes",
-      "title": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs - Ouest-France",
-      "title_fr": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs - Ouest-France",
-      "summary": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs Ouest-France",
-      "summary_fr": "« Un risque de rupture d’alimentation en eau potable » : le nord de l’Ille-et-Vilaine reste en crise sécheresse, la pression baisse ailleurs Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNT2pqcjBXNGFUdDlUc1dobXRGTkU3UVN5Y3RwdDhCT29sNThSblBvWG1ZVGV5QVhTdE1oOXZpbldSVGNTX3pDaDhzR0xyejJlMnd3WXB3UDVENHBFRjFlRlVhdlp2M3UtZ2U1QmNHVzVrMVpsN3B4cTVsYU93cFljQmNYV2paRHF5cVBPTzZ2Z3B6MS16bGpBU05FUFppV0tpaXEwelF3bmhpbjFiYmhHY18xSEJlWFZlRE5lWHF0ZnpCcnlra1JEYzJVRjg1aGdsR3FEcFNMU0xfZWVsNmdqekZCcTBJRHZwbDJsWGNfeTBVWXhMbTBTaDJmdVRSZm9TU3JlX2pfRUgzOWpER1F0NkJKdzRvbnJsVzhXSl82d3J1dUJrMnFWcXFESlBGb0VGYjdMSDY4TlI?oc=5",
-      "lat": 48.154,
-      "lng": -1.6285,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bretagne",
-        "departement": "Ille-et-Vilaine (35)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
         "faune"
       ]
     },
@@ -8357,38 +8645,6 @@
       ]
     },
     {
-      "id": "osint-209884645439",
-      "category": "atteintes",
-      "title": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
-      "title_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
-      "summary": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
-      "summary_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "PetitBleu.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMnlKZlVUcHk0VWdCYjA3c194UWdTQzMzLUk3WGFFUE5waG1xTFB3YW9RRUF2LTJKWmh5OVRVUnU4Y2pWNHUyZUtSRGhkakhwb3NFT2U0dHJFYU1ieF9RY3c4eVFkMW00SnZMS0FFNkFvS2lBSmJhZnBzMklpQXpQeEpnV1d3ZF9CUHhoTGFPd1VyYUM4RXladUg2VWdscVdNQnpRcHQzVk8xbjZBMUlvSUZmZGNDNXNNQWVCUUFIc0tsaF94XzV2VzIyNElmQ2I2Y0FMZjM0bWh1Z3dPOEh2YkpCTDZYZ0FtSDM1Q2hSR25nVGcxMjc4ampTU0c2RkVsd25hYlR2c1lFTXVURU1hYjN0N2M?oc=5",
-      "lat": 46.639,
-      "lng": 1.823,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-bf191f39e64e",
       "category": "atteintes",
       "title": "Sécheresse historique et baisse des précipitations à l'automne : la recharge des nappes d'eau souterraines peine à s'amorcer à l'ouest de l'Occitanie - France 3 Régions",
@@ -8450,38 +8706,6 @@
         "fr3-nouvelle-aquitaine",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-3b40775f9bcb",
-      "category": "atteintes",
-      "title": "\"Ça nous paraissait logique de soutenir à notre tour la mairie\" un dîner caritatif pour la reconstruction de l'hôtel de ville de Limoges",
-      "title_fr": "\"Ça nous paraissait logique de soutenir à notre tour la mairie\" un dîner caritatif pour la reconstruction de l'hôtel de ville de Limoges",
-      "summary": "Après l'incendie criminel de la mairie de Limoges le 17 octobre dernier, la solidarité prend encore une nouvelle forme. L'Union des Métiers et des Industries de l'Hôtellerie (UMIH) va organiser un repas caritatif le 1er février avec 350 convives.",
-      "summary_fr": "Après l'incendie criminel de la mairie de Limoges le 17 octobre dernier, la solidarité prend encore une nouvelle forme. L'Union des Métiers et des Industries de l'Hôtellerie (UMIH) va organiser un repas caritatif le 1er février avec 350 convives.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "France 3 — Nouvelle-Aquitaine",
-      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/haute-vienne/limoges/ca-nous-paraissait-logique-de-soutenir-a-notre-tour-la-mairie-un-diner-caritatif-pour-la-reconstruction-de-l-hotel-de-ville-de-limoges-3473018.html",
-      "lat": 45.873,
-      "lng": 1.2605,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Haute-Vienne (87)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-nouvelle-aquitaine",
-        "atteintes",
-        "ecosystemes"
       ]
     },
     {
@@ -9666,6 +9890,70 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-209884645439",
+      "category": "atteintes",
+      "title": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
+      "title_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
+      "summary": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
+      "summary_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "PetitBleu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMnlKZlVUcHk0VWdCYjA3c194UWdTQzMzLUk3WGFFUE5waG1xTFB3YW9RRUF2LTJKWmh5OVRVUnU4Y2pWNHUyZUtSRGhkakhwb3NFT2U0dHJFYU1ieF9RY3c4eVFkMW00SnZMS0FFNkFvS2lBSmJhZnBzMklpQXpQeEpnV1d3ZF9CUHhoTGFPd1VyYUM4RXladUg2VWdscVdNQnpRcHQzVk8xbjZBMUlvSUZmZGNDNXNNQWVCUUFIc0tsaF94XzV2VzIyNElmQ2I2Y0FMZjM0bWh1Z3dPOEh2YkpCTDZYZ0FtSDM1Q2hSR25nVGcxMjc4ampTU0c2RkVsd25hYlR2c1lFTXVURU1hYjN0N2M?oc=5",
+      "lat": 46.639,
+      "lng": 1.823,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-3b40775f9bcb",
+      "category": "atteintes",
+      "title": "\"Ça nous paraissait logique de soutenir à notre tour la mairie\" un dîner caritatif pour la reconstruction de l'hôtel de ville de Limoges",
+      "title_fr": "\"Ça nous paraissait logique de soutenir à notre tour la mairie\" un dîner caritatif pour la reconstruction de l'hôtel de ville de Limoges",
+      "summary": "Après l'incendie criminel de la mairie de Limoges le 17 octobre dernier, la solidarité prend encore une nouvelle forme. L'Union des Métiers et des Industries de l'Hôtellerie (UMIH) va organiser un repas caritatif le 1er février avec 350 convives.",
+      "summary_fr": "Après l'incendie criminel de la mairie de Limoges le 17 octobre dernier, la solidarité prend encore une nouvelle forme. L'Union des Métiers et des Industries de l'Hôtellerie (UMIH) va organiser un repas caritatif le 1er février avec 350 convives.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/haute-vienne/limoges/ca-nous-paraissait-logique-de-soutenir-a-notre-tour-la-mairie-un-diner-caritatif-pour-la-reconstruction-de-l-hotel-de-ville-de-limoges-3473018.html",
+      "lat": 45.873,
+      "lng": 1.2605,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Haute-Vienne (87)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -11877,6 +12165,38 @@
       ]
     },
     {
+      "id": "osint-c33aeaf7c6c2",
+      "category": "atteintes",
+      "title": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne - Midi Libre",
+      "title_fr": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne - Midi Libre",
+      "summary": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne Midi Libre",
+      "summary_fr": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne Midi Libre",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Midi Libre (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNnRHUUxzRkhNOU9vYm9LYnlCWS1mSGNaSTFRTUhQeENXQjdoN2FjTllxMzFaenZLYW5JVEl6TDJjUkhUMjdfLVJRZDgtVDQycWxnT2ExLU9jSTVUU0ZsMGNzd2R2NzgtemlrcENaVkEyZVF0c1N3b20taVM1YXQzU193eHZBMVJNX0d4T0JSN0c4S2ZsVmVzMkNSU1Ewby02U2k3c0JmVGhRZ1hyMms4a1o4WlJvNW9NMEtyR29rbkdRaWJYMldjcVhBbWRkQnBpRTg3R2x1dE00R0p0R05JTlV3bmRiaXBuZlRPZkZIUmpjRnlfeXFBRm9XU2NfLWV0RjVYYU5TUUcxTllzSGhFMGc5NA?oc=5",
+      "lat": 46.551,
+      "lng": 1.818,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-02c2a8794416",
       "category": "atteintes",
       "title": "Crise de l'eau en Guadeloupe (suite) : pollution aux THM à Gourbeyre, pénurie et fuite des touristes à Saint-François - Outre-mer La 1ère",
@@ -11894,6 +12214,38 @@
         "pays": "France",
         "region": "Guadeloupe (DOM)",
         "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-630b8e10904b",
+      "category": "atteintes",
+      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
+      "title_fr": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
+      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
+      "summary_fr": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
+      "lat": -21.1078,
+      "lng": 55.515,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -12450,38 +12802,6 @@
         "ledauphine-env",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c33aeaf7c6c2",
-      "category": "atteintes",
-      "title": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne - Midi Libre",
-      "title_fr": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne - Midi Libre",
-      "summary": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne Midi Libre",
-      "summary_fr": "Trois ruches installées dans le parc Marie-Justine à Marseillan pour sensibiliser à la biodiversité et enrichir la flore méditerranéenne Midi Libre",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Midi Libre (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNnRHUUxzRkhNOU9vYm9LYnlCWS1mSGNaSTFRTUhQeENXQjdoN2FjTllxMzFaenZLYW5JVEl6TDJjUkhUMjdfLVJRZDgtVDQycWxnT2ExLU9jSTVUU0ZsMGNzd2R2NzgtemlrcENaVkEyZVF0c1N3b20taVM1YXQzU193eHZBMVJNX0d4T0JSN0c4S2ZsVmVzMkNSU1Ewby02U2k3c0JmVGhRZ1hyMms4a1o4WlJvNW9NMEtyR29rbkdRaWJYMldjcVhBbWRkQnBpRTg3R2x1dE00R0p0R05JTlV3bmRiaXBuZlRPZkZIUmpjRnlfeXFBRm9XU2NfLWV0RjVYYU5TUUcxTllzSGhFMGc5NA?oc=5",
-      "lat": 46.551,
-      "lng": 1.818,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "flore"
       ]
     },
     {
@@ -13189,38 +13509,6 @@
       ]
     },
     {
-      "id": "osint-630b8e10904b",
-      "category": "atteintes",
-      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
-      "title_fr": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
-      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
-      "summary_fr": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
-      "lang": "fr",
-      "date": "2026-12-27",
-      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
-      "lat": -21.1078,
-      "lng": 55.515,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-32cd9b4970ca",
       "category": "atteintes",
       "title": "Crise de l’eau à Mayotte : la reprise autorisée des travaux de l’usine de dessalement ne répond pas aux urgences - Le Monde.fr",
@@ -13381,38 +13669,6 @@
       ]
     },
     {
-      "id": "osint-bc6582879e14",
-      "category": "atteintes",
-      "title": "中国大幅扩产全球最强效温室气体",
-      "title_fr": "中国大幅扩产全球最强效温室气体",
-      "summary": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中",
-      "summary_fr": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中",
-      "lang": "en",
-      "date": "2026-12-27",
-      "source": "Inside Climate News (Amériques / Monde)",
-      "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
-      "lat": 40.716,
-      "lng": -74.026,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "inside-climate",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-3dbc3857fd43",
       "category": "fakenews",
       "title": "Réchauffement climatique : « La question qui divise le plus n'est pas de savoir s'il faut agir mais par quels biais - Les Echos",
@@ -13457,6 +13713,38 @@
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5xUXdrX0tJcklCbl9OWlhfRlZzN0ZNbGVVZWhNenBFLV8xS3U0ZUF2Nml1MExURnBnNmFuU1dnMm9POGM?oc=5",
       "lat": 48.856,
       "lng": 2.362,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-83298c505850",
+      "category": "fakenews",
+      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
+      "lat": 48.804,
+      "lng": 2.377,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -13538,6 +13826,70 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-71471dfeaf0b",
+      "category": "initiatives",
+      "title": "Forêt domaniale de Kaw - Office national des forêts",
+      "title_fr": "Forêt domaniale de Kaw - Office national des forêts",
+      "summary": "Forêt domaniale de Kaw Office national des forêts",
+      "summary_fr": "Forêt domaniale de Kaw Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-27",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMERpa0c2dHlnLTlxZDVtaXhfbjNFeTQ2Q1MzM3YyMTVMRnpfanEtN2lFb3p5ZlpNM2FFNGVDTWp6cWd2Wm5pY1NoS2FHVTJCNlpuLXE4WnhzR1hiTVpfMnE1V0JLbnhCRTdzbGN6b3htRmFkSWRqQ25WelBhN2E3OWY0RkkxNWgwT1hqMTloaXFjZFUzMHNSbWdLU0VUUHl3U210UmRvM1JoRDR5bGhac3NRazZ5X21wTGc?oc=5",
+      "lat": 48.756,
+      "lng": 2.422,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-bc6582879e14",
+      "category": "atteintes",
+      "title": "中国大幅扩产全球最强效温室气体",
+      "title_fr": "中国大幅扩产全球最强效温室气体",
+      "summary": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中",
+      "summary_fr": "Read this article in English. 在中国内蒙古的黄河岸边，一座化工厂最近刚刚投产。这里生产的气体一旦进入大气，就会改变地球大气的化学组成，影响长达千年。 9月投产这座新工厂位于呼和浩特郊外的一处工业园区，主要产品之一是六氟化硫（SF₆）。这种合成气体是高压电气设备的绝缘介质，在半导体芯片制造中的应用也越来越多。然而，六氟化硫是全球最强效的温室气体。按相同重量计算，它滞留热量的能力是二氧化碳的24,300倍，而且可在大气中存留约一千年。 内蒙古科美特电子材料公司的这座工厂六氟化硫年产能为1.2万公吨，这只是两期项目的一期工程。如果工厂满负荷生产，且其产出的气体最终全部进入大气，那么一年产量所造成的气候影响，相当于6800万辆汽车或77座燃煤电厂每年的温室气体排放。 不仅于此，过去一年，中",
+      "lang": "en",
+      "date": "2026-12-27",
+      "source": "Inside Climate News (Amériques / Monde)",
+      "url": "https://insideclimatenews.org/news/27122026/%e4%b8%ad%e5%9b%bd%e5%a4%a7%e5%b9%85%e6%89%a9%e4%ba%a7%e5%85%a8%e7%90%83%e6%9c%80%e5%bc%ba%e6%95%88%e6%b8%a9%e5%ae%a4%e6%b0%94%e4%bd%93/",
+      "lat": 40.716,
+      "lng": -74.026,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "inside-climate",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -13697,38 +14049,6 @@
       "tags": [
         "bbc-sci-env",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-83298c505850",
-      "category": "fakenews",
-      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "lang": "fr",
-      "date": "2026-12-27",
-      "source": "L'Hémicycle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
-      "lat": 48.804,
-      "lng": 2.377,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
@@ -14757,38 +15077,6 @@
       ]
     },
     {
-      "id": "osint-946e2b8fb97f",
-      "category": "atteintes",
-      "title": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) - Ouest-France Emploi",
-      "title_fr": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) - Ouest-France Emploi",
-      "summary": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) Ouest-France Emploi",
-      "summary_fr": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) Ouest-France Emploi",
-      "lang": "fr",
-      "date": "2026-12-25",
-      "source": "Ouest-France Emploi (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVFFfTHBTWEdaVUhUZEp1eFJNeEJxbGFPUjgybXhLM2Z4Sl9CYlhUb2ZJVzRmc00wR0RDa1Y0SW5QZGEtZS1wZURlaVNyTzBGc1YyYlIwaDBMaGdRaGJKRGlnY0NoVXJSeE1KaDhwYTFickR5YkxFXzdZV3lVR0F4RFdpcU5tdFk4MUtwdmRTVklBQi1lbWRJ?oc=5",
-      "lat": 46.671,
-      "lng": 1.883,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-3e4a62010fad",
       "category": "atteintes",
       "title": "Sécheresse, inondations et coulées de boue : plusieurs communes du Gard reconnues en état de catastrophe naturelle - Midi Libre",
@@ -14914,6 +15202,38 @@
         "geo-env",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-946e2b8fb97f",
+      "category": "atteintes",
+      "title": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) - Ouest-France Emploi",
+      "title_fr": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) - Ouest-France Emploi",
+      "summary": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) Ouest-France Emploi",
+      "summary_fr": "Offre d'emploi Aide ménager / ménagère à domicile (H/F) Ouest-France Emploi",
+      "lang": "fr",
+      "date": "2026-12-25",
+      "source": "Ouest-France Emploi (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVFFfTHBTWEdaVUhUZEp1eFJNeEJxbGFPUjgybXhLM2Z4Sl9CYlhUb2ZJVzRmc00wR0RDa1Y0SW5QZGEtZS1wZURlaVNyTzBGc1YyYlIwaDBMaGdRaGJKRGlnY0NoVXJSeE1KaDhwYTFickR5YkxFXzdZV3lVR0F4RFdpcU5tdFk4MUtwdmRTVklBQi1lbWRJ?oc=5",
+      "lat": 46.671,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -15525,6 +15845,38 @@
       ]
     },
     {
+      "id": "osint-b6649fde3a1a",
+      "category": "atteintes",
+      "title": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes - Ouest-France",
+      "title_fr": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes - Ouest-France",
+      "summary": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes Ouest-France",
+      "summary_fr": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-24",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUTZDRGZCZFpUSFB5X3otb09LVDNYbkYxbVNUZFRsMWtIU2RHM2RscThGWTBtWVJldFdDNUlCUkFPak1PTF9kNVZmWGg0MHFoT3I2WHFoMVJZbEpmbHdabVVjekFaVjA3V0FJSTlRQWRLRFdYenNrTkVYYnJ6dzh1UEJReTZOTlhaMzV6dzd1blYtZU9EeEpSS2tJQUJ3UDJ3M0NHcGVNVU9lSEdfNm0yMDllb2lXS2NFY3NvdUR4MjlJN0MyR0dlU3pJeWtRYXd5RTdXZDkzU09WM3pnRnQ0QjUwNTgwMGlONG4xWUVfRkh3Q0dLNWw4WHBLY0lRNUx2R2lYb3dUYmdtSjl4YTNjTkxoVTQ5b0pyT0p2Rg?oc=5",
+      "lat": 48.1384,
+      "lng": -1.6165,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Ille-et-Vilaine (35)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-d462711372d5",
       "category": "atteintes",
       "title": "25 ouvriers secourus après l'inondation d'une mine en Bolivie - franceinfo",
@@ -15649,358 +16001,6 @@
       "tags": [
         "vigicrues-fr",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bee167ebdbd2",
-      "category": "atteintes",
-      "title": "Feux de forêt 2026 : quel impact sur votre bien immobilier - Pretto",
-      "title_fr": "Feux de forêt 2026 : quel impact sur votre bien immobilier - Pretto",
-      "summary": "Feux de forêt 2026 : quel impact sur votre bien immobilier Pretto",
-      "summary_fr": "Feux de forêt 2026 : quel impact sur votre bien immobilier Pretto",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "Pretto (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcnNnTHAzd2xISENIZmo2dXFfa1dzZElrckJfeXJLcDExWHlhVG5MUThmUzI3SDUwSW5JRFZwSkNIa3k3eUdDREJPUzZHSWw5YktySEZYcGNRcFIzOWRORGhJczFSLU5FYVhlVVpjclFIQnZBeGprdmlGQlROUWhxNW1BbHBHal8wMlZaTWp4S3FsZTByRnZILTFR?oc=5",
-      "lat": 44.0,
-      "lng": 2.555,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigie-incendies-fr",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
-      "id": "osint-9624c4ee5345",
-      "category": "atteintes",
-      "title": "Combien pèsent tous les bâtiments construits par l’Homme sur Terre? - magazine GEO",
-      "title_fr": "Combien pèsent tous les bâtiments construits par l’Homme sur Terre? - magazine GEO",
-      "summary": "Combien pèsent tous les bâtiments construits par l’Homme sur Terre? magazine GEO",
-      "summary_fr": "Combien pèsent tous les bâtiments construits par l’Homme sur Terre? magazine GEO",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "magazine GEO (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT21OQjNNcnoxal93Q18yMDVRVFJKMTBBYjk4a3M1RHFSbXJldDdsRmItTzdxSzVDU1NrSm5KVHFrR3psWkVIRDMyclc0cnRUNV9XbEdFc194UUNjc05PeWJzbUFZVnlCSkJUNHRZTWd3bXh6TEhhRE1YWDM0aWRDVUlMS1Z0QTY4QmVQYjgzczJFVFo5Zl9VQWpNWWRwNkc2NWFCY2dXQnQ?oc=5",
-      "lat": 48.9,
-      "lng": 2.324,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Hauts-de-Seine (92)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "geo-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-435a7701418b",
-      "category": "initiatives",
-      "title": "Beurre de cacahuètes 330 g - Vers de farine - Boutique LPO",
-      "title_fr": "Beurre de cacahuètes 330 g - Vers de farine - Boutique LPO",
-      "summary": "Beurre de cacahuètes 330 g - Vers de farine Boutique LPO",
-      "summary_fr": "Beurre de cacahuètes 330 g - Vers de farine Boutique LPO",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "Boutique LPO (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04XzhnT1haSUpWQWo5SGpOcnBwby0xR3dYSGhpV2dxeDAtRVluMzR1bFU4MlVjTktvT1RSeWpyTmtXUTcwWHNPdzczYmZDQW8?oc=5",
-      "lat": 45.906,
-      "lng": -0.99,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Charente-Maritime (17)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lpo-fne-aspas",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-48d0994f720f",
-      "category": "atteintes",
-      "title": "« Révélatrices d’une lumière qui est en train de s’éteindre » : ils œuvrent pour le retour des lucioles dans nos nuits - Le Dauphiné Libéré",
-      "title_fr": "« Révélatrices d’une lumière qui est en train de s’éteindre » : ils œuvrent pour le retour des lucioles dans nos nuits - Le Dauphiné Libéré",
-      "summary": "« Révélatrices d’une lumière qui est en train de s’éteindre » : ils œuvrent pour le retour des lucioles dans nos nuits Le Dauphiné Libéré",
-      "summary_fr": "« Révélatrices d’une lumière qui est en train de s’éteindre » : ils œuvrent pour le retour des lucioles dans nos nuits Le Dauphiné Libéré",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "Le Dauphiné Libéré (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ3NISnJsa3c4Wm9HekJrVmhiTGxiVkNXc3F3Z2g1NlhFbDdCT3JBNGYxS2ptdTctNUg2aURzTFdSN2ZLLUJYOGpUSi1pYzdhU2lmMXJGcklDMUdKOHRQemFUV0JGZVhmYnlmdk1GRDFNTnhGYTFLc3doY3ZpSXo2STVmWVN2czdGaHUybm4zU1dyN3UzRjR6VHgyWXpYVjZSbW1NZzFqWUpWZThXaXc?oc=5",
-      "lat": 45.176,
-      "lng": 5.774,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-96b1a22c7ada",
-      "category": "initiatives",
-      "title": "Météo : un Noël calme dans l'Hexagone - meteo france",
-      "title_fr": "Météo : un Noël calme dans l'Hexagone - meteo france",
-      "summary": "Météo : un Noël calme dans l'Hexagone meteo france",
-      "summary_fr": "Météo : un Noël calme dans l'Hexagone meteo france",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1PTlJ4Sk92cVhCQ09pOG5QOC1RUlZhU056WWZQV0xfWHhVN0FkSmp6cWlmN2tBaUtZMmRfVnV2bXExRy13N3BicExZQ3RGcVFwOVZuUXhZX3NRZGthTlBIZUxTbW8wNkFnRERlR0NyM3ZfOHNXaThKTA?oc=5",
-      "lat": 48.894,
-      "lng": 2.296,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-223241661f5d",
-      "category": "atteintes",
-      "title": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
-      "title_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance - La France Agricole",
-      "summary": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
-      "summary_fr": "Crues : quels sont les six cours d’eau à rejoindre le réseau de surveillance La France Agricole",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "La France Agricole (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTjFsQThQXzB4Wm9VZnJhT1dBMW1MdTFENHZXa2VQdXVlUlVubDRVNjI3X1lnQnBpOEppRnhFT2M2SkpjaU94bnFNSzlnbTRQbktUQk4wcFQxd0JuVDNmdUpaQ3BBMkVMR2E1S29wU2t2QkxHSVVkV1BoZk9uZFQzeEJ6Mk9tcVYxWDBtTlJTVVJzYWRJWDFESXBqTmwtdGl6U3doeFpHbVJ5TXh5OE9WdlJWVUtDaElyY1NFWXpHWlM1YUZTZUJuTVV5dko0d9IB0wFBVV95cUxNSENHM1RiNm5SUG15bWlid0JYdkxIYVNtWVlSTTFKSk5EVWpwdUpWRnNUbXg2VzRRdjYxbTFkbkR1UHRlNFlWTDYzWFVkdGFpa3E5UHo0YWVQM1k0MzBtYWZTUG9vVjhLMUJXMmNDNTRPRUlyNVBTSnlYTVNBb1dxYUJxMm9PYWppSWhoMVNuYUxSajRrMUxrQUh6b1JsZm9IVFFrX1RfOTRiaGdoWjVjelNVczBzeDZwNjJkZVZuVEREM2lveVptSWVLdm1fVDhRd0JB?oc=5",
-      "lat": 46.579,
-      "lng": 1.803,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigicrues-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f448e4af60a2",
-      "category": "initiatives",
-      "title": "Applications Mobiles - meteo france",
-      "title_fr": "Applications Mobiles - meteo france",
-      "summary": "Applications Mobiles meteo france",
-      "summary_fr": "Applications Mobiles meteo france",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbHFmdFlnTEM4WnpETkZGbkgwYnN3ZWhLODE0NHdLcXNOUFpNR1lvR1VTTDlsNGl5a0JlRVRXYVJrVDdhZHF6N1owdUZLSHZneGVLWk1ZVQ?oc=5",
-      "lat": 48.814,
-      "lng": 2.361,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-9c93abbcbe73",
-      "category": "atteintes",
-      "title": "“Je survis” : rencontre avec le dernier souffleur de verre indépendant de la “Glass Valley”, menacé par la hausse du coût de l'énergie",
-      "title_fr": "“Je survis” : rencontre avec le dernier souffleur de verre indépendant de la “Glass Valley”, menacé par la hausse du coût de l'énergie",
-      "summary": "Depuis plus de 40 ans, il façonne le verre à la main, selon la technique vénitienne de Murano. Mais entre les factures de gaz qui s'envolent et une clientèle irrégulière, cet artisan de Seine-Maritime affirme désormais survivre plutôt que vivre de son activité.",
-      "summary_fr": "Depuis plus de 40 ans, il façonne le verre à la main, selon la technique vénitienne de Murano. Mais entre les factures de gaz qui s'envolent et une clientèle irrégulière, cet artisan de Seine-Maritime affirme désormais survivre plutôt que vivre de son activité.",
-      "lang": "fr",
-      "date": "2026-12-24",
-      "source": "France 3 — Normandie & Hauts-de-France",
-      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/je-survis-rencontre-avec-le-dernier-souffleur-de-verre-independant-de-la-glass-valley-menace-par-la-hausse-du-cout-de-l-energie-3470345.html",
-      "lat": 48.8368,
-      "lng": 2.3775,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-normandie-hdf",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-2b79dde77f50",
-      "category": "atteintes",
-      "title": "Tout savoir pour circuler dans une ZFE - ecologie.gouv.fr",
-      "title_fr": "Tout savoir pour circuler dans une ZFE - ecologie.gouv.fr",
-      "summary": "Tout savoir pour circuler dans une ZFE ecologie.gouv.fr",
-      "summary_fr": "Tout savoir pour circuler dans une ZFE ecologie.gouv.fr",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "ecologie.gouv.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNR3NtWV9jLVdUM1dRTkJZTW5uRUJWU29jVW5WMmd3bkhvN0hsS1hZQUxRQ25wM2toVnFvaFo5Tk5vS1dFbG1EQ21vLUVHZkltWWxHMVB6WlpLT3RsZGpITHVpcWo1WE5yYVJ0QkducktRbVZRcG1wSU1Ud3BsTmFpcHlUS3owQQ?oc=5",
-      "lat": 48.932,
-      "lng": 2.372,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-e4d55d3c8ff8",
-      "category": "initiatives",
-      "title": "Mieux anticiper les crues : Vigicrues étend sa surveillance à six nouveaux cours d’eau - Ministère de la Transition écologique",
-      "title_fr": "Mieux anticiper les crues : Vigicrues étend sa surveillance à six nouveaux cours d’eau - Ministère de la Transition écologique",
-      "summary": "Mieux anticiper les crues : Vigicrues étend sa surveillance à six nouveaux cours d’eau Ministère de la Transition écologique",
-      "summary_fr": "Mieux anticiper les crues : Vigicrues étend sa surveillance à six nouveaux cours d’eau Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN2dYR2NINDc3RjVSNENpaTdZRFF4Y2duaTFZeGxJbFVobWI5Q01ZaUY1NDQ3OG9Rc1oza0FvTElfM3RKeGt2cWtmU2RKcFBtcVBWaWVDa3dlTF9BeldFekVRY0JNTVRiX0VubjA3cDYtNXBtdHllU1ZTMnB0Xy0yY1BnMGZ1MjFrRXA3MDIwakREeE03VmtSa1dWTUhacV9JdWgxMkpxbm41UVducGFuclRzaw?oc=5",
-      "lat": 48.824,
-      "lng": 2.352,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bddcb90b547a",
-      "category": "initiatives",
-      "title": "Ressources en hydrocarbures de la France - Ministère de la Transition écologique",
-      "title_fr": "Ressources en hydrocarbures de la France - Ministère de la Transition écologique",
-      "summary": "Ressources en hydrocarbures de la France Ministère de la Transition écologique",
-      "summary_fr": "Ressources en hydrocarbures de la France Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-23",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNm1mMUlyRGk0dWQ2ejItUVdDUUxSeW5jNVhiVTNKeEIzU3pCMHpPRGwtT1MtNGVTeHFVbkVfVDJnbHFhSFJPMlhzcENsZXoxRFlNb2c2a3FOSmtKY1RBMTNsS1lfd1NxNHoxUGIyNmY5Xy1tWDRLdERzaGlEdkpkbjFHTjFKZjBl?oc=5",
-      "lat": 48.788,
-      "lng": 2.342,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
         "ecosystemes"
       ]
     }

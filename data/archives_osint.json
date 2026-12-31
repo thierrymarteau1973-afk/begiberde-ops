@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:45:24Z",
+  "generated_at": "2026-12-31T10:44:27Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1112,18 +1112,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Intempéries. Tempête Eric : une « bombe météo », une cinquantaine de départements dont le Jura en alerte orange",
+      "title": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
       "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Jura (39)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
-      "lat": 46.7506,
-      "lng": 5.7085,
+      "lat": 44.0276,
+      "lng": 5.1885,
       "tags": [
         "leprogres-env",
         "atteintes",
@@ -1640,8 +1640,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Tempête Eric : cinquante-six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
-      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le Sud-Ouest vers la mi-journée, selon Météo-France.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
       "geo": {
@@ -1881,7 +1881,7 @@
       "domain": "ecosystemes",
       "date": "2026-12-31",
       "title": "Dozens feared dead after avalanche buries Kashmir village",
-      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "summary": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck Kashmir.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -1920,6 +1920,279 @@
         "mongabay",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-f072d6fd04d1",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Seconde main, amis, houmous et lettre au député : quatre résolutions réalistes et bonnes pour le climat",
+      "summary": "Quatre résolutions climatiques qui peuvent tenir toute l’année, et trois qui échouent presque à coup sûr : le secret n’est pas d’être plus vertueux, mais plus stratégique.",
+      "source": "The Conversation FR — Environnement",
+      "url": "https://theconversation.com/seconde-main-amis-houmous-et-lettre-au-depute-quatre-resolutions-realistes-et-bonnes-pour-le-climat-299683",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.909,
+      "lng": 2.394,
+      "tags": [
+        "theconversation-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7db7c1a88932",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Haute-loire. Élection, trafic ferroviaire, débroussaillage, concours... Ce qui vous attend en 2027",
+      "summary": "Prévention des incendies, travaux sur la ligne ferroviaire, événement agricole, concours national et échéance présidentielle : tour d'horizon de ce qui attend le territoire dans les prochains mois.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/election-trafic-ferroviaire-debroussaillage-concours-ce-qui-vous-attend-en-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Loire (43)"
+      },
+      "lat": 45.1064,
+      "lng": 3.8015,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4090a746597b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Alsace. La neige devrait faire son retour sur le massif vosgien ces prochains jours",
+      "summary": "La tempête Eric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Ces conditions hivernales qui vont perdurer tout le week-end.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.525,
+      "lng": 7.667,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c17fd0c41710",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Toul. Vents forts : les parcs de la ville sont fermés au moins jusqu’à samedi",
+      "summary": "En raison des fortes rafales de vent en cours et qui devraient persister avec le passage de la tempête Eric sur la France, la Ville a décidé de fermer par sécurité les parcs et jardins à compter de ce jeudi 31 décembre.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/vents-forts-les-parcs-de-la-ville-sont-fermes-au-moins-jusqu-a-samedi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.786,
+      "lng": 6.18,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-07c129ccccc1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Franche-Comté. Tempête Éric : des rafales jusqu’à 110 km/h attendues dans le Doubs le 1er janvier",
+      "summary": "La tempête Éric devrait balayer le Doubs ce vendredi 1er janvier. Des rafales de vent sont attendues localement, jusqu’à 110 km/h dans l’après-midi. La préfecture appelle les communes à prendre des mesures préventives.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-des-rafales-jusqu-a-110-km-h-attendues-dans-le-doubs-le-1er-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1432,
+      "lng": 6.347,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9baa8346d003",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Marnay. Projet d’implantation d’un parc photovoltaïque, route de Burgille : « Il est urgent de le stopper le projet », s'insurge l'association La Fauvanelle",
+      "summary": "Le dossier du projet d’implantation d’un parc photovoltaïque, situé route de Burgille, alimente encore et toujours les débats. La mairie sera amenée à statuer sur son cas début 2027, là où d’ores et déjà l’association environnementale La Fauvanelle s’y oppose.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2026/12/30/projet-d-implantation-d-un-parc-photovoltaique-route-de-burgille-il-est-urgent-de-le-stopper-le-projet-s-insurge-l-association-la-fauvanelle",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.732,
+      "lng": 6.214,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ba5a7987f41b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Marliens. La cour de l’école est en cours de végétalisation",
+      "summary": "Pendant les congés scolaires des élèves du RPI (regroupement pédagogique intercommunal) Marliens - Varanges, la municipalité de Marliens a fait effectuer l’aménagement de la cour de l’école de la commune.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/education/2026/12/31/la-cour-de-l-ecole-est-en-cours-de-vegetalisation",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.358,
+      "lng": 5.021,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-26911fde4890",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "The Caviar Industry’s Criminal Underbelly",
+      "summary": "At first, nothing seemed amiss when researchers from Romania’s state environmental protection agency approved permits to catch endangered sturgeons in a bid to aid conservation studies last year. But the permits weren’t about pursuing scientific research at all. They were cover for a poaching ring hunting the world’s most exclusive delicacy: wild caviar. In ",
+      "source": "Inside Climate News (Amériques / Monde)",
+      "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar/",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 40.64,
+      "lng": -74.106,
+      "tags": [
+        "inside-climate",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2d9013abb3f6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister »",
+      "summary": "Nous avons atteint « des limites quasiment infranchissables », alerte le climatologue Christophe Cassou. Il dresse son bilan de 2026, une année marquée par la désinformation sur le climat, et l'absence de remise en cause d'un modèle économique « complètement fou ». En 2026, le chaos climatique a été plus visible que jamais en France. En hiver, le pays a d'ab",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Christophe-Cassou-climatologue-Nous-sommes-attaques-parce-que-notre-message-derange-mais",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.904,
+      "lng": 2.347,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-96e577dcd4e5",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-31",
+      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUlENm02cE1pME1oRnBBU09pdXBoZExSWlE0bEpQYlotUlBnR3JuLVhLc1J5TTJKZUdqY3ZGbGpvWVhQVDhTMEtRbGpQQmZCdnpMN1BaZ2FtY2lzTFRjQmFHemduQ21OTXB1Y0hOM0hPeWk4TzlubHdMRXk2dHd6MG9uMjZQR3FsblhkcGltN1ZiVUlxclAzbzRQVG43a0hiOTZ6YVlVRWxpUEtpVnJObjExblZVN2JoTDM3RGlzdzFSWDBXSmc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "lat": 48.868,
+      "lng": 2.362,
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-df3f68e5387e",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2026-12-31",
+      "title": "RN164 : la préfecture renforce la surveillance autour du chantier face aux opposants - ici.fr",
+      "summary": "RN164 : la préfecture renforce la surveillance autour du chantier face aux opposants ici.fr",
+      "source": "ici.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZy1GNDVISXlXbVJfZFBVY1V0OWY3TGZJLWFSSnh6SmJqbDJPcWgtaDJ1OGxtR2JvdWx3N29OWThnOE9zOTV2ZFZ1VFE1MVJHWS1TVXJWNERtZ3drM09fQlZUZ3Y3eGhpSHA4ajZ1MU9XQkQwZ3BNMUxzVWstSDFKLTItNEtiRzlWbW9BSnhiVWs3WEVkSkdDSEs4VG5SR05HTDczdU10TlJaSF9qX3QyUDJmeHBEbkRETy1MbWYzWmxyLTRRclZtTC0tbHZMcFJtSFI4NF9XZ2RlTjNETVE?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.539,
+      "lng": 1.828,
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
       ]
     },
     {
@@ -6195,6 +6468,30 @@
       ]
     },
     {
+      "id": "osint-3df941366c0d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "\"J'ai 65 ans, je n'ai jamais vu ça\" : à cause des sécheresses, ces éleveurs manquent de fourrage et vendent leurs vaches maigres",
+      "summary": "Après l'été caniculaire, les conséquences de la sécheresse sont encore bien visibles, notamment sur le bétail. Des éleveurs bovins s'inquiètent de voir leurs vaches toujours maigres, malgré les achats de fourrage. Le marché s'en trouve affecté.",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/vienne/poitiers/j-ai-65-ans-je-n-ai-jamais-vu-ca-a-cause-des-secheresses-ces-eleveurs-manquent-de-fourrage-et-vendent-leurs-vaches-maigres-3473465.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.785,
+      "lng": -0.519,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-3f8ce5338964",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -10323,6 +10620,30 @@
       ]
     },
     {
+      "id": "osint-630b8e10904b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-28",
+      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
+      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
+      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "La Réunion (DOM)",
+        "departement": "La Réunion (974)"
+      },
+      "lat": -21.1078,
+      "lng": 55.515,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-9333d28b9a68",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -10788,30 +11109,6 @@
       ]
     },
     {
-      "id": "osint-630b8e10904b",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-27",
-      "title": "La Réunion préserve la biodiversité - Fédération Française de la Randonnée Pédestre",
-      "summary": "La Réunion préserve la biodiversité Fédération Française de la Randonnée Pédestre",
-      "source": "Fédération Française de la Randonnée Pédestre (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTE1aFN3ZzRwR0lHbzIyZU51dEl1eE42NjhERGh1MU5qLUU5UEx2c1JJQ2ZGSFJvU18yM3RMbEl3N1k5ZWdYbFJyLTZmdEFnb201VUt5azNqQlVFeVlKeko0cDhNWTBVS1ZmT3pzMUFJb3M4OTVLVlBwd2pwUE9RNmxhN2FnUW1xTkZ0eA?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "La Réunion (DOM)",
-        "departement": "La Réunion (974)"
-      },
-      "lat": -21.1078,
-      "lng": 55.515,
-      "tags": [
-        "gnews-drom-com",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-32cd9b4970ca",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -11193,6 +11490,30 @@
         "gnews-fakenews-climat",
         "fakenews",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-71471dfeaf0b",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-27",
+      "title": "Forêt domaniale de Kaw - Office national des forêts",
+      "summary": "Forêt domaniale de Kaw Office national des forêts",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMERpa0c2dHlnLTlxZDVtaXhfbjNFeTQ2Q1MzM3YyMTVMRnpfanEtN2lFb3p5ZlpNM2FFNGVDTWp6cWd2Wm5pY1NoS2FHVTJCNlpuLXE4WnhzR1hiTVpfMnE1V0JLbnhCRTdzbGN6b3htRmFkSWRqQ25WelBhN2E3OWY0RkkxNWgwT1hqMTloaXFjZFUzMHNSbWdLU0VUUHl3U210UmRvM1JoRDR5bGhac3NRazZ5X21wTGc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "lat": 48.756,
+      "lng": 2.422,
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
       ]
     },
     {
@@ -12750,6 +13071,30 @@
       ]
     },
     {
+      "id": "osint-b6649fde3a1a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-24",
+      "title": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes - Ouest-France",
+      "summary": "Maisons fissurées par la sécheresse en Ille-et-Vilaine : l’état de catastrophe naturelle reconnu pour 25 communes Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNUTZDRGZCZFpUSFB5X3otb09LVDNYbkYxbVNUZFRsMWtIU2RHM2RscThGWTBtWVJldFdDNUlCUkFPak1PTF9kNVZmWGg0MHFoT3I2WHFoMVJZbEpmbHdabVVjekFaVjA3V0FJSTlRQWRLRFdYenNrTkVYYnJ6dzh1UEJReTZOTlhaMzV6dzd1blYtZU9EeEpSS2tJQUJ3UDJ3M0NHcGVNVU9lSEdfNm0yMDllb2lXS2NFY3NvdUR4MjlJN0MyR0dlU3pJeWtRYXd5RTdXZDkzU09WM3pnRnQ0QjUwNTgwMGlONG4xWUVfRkh3Q0dLNWw4WHBLY0lRNUx2R2lYb3dUYmdtSjl4YTNjTkxoVTQ5b0pyT0p2Rg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Ille-et-Vilaine (35)"
+      },
+      "lat": 48.1384,
+      "lng": -1.6165,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-21d2b25fc0f9",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -13514,6 +13859,39 @@
       },
       "lat": 46.523,
       "lng": 1.838,
+      "tags": [
+        "gnews-ops-penal-env",
+        "activisme",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-c93135a27e5c",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "faune",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2026-12-23",
+      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - France 24",
+      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus France 24",
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTXZjQm9QX0tMTGozaXRXNl9ReFRobGpDNHNEakl4WXY1X1hWT1JHV1R4Z0l6VDRTYnVYRjFyeERXRUhmY0VRYWVBZWUzTEg2d0RqM3Z2ZWo5US03cnVrWFFUX3hQS1RkeFJnWFBHZzk2cThMVklhS1FoWm1EczNkX0xKY0NtLUctdE1Hak11OXlYRDJSbWdKVVJoZHNULVVTcUxWSkFmLXBzN3piSDNjTmM4Tk9HNW1mWk9QTm5hOGljalkyWHB0NmYxZG02NldCRk1DRmthMXBZVjlmWm9wZG1fOG1qQQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.607,
+      "lng": 1.898,
       "tags": [
         "gnews-ops-penal-env",
         "activisme",
