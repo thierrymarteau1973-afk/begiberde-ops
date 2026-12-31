@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T18:39:12Z",
+  "generated_at": "2026-12-31T19:39:01Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -119,47 +119,6 @@
         "faune"
       ],
       "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-b929be4bf293",
-      "category": "activisme",
-      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
-      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
-      "lat": 46.563,
-      "lng": 1.958,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "zad",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -365,6 +324,47 @@
         "faune"
       ],
       "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b929be4bf293",
+      "category": "activisme",
+      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
+      "lat": 46.563,
+      "lng": 1.958,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -1564,59 +1564,18 @@
       }
     },
     {
-      "id": "osint-377c2bed27ce",
+      "id": "osint-5f854d94fd97",
       "category": "activisme",
-      "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
-      "title_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
-      "summary": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
-      "summary_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
+      "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
+      "title_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
+      "summary": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace France 24",
+      "summary_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace France 24",
       "lang": "fr",
       "date": "2026-12-19",
-      "source": "Yahoo Actualités (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFRbXJVdWdCLXM3Yk44ZHJqRmdCTDJkXzliS3hmOVlSZXdsQWR6YWd6TV9hZGdRSTFQQzlMeldsSEo1Z2pFd1NUU3VCbmJfc1c1Z0FZV1pKQjhYdTBmUEhSSlh0QU9UYVJ2TjdGVENkMmtDTTIzaVRubGZGTE5pRy0xMDNneElnQXdMVkpTa2p1RGpkUnc?oc=5",
-      "lat": 46.627,
-      "lng": 1.988,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-b2e4c39088ae",
-      "category": "activisme",
-      "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
-      "title_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
-      "summary": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
-      "summary_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSWhydzRRZkdhX3c3Y1A5YkhJODZqY3kwTTJGSjhqZkxpY056VEVJcnYwNWZLa09ydEVwSUEzS1dhdHVMTjZLOUNQaWc5ckVNWml6Vzd0VTdzN1ctNGVESklfQXc0TVJ1SnhSRmp4SVo4eHlMV0hKUU9FUTRmQ09kNUxuZzFwWjh5SFBqZmRDMzRKbkkyc28wdHE3UUw1akRWb1E4aWs2bE9senJVNVhjTG5DYmp6Qk5ySjJtYlpjbVFaZVR0R0pCNHh5TlJjMUVDSjdBOE5hVjQxM1VwMGRfbFhOYmhOVkVfUnFfZ1RLYTJRZEkxUFdZS3l6N0xlYXIzZVFkRlk5a2Y3bVJSWkpJYjFQSmhOck1QTnhSVlczT3VrMlU0YTMtbnNzYUIwUGdaV3RESQ?oc=5",
-      "lat": 46.655,
-      "lng": 1.938,
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMDNjOUJmS1prRTVnanlhTzdoVllfN3k0NTdYXzJjUVZKMDR1MEZLQ2VIZG0ydUptbnFsQkRnX1hLNndYZUNqb0l1S1d0N3BxNVdQWVZJd2h0LXFucHVhZ0tDaVI3Z3c4TEpWcGZTbHpiRm1aYUI0X0ZQRXYweFlQcmhPaGNsS2JIQ0paOVU0cnN4SHg0NUlWU0lPbXR1R20zMXRmWDZKSU95aHFyM0tpWHozc3hZYVA2YlNpMnZJaVdxZ2RBa0VyRTlySkVCTXA1bFdXSy1PMDlvN3hkR0E?oc=5",
+      "lat": 46.567,
+      "lng": 1.808,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1663,6 +1622,47 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b2e4c39088ae",
+      "category": "activisme",
+      "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
+      "title_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
+      "summary": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
+      "summary_fr": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxPSWhydzRRZkdhX3c3Y1A5YkhJODZqY3kwTTJGSjhqZkxpY056VEVJcnYwNWZLa09ydEVwSUEzS1dhdHVMTjZLOUNQaWc5ckVNWml6Vzd0VTdzN1ctNGVESklfQXc0TVJ1SnhSRmp4SVo4eHlMV0hKUU9FUTRmQ09kNUxuZzFwWjh5SFBqZmRDMzRKbkkyc28wdHE3UUw1akRWb1E4aWs2bE9senJVNVhjTG5DYmp6Qk5ySjJtYlpjbVFaZVR0R0pCNHh5TlJjMUVDSjdBOE5hVjQxM1VwMGRfbFhOYmhOVkVfUnFfZ1RLYTJRZEkxUFdZS3l6N0xlYXIzZVFkRlk5a2Y3bVJSWkpJYjFQSmhOck1QTnhSVlczT3VrMlU0YTMtbnNzYUIwUGdaV3RESQ?oc=5",
+      "lat": 46.655,
+      "lng": 1.938,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
