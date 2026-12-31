@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T10:44:27Z",
+  "generated_at": "2026-12-31T11:40:39Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -47,37 +47,37 @@
       }
     },
     {
-      "id": "osint-b929be4bf293",
+      "id": "osint-f9efd1ace07c",
       "category": "activisme",
-      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
-      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
-      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "title": "Canicule de l'été 2026 : la commune de Beaumont-de-Lomagne va déposer une demande de reconnaissance en état de catastrophe naturelle - Head Topics",
+      "title_fr": "Canicule de l'été 2026 : la commune de Beaumont-de-Lomagne va déposer une demande de reconnaissance en état de catastrophe naturelle - Head Topics",
+      "summary": "Canicule de l'été 2026 : la commune de Beaumont-de-Lomagne va déposer une demande de reconnaissance en état de catastrophe naturelle Head Topics",
+      "summary_fr": "Canicule de l'été 2026 : la commune de Beaumont-de-Lomagne va déposer une demande de reconnaissance en état de catastrophe naturelle Head Topics",
       "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
-      "lat": 46.563,
-      "lng": 1.958,
+      "date": "2026-12-31",
+      "source": "Head Topics (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTGJPOFRrenFtR1RTem9nRGppUktkNHByd0RGY2s5aXFaUlVlOE1ab21PNEFBNmp3bjhYTlR0anN1N09QT3ZJZmlFcUlXaGJJblE2VzJjeWtOUUtvQS12WXlXUW5uZC1ycUpjUERHejBCdTVqUXNITmNGdUpvWUU3YmpEdmpKaHRTRWJUMm5WTldWSXVXemx6N0R0YWc?oc=5",
+      "lat": 46.607,
+      "lng": 1.943,
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "",
         "departement": ""
       },
-      "domain": "ecosystemes",
+      "domain": "faune",
       "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "gnews-pqr-ouest-sud",
+        "gnews-ops-penal-env",
         "activisme",
-        "ecosystemes"
+        "faune"
       ],
-      "tactical_type": "zad",
+      "tactical_type": "action_directe",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -283,6 +283,47 @@
         "faune"
       ],
       "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-b929be4bf293",
+      "category": "activisme",
+      "title": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "title_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? - ladepeche.fr",
+      "summary": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "summary_fr": "EN IMAGES. Sécheresse, ZAD, élections... En 2026, quels événements ont marqué l'Albret ? ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQUpsU05HaGNKY2lTUXUzT0ZuUmpNN1dtOHFSUGVSSmliNllSTlNjSzNFMGdaLVN6UnZuTkNVUHZyRERBQkNGYTZoM0ZYVEJiNHhCRlhnWVkxMXQ2Y2xVVUJwWUtaSFVtY285ZVJjVEdWN2N0RW93Z3JoT1FSQndYOFZqUDFuYVlzc01jNU9QOWhicXUyTEhIQ09UNWUwYTdHZTNDRW9HaGRWemlIckxqMVZFZXdVTV9EN1BYTEhNWWdPcHluZEJra3ljd3N1MURzcmVIVHB0MDV1YU5LMTJDUXF2Uzc?oc=5",
+      "lat": 46.563,
+      "lng": 1.958,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "zad",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -867,18 +908,18 @@
       }
     },
     {
-      "id": "osint-c93135a27e5c",
+      "id": "osint-8024d8443aa7",
       "category": "activisme",
-      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - France 24",
-      "title_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - France 24",
-      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus France 24",
-      "summary_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus France 24",
+      "title": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - La Gazette France",
+      "title_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus - La Gazette France",
+      "summary": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus La Gazette France",
+      "summary_fr": "Les dépôts sauvages de déchets, un fléau qui \"irrite\" toujours plus les élus La Gazette France",
       "lang": "fr",
       "date": "2026-12-23",
-      "source": "France 24 (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTXZjQm9QX0tMTGozaXRXNl9ReFRobGpDNHNEakl4WXY1X1hWT1JHV1R4Z0l6VDRTYnVYRjFyeERXRUhmY0VRYWVBZWUzTEg2d0RqM3Z2ZWo5US03cnVrWFFUX3hQS1RkeFJnWFBHZzk2cThMVklhS1FoWm1EczNkX0xKY0NtLUctdE1Hak11OXlYRDJSbWdKVVJoZHNULVVTcUxWSkFmLXBzN3piSDNjTmM4Tk9HNW1mWk9QTm5hOGljalkyWHB0NmYxZG02NldCRk1DRmthMXBZVjlmWm9wZG1fOG1qQQ?oc=5",
-      "lat": 46.607,
-      "lng": 1.898,
+      "source": "La Gazette France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPM2FhWDBULVRIR3Fwb1hSOVVlTXkzYmdMbFdOWllaVE1wb19hU3pBZWp5cjFhMkdsYk9TWnV3VjkyY1pyTGVRTGhrYUU2WUNiTWQtRllyclc1Z1NuRUNSQW43YVFxR2M5b0drSmV4aFE5X1praWRPbm1XNlN3ZTRFb0VDeG53dzNqZ0RVTm9oMEZ0MWpGY3JqZ3FvcXFKMFhMR0JDX1N6cjFqLUNzNzhQOTRB?oc=5",
+      "lat": 46.523,
+      "lng": 1.838,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1125,6 +1166,47 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcmNfWXdhRzZHU2lXMWRoWm85c25WN0tXT2pkTGI2dkJpOXBuTnhuVVdQN05PMXlmSXl2c0tITm8xRzhVRko4dzJZQXZpSG5lSlladUNVeWd4MEZzOWkwYzd6S0ljZjhJeDZObnZxbHRNZG84OEVFczFwTHZWOEhsUXRkSVR2Mk5rMXdqalFQekJaQk5jS2llMzkyRzA0V3FhUlVlVzZELWhPdXlJYms2a2ljZkNjek9GYlE2a1FJVV96UFdlTmlTQlVCRnh0TGZZTm8wam0zQjlYb1l0UVE?oc=5",
       "lat": 46.655,
       "lng": 1.798,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-a927ec9ce37f",
+      "category": "activisme",
+      "title": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
+      "title_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
+      "summary": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
+      "summary_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVmtmc3Q5a2J2cmkxcDJRNl9GaWxUWHhNZzllSDhNZS11MDNGS1lHalpPbVJqbHkwQzVlR29LSnJVbmo0bXIyQU5BeDdJak5yM09ZVlBLTnJWVXljS08yMkctMThaTF82b2JtNlBYeFl4VXBsVVJ5U3NGek1VOGwtVU00OVRVdE0tX1hrRlBfNFBYSmtqbGxpQmxCdjduNE5hdnoxaEc3cmhJamVfS3UwM2h0SHdhcnFoVVBnQlpYVUZyLXZn?oc=5",
+      "lat": 46.523,
+      "lng": 1.883,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1605,47 +1687,6 @@
       }
     },
     {
-      "id": "osint-a927ec9ce37f",
-      "category": "activisme",
-      "title": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
-      "title_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace - Le HuffPost",
-      "summary": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
-      "summary_fr": "Un important incendie s’est déclaré sur une usine Safran classée Seveso en Alsace Le HuffPost",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "Le HuffPost (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVmtmc3Q5a2J2cmkxcDJRNl9GaWxUWHhNZzllSDhNZS11MDNGS1lHalpPbVJqbHkwQzVlR29LSnJVbmo0bXIyQU5BeDdJak5yM09ZVlBLTnJWVXljS08yMkctMThaTF82b2JtNlBYeFl4VXBsVVJ5U3NGek1VOGwtVU00OVRVdE0tX1hrRlBfNFBYSmtqbGxpQmxCdjduNE5hdnoxaEc3cmhJamVfS3UwM2h0SHdhcnFoVVBnQlpYVUZyLXZn?oc=5",
-      "lat": 46.523,
-      "lng": 1.883,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
       "id": "osint-458bda926033",
       "category": "activisme",
       "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - franceinfo",
@@ -1880,6 +1921,47 @@
         "gnews-ops-penal-env",
         "activisme",
         "faune"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-ca77162aa648",
+      "category": "activisme",
+      "title": "Des agriculteurs annoncent un acte de blocage de la RD973 près de Marcey-les-Grèves ce jeudi 17 décembre 2026 - Ouest-France",
+      "title_fr": "Des agriculteurs annoncent un acte de blocage de la RD973 près de Marcey-les-Grèves ce jeudi 17 décembre 2026 - Ouest-France",
+      "summary": "Des agriculteurs annoncent un acte de blocage de la RD973 près de Marcey-les-Grèves ce jeudi 17 décembre 2026 Ouest-France",
+      "summary_fr": "Des agriculteurs annoncent un acte de blocage de la RD973 près de Marcey-les-Grèves ce jeudi 17 décembre 2026 Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-16",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxNN1dyVTBrbTB0dW9vSnJ0dGhaZkE2TFZBZWR5eFhCeVpFNWR2OWFENllmakhUazM0LVpGOUU4dzNEbm01aWZfeEw3VU53d1FYS0daLThNRGx1d09WSGdtWlJLRjFTc1pzRHEybmdwVDBXVnVZVVdUWDJta250cU5ENGlQbGNqUzhXRFVXZUF6ZHZhbVJpOTZnSDFIa2R1UmwzVm5qOTRYYTR0UWhvOW5hZFhZY2tkNXV5NVRCaW03TkVVMHU1Y0JZY24xUzdUdFlZdDVCa2I5TmpOZndLcHFxOWZ0aW12RVd2Ul9DMUxpS25iLTA5b0V6Q09IRkx0VmJFWlZDR0tEQWpVMW1KMkNwdzF5UzlUWWg2dmFVQ3NTd2oyRFRueE1pMk04TjVhaXhKMVE?oc=5",
+      "lat": 46.523,
+      "lng": 1.838,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-activisme",
+        "activisme",
+        "ecosystemes"
       ],
       "tactical_type": "action_directe",
       "modus_operandi": {
