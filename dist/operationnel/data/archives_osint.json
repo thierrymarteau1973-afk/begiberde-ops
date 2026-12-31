@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:06:28Z",
+  "generated_at": "2026-12-31T09:45:24Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -440,8 +440,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Au moins 37 morts en lien avec une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
-      "summary": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures qu’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
+      "title": "Au moins 37 morts liées à une vague de chaleur extrême dans le nord-ouest de l’Argentine ; jusqu’à 55 °C relevés",
+      "summary": "Dans la province de Jujuy, frontalière du Chili et de la Bolivie, où le bilan humain est le plus lourd, « on a atteint des températures que l’on n’avait vraiment jamais connues jusqu’ici », a déclaré le responsable de l’autorité sanitaire locale.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/international/article/2026/12/31/au-moins-37-morts-en-lien-avec-une-vague-de-chaleur-extreme-dans-le-nord-ouest-de-l-argentine-jusqu-a-55-c-releves_6826681_3210.html",
       "geo": {
@@ -1017,7 +1017,7 @@
       "domain": "faune",
       "date": "2026-12-31",
       "title": "Nouvel an : pourquoi les feux d’artifice épuisent les oiseaux",
-      "summary": "Affreux d’artifice. De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureusement, des solutions existent.",
+      "summary": "De nombreux feux d’artifice figurent au programme des festivités du nouvel an partout en France et dans le monde. Pourtant, des études scientifiques soulignent leur impact destructeur sur la faune, en particulier sur les oiseaux. Heureusement, des solutions existent.",
       "source": "Vert — Média Écologie",
       "url": "https://vert.eco/biodiversite/nouvel-an-pourquoi-les-feux-dartifice-epuisent-les-oiseaux/",
       "geo": {
@@ -1112,18 +1112,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Météo. Tempête Eric : six départements placés en vigilance orange pour la première journée de l'année 2027",
-      "summary": "A partir de vendredi matin, la vigilance orange concernera le Finistère, les Côtes-d'Armor et la Manche pour le vent, tandis que la Gironde, la Dordogne et la Corrèze sont en vigilance pluie-inondation.",
+      "title": "Intempéries. Tempête Eric : une « bombe météo », une cinquantaine de départements dont le Jura en alerte orange",
+      "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Corrèze (19)"
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
       },
-      "lat": 45.3786,
-      "lng": 1.8875,
+      "lat": 46.7506,
+      "lng": 5.7085,
       "tags": [
         "leprogres-env",
         "atteintes",
@@ -1328,7 +1328,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Tempête Eric : six départements placés en vigilance orange et des trains supprimés en Normandie et en Bretagne vendredi",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange et des trains supprimés en Normandie et en Bretagne vendredi",
       "summary": "Une dépression est attendue à partir du 1er janvier par Météo France, qui anticipe de fortes rafales de vent sur une large partie du territoire métropolitain, et de grandes quantités de neige en altitude. Le trafic des TER sera aussi perturbé.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-vent-pluie-et-neige-au-menu-du-reveillon-20261230_QC7BSFLAJ5HLVASDFJDBNIUFNA/",
@@ -1401,7 +1401,7 @@
       "domain": "ecosystemes",
       "date": "2026-12-31",
       "title": "Ain. Tempête Eric : des rafales de vent jusqu’à 90 km/h attendues le jour de l’An",
-      "summary": "La nouvelle année va débuter sous un temps agité dans l’Ain. Rafales de vente, pluies et quelques chutes de neige sont attendues dès le soir du réveillon et tout au long du week-end.",
+      "summary": "La nouvelle année va débuter sous un temps agité dans l’Ain. Rafales de vent, pluies et quelques chutes de neige sont attendues dès le soir du réveillon et tout au long du week-end.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-des-rafales-de-vent-jusqu-a-90-km-h-attendues-le-jour-de-l-an",
       "geo": {
@@ -1560,6 +1560,366 @@
         "mongabay",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-f4174b0595f5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "MÉTÉO. Rafales de vent à 100 km/h, alerte aux vagues dangereuses et plages fermées : la tempête Éric, attendue pour le Nouvel An, menace déjà le littoral aquitain",
+      "summary": "Alors que la tempête Éric doit frapper la France vendredi avec des rafales atteignant 130 km/h, la Gironde, les Landes et les Pyrénées-Atlantiques sont placées dès cette nuit en vigilance jaune pour vents violents, orages et vagues-submersion. Par précaution face à ce phénomène hivernal et au réveil redouté de la vague Belharra, plusieurs communes côtières c",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/meteo-plages-fermees-alerte-submersion-et-rafales-de-vent-a-100-km-h-comment-la-tempete-eric-attendue-pour-le-nouvel-an-menace-deja-le-littoral-aquitain-3473543.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.814,
+      "lng": -0.573,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a009473eb51c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Chute de 60 mètres, voiture en feu et massage cardiaque par un témoin : ce que l'on sait de l'accident mortel survenu dans les Cévennes",
+      "summary": "Ce mercredi 30 décembre 2026, sur la RD 986 à Val-d'Aigoual dans le Gard, un homme de 80 ans a été grièvement blessé après une chute de 60 mètres en contrebas de la route et l'incendie de son véhicule. Prise en charge par 17 sapeurs-pompiers et le Samu, la victime a été évacuée par hélicoptère vers le CHU Carémeau de Nîmes. L'octogénaire est décédé peu après",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/gard/ales/chute-de-60-metres-voiture-en-feu-et-massage-cardiaque-par-un-temoin-ce-que-l-on-sait-du-grave-accident-survenu-dans-les-cevennes-3473483.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Gard (30)"
+      },
+      "lat": 43.9906,
+      "lng": 4.207,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-43ecac7a49f0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "La tempête Eric, avec des vents de 110 km/h, va perturber la fin de l’année 2026 dans une grande partie de la France",
+      "summary": "Le vent pourrait atteindre 130 km/h localement entre la Bretagne et le Cotentin. De fortes précipitations sont également attendues, notamment en Nouvelle-Aquitaine, et des chutes de neige pourraient se produire à basse altitude dans le Nord et le Nord-Est.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-56-departements-places-en-vigilance-orange-vendredi-le-trafic-ferroviaire-fortement-perturbe_6826617_3245.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.856,
+      "lng": 2.277,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a4e0ffcaa890",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : cinquante-six départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
+      "summary": "Les premières rafales sont attendues pour vendredi « au lever du jour, sur l’ouest du pays », tandis que des pluies importantes devraient s’abattre sur le sud-ouest de la France vers la mi-journée, selon Météo-France.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2026/12/31/tempete-eric-cinquante-six-departements-places-en-vigilance-orange-vendredi-pour-vent-ou-pluie-inondation_6826948_3245.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9988,
+      "lng": 5.1615,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fe218900a384",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
+      "summary": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/haute-garonne-31/ne-pas-faire-partie-de-la-generation-qui-sait-quil-y-a-un-probleme-mais-qui-nagit-pas-face-au-manque-deau-la-haute-garonne-envisage-de-nouvelles-retenues-31-12-2026-LJ3UTBNDZREPJCDZTZSX4YYT7Y.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Haute-Garonne (31)"
+      },
+      "lat": 43.3434,
+      "lng": 1.179,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cd5759e5ca54",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
+      "summary": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/charente-maritime-17/decouvert-dans-la-seugne-ce-poisson-au-look-de-pokemon-affole-la-federation-de-peche-de-charente-maritime-31-12-2026-QB6R5HWJHJDGTAT7KZUPX3V4CE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente (16)"
+      },
+      "lat": 45.7,
+      "lng": 0.226,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d14eb1b0eb42",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Dans les salles de sport, la qualité de l’air n’est pas toujours bonne, mais des solutions existent",
+      "summary": "L’Agence de la transition écologique (Ademe) a mené deux études sur la qualité de l’air dans les salles de sport municipales. Elle en tire plusieurs constats et des voies d’amélioration.",
+      "source": "The Conversation FR — Environnement",
+      "url": "https://theconversation.com/dans-les-salles-de-sport-la-qualite-de-lair-nest-pas-toujours-bonne-mais-des-solutions-existent-295193",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.881,
+      "lng": 2.399,
+      "tags": [
+        "theconversation-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0670fea746d5",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.85,
+      "lng": 2.314,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dfb22dd69b11",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Vigilance orange, fortes pluies et trains à l'arrêt : comment la tempête Éric va perturber le premier week-end de l'année dans le Sud-Ouest",
+      "summary": "Placée en vigilance orange pluie-inondation dès ce 1er janvier en raison de la tempête hivernale \"Éric\", une large partie du Sud-Ouest s'apprête à affronter de fortes intempéries. Face aux fortes précipitations et aux rafales de vent annoncées, la SNCF suspend plusieurs lignes de trains tandis que plusieurs villes ferment leurs espaces publics.",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/vigilance-orange-pluies-durables-et-trains-a-l-arret-comment-la-tempete-eric-va-perturber-le-premier-week-end-de-l-annee-dans-le-sud-ouest-3473552.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9964,
+      "lng": 5.184,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-109e4807006c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Franche-Comté. Charniers découverts dans des gouffres du Doubs : vers un risque de pollution de la rivière ?",
+      "summary": "Dimanche 27 décembre, deux spéléologues, qui procédaient à une mission de reconnaissance, sont tombés fortuitement sur deux charniers à La Longeville (Pays-de-Montbenoît). Christophe Rognon, président du comité de spéléologie du Doubs, s’inquiète d’un risque de pollution de précieuses réserves d’eau souterraines, jusque très récemment insoupçonnées.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/c-est-l-horreur-c-est-catastrophique-deux-charniers-decouverts-dans-des-gouffres-du-doubs",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1648,
+      "lng": 6.3425,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-da83e36739fc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Intempéries. Tempête Eric : une « bombe météo », désormais une cinquantaine de départements en alerte orange",
+      "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9952,
+      "lng": 5.1645,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e7491319dd59",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Récap 2026. Environnement en images : l’extraordinaire... devient ordinaire, et pour le pire",
+      "summary": "Cette année, on manque de vocabulaire. Hors-norme, record : comment parler d’extraordinaire quand cela se répète aussi souvent ? La planète a souffert en 2026, année la plus chaude jamais enregistrée, tout comme ses habitants, touchés dans leur quotidien par les conséquences du dérèglement climatique. Logements inadaptés aux canicules, menacés par les feux, ",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2026/12/31/environnement-en-images-l-extraordinaire-devient-ordinaire-et-pour-le-pire-onpq",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.148,
+      "lng": 5.759,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8da8bd2a26dd",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Météo. Tempête Éric : la Côte-d'Or passe à son tour en vigilance orange, voici ce qui vous attend",
+      "summary": "Ce jeudi matin, à 10 heures, Météo France a placé une cinquantaine de départements en vigilance orange en raison du passage de la tempête Éric. La Côte-d'Or, où des vents violents sont attendus, est concernée.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/tempete-eric-la-cote-d-or-passe-a-son-tour-en-vigilance-orange-voici-ce-qui-vous-attend",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.4142,
+      "lng": 4.7765,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7b1778cb179a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Dozens feared dead after avalanche buries Kashmir village",
+      "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.442,
+      "lng": -0.113,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ba4bcbb1384a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-31",
+      "title": "Nigerian billionaire Dangote’s ambitious refinery plan in Kenya faces land rights test",
+      "summary": "LAMU, Kenya — Every November, the Lamu Cultural Festival celebrates Swahili culture and heritage on this island off Kenya’s northeastern coast. This time around, there’s one word that’s on everyone’s lips: “Dangote.” It refers to Aliko Dangote, Africa’s richest man. The Nigerian billionaire, who heads the Dangote Group — best known for its cement plants […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/nigerian-billionaire-dangotes-ambitious-refinery-plan-in-kenya-faces-land-rights-test/",
+      "geo": {
+        "continent": "Afrique",
+        "pays": "Kenya",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 0.097,
+      "lng": 38.014,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -3789,30 +4149,6 @@
       ]
     },
     {
-      "id": "osint-f4174b0595f5",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-30",
-      "title": "MÉTÉO. Plages fermées, alerte submersion et rafales de vent à 100 km/h : comment la tempête Éric, attendue pour le Nouvel An, menace déjà le littoral aquitain",
-      "summary": "Alors que la tempête Éric doit frapper la France vendredi avec des rafales atteignant 130 km/h, la Gironde, les Landes et les Pyrénées-Atlantiques sont placées dès cette nuit en vigilance jaune pour vents violents, orages et vagues-submersion. Par précaution face à ce phénomène hivernal et au réveil redouté de la vague Belharra, plusieurs communes côtières c",
-      "source": "France 3 — Nouvelle-Aquitaine",
-      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/meteo-plages-fermees-alerte-submersion-et-rafales-de-vent-a-100-km-h-comment-la-tempete-eric-attendue-pour-le-nouvel-an-menace-deja-le-littoral-aquitain-3473543.html",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "lat": 44.814,
-      "lng": -0.573,
-      "tags": [
-        "fr3-nouvelle-aquitaine",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-99b831f6d61c",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -3834,30 +4170,6 @@
         "fr3-centre-val-de-loire",
         "atteintes",
         "flore"
-      ]
-    },
-    {
-      "id": "osint-a009473eb51c",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-30",
-      "title": "Chute de 60 mètres, voiture en feu et massage cardiaque par un témoin : ce que l'on sait du grave accident survenu dans les Cévennes",
-      "summary": "Ce mercredi 30 décembre 2026, sur la RD 986 à Val-d'Aigoual dans le Gard, un homme de 80 ans a été grièvement blessé après une chute de 60 mètres en contrebas de la route et l'incendie de son véhicule. Prise en charge par 17 sapeurs-pompiers et le Samu, la victime a été évacuée par hélicoptère vers le CHU Carémeau de Nîmes.",
-      "source": "France 3 — Occitanie",
-      "url": "https://france3-regions.franceinfo.fr/occitanie/gard/ales/chute-de-60-metres-voiture-en-feu-et-massage-cardiaque-par-un-temoin-ce-que-l-on-sait-du-grave-accident-survenu-dans-les-cevennes-3473483.html",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Occitanie",
-        "departement": "Gard (30)"
-      },
-      "lat": 43.9906,
-      "lng": 4.207,
-      "tags": [
-        "fr3-occitanie",
-        "atteintes",
-        "ecosystemes"
       ]
     },
     {
@@ -5832,6 +6144,54 @@
         "ledauphine-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f6430d60f155",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Environnement. Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi",
+      "summary": "Un nouveau paquet législatif de l'Union européenne pourrait bientôt empêcher les riverains d'une exploitation agricole de connaître les produits épandus près de chez eux, révèle Le Canard Enchaîné.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2026/12/30/epandage-la-loi-europeenne-pourrait-empecher-de-savoir-quels-produits-sont-deverses-pres-de-chez-soi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.509,
+      "lng": 7.662,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cb34759f042a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-30",
+      "title": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos - La Voix du Nord",
+      "summary": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos La Voix du Nord",
+      "source": "La Voix du Nord (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2NMbk1qLVhCeXZTNzdwYWxndjBSZ2FUbWdzS1VmQ2VVWnJacVQ5ay1ndkJlMDJlSC1hcFpmR2UzdE9FNmt4bTZSTmVXVVo2LWE1OHRwOWkzZVFEaWR4d0k4ZG83N0tfMkpuR0ljV1FWZWRnY1k3R2VIalQyeHFna2Y2RDIyNXpXc1BBUDdaWElhVTcyZTU3cVB1cEltMzZaNnlhRDdndDNrSkhHc0RxUHdNbHpIdjVLXzFtb1cyWDZDSko4Wmk4RVNxN3dDeVR4?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 43.968,
+      "lng": 2.57,
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -8631,6 +8991,54 @@
         "ledauphine-env",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-209884645439",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-29",
+      "title": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
+      "summary": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
+      "source": "PetitBleu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMnlKZlVUcHk0VWdCYjA3c194UWdTQzMzLUk3WGFFUE5waG1xTFB3YW9RRUF2LTJKWmh5OVRVUnU4Y2pWNHUyZUtSRGhkakhwb3NFT2U0dHJFYU1ieF9RY3c4eVFkMW00SnZMS0FFNkFvS2lBSmJhZnBzMklpQXpQeEpnV1d3ZF9CUHhoTGFPd1VyYUM4RXladUg2VWdscVdNQnpRcHQzVk8xbjZBMUlvSUZmZGNDNXNNQWVCUUFIc0tsaF94XzV2VzIyNElmQ2I2Y0FMZjM0bWh1Z3dPOEh2YkpCTDZYZ0FtSDM1Q2hSR25nVGcxMjc4ampTU0c2RkVsd25hYlR2c1lFTXVURU1hYjN0N2M?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.639,
+      "lng": 1.823,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-55c64e08f5da",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-29",
+      "title": "C 24 mars Les œufs des oiseaux - LPO (Ligue pour la Protection des Oiseaux)",
+      "summary": "C 24 mars Les œufs des oiseaux LPO (Ligue pour la Protection des Oiseaux)",
+      "source": "LPO (Ligue pour la Protection des Oiseaux) (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLVpqUVlPNVpPUVdFM3lwWU1IQ2E3dDUzc3JFOHYxbHNEazJXSWRheXlablEtSUJ1MnVKWHlhdF9zWlAyM1NXMzFFM3RzVnpaWTR6cXRfU09NRW5yQXRHQVotNHVtNFhTX3BJcE9CR1VFMWx0eFNHRUZFb1R1ZzdqcjBYbzBCUTJFZ1pJNkFZMDJGVDNsano3VEFWRExMNHNEbnpYNGQyM0U0ZnNTSy1GX1cyUGhGRzdRLXFr?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente-Maritime (17)"
+      },
+      "lat": 45.938,
+      "lng": -0.985,
+      "tags": [
+        "lpo-fne-aspas",
+        "initiatives",
+        "faune"
       ]
     },
     {
@@ -15461,6 +15869,72 @@
       },
       "lat": 46.611,
       "lng": 1.833,
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6829768f244f",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2026-12-19",
+      "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées - franceinfo",
+      "summary": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées franceinfo",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOLV9xVUVRNDI4YzFDbmlST3lOc2RTbmF3enJLSFZYM25DbG02YmljbVJLSU9MVTk3cjBmaEt2MGdUUFdwWU1xOFBlNE5ZS0FlUVN1TFlIWnJ4czBQYnQ1ejhMTXlwUzhMRVkzY1VDMVNqaWhLamNCRFMxOFJXT01jUlRZQWRPa3JPcEViVi1uR3RHWmdQSzZyYU9xM05zZkJTR1hpVUVMUEtwM2N0em5QNmtwTnNkcTVvZnNxVE1nalNuVnM1MTV3d2N6bkVGZHBmRHhpYnI3SWZYWmd2bHMzUDh0OWVRS3o0OWcxWGJJNFVSMjVkY3kzdUdxbDFZRi00QjJnWExYak9hd3RoNEdoVWhuWlNiUHhtLW9fcGdjNVg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.6782,
+      "lng": 7.5255,
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-458bda926033",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2026-12-19",
+      "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - franceinfo",
+      "summary": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés franceinfo",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTnZEQkdqVXUzS3hxR3FPb2l4aUw4V3RWSUwyOThMVTlwUmNVbnBxc1hHQmtPMUxJRy01SHRRb2RqWVplMXBYNGpaWndVajdvbFNMSnBVUU1oVnRTWmtqbzNQN1U5dUdQcmNib09IQkN0cjRiMmpvNmxFT1QwSFJNRnBuZEc3ZWt6QWdVQlVLMkk1Qms3N3E2Ri1aS3pucGJkSTdzUmJSMFZOZUl3TEZhYV9rUmx2SE1kNzdVMVc4SGNhRHVWM1NIVEdia1llQmhIYTY1RVAyVHl2NTJraG5WZnJKbVNQYlQy?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.653,
+      "lng": 7.521,
       "tags": [
         "gnews-ops-industriel",
         "activisme",
