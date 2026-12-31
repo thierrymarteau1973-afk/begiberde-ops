@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:39:01Z",
+  "generated_at": "2026-12-31T20:31:22Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -4995,6 +4995,78 @@
       ]
     },
     {
+      "id": "osint-bfa0d6216624",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi - CNews",
+      "summary": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi CNews",
+      "source": "CNews (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1NnRHQySVQ4ZEQ2emZFYm9Ta0ZwSGUxcnVCVGk5U1pObXR0VkI1Q0t6OEY2T3ZneWRHdHFibXh2M05pZ1RFSXplVWNwOWQ3dktDN1laZkdwaWtVYlljUzhKQzRFbktCSWxZZVpkZ3JlOTB0WXRyYmFmWldLT2pvVE1aWkVlc055bVlveFF5M3ItTnAxQnFWT2tnM05hSDdSNTZXdlhlT3JLelFFSi1RcHRwWmJLRVZxSC1j?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0204,
+      "lng": 5.1615,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-953c22cbeca4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Environnement. Tempête Éric : l’Isère placé en vigilance orange neige-verglas et avalanches, ce vendredi - Le Dauphiné Libéré",
+      "summary": "Environnement. Tempête Éric : l’Isère placé en vigilance orange neige-verglas et avalanches, ce vendredi Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLXN0QmlfUTk5RzA5eW1nTndBRFhiM0VkdWZHbi1sUTcybEhpa0g2Sl9FejRiRTNJU19GMEtKdERiYzZBRkRrZmMxSGFBOVdCNW5fdGcwN1p5S1FLUjAtNVJ6Q0w4S2VsdnZaWC1nNVc1QWozSlZaYWthOUhaR2sxRXF0YjZYbFRpYjJKOG9ZamJLeGYxSUx3UV9JM3VFbGdoc3FYVkdVZTVVUEhkbGIyZmFhTXZiUjJUZTVSeVROelN5bWJWaHBPS0RReVNieTZBUlc2OQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2498,
+      "lng": 5.5925,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5d5123896bf8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Récap 2026. Environnement en images : l’extraordinaire... devient ordinaire, et pour le pire - Le Dauphiné Libéré",
+      "summary": "Récap 2026. Environnement en images : l’extraordinaire... devient ordinaire, et pour le pire Le Dauphiné Libéré",
+      "source": "Le Dauphiné Libéré (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUnB5U0k1MlJ0RDlQRXZxNTFfeGlWNnFkYVVFLUh1RDY5cHhxd2lxWXRCZVpfRlJOdlVUSW02V3dZNDdSVnRKTU5YV0VQTFZzRFFST3RIYjFWaGE4N3UyUGk3V2tGTXlQQ0VWcXU5WkE1SlZBUTNVcU1fbThkNVozNmFEaHo3cURudm9fclpIQTA0SXJMT1ZfNi0zV1dpZk1MVTJhdFRqVmJ0QkVIdWF3RjJ6QzdJUGVPaEFPWnFrY0xYb3c?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.176,
+      "lng": 5.644,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-71844db3f827",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -9192,6 +9264,30 @@
         "gnews-initiatives-fr",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-b07d769724ad",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise - ladepeche.fr",
+      "summary": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise ladepeche.fr",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONVdRR2FwV2huM2w1REN3SHFwSWRXekVfQTN5eUV5OXRlUTdLcFhIMzBZOGRrd1BmWmpSay1tVkhVZ0NZa2VaUUx5TEEtdlg0Z3ltQ3NhcnoyUXBHVHFRd3VvRHE5azkzd2Z3TGtob1BhYnFJejlhUVYyb3RYWmYzRTRWNm1ZWkVzUWl2Y3NkVWVyakVpU2wxQW5xQ0RzM25fRkNoNXNEVXgxWUhfUG9WRXQ3TE9FZXdFaXlrSmtrWnB2djU0VGZ2dXFfZnJkbFZGVGlaeHJjTUZVQmNVWndadjRuZGFDMEJjUVQzbEIwNnRIVl8wT1YzcVYtaU1odFo1dHo0Ry1WMTlnZDgyY1lBNGhSQ1VjRHZqMnBz?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.663,
+      "lng": 1.798,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
