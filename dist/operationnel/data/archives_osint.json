@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:59:13Z",
+  "generated_at": "2027-01-01T02:51:34Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -459,6 +459,54 @@
       ]
     },
     {
+      "id": "osint-4bdd3dad133c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.534,
+      "lng": -0.108,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-18506f5c5a13",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.119,
+      "lng": -59.976,
+      "tags": [
+        "mongabay",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-afa772ae5f29",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -572,30 +620,6 @@
       },
       "lat": 51.558,
       "lng": -0.128,
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-4bdd3dad133c",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-31",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 51.534,
-      "lng": -0.108,
       "tags": [
         "bbc-sci-env",
         "atteintes",
@@ -9986,6 +10010,30 @@
       "tags": [
         "actu-environnement",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a3d2fc34fddf",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année - Outre-mer La 1ère",
+      "summary": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année Outre-mer La 1ère",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNUxFazZFQnhiejBWREVnRnU5TF9mUzUwMlVjU3lPMFlCdy0tRDVMV21LWXR0bVlZaWZKX0I0T1BNbG1VOHRiT0ZvWU1IeTY5OFd0ZTBmQ01uanJkeGZFMjM3aTdtRGVIcEhlWjVhY09uR1NEQ0JkMFVtOVE3WVZwM1ZzNU91dzRxVU41a1paNFpKNGl3dUVyaW9DUjlCcDdjNVA1OHFsN0N3SzEwbUVOQ3c2NFRFM0NMYkpPZjMwa0tueGQ0LTlLemtWaGdZVFRPZHFFeWQydTViWlJVM3ROb1diUjJaZUd2MmMyRTJ3?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "lat": -12.8054,
+      "lng": 45.175,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
         "ecosystemes"
       ]
     },

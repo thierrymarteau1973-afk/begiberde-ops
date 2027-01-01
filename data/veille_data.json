@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:59:13Z",
+  "generated_at": "2027-01-01T02:51:34Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -517,6 +517,38 @@
       ]
     },
     {
+      "id": "osint-4bdd3dad133c",
+      "category": "atteintes",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "title_fr": "California's Rose Parade postponed for first time ever over relentless storm",
+      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "summary_fr": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "lat": 51.534,
+      "lng": -0.108,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-f025fb2dd89b",
       "category": "atteintes",
       "title": "At least 60 dead after avalanche buries Kashmir village",
@@ -546,6 +578,38 @@
         "bbc-sci-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-18506f5c5a13",
+      "category": "initiatives",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "title_fr": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "summary": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
+      "summary_fr": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land because erosion had been carrying the soil away,” Attoumane told Mongabay in a voice message. “Now I have an […]",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees/",
+      "lat": -3.119,
+      "lng": -59.976,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "initiatives",
+        "flore"
       ]
     },
     {
@@ -1568,6 +1632,198 @@
       },
       "tags": [
         "theconversation-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e9f9a2133ee1",
+      "category": "initiatives",
+      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
+      "lat": 16.2404,
+      "lng": -61.571,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f660d0fd5b7a",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
+      "lat": 48.79,
+      "lng": 2.289,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9d61ebd6ebf9",
+      "category": "initiatives",
+      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
+      "lat": 48.834,
+      "lng": 2.474,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5684b5d7292e",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
+      "lat": 48.89,
+      "lng": 2.354,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-477bf6117b63",
+      "category": "initiatives",
+      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
+      "lat": 48.91,
+      "lng": 2.414,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0670fea746d5",
+      "category": "initiatives",
+      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
+      "lat": 48.85,
+      "lng": 2.314,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
         "initiatives",
         "ecosystemes"
       ]
@@ -3877,38 +4133,6 @@
       ]
     },
     {
-      "id": "osint-4bdd3dad133c",
-      "category": "atteintes",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "title_fr": "California's Rose Parade postponed for first time ever over relentless storm",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "summary_fr": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "lang": "en",
-      "date": "2026-12-31",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "lat": 51.534,
-      "lng": -0.108,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-7b1778cb179a",
       "category": "atteintes",
       "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
@@ -4369,38 +4593,6 @@
       "url": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
       "lat": -3.151,
       "lng": -60.016,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-25d32d9024fd",
-      "category": "atteintes",
-      "title": "The year in insects: New species described and emerging conservation challenges",
-      "title_fr": "The year in insects: New species described and emerging conservation challenges",
-      "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
-      "summary_fr": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
-      "lang": "en",
-      "date": "2026-12-31",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
-      "lat": -3.075,
-      "lng": -59.951,
       "geo": {
         "continent": "Amérique du Sud",
         "pays": "Brésil",
@@ -5125,195 +5317,35 @@
       ]
     },
     {
-      "id": "osint-e9f9a2133ee1",
-      "category": "initiatives",
-      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "lang": "fr",
+      "id": "osint-25d32d9024fd",
+      "category": "atteintes",
+      "title": "The year in insects: New species described and emerging conservation challenges",
+      "title_fr": "The year in insects: New species described and emerging conservation challenges",
+      "summary": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+      "summary_fr": "Mongabay reported on the global ecological and cultural importance of insects in 2026. New-to-science species were described while scientists emphasized the need for more research. 80% of all insects are tropical but rarely studied: Why are they so ignored? Roughly 80% of the world’s insects (between 13 million and 40 million species) live in the […]",
+      "lang": "en",
       "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
-      "lat": 16.2404,
-      "lng": -61.571,
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+      "lat": -3.075,
+      "lng": -59.951,
       "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guadeloupe (DOM)",
-        "departement": "Guadeloupe (971)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f660d0fd5b7a",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
-      "lat": 48.79,
-      "lng": 2.289,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9d61ebd6ebf9",
-      "category": "initiatives",
-      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
-      "lat": 48.834,
-      "lng": 2.474,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5684b5d7292e",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
-      "lat": 48.89,
-      "lng": 2.354,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-477bf6117b63",
-      "category": "initiatives",
-      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
-      "lat": 48.91,
-      "lng": 2.414,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
       },
       "domain": "faune",
-      "severity": "positif",
+      "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
         "grade": "B",
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "actu-environnement",
-        "initiatives",
+        "mongabay",
+        "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-0670fea746d5",
-      "category": "initiatives",
-      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
-      "lat": 48.85,
-      "lng": 2.314,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
       ]
     },
     {
@@ -7653,18 +7685,18 @@
       ]
     },
     {
-      "id": "osint-9e73c918892c",
+      "id": "osint-32caf4acca36",
       "category": "initiatives",
-      "title": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
-      "title_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
-      "summary": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
-      "summary_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
+      "title": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
+      "title_fr": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
+      "summary": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
+      "summary_fr": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Actu-Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1JCc3ZsY2JqUVF0THZVTWxoY25uQVFsalBHRGhoZ0xyVUM3QjUxVUNSczEwT2dSYWlDUEJjQ3FIRkpTQml5NlBUS2VtaHFPbTFjLWlEQWljaVdZWERaLXNoNzJVZlczRlY0RWlqNVlhbTJDTWlQNGlzQjRsc21EQmtLemQ4WjRTNkxoSzlYMTQ?oc=5",
-      "lat": 48.902,
-      "lng": 2.404,
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/rep-emballages-contrats-performance-collectivites-48971.php4#xtor=RSS-6",
+      "lat": 48.898,
+      "lng": 2.354,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -7685,18 +7717,50 @@
       ]
     },
     {
-      "id": "osint-523361e6ec4d",
+      "id": "osint-b22709ea12fc",
       "category": "initiatives",
-      "title": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
-      "title_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
-      "summary": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
-      "summary_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
+      "title": "Le chiffre du jour : 136 milliards de dollars",
+      "title_fr": "Le chiffre du jour : 136 milliards de dollars",
+      "summary": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
+      "summary_fr": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Actu-Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOENVVkN0UWdncFk5N3BmUEdkeG5lREtJVkxLS3F6MGNWSmVpUGc5bnNfNUdubm9FbEkzU1Zqa0VlVk1ONGpmcDM2T0YzUUFhYS1odHRZWjJMS3dNTFhUMlVyM3MtU180RHk2RzU2R05DWW9tN2VTQ1d5VkxlX0paYmFHMVUwMkxCdzRoVGtnQ0ZVQXpKWGxNOUFfeFl4RFota2FXbEkzS1RfR2ZFcFNYRV9XbnB6QQ?oc=5",
-      "lat": 48.778,
-      "lng": 2.294,
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
+      "lat": 39.843,
+      "lng": -98.255,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-acd76d149bcc",
+      "category": "initiatives",
+      "title": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
+      "title_fr": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
+      "summary": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
+      "summary_fr": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
+      "lat": 48.838,
+      "lng": 2.349,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -8224,6 +8288,38 @@
       },
       "tags": [
         "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a3d2fc34fddf",
+      "category": "atteintes",
+      "title": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année - Outre-mer La 1ère",
+      "title_fr": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année - Outre-mer La 1ère",
+      "summary": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année Outre-mer La 1ère",
+      "summary_fr": "\"Les gens se bagarrent dans les magasins\": les bouteilles d'eau, une denrée rare à Mayotte en cette fin d'année Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNUxFazZFQnhiejBWREVnRnU5TF9mUzUwMlVjU3lPMFlCdy0tRDVMV21LWXR0bVlZaWZKX0I0T1BNbG1VOHRiT0ZvWU1IeTY5OFd0ZTBmQ01uanJkeGZFMjM3aTdtRGVIcEhlWjVhY09uR1NEQ0JkMFVtOVE3WVZwM1ZzNU91dzRxVU41a1paNFpKNGl3dUVyaW9DUjlCcDdjNVA1OHFsN0N3SzEwbUVOQ3c2NFRFM0NMYkpPZjMwa0tueGQ0LTlLemtWaGdZVFRPZHFFeWQydTViWlJVM3ROb1diUjJaZUd2MmMyRTJ3?oc=5",
+      "lat": -12.8054,
+      "lng": 45.175,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
         "atteintes",
         "ecosystemes"
       ]
@@ -8869,18 +8965,18 @@
       ]
     },
     {
-      "id": "osint-32caf4acca36",
+      "id": "osint-9e73c918892c",
       "category": "initiatives",
-      "title": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
-      "title_fr": "Emballages ménagers : les contrats de performance entre éco-organismes et collectivités voient le jour",
-      "summary": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
-      "summary_fr": "C'est une version allégée de la réforme abandonnée en septembre qui voit le jour. Un arrêté du 15 décembre, publié au Journal officiel du 30 décembre, inscrit dans le cahier des charges de la filière à responsabilité élargie des producteurs (REP) ...",
+      "title": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
+      "title_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
+      "summary": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
+      "summary_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/rep-emballages-contrats-performance-collectivites-48971.php4#xtor=RSS-6",
-      "lat": 48.898,
-      "lng": 2.354,
+      "source": "Actu-Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1JCc3ZsY2JqUVF0THZVTWxoY25uQVFsalBHRGhoZ0xyVUM3QjUxVUNSczEwT2dSYWlDUEJjQ3FIRkpTQml5NlBUS2VtaHFPbTFjLWlEQWljaVdZWERaLXNoNzJVZlczRlY0RWlqNVlhbTJDTWlQNGlzQjRsc21EQmtLemQ4WjRTNkxoSzlYMTQ?oc=5",
+      "lat": 48.902,
+      "lng": 2.404,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -8901,50 +8997,18 @@
       ]
     },
     {
-      "id": "osint-b22709ea12fc",
+      "id": "osint-523361e6ec4d",
       "category": "initiatives",
-      "title": "Le chiffre du jour : 136 milliards de dollars",
-      "title_fr": "Le chiffre du jour : 136 milliards de dollars",
-      "summary": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
-      "summary_fr": "C'est le coût cumulé des dix catastrophes climatiques les plus chères de 2026, selon le rapport « Counting the Cost 2026 » de l'ONG Christian Aid publié le 29 décembre. Les orages violents aux États-Unis arrivent en tête (54,4 milliards), devant l...",
+      "title": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
+      "title_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
+      "summary": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
+      "summary_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dit-aujourdhui/1858.html#xtor=RSS-6",
-      "lat": 39.843,
-      "lng": -98.255,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-acd76d149bcc",
-      "category": "initiatives",
-      "title": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
-      "title_fr": "L'Ademe mobilise deux dispositifs pour protéger et adapter les forêts françaises",
-      "summary": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
-      "summary_fr": "Lutter contre le nématode du pin et préparer les forêts au climat de demain : c'est l'objet de deux dispositifs confiés à l'Ademe, que le ministère de la Transition écologique a présentés le 29 décembre. Le premier est un volet « séchage » de l'a...",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/ademe-appels-nematode-pin-adaptation-forets-48970.php4#xtor=RSS-6",
-      "lat": 48.838,
-      "lng": 2.349,
+      "source": "Actu-Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOENVVkN0UWdncFk5N3BmUEdkeG5lREtJVkxLS3F6MGNWSmVpUGc5bnNfNUdubm9FbEkzU1Zqa0VlVk1ONGpmcDM2T0YzUUFhYS1odHRZWjJMS3dNTFhUMlVyM3MtU180RHk2RzU2R05DWW9tN2VTQ1d5VkxlX0paYmFHMVUwMkxCdzRoVGtnQ0ZVQXpKWGxNOUFfeFl4RFota2FXbEkzS1RfR2ZFcFNYRV9XbnB6QQ?oc=5",
+      "lat": 48.778,
+      "lng": 2.294,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15909,21 +15973,21 @@
       ]
     },
     {
-      "id": "osint-e42ec0d9780c",
+      "id": "osint-f8539026a1cd",
       "category": "atteintes",
-      "title": "Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phénomène El Niño fait des centaines de morts",
-      "title_fr": "Inondations au Paraguay, coulées de boues au Pérou et chaleur extrême en Bolivie : le phénomène El Niño fait des centaines de morts",
-      "summary": "Ces derniers jours, des évènements climatiques extrêmes liés au phénomène océanique El Niño ont provoqué des dizaines de victimes. Des fortes chaleurs en Bolivie aux inondations au Paraguay, cette anomalie cyclique démultiplie les effets des intempéries.",
-      "summary_fr": "Ces derniers jours, des évènements climatiques extrêmes liés au phénomène océanique El Niño ont provoqué des dizaines de victimes. Des fortes chaleurs en Bolivie aux inondations au Paraguay, cette anomalie cyclique démultiplie les effets des intempéries.",
+      "title": "giec - Plein Air",
+      "title_fr": "giec - Plein Air",
+      "summary": "giec Plein Air",
+      "summary_fr": "giec Plein Air",
       "lang": "fr",
       "date": "2026-12-28",
-      "source": "Vert — Média Écologie",
-      "url": "https://vert.eco/climat/inondations-au-paraguay-coulees-de-boues-au-perou-et-chaleur-extreme-en-bolivie-le-phenomene-el-nino-fait-des-centaines-de-morts/",
-      "lat": -9.475,
-      "lng": -75.303,
+      "source": "Plein Air (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
+      "lat": 50.918,
+      "lng": 4.302,
       "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Pérou",
+        "continent": "Europe",
+        "pays": "Belgique",
         "region": "",
         "departement": ""
       },
@@ -15931,75 +15995,11 @@
       "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
       },
       "tags": [
-        "vert-eco",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b2e0bd36a6b0",
-      "category": "atteintes",
-      "title": "La grippe aviaire est de retour en France, 20.000 poules euthanasiées dans les Deux-Sèvres",
-      "title_fr": "La grippe aviaire est de retour en France, 20.000 poules euthanasiées dans les Deux-Sèvres",
-      "summary": "Selon le ministère, le niveau de risque reste « élevé » au regard de la circulation active du virus en Europe",
-      "summary_fr": "Selon le ministère, le niveau de risque reste « élevé » au regard de la circulation active du virus en Europe",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "20 Minutes — Planète",
-      "url": "https://www.20minutes.fr/sante/4272420-20261228-grippe-aviaire-retour-france-20-000-poules-euthanasiees-deux-sevres?at_medium=display&at_campaign=149",
-      "lat": 46.5706,
-      "lng": -0.3095,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Deux-Sèvres (79)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "20min-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-75fdec9e14db",
-      "category": "atteintes",
-      "title": "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
-      "title_fr": "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
-      "summary": "Et si un océan d'eau liquide avait jadis existé au cœur de Hauméa ? Vingt ans d'observations de Hubble dévoilent les secrets de cette étrange planète naine en forme d'œuf au-delà de Neptune.",
-      "summary_fr": "Et si un océan d'eau liquide avait jadis existé au cœur de Hauméa ? Vingt ans d'observations de Hubble dévoilent les secrets de cette étrange planète naine en forme d'œuf au-delà de Neptune.",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Futura — Planète & Sciences",
-      "url": "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/#xtor%3DRSS-8",
-      "lat": 43.349,
-      "lng": 6.858,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Var (83)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "futura-planete",
+        "inst-europe-onu",
         "atteintes",
         "ecosystemes"
       ]
