@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T18:37:44Z",
+  "generated_at": "2027-01-01T19:41:34Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -905,8 +905,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : 42 départements toujours en vigilance, des blessés dans la Manche et en Gironde",
-      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi. 42 départements restent placés en vigilance pour vents violents, pluie-inondation, neige-verglas ou avalanches. Suivez l'évolution de la situation en direct.",
+      "title": "Météo. Tempête Éric : 550 000 foyers privés d'électricité dans le pays, des blessés dans la Manche et en Gironde",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi : 42 départements restent placés en vigilance pour vents violents, pluie-inondation, neige-verglas ou avalanches. Suivez l'évolution de la situation en direct.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
       "geo": {
@@ -1274,18 +1274,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT – Tempête Eric : 400 000 foyers sont privés d’électricité en France, selon Enedis",
+      "title": "Tempête Eric : les Landes et la Gironde en vigilance rouge, 550 000 foyers privés d’électricité en France ce vendredi soir",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
-      "lat": 48.862,
-      "lng": 2.365,
+      "lat": 44.826,
+      "lng": -0.576,
       "tags": [
         "liberation-env",
         "atteintes",
@@ -1898,7 +1898,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Storm Eric brings snow and ice warnings for parts of UK",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
       "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
@@ -3242,7 +3242,7 @@
       "visibility": "citoyen",
       "domain": "flore",
       "date": "2027-01-01",
-      "title": "Meurthe-et-Moselle. Tempête Éric : des rafales à 95 km/h en Meurthe-et-Moselle, 1 000 clients privés d’électricité",
+      "title": "Meurthe-et-Moselle. Tempête Éric : des rafales à 95 km/h en Meurthe-et-Moselle, 2 500 clients privés d’électricité",
       "summary": "Coupures de courant, arbres et branches au sol, circulation ferroviaire perturbée et rues désertées. Les conditions météorologiques de ce vendredi 1er janvier ont déjà des impacts dans le département.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2027/01/01/tempete-eric-des-rafales-a-95-km-h-en-meurthe-et-moselle-1-000-clients-prives-d-electricite",
@@ -3578,8 +3578,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : la Gironde et les Landes sont passés en vigilance rouge pluie-inondation ; des craintes autour des déplacements des vacanciers en montagne",
-      "summary": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis.",
+      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+      "summary": "Une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque avalancheux.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-gironde-et-les-landes-sont-passes-en-vigilance-rouge-pluie-inondation-des-craintes-autour-des-deplacements-des-vacanciers-en-montagne_6827295_3244.html",
       "geo": {
@@ -4072,6 +4072,198 @@
       "lng": -0.594,
       "tags": [
         "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c9c5f4a3592c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Feu de matelas dans un appartement : une personne retrouvée décédée par les pompiers",
+      "summary": "Ce sinistre mortel s'est déroulé ce vendredi 1er janvier 2027 au centre-ville du Boulou, dans les Pyrénées-Orientales. La victime était déjà morte, brûlée par l'incendie de son matelas à l'arrivée des secours. Une dizaine de pompiers est intervenue sur place pour maîtriser le feu.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/feu-de-matelas-dans-un-appartement-une-personne-retrouvee-decedee-par-les-pompiers-3474299.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Pyrénées-Orientales (66)"
+      },
+      "lat": 42.611,
+      "lng": 2.5025,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-36d2d81270eb",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Jura. Coupures de courant, TGV bloqué... la tempête Éric nous fait entrer en 2027 avec fracas",
+      "summary": "Les météorologues ne s’étaient pas trompés. La tempête Éric a bel et bien frappé le Jura comme prévu vendredi 1er janvier. Arbres tombés, conditions de circulation difficiles, coupures d’électricité… La violence de la tempête a poussé la préfecture du Jura à activer un centre opérationnel départemental (COD).",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/coupures-de-courant-tgv-bloque-la-tempete-eric-nous-fait-entrer-en-2027-avec-fracas",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7242,
+      "lng": 5.7145,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-ab93df133091",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Ain. Tempête Eric : plus de 150 interventions, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
+      "summary": "La tempête Eric n’a pas épargné l’Ain qui était placé en vigilance vent violent ce vendredi 1er janvier 2027. Les rafales ont provoqué de nombreux dégâts, mais surtout on redoutait l’arrivée de la neige qui devait tomber dans la nuit.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-plus-de-150-interventions-des-arbres-a-terre-et-des-rafales-qui-ont-depasse-les-100-km-h",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.1218,
+      "lng": 5.3295,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-3b533367b997",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Transports. Tempête Éric : le trafic ferroviaire fortement perturbé (et ce n'est pas fini), l'aérien et la route touchés aussi",
+      "summary": "C'était attendu : avec des vents dépassant 100 km/h sur une large partie du pays, le trafic ferroviaire a été très perturbé ce premier jour de l'année. Tout ne sera pas revenu à la normale ce week-end, pour les retours de vacances.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/transport/2027/01/01/tempete-eric-le-trafic-ferroviaire-fortement-perturbe-(et-ce-n-est-pas-fini)-l-aerien-et-la-route-touches-aussi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.708,
+      "lng": 4.935,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0bf81387baf1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Avignon. La collecte de déchets du 1er janvier reportée au 2 et au 5 selon les secteurs",
+      "summary": "Des ajustements sont prévus pour le ramassage des déchets qui auraient dû se dérouler ce vendredi 1er janvier sur les communes vauclusiennes du Grand Avignon, mais également à Sauveterre (Gard).",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-collecte-de-dechets-du-1er-janvier-reportee-au-2-et-au-5-selon-les-secteurs",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Gard (30)"
+      },
+      "lat": 44.0014,
+      "lng": 4.1755,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bfc6c8271fc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Alpes du Sud. Épisode neigeux : une fin de vacances chaotique sur les routes",
+      "summary": "La neige annoncée est bien là. Avec son lot de galères, pour le premier jour de l’année, notamment sur les routes. Et les Hautes-Alpes devraient connaître encore une matinée du samedi 2 janvier compliquée avant le retour du beau temps et du froid. Point de situation pour ce week-end.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/episode-neigeux-une-fin-de-vacances-chaotique-sur-les-routes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6712,
+      "lng": 6.2675,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1fa8b7dc4591",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Hautes-Alpes. « On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
+      "summary": "La D 942 traverse Tallard et réceptionne les flux d’automobilistes provenant des stations de ski. Sous la neige de ce vendredi 1er janvier 2027, certains visiteurs ont préféré anticiper et rogner sur la fin des congés.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/on-avait-des-chaussettes-mais-elles-ont-lache-automobilistes-et-riverains-racontent-leur-journee-sous-la-neige",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6568,
+      "lng": 6.2585,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-312474df793b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Franche-Comté. « Jusqu’à 150 km/h au Ballon de Servance » : la tempête Eric fait des dégâts, 82 000 foyers sans électricité",
+      "summary": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 500 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/jusqu-a-150-km-h-au-ballon-de-servance-la-tempete-eric-fait-des-degats-82-000-foyers-sans-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1504,
+      "lng": 6.3815,
+      "tags": [
+        "estrepublicain-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -9452,6 +9644,30 @@
       "tags": [
         "lemonde-decodeurs",
         "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dd2cabb6a376",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9964,
+      "lng": 5.154,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
         "ecosystemes"
       ]
     },
