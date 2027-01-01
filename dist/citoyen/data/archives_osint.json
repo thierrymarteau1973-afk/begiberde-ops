@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:42:45Z",
+  "generated_at": "2027-01-01T11:39:21Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -584,8 +584,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tempête Eric : des vents violents et de fortes précipitations attendus vendredi sur une grande partie de la France",
-      "summary": "Cette tempête causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par endroits.",
+      "title": "Tempête Eric : des vents violents et de fortes précipitations sur une grande partie de la France vendredi",
+      "summary": "Cette tempête cause des rafales de vent jusqu’à 140 kilomètres/heure (km/h) vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par endroits.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
       "geo": {
@@ -896,18 +896,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : la Gironde et les Landes en vigilance rouge pluie-inondation, appels à la prudence en montagne",
+      "title": "Météo. Tempête Éric : des vents jusqu'à 140km/h, déjà 52000 foyers sans électricité, appels à la prudence en montagne",
       "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi. 68 départements sont placés en vigilance pour vents violents, pluie-inondation, neige-verglas ou avalanches. Suivez l'évolution de la situation en direct.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
       },
-      "lat": 44.832,
-      "lng": -0.6015,
+      "lat": 45.784,
+      "lng": 4.75,
       "tags": [
         "leprogres-env",
         "atteintes",
@@ -1232,18 +1232,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT – Tempête Eric : 68 départements placés en vigilance orange, jusqu’à 135 km/h relevés en Bretagne",
+      "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité en France, signale Enedis",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
       },
-      "lat": 44.006,
-      "lng": 5.178,
+      "lat": 48.862,
+      "lng": 2.365,
       "tags": [
         "liberation-env",
         "atteintes",
@@ -1424,18 +1424,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : des rafales jusqu’à 140 km/h enregistrées ce matin sur la pointe bretonne ; 68 départements placés en vigilance orange",
-      "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits.",
+      "title": "EN DIRECT, tempête Eric : les Landes et la Gironde en vigilance rouge pour pluie et inondation ; des rafales jusqu’à 140 km/h enregistrées sur la pointe bretonne",
+      "summary": "La tempête, qui affectera plus des deux tiers de la France hexagonale à partir de vendredi matin, cause déjà de fortes rafales de vent. Les cumuls de pluie pourraient atteindre entre 70 et 100 millimètres par endroits. Soixante-six autres départements sont placés en vigilance orange.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
-      "lat": 43.994,
-      "lng": 5.1555,
+      "lat": 44.814,
+      "lng": -0.5985,
       "tags": [
         "lemonde-planete",
         "atteintes",
@@ -1760,8 +1760,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Alpes du sud. Hautes-Alpes : fortes chutes de neige attendues, routes fermées et risque d’avalanches",
-      "summary": "D’importantes chutes de neige sont annoncées dans les Hautes-Alpes du 1er au 3 janvier, avec jusqu’à 1 mètre de neige attendu en altitude. Face au risque fort d’avalanches (4/5), plusieurs mesures de sécurité sont mises en place : fermeture du col du Lautaret, restrictions de circulation à Risoul et perturbations possibles dans les stations de ski.",
+      "title": "Alpes du sud. Episode neigeux : les flocons attendus pour la mi-journée, le col du Lautaret va fermer",
+      "summary": "Vendredi 1er janvier marque le début d’un nouvel épisode neigeux remarquable dans les Hautes-Alpes. Avec ses conséquences sur la circulation dans le département.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/hautes-alpes-fortes-chutes-de-neige-attendues-routes-fermees-et-risque-d-avalanches",
       "geo": {
@@ -1857,7 +1857,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-01",
       "title": "Storm Eric brings snow and strong wind warnings for parts of UK",
-      "summary": "Drivers are being urged to consider whether their journeys are necessary before setting off.",
+      "summary": "The start of 2027 has seen snowfall for some in the UK, including the west of England, the Midlands and south Wales.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -1966,6 +1966,150 @@
       "lng": 5.151,
       "tags": [
         "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1381d9170159",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 - BFM",
+      "summary": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 BFM",
+      "source": "BFM (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZERIc0tFc0oxQXNJaDVWMkhrQjVJSWJYYS1NaHFVNV9zRU1wOTRRZ0NOUWMxcmc1UXR0X084RGxNb3NyU3Q0Y01nUE13T0RJbzRNQ0Y2ZGh0S1JhamZLLUEwZjdqTkdkOWJNLW5KY2xyZS1DcU81RjluN29meW9HdkloM0RPLUlfOUNhc09XVzlkMEYwcDM0RC1UZTh5WWVSZFc5RExzb012SG1rTUhXN0tlZjNibEg3WmJtOVVPU00wVFdtalIteWprY0g2OUtkS09mQ1d4V0F1R2hjcTZ3eGFyczRVSDVQbEh3UEFZT2Rrb1RSYmV3X1VaM2N6N0c0YWdQSnFuMUVWTzFCUjBVMXlHT0VJNk5OOEJSTkJB?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.623,
+      "lng": 1.898,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-1a8cc9d7af9a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Pluie-inondation : voici les 7 départements en vigilance orange ce vendredi - CNews",
+      "summary": "Pluie-inondation : voici les 7 départements en vigilance orange ce vendredi CNews",
+      "source": "CNews (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcllaSTlQd3ZUOWlKdnNuN0VwMGJaR2JsbldPTjF1MmpwbVN0dFFlSm14bkFEbFBEeEx4YlBpd1J5cm1NTkZ5UFh1VTFRanRyRmpRc1JEWG9XbVFuODNQYzZLV0NjZmFBczNuM25ZV1dGWmwwUDIxQlRtVlFRT2l2ZHkwa2Z4VS1jNVhvNV91WU9uTVZ1dDVPdjYwc1BWV182YUEyM3lPVUZZUm9Ga3hBME9VQlVBM0pJWW5TNQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9988,
+      "lng": 5.199,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-ed5808743ece",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Le feu s'est déclaré dans sa chambre : une femme retrouvée morte après l'incendie de sa maison, le soir du Nouvel An",
+      "summary": "Vers 18 heures ce jeudi 31 décembre 2026, un incendie s'est déclaré dans une maison située à Valbonne (Alpes-Maritimes). Malgré des moyens importants engagés face à l'ampleur du feu, une femme de 75 ans a été retrouvée décédée dans les décombres de l'habitation.",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/antibes/le-feu-s-est-declare-dans-sa-chambre-une-femme-retrouvee-morte-apres-l-incendie-de-sa-maison-le-soir-du-nouvel-an-3473996.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Alpes-Maritimes (06)"
+      },
+      "lat": 43.943,
+      "lng": 7.095,
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2724121ddc60",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Isère. Le département placé en vigilance orange « vent » : la préfecture recommande d’adapter ses déplacements et ses activités en plein air",
+      "summary": "Déjà en vigilance orange pour des risques de neige, de verglas et d’avalanches depuis ce jeudi 31 décembre, le département de l’Isère est placé en vigilance orange « vent » à partir de ce vendredi 1er janvier à midi, en raison de la tempête Eric.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/le-departement-place-en-vigilance-orange-vent-la-prefecture-recommande-d-adapter-ses-deplacements-et-ses-activites-en-plein-air",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2522,
+      "lng": 5.5715,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-66fbd205cf74",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Parc national de forêts. Le Guide des recommandations architecturales et paysagères présenté lors de réunions",
+      "summary": "Des réunions publiques portant sur les recommandations architecturales et paysagères du Parc national de forêts sont organisées en ce début d’année.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2027/01/01/le-guide-des-recommandations-architecturales-et-paysageres-presente-lors-de-reunions",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.27,
+      "lng": 5.106,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-31a87ca6bf40",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin - Ouest-France",
+      "summary": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzJ2UTQ2Z3lzbVcyUmI0S1ZWWFFseFM1OTg2dUFUd2dFNno0SDRVSTVDb19qb3ZpWmdKWWp5WlRBS2RXSEtMWjRFak5WTzJYeElSVEVqcVJsa21oMWUwSHp0ejE4bEdpLXZHRUR2M2tzLW5DUDlkaGtVTGE2TV94QVJqdGtpYVgyYWFDWGtndWtnRDZiRVB4U3pCWmZLWmxMdW9LTTJlZHZOenRETlpGVWg1WlE4ZU1KWlBTZ2txd1pqZnpqcFZJeHFad2hfQmZ5NzJsTUZJUVZHS3E5V25HWWFIUHVPemtM?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.583,
+      "lng": 1.988,
+      "tags": [
+        "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
       ]
@@ -5216,8 +5360,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Météo. Tempête Éric : une cinquantaine de départements en vigilance orange, Sébastien Lecornu appelle à la « prudence »",
-      "summary": "La vigilance orange s'est élargie ce jeudi matin, avec le passage d'une cinquantaine de départements en alerte à partir de vendredi matin.",
+      "title": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
       "source": "DNA — Environnement (Grand Est / Alsace)",
       "url": "https://www.dna.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
       "geo": {
@@ -14326,6 +14470,30 @@
       "lng": 5.394,
       "tags": [
         "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e1d9e4cfa32f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-29",
+      "title": "\"Nos adversaires sont très intelligents\" : le travail de l’ombre de l’enquêteur environnement le plus pointu d’Indre-et-Loire - lanouvellerepublique.fr",
+      "summary": "\"Nos adversaires sont très intelligents\" : le travail de l’ombre de l’enquêteur environnement le plus pointu d’Indre-et-Loire lanouvellerepublique.fr",
+      "source": "lanouvellerepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQNnlVdVQ5SWFPSkdkaDB3d1U5c3NseXFiNkdfU1R3cFpXQkFPLTk5M183dHRLLU1BMk4weG1qbjVWT2Rvb2R6RFc2ajNSUF9zMUp0bTg2NVA0ZjlGNVlHaXRSZjdXMjIteWhkMjM4NXBzSTh1MjhUUld0N3VGcllqZnk4bUpDMzc5YlVKWTZpZmlZNEtfWlVBeG9RWFhOSHRVWmJwTzFUUFh4cWRLUmJUajRFc3Rpc3dySTRHcDFzVGw1Tmc0NHh2Rk9JYXFUeXY1SURLN1hjdEs4THF5VTdDalE1UUFXclU1RnZoRkVnWXJEek1oZmZ2ZkRLMlZ1ODZlNXJBSUV6TE1vWldkNW5kajJUemtrajJoUGhONTVVazEwb3o5QlU2SHNmZw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Centre-Val de Loire",
+        "departement": "Indre (36)"
+      },
+      "lat": 46.76,
+      "lng": 1.5925,
+      "tags": [
+        "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
       ]
