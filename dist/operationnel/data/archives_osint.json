@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:12:06Z",
+  "generated_at": "2027-01-01T09:44:17Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -560,7 +560,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
+      "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
       "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
@@ -584,7 +584,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tempête Eric : des vents violents et de fortes précipitations attendus sur une grande partie de la France",
+      "title": "Tempête Eric : des vents violents et de fortes précipitations attendus vendredi sur une grande partie de la France",
       "summary": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et verglas.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
@@ -929,18 +929,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : 64 départements en vigilance orange ce vendredi, déjà des vents à 125km/h en Bretagne",
-      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 64 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
+      "title": "Météo. Tempête Éric : 68 départements dont l'Ain et le Jura en vigilance orange, déjà des vents à 130km/h",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 68 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
       },
-      "lat": 44.012,
-      "lng": 5.1525,
+      "lat": 46.105,
+      "lng": 5.3235,
       "tags": [
         "leprogres-env",
         "atteintes",
@@ -1458,6 +1458,318 @@
         "mongabay",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-b81010afeb69",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Reims: vigilance orange tempête Éric, rafales à 100 km/h - L'Hebdo du Vendredi",
+      "summary": "Reims: vigilance orange tempête Éric, rafales à 100 km/h L'Hebdo du Vendredi",
+      "source": "L'Hebdo du Vendredi (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNElzVUc5Z01QeEJ4b1ZvanZuN1R2Skt6YTlRenhaM1dJejlrYjJYQ1pvYXljSy1kTXF1UHlyRl9LRVpTVDZPS2VkMTRQbHNpUkVaRmJDOWZXZXJlcjRnaWwtbXViT3BhLU54UHM5cnhLdnRDYnpacVdiMDRrdWNMWERwQXdQazh1OWZ3SWVDT2kwRjN4SU5IcFlLMlJ4aW91X0w0VEJOMHQzTnJfY25Lbg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Marne (51)"
+      },
+      "lat": 48.9658,
+      "lng": 4.232,
+      "tags": [
+        "vigieau-secheresse-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-62054e8ba731",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "EN DIRECT, tempête Eric : 68 départements placés en vigilance orange, de forts vents commencent à balayer le pays",
+      "summary": "Cette tempête, qui concerne 68 départements placés en vigilance orange par Météo-France, causera des rafales de vent jusqu’à 130 kilomètres/heure (km/h) à partir de vendredi matin, avec des cumuls de pluie entre 70 et 100 millimètres par endroits. Une grande moitié nord du pays ainsi qu’une partie du sud-ouest sont concernées.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/01/tempete-eric-68-departements-places-en-vigilance-orange-de-forts-vents-commencent-a-balayer-le-pays_6827295_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.994,
+      "lng": 5.1555,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cb8b5e54331b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
+      "summary": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/culture-loisirs/livres/lavenir-peut-encore-etre-rieur-le-cri-dalarme-de-francois-sarano-lhomme-qui-murmure-a-loreille-des-cachalots-01-01-2027-WJU3CUDMWFGN3HXZOH5NKNJBFE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.828,
+      "lng": 2.38,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bd1c9fefe634",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
+      "summary": "Qualité de l’eau, pollution des sols, rénovation énergétique… Le 1er janvier 2027 marque l’entrée en vigueur de plusieurs évolutions réglementaires en matière d’environnement. Vert fait le point sur les principaux changements à retenir.",
+      "source": "Vert — Média Écologie",
+      "url": "https://vert.eco/biodiversite/surveillance-des-pfas-reduction-du-cadmium-et-tirs-de-loups-tout-ce-qui-change-au-1er-janvier-2027-sur-lecologie/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.8844,
+      "lng": 4.6605,
+      "tags": [
+        "vert-eco",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7f8d7e9ab602",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Recyclage du textile et des emballages en France: les mises à jour du 1er janvier",
+      "summary": "En France, en ce 1er janvier 2027, il y a du nouveau en matière de recyclage textile. Une tâche énorme, sachant qu'en 2025 plus de dix millions de pièces neuves étaient vendues chaque jour en France. Alors, le cahier des charges des obligations professionnelles du secteur textile a été remis à jour. Et il ne leur convient pas vraiment.",
+      "source": "Getty Images/iStockphoto - triocean (OSINT)",
+      "url": "https://www.rfi.fr/fr/environnement/20270101-recyclage-du-textile-et-des-emballages-en-france-les-mises-%C3%A0-jour-du-1er-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Hauts-de-Seine (92)"
+      },
+      "lat": 48.868,
+      "lng": 2.223,
+      "tags": [
+        "rfi-env",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1197503cda54",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Sous la boue de deux lacs du Yucatán, les chercheurs découvrent une pollution au mercure laissée par les Mayas",
+      "summary": "Une peinture rouge, des lacs empoisonnés, et une civilisation qui n'a pas vu venir la catastrophe. Une étude publiée en novembre 2026 dans la revue Science Advances révèle comment les Mayas ont contaminé leurs propres ressources en eau avec du mercure toxique. Le coupable : leur obsession pour...",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/sciences/actualites/archeologie-sous-boue-deux-lacs-yucatan-chercheurs-decouvrent-pollution-mercure-laissee-mayas-k8p9-140522/#xtor%3DRSS-8",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Var (83)"
+      },
+      "lat": 43.485,
+      "lng": 6.803,
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8fe27392a1d9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Une personne de 47 ans décède dans l'incendie d'un immeuble",
+      "summary": "Un incendie s'est déclaré ce premier jour de l'année 2027 à Mazamet dans le Tarn. L'unique occupante de l'appartement est décédée.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/tarn/albi/une-personne-de-47-ans-decede-dans-l-incendie-d-un-immeuble-3474038.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Tarn (81)"
+      },
+      "lat": 43.7672,
+      "lng": 2.187,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-54d22b4c949c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Tempête Eric. 127 km/h à Barneville-Carteret : la Manche sous de violentes rafales de ventce 1er janvier 2027",
+      "summary": "L’année 2027 commence dans la tourmente. Placé en vigilance orange \"vents violents\" depuis 6 heures ce matin et jusqu'à 16 heures, le département de la Manche est particulièrement exposé à la tempête Eric, avec des rafales frôlant les 130 km/h sur le littoral.",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/manche/tempete-eric-la-manche-sous-de-violentes-rafales-de-vent-127-km-h-a-barneville-carteret-ce-1er-janvier-2027-3474026.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9868,
+      "lng": 5.181,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e8b574e7ee04",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Météo. Tempête Éric : déjà des vents à 130km/h, 68 départements désormais en vigilance orange",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 68 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0216,
+      "lng": 5.151,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-19a745907ced",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Chamonix. Tempête Éric : le col des Montets fermé pendant tout le week-end",
+      "summary": "Le col des Montets, qui relie Chamonix à Vallorcine, a été fermé ce jeudi 31 décembre à partir de 21 heures, en raison des conditions météo annoncées pour ce week-end, avec notamment le passage de la tempête Éric, entraînant un risque d’avalanche sur cet axe.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-le-col-des-montets-ferme-pendant-tout-le-week-end",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Savoie (74)"
+      },
+      "lat": 46.01,
+      "lng": 6.422,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e2aa1093c48d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Why saving South Asia’s pangolins requires cross-border action: Interview with Priyan Perera",
+      "summary": "COLOMBO/KATHMANDU — Dubbed the “world’s most trafficked wild mammal,” the pangolin faces a quiet crisis across South Asia. While global attention frequently zeroes in on mass seizures, native populations of the Indian pangolin (Manis crassicaudata) and Chinese pangolin (Manis pentadactyla) are experiencing relentless poaching pressures driven by internationa",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/why-saving-south-asias-pangolins-requires-cross-border-action-interview-with-priyan-perera/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.127,
+      "lng": -59.951,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-60d184229960",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "DIRECT. Tempête Eric : vigilance “crues” dans le Sud-Ouest, premières rafales à 130km/h sur la pointe bretonne, 64 départements en vigilance orange... Suivez l’évolution - Sud Ouest",
+      "summary": "DIRECT. Tempête Eric : vigilance “crues” dans le Sud-Ouest, premières rafales à 130km/h sur la pointe bretonne, 64 départements en vigilance orange... Suivez l’évolution Sud Ouest",
+      "source": "Sud Ouest (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQQzVHRmdrTXE2R3l6UFpZQmk0dmd5U1JZMElmTnRkX1c4RThXWDI2VnZvWmFtUm54U3FVcmozWWQ2alpsbVpFSzYxSXo3RnNUMEk4cWhSbDIzZDRoX3k1T1BMSDdtLVRYVWdsd0ExUG5VNXdlRmRNOUVUdktkb3BnN1dVNHVoYzNsRy1nQlM3dTFjdE9mc1YwTUM1dkNBUmk2UnhpWVFTVFp6dUJ3MG9kdGhjclgxU0JXX3ZydlBxREdZUUlENl9nZDN5M0VmVEtpYWFidGpiMkt5LW8tQS1fYUVVTGx3aERfSWtOa0t0Z2hCV1pRWmZKTC1LWElPQmRzS2dPeDhlSnlLSXVMNjdNeG12QkNNUjNDMnp5REpfbk5ibTZNM3dqa3FzRnlra2prT0JweklWLS14RXh5LUMzU2ZRNnFYQzNOSTFMN3VBd2N3UWpYcjhmaEdFdUMzYjF6eGZUTG80YUNZUmlVcEpiZXNn?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0204,
+      "lng": 5.1765,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1702fca90166",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Feux de forêt 2026 : le bilan record de l'ONF en France - Presse Agence",
+      "summary": "Feux de forêt 2026 : le bilan record de l'ONF en France Presse Agence",
+      "source": "Presse Agence (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSjU1OXl6SkpHTE84T0RUa0FMU2N5OFpiTl80Z3BQVGt0bERPYnZ5WHBXX0dXYW5qeXpZcEJ1aDFEakFhTlR3Q2pYbngybzZoLWVMNjlXS1RoX0Z5d3VvbHp3dGx2LWtXczEzZWVqR3E1VWVPOXkzMUZ5TjdQU0YwZjBxckVnbkZRTUx6amFlbVhwUU5Jdmg0?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 44.08,
+      "lng": 2.53,
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -5444,8 +5756,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Météo. Chutes de neige ce jeudi en Côte-d'Or : des opérations de déneigement toujours en cours, prudence sur les routes",
-      "summary": "Depuis environ 16 heures ce jeudi 31 décembre, des chutes de neige ont fait leur apparition en Côte-d'Or, notamment dans les environs de Sombernon.",
+      "title": "Météo. Chutes de neige ce jeudi en Côte-d'Or : des opérations de déneigement menées avec succès",
+      "summary": "Depuis environ 16 heures ce jeudi 31 décembre, des chutes de neige ont fait leur apparition en Côte-d'Or, notamment dans les environs de Sombernon. Des opérations de salage et/ou déneigement ont permis d'améliorer la situation.",
       "source": "Le Bien Public — Environnement (Bourgogne)",
       "url": "https://www.bienpublic.com/environnement/2026/12/31/de-la-neige-commence-a-tomber-en-cote-d-or-les-sols-blanchissent-dans-plusieurs-secteurs",
       "geo": {
@@ -6384,30 +6696,6 @@
       ]
     },
     {
-      "id": "osint-b81010afeb69",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-31",
-      "title": "Reims: vigilance orange tempête Éric, rafales à 100 km/h - L'Hebdo du Vendredi",
-      "summary": "Reims: vigilance orange tempête Éric, rafales à 100 km/h L'Hebdo du Vendredi",
-      "source": "L'Hebdo du Vendredi (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNElzVUc5Z01QeEJ4b1ZvanZuN1R2Skt6YTlRenhaM1dJejlrYjJYQ1pvYXljSy1kTXF1UHlyRl9LRVpTVDZPS2VkMTRQbHNpUkVaRmJDOWZXZXJlcjRnaWwtbXViT3BhLU54UHM5cnhLdnRDYnpacVdiMDRrdWNMWERwQXdQazh1OWZ3SWVDT2kwRjN4SU5IcFlLMlJ4aW91X0w0VEJOMHQzTnJfY25Lbg?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Marne (51)"
-      },
-      "lat": 48.9658,
-      "lng": 4.232,
-      "tags": [
-        "vigieau-secheresse-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-1bf0e01de4a5",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -6581,9 +6869,9 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
-      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
-      "source": "Franceinfo (OSINT)",
+      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - franceinfo",
+      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat franceinfo",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
       "geo": {
         "continent": "Europe",
@@ -6597,6 +6885,54 @@
         "gnews-fakenews-climat",
         "fakenews",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8f766071ed37",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "source": "Reporterre, le média de l'écologie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.936,
+      "lng": 2.417,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9daa065c5fef",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2026-12-31",
+      "title": "Diaporama. Canicule, vigilance contre les feux de forêt et chantiers : retour sur l’actualité de juillet, août et septembre 2026 dans le secteur de Haguenau - Les Dernières Nouvelles d'Alsace",
+      "summary": "Diaporama. Canicule, vigilance contre les feux de forêt et chantiers : retour sur l’actualité de juillet, août et septembre 2026 dans le secteur de Haguenau Les Dernières Nouvelles d'Alsace",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa0ZVOWx0Y05nZng1cTVya1BrNC02RkVYX1NER0wwVi1WSDhsa3NSY3Y3YlRsamN5TGFjYXFMX0ZxWnlPOXdGYklWM0NLOGdZbEJ2ekF0U0dJeC1WR2tTeGVSSVpLVjhqQTFWb0ktOUY1SGRlV004Y2xjSGJTME83bG56QmVSdW1FcGFVcU43LWpNQzEzbjlraWtORzRfNEpNeWxkeA?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.6722,
+      "lng": 7.557,
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
       ]
     },
     {
