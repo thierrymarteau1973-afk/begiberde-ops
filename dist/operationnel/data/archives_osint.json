@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:52:25Z",
+  "generated_at": "2027-01-01T06:58:40Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -560,7 +560,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "title": "Storm Eric brings snow and strong winds with warnings issued for parts of UK on New Year's Day",
       "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
@@ -585,7 +585,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-01",
       "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
-      "summary": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige-verglas.",
+      "summary": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et verglas.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
       "geo": {
@@ -632,7 +632,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Rhône. Baignade à Confluence, tramways T9 et T10, musées à prix libre : ce qui vous attend à Lyon en 2027",
+      "title": "Lyon. Baignade à Confluence, tramways T9 et T10, musées à prix libre : ce qui vous attend en 2027",
       "summary": "Salons, concours et événements liés à la cuisine et la gastronomie, nouveaux tramways, lieu de baignade supplémentaire pour l’été prochain, musées quasi gratuits, implantation d’un géant du commerce... sont au menu de 2027.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/societe/2027/01/01/baignade-a-confluence-tramways-t9-et-t10-musees-a-prix-libre-ce-qui-vous-attend-a-lyon-en-2027",
@@ -768,6 +768,456 @@
         "mongabay",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-3353475ecc9d",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2027-01-01",
+      "title": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
+      "summary": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
+      "source": "horticulture-abadie-pyrenees.com (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WdEROUXZJX09ia2lNRGU4Tmt5aGRJcWlNcTNRdmcyREZScGJvN3pDYm5SVHloOVpRY0JwTHBqVDd5OFg4dnpEUjZHeU1Ec04tWFFVZS1sYU50bmU0VE4wcmlsSXNjV29sZnU5WkNBOHQwS241Y1pqMTRn?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.527,
+      "lng": 1.883,
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1efd59ed4351",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Ce qui change le 1er janvier pour le budget des ménages",
+      "summary": "Smic, retraites, prix des timbres, frais de santé, impôts, prime de naissance, aides au logement : la nouvelle année s’accompagne, comme toujours, d’une ribambelle de changements touchant aux finances personnelles.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1er-janvier-pour-le-budget-des-menages_6064885_1657008.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.788,
+      "lng": 2.322,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-31b1bcf4d263",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Dégel du permafrost dans les Pyrénées : «Il y a un risque imminent de fracturation et de chutes de blocs rocheux»",
+      "summary": "Omniprésents en Sibérie, ces sols gelés toute l’année existent aussi dans les Pyrénées, mais le dégel de ce «ciment des montagnes» peut multiplier les risques de chutes de blocs rocheux, avertit Muriel Gasc, membre d’une équipe de chercheurs qui étudient le phénomène.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/climat/degel-du-permafrost-dans-les-pyrenees-il-y-a-un-risque-imminent-de-fracturation-et-de-chutes-de-blocs-rocheux-20270101_KYBVEUMK7BHQPO44K6GEOQNRTI/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Russie",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 61.464,
+      "lng": 105.57,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bf4bf039066",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "2027, ne pas renoncer à voir les possibles",
+      "summary": "Nous refermons une année éprouvante. Une année de tensions géopolitiques, d'incertitudes économiques, de reculs environnementaux et de signaux climatiques toujours plus alarmants. Une année où la transition écologique a souvent semblé reléguée au second plan, prise en étau entre les urgences du moment, les intérêts économiques de court terme et une contestat",
+      "source": "Novethic — Transition Écologique",
+      "url": "https://www.novethic.fr/environnement/climat/2027-ne-pas-renoncer-a-voir-les-possibles",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.884,
+      "lng": 2.375,
+      "tags": [
+        "novethic",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e3e16361553b",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Pourquoi 1 200 m³ d'épicéas sont abattus dans la réserve de Chastreix-Sancy - ici.fr",
+      "summary": "Pourquoi 1 200 m³ d'épicéas sont abattus dans la réserve de Chastreix-Sancy ici.fr",
+      "source": "ici.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcUZyaEhFbDZFdnFLNmdkZDZxTHNzc3VGMWpEd2hLendLQmF1M3RPMTluV2dwSE9CaGx0U2pRY2sxbHptTFhNNUtjMDY3a2c2a21yQkFfT1NRMHFvdVZvNjJfLWFTMzIxWk43aEphQTQ5d2tJLTZGNm5SaVFNakRrbDRwSVpOd25ZeGdYa3BYWThxTnFIdTNydFVISjNERXVnVU9mZm5pcUN6UW1DWWhjSFpEYW5NQXRiVDA1QTdhWW54MUUzNjNkRXlVUXlMTUFKcTNIekVvS2lWcG9PeFE?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.675,
+      "lng": 1.923,
+      "tags": [
+        "gnews-initiatives-fr",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-ed89dddb37ca",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Arbois. Hausse des tarifs de collecte des ordures : Olivier Vuillet reproche la désunion du conseil devant le Sictom",
+      "summary": "La gestion des déchets, c’est un emboîtement de poupées russes. Lors du conseil municipal du 17 décembre, Olivier Vuillet a reproché le vote des élus de la majorité. La compétence est du ressort de l’intercommunalité qui a elle-même délégué la facturation au Sictom Jura Est. C’est ce syndicat qui a approuvé la hausse de 13 % le 3 décembre dernier. Lui-même e",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/hausse-des-tarifs-de-collecte-des-ordures-olivier-vuillet-reproche-la-desunion-du-conseil-devant-le-sictom",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7386,
+      "lng": 5.704,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2fb5236ec1d3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Météo. Tempête Éric : 64 départements en vigilance orange ce vendredi, suivez l'évolution de la situation",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 64 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.012,
+      "lng": 5.1525,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-44f806438a75",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Thur et Doller. Les Jardins de Wesserling mettent le social et l’environnement au cœur de leur projet depuis 26 ans",
+      "summary": "Après 26 ans de présidence de l’association d’insertion les Jardins de Wesserling, Georgette Tacquard laisse la main à son vice-président, Étienne Grunenwald. L’occasion de rembobiner l’histoire de cette association étroitement liée à celle du Parc de Wesserling.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/social/2027/01/01/les-jardins-de-wesserling-mettent-le-social-et-l-environnement-au-coeur-de-leur-projet-depuis-26-ans",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.641,
+      "lng": 7.672,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-736fb05fedcf",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Région de Colmar. Le zapping politique : les 12 dessins qui ont marqué l'année 2026",
+      "summary": "Tous les samedis de l'année, la rédaction vous a proposé sa rubrique « Zapping », réunissant indiscrétions et clins d'oeil autour des personnalités poltiques locales. Avec, chaque semaine, un dessin de Phil Umbdenstock, treès attendu de tous, lecteurs comme politiques. Voici une sélection de 12 dessins qui sont autant de regards en arrière sur l'année 2026.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/politique/2027/01/01/le-zapping-politique-les-12-dessins-qui-ont-marque-l-annee-2026",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Haut-Rhin (68)"
+      },
+      "lat": 47.8362,
+      "lng": 7.3025,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8721daa17c89",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Nord Franche-Comté. Touristes en rade sur l'A36, voleur de culottes, Peugeot disparue : le top 10 des articles les plus lus en 2026",
+      "summary": "Petit florilège des articles les plus lus sur notre site internet, en 2026, dans le secteur Belfort Héricourt Montbéliard. On y retrouve, entre autres, un serial voleur de petites culottes, un milliardaire qui a fait reproduire une Peugeot disparue, des lynx bien mal en point, des visiteurs du marché de Noël en rade sur l'autoroute.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2027/01/01/touristes-en-rade-sur-l-a36-voleur-de-culottes-peugeot-disparue-le-top-10-des-articles-les-plus-lus-en-2026",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.178,
+      "lng": 6.3665,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d0e38f1ff57b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last ye",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.515,
+      "lng": -2.698,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cbf8fa8d5b6a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Meteor shower to light up sky",
+      "summary": "Meteor shower lights up sky",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.534,
+      "lng": -0.233,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2d0a74cf7d6b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "From tulips to giant water lilies: four stories of threatened plants from 2026",
+      "summary": "Plants produce the oxygen we breathe. They are the base of our food chains. Many of them are also threatened and disappearing rapidly. In 2026, Mongabay reported on several such imperiled plants globally, and what people are doing to help them. Tracing the origins of tulips All tulips growing in gardens and local parks today […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.107,
+      "lng": -60.066,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-95f5ec0a9b9a",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "summary": "UK electricity demand rose for the third year in a row in 2026, after electric vehicle (EV) use surged, data… The post Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026 appeared first on Carbon Brief .",
+      "source": "Carbon Brief — Climat International",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.515,
+      "lng": -2.14,
+      "tags": [
+        "carbon-brief",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6e1f5af9b359",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Vigilance jaune : crues et inondation possible du niveau des cours d'eau dans 12 départements ce 01 janvier 2027 - franceinfo",
+      "summary": "Vigilance jaune : crues et inondation possible du niveau des cours d'eau dans 12 départements ce 01 janvier 2027 franceinfo",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPamZDaFhGSXhINUF2SU8tejkySktGYXRlVDlGci1IYWZqN0cwUUU4UEhXS0x6QWFlRW1iZk5KelRmeFA2amdsVTBZYW5xVTlnOUFjUElicm02dUp2QjBKZ1l0RHpOOTdVTUx3UERpY1Ywb2ljamN4M21YX0kyZ05UTkZ5VU1EdTMyYTFRSVVmYl8taDZuUUEzZkZmV3pNcVRVdnFyRkxtdWFRandrX3pKOW5mSWw4NXRiNFVnVlFIS0hTZHZBMkw0RU4zWS1jamkwLTlOM3ZqSG14ZUVvenZNaGdrR2Q1cnl2QVZ2d0xLRkZSZExYYnExWnVwVVh2RHplRHBIbTVoSUdHUmVtUE8xU0xqQmtYQ3o0bHhEekp3VlVfdG8?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.679,
+      "lng": 1.963,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-479d16fa8f4a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "« Si on ne s'aimait pas autant, on n'en serait pas là » : Lilith et Chacha, à deux contre le chlordécone",
+      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Lilith et Chacha : au départ, un simple prêt de clé entre voisins, jusqu'à marcher un mois ensemble et combattre l'empoisonnement des Antilles au chlordécone. Reporterre raconte une histoire d'amour qui n'est pas née dans une lutte, mais qu",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Si-on-ne-s-aimait-pas-autant-on-n-en-serait-pas-la-Lilith-et-Chacha-a-deux-contre-le",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "lat": 16.2716,
+      "lng": -61.5365,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-36df5ad3e138",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "« On ne passera pas l'année » : le cri d'alarme de ce labo citoyen qui traque les pollutions",
+      "summary": "Cet institut qui implique les citoyens dans la recherche sur les pollutions environnementales a perdu 300 000 euros de subventions. Un coup dur, voire un coup d'arrêt, alors que son fonctionnement a inspiré des centres de science participative dans toute la France. Fos-sur-Mer (Bouches-du-Rhône), reportage Il vient de coordonner une étude qui a démontré la c",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/On-ne-passera-pas-l-annee-le-cri-d-alarme-de-ce-labo-citoyen-qui-traque-les-pollutions",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
+      },
+      "lat": 43.5382,
+      "lng": 5.1095,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-08e4a5a015ba",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "sabotage",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 4
+      },
+      "date": "2027-01-01",
+      "title": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore - Paddock GP",
+      "summary": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore Paddock GP",
+      "source": "Paddock GP (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWJiTThqdG9RZk1qQzJRSmg0QmxZMFJHMHdlTzVTdEc4ZkIzdzlwMmFNSWRCaTBWRHBmYkdxTFJTYnNHajkyc2lod0k5M1hpV2xGUFAyOE5IQ0NTdC1sQ3NnZzI5UTJUWDFYUmFoeldvY2kzMVlTX1pHWkRucGt4UWpwN09OS291cnA4TTRWRG5nb3NoRnc1OW9YOElMT005OVlFYjJleGsyMDhEVnFSVVMtRm1nRlVkbS1F?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.599,
+      "lng": 1.788,
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
       ]
     },
     {
@@ -9525,39 +9975,6 @@
         "mongabay",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-3353475ecc9d",
-      "category": "activisme",
-      "visibility": "operationnel",
-      "domain": "ecosystemes",
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      },
-      "date": "2026-12-30",
-      "title": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
-      "summary": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
-      "source": "horticulture-abadie-pyrenees.com (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WdEROUXZJX09ia2lNRGU4Tmt5aGRJcWlNcTNRdmcyREZScGJvN3pDYm5SVHloOVpRY0JwTHBqVDd5OFg4dnpEUjZHeU1Ec04tWFFVZS1sYU50bmU0VE4wcmlsSXNjV29sZnU5WkNBOHQwS241Y1pqMTRn?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 46.527,
-      "lng": 1.883,
-      "tags": [
-        "gnews-ops-sabotages",
-        "activisme",
-        "ecosystemes"
       ]
     },
     {

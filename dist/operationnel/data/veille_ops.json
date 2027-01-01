@@ -1,10 +1,92 @@
 {
-  "generated_at": "2027-01-01T05:52:25Z",
+  "generated_at": "2027-01-01T06:58:40Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
   "source_policy": "Sources ouvertes uniquement (presse, communiqués). Purge automatique des cartes > 15 jours. Aucune donnée temps réel sur les dispositifs des forces de l'ordre ou des secours.",
   "items": [
+    {
+      "id": "osint-08e4a5a015ba",
+      "category": "activisme",
+      "title": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore - Paddock GP",
+      "title_fr": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore - Paddock GP",
+      "summary": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore Paddock GP",
+      "summary_fr": "MotoGP, Tentative de sabotage sur le chantier du circuit d’Adélaïde, la polémique enfle encore Paddock GP",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Paddock GP (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNWJiTThqdG9RZk1qQzJRSmg0QmxZMFJHMHdlTzVTdEc4ZkIzdzlwMmFNSWRCaTBWRHBmYkdxTFJTYnNHajkyc2lod0k5M1hpV2xGUFAyOE5IQ0NTdC1sQ3NnZzI5UTJUWDFYUmFoeldvY2kzMVlTX1pHWkRucGt4UWpwN09OS291cnA4TTRWRG5nb3NoRnc1OW9YOElMT005OVlFYjJleGsyMDhEVnFSVVMtRm1nRlVkbS1F?oc=5",
+      "lat": 46.599,
+      "lng": 1.788,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "sabotage",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 4
+      }
+    },
+    {
+      "id": "osint-3353475ecc9d",
+      "category": "activisme",
+      "title": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
+      "title_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
+      "summary": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
+      "summary_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "horticulture-abadie-pyrenees.com (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WdEROUXZJX09ia2lNRGU4Tmt5aGRJcWlNcTNRdmcyREZScGJvN3pDYm5SVHloOVpRY0JwTHBqVDd5OFg4dnpEUjZHeU1Ec04tWFFVZS1sYU50bmU0VE4wcmlsSXNjV29sZnU5WkNBOHQwS241Y1pqMTRn?oc=5",
+      "lat": 46.527,
+      "lng": 1.883,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-ops-sabotages",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
     {
       "id": "osint-df3f68e5387e",
       "category": "activisme",
@@ -160,47 +242,6 @@
         "ecosystemes"
       ],
       "tactical_type": "zad",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-3353475ecc9d",
-      "category": "activisme",
-      "title": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
-      "title_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? - horticulture-abadie-pyrenees.com",
-      "summary": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
-      "summary_fr": "Pourquoi Évian-les-Bains revient-il dans les recherches ? horticulture-abadie-pyrenees.com",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "horticulture-abadie-pyrenees.com (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WdEROUXZJX09ia2lNRGU4Tmt5aGRJcWlNcTNRdmcyREZScGJvN3pDYm5SVHloOVpRY0JwTHBqVDd5OFg4dnpEUjZHeU1Ec04tWFFVZS1sYU50bmU0VE4wcmlsSXNjV29sZnU5WkNBOHQwS241Y1pqMTRn?oc=5",
-      "lat": 46.527,
-      "lng": 1.883,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-ops-sabotages",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
       "modus_operandi": {
         "vecteur": "Action / dégradation signalée (presse ouverte)",
         "cible": "Infrastructure / site environnemental",
@@ -1523,18 +1564,18 @@
       }
     },
     {
-      "id": "osint-5f854d94fd97",
+      "id": "osint-377c2bed27ce",
       "category": "activisme",
-      "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
-      "title_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
-      "summary": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace France 24",
-      "summary_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace France 24",
+      "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
+      "title_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - Yahoo Actualités",
+      "summary": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
+      "summary_fr": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace Yahoo Actualités",
       "lang": "fr",
       "date": "2026-12-19",
-      "source": "France 24 (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMDNjOUJmS1prRTVnanlhTzdoVllfN3k0NTdYXzJjUVZKMDR1MEZLQ2VIZG0ydUptbnFsQkRnX1hLNndYZUNqb0l1S1d0N3BxNVdQWVZJd2h0LXFucHVhZ0tDaVI3Z3c4TEpWcGZTbHpiRm1aYUI0X0ZQRXYweFlQcmhPaGNsS2JIQ0paOVU0cnN4SHg0NUlWU0lPbXR1R20zMXRmWDZKSU95aHFyM0tpWHozc3hZYVA2YlNpMnZJaVdxZ2RBa0VyRTlySkVCTXA1bFdXSy1PMDlvN3hkR0E?oc=5",
-      "lat": 46.567,
-      "lng": 1.808,
+      "source": "Yahoo Actualités (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalFRbXJVdWdCLXM3Yk44ZHJqRmdCTDJkXzliS3hmOVlSZXdsQWR6YWd6TV9hZGdRSTFQQzlMeldsSEo1Z2pFd1NUU3VCbmJfc1c1Z0FZV1pKQjhYdTBmUEhSSlh0QU9UYVJ2TjdGVENkMmtDTTIzaVRubGZGTE5pRy0xMDNneElnQXdMVkpTa2p1RGpkUnc?oc=5",
+      "lat": 46.627,
+      "lng": 1.988,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1564,18 +1605,18 @@
       }
     },
     {
-      "id": "osint-5fc0905b9120",
+      "id": "osint-d3a77840d9e5",
       "category": "activisme",
-      "title": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
-      "title_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
-      "summary": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
-      "summary_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
+      "title": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
+      "title_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
+      "summary": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
+      "summary_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
       "lang": "fr",
       "date": "2026-12-19",
       "source": "TF1 Info (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRklhM0pHZlFOWk5hbWdBMURJMm1FNjNNMDBZWlZQTHlVQXJicFY5Q3kxekt1UXUzckdqa0piSG9RNkp1VmczQndvVEQ0TThhWDVoYUlSVGVieGoxVWVPMDVsS1l0dWpFcWhpN3Axblc2czI2YTJINlFkSWQ3ckhYX20tYndTZVgyQWtLV1hLRHFwNWgxUmVNSVZfLUx5QXZhZ0EybGxMdlg1TUtwa2w2Q3ZLUl81M1JjbF9CYnlEX0tNNTM2ODdTaEhMR05wMVpETmJ4Y3VMamszRHNLQktjaVd6SXNyNUoyRkhoOTZOelUyRUx4UXVXWkNIc2RUUmc?oc=5",
-      "lat": 48.665,
-      "lng": 7.5525,
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGd5SXpfM3ZGbDJzVENrdEdDRmpVX2FDTUVmYzc4REdtZzVCS3A3d2tiS3dGWjVXdDFnRUw4b2FSZ3ZFblBISTNTOVlkTy1oVXNmTnBKR2RwTU9HcFFEc3hJYmZUU3ZVRGRXRmtHVlh0VkZtb09QWXZmeVJtc0ZZcU1nWEtja1hpR0RkTkItclNNZ014SXhUU3NfZ3JPQ2gxcVNVN3EzWkVXMllKdVRZY05TNGJPWnZPRkV2N05famRWdEUtUld3NGk2bENLdnRfbm9vb19MOXpSRHpVam5KbnhoZllGdEp5X2RMMGtIeVAtMDlNajgySG9kRmdtRFZWdEE?oc=5",
+      "lat": 48.6758,
+      "lng": 7.56,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -1687,18 +1728,18 @@
       }
     },
     {
-      "id": "osint-d3a77840d9e5",
+      "id": "osint-5fc0905b9120",
       "category": "activisme",
-      "title": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
-      "title_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
-      "summary": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
-      "summary_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
+      "title": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "title_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "summary": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
+      "summary_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
       "lang": "fr",
       "date": "2026-12-19",
       "source": "TF1 Info (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGd5SXpfM3ZGbDJzVENrdEdDRmpVX2FDTUVmYzc4REdtZzVCS3A3d2tiS3dGWjVXdDFnRUw4b2FSZ3ZFblBISTNTOVlkTy1oVXNmTnBKR2RwTU9HcFFEc3hJYmZUU3ZVRGRXRmtHVlh0VkZtb09QWXZmeVJtc0ZZcU1nWEtja1hpR0RkTkItclNNZ014SXhUU3NfZ3JPQ2gxcVNVN3EzWkVXMllKdVRZY05TNGJPWnZPRkV2N05famRWdEUtUld3NGk2bENLdnRfbm9vb19MOXpSRHpVam5KbnhoZllGdEp5X2RMMGtIeVAtMDlNajgySG9kRmdtRFZWdEE?oc=5",
-      "lat": 48.6758,
-      "lng": 7.56,
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRklhM0pHZlFOWk5hbWdBMURJMm1FNjNNMDBZWlZQTHlVQXJicFY5Q3kxekt1UXUzckdqa0piSG9RNkp1VmczQndvVEQ0TThhWDVoYUlSVGVieGoxVWVPMDVsS1l0dWpFcWhpN3Axblc2czI2YTJINlFkSWQ3ckhYX20tYndTZVgyQWtLV1hLRHFwNWgxUmVNSVZfLUx5QXZhZ0EybGxMdlg1TUtwa2w2Q3ZLUl81M1JjbF9CYnlEX0tNNTM2ODdTaEhMR05wMVpETmJ4Y3VMamszRHNLQktjaVd6SXNyNUoyRkhoOTZOelUyRUx4UXVXWkNIc2RUUmc?oc=5",
+      "lat": 48.665,
+      "lng": 7.5525,
       "geo": {
         "continent": "Europe",
         "pays": "France",
