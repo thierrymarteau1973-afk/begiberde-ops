@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:58:40Z",
+  "generated_at": "2027-01-01T08:12:06Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -416,8 +416,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "title": "More than 30 dead and dozens missing in Kashmir avalanche that buried village",
+      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -584,7 +584,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+      "title": "Tempête Eric : des vents violents et de fortes précipitations attendus sur une grande partie de la France",
       "summary": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige et verglas.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
@@ -608,7 +608,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
+      "title": "Les tempêtes comme Eric, qui traverse la France pour le nouvel an, sont-elles dopées par le réchauffement ?",
       "summary": "De fortes rafales, localement à plus de 100 km/h, sont attendues sur le pays ce vendredi 1er janvier, notamment en Normandie et en Bretagne. Si le dérèglement du climat ne semble pas avoir, dans l’Hexagone, d’incidence sur le nombre de tempêtes, les coups de vent hivernaux peuvent charrier des pluies plus extrêmes.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/les-tempetes-comme-eric-qui-traverse-la-france-pour-le-nouvel-an-sont-elles-dopees-par-le-rechauffement-20270101_JGNH5QCZOJEEVCQMSBPGTDG6MU/",
@@ -896,7 +896,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : 64 départements en vigilance orange ce vendredi, suivez l'évolution de la situation",
+      "title": "Météo. Tempête Éric : 64 départements en vigilance orange ce vendredi, déjà des vents à 125km/h en Bretagne",
       "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 64 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
@@ -1152,6 +1152,246 @@
         "reporterre",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3ad04535a44f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Des crues à la sécheresse, le grand écart hydrologique de la France en 2026 : « Trouver de si forts contrastes est impossible sans changement climatique »",
+      "summary": "Après un hiver 2025-2026 marqué par des inondations d’ampleur, la France a subi une sécheresse longue et intense. Un revirement lourd de conséquences pour les terres agricoles et pour les habitations soumises aux mouvements de terrain.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/des-crues-a-la-secheresse-le-grand-ecart-hydrologique-de-la-france-en-2026-trouver-de-si-forts-contrastes-est-impossible-sans-changement-climatique_6827286_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.932,
+      "lng": 2.392,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f4c97ceddbef",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Sécheresse : comment les sols et les cours d’eau de votre région ont-ils traversé la crise de 2026 ?",
+      "summary": "« Le Monde » vous propose de visualiser les extrêmes hydrologiques rencontrés au cours de l’année 2026, caractérisée par le passage de crues d’ampleur à un étiage brutal et sévère.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/secheresse-comment-les-sols-et-les-cours-d-eau-de-votre-region-ont-ils-traverse-la-crise-de-2026_6827285_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.86,
+      "lng": 2.297,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fae5a97e05fd",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
+      "summary": "La définition des impayés de loyer se durcit, une cellule de régularisation fiscale est ouverte par Bercy et certains soins médicaux seront moins remboursés.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.924,
+      "lng": 2.322,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b9cdb122916f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "EN DIRECT – Tempête Eric : la France balayée par des vents violents, 64 départements en vigilance orange",
+      "summary": "Des rafales pouvant atteindre 130 km/h sur les côtes bretonnes et normandes sont attendues ce vendredi 1er janvier. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.006,
+      "lng": 5.178,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9264cb7f242b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
+      "summary": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/meteo/tempete-eric-et-chutes-de-neige-nos-conseils-pour-rentrer-sereinement-de-vos-vacances-ce-week-end-01-01-2027-YFSBS2SVLVFBZHOUO6YNBXV4HA.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.78,
+      "lng": 2.37,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f640f0cfda33",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Rhône. Et s’ils n’avaient qu’un vœu pour Lyon en 2027 ? Les habitants prennent la parole",
+      "summary": "En ce 1er janvier, des Lyonnais ordinaires de tous horizons et de tous âges, rencontrés par Le Progrès en 2026, présentent leurs vœux pour la nouvelle année. Des transports en commun qui fonctionnent 24 heures sur 24, plus d’arbres, des rues rouvertes aux voitures, des espoirs pour la jeunesse… Que souhaitent-ils à la ville et ses habitants en 2027 ?",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/societe/2027/01/01/et-s-ils-n-avaient-qu-un-voeu-pour-lyon-en-2027-les-habitants-prennent-la-parole",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.8508,
+      "lng": 4.6635,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-d87ed6347fc7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Haute-Savoie. Quand les traileurs stars Baptiste Chassagne et Élise Poncet jouent les ambassadeurs de la faune sauvage",
+      "summary": "On a plus l’habitude de les voir en plein effort.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/insolite/2027/01/01/quand-les-traileurs-stars-baptiste-chassagne-et-elise-poncet-jouent-les-ambassadeurs-de-la-faune-sauvage",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4758,
+      "lng": 6.452,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-bb0ecfd05dc3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "summary": "Humanity could turn things around and temperatures could start falling by 2050. But what would that involve, and how could we get there? Ajit Niranjan spoke to experts to find out Imagine it is 2050 and humanity has kicked its centuries-long addiction to fossil fuels. The planet is 1.6C hotter than in preindustrial times – less hospitable to human life than ",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.587,
+      "lng": -0.132,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4e9b459bf770",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Eight-year-old Miss Little Environment Kenya Marren Akeyo’s 2027 New Year’s Wishes",
+      "summary": "She is only eight years old, but Marren Akeyo has already addressed delegates at a United Nations climate conference, during the COP31 in Türkiye. Growing up in Kisumu, on the shores of Lake Victoria in western Kenya, she became interested in environmental protection after witnessing plastic pollution in the lake. Since then, she has been […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/eight-year-old-miss-little-environment-kenya-marren-akeyos-2027-new-years-wishes/",
+      "geo": {
+        "continent": "Afrique",
+        "pays": "Kenya",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 0.082,
+      "lng": 37.816,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-1e71da7c93d5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+      "summary": "Every year, Mongabay reports on wildlife sightings that have brought conservation hope: an animal spotted where it’s not been seen for decades, a bird documented in a country for the first time, or the successful photograph of a species only recorded a handful of times in the past. Below are five rare wildlife sightings Mongabay […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.055,
+      "lng": -60.006,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -4832,9 +5072,9 @@
       "visibility": "citoyen",
       "domain": "faune",
       "date": "2026-12-31",
-      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
-      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
-      "source": "franceinfo (OSINT)",
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - Franceinfo",
+      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" Franceinfo",
+      "source": "Franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
       "geo": {
         "continent": "Europe",
@@ -5816,18 +6056,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2026-12-31",
-      "title": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique - Le HuffPost",
-      "summary": "Donald Trump envoie à l’ONU l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "summary": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
       "source": "Le HuffPost (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
       "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
       },
-      "lat": 48.8,
-      "lng": 2.337,
+      "lat": 39.618,
+      "lng": -98.633,
       "tags": [
         "gnews-fakenews-climat",
         "fakenews",
@@ -6144,6 +6384,54 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-424bc342aea0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Villefontaine. Ça s’est passé en 2026 : juin, le mois des inaugurations",
+      "summary": "L’année 2026 a été marquée par plusieurs rénovations. Au mois de juin, le stade Georges-Carpentier et les écoles de Buisson rond et du Ruisseau ont été inaugurés.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/30/ca-s-est-passe-en-2026-juin-le-mois-des-inaugurations",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.248,
+      "lng": 5.714,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-db2cf83301f7",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
+      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
+      "source": "Franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.86,
+      "lng": 2.452,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
       ]
     },
     {
