@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:45:08Z",
+  "generated_at": "2027-01-01T16:39:58Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -488,8 +488,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "title": "Powerful storm threatens second tornado near Los Angeles",
+      "summary": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -2384,18 +2384,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; suivez l’avancée de la tempête du Finistère aux Bouches-du-Rhône",
-      "summary": "La tempête devrait toucher vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des submersions sur les côtes.",
+      "title": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
+      "summary": "La tempête touche vendredi plus des deux tiers de la France hexagonale : 60 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des submersions sur les côtes.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Bouches-du-Rhône (13)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
-      "lat": 43.5418,
-      "lng": 5.081,
+      "lat": 44.8248,
+      "lng": -0.582,
       "tags": [
         "lemonde-planete",
         "atteintes",
@@ -2480,7 +2480,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Eric en Pays de Savoie : 3 heures pour faire Bourg-Saint-Maurice/Moûtiers, des premières coupures d'électricité",
+      "title": "Météo. Tempête Eric en Pays de Savoie : 3 heures pour faire Bourg-Saint-Maurice/Moûtiers, des routes fermées et des coupures d'électricité",
       "summary": "C'était prévu. La tempête Eric est arrivée en Pays de Savoie et avec elle, les premières conséquences. Plusieurs cols sont déjà fermés ainsi que des routes, des domaines skiables commencent également à fermer. Suivez la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-en-pays-de-savoie-vallorcine-isolee-des-cols-des-domaines-et-des-routes-fermees",
@@ -2838,9 +2838,9 @@
       "id": "osint-ca058c23e512",
       "category": "atteintes",
       "visibility": "citoyen",
-      "domain": "flore",
+      "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Haute-Saône. Arbres déracinés, trafic ferroviaire coupé, le point sur la tempête Eric en Haute-Saône",
+      "title": "Haute-Saône. Une cinquantaine d'intervention des pompiers : le point sur la tempête Eric en Haute-Saône",
       "summary": "La tempête Eric a causé des dégâts matériels sur le département, vendredi 1er janvier. Quelques coupures d’électricité sont à noter.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2027/01/01/arbres-deracines-trafic-ferroviaire-coupe-le-point-sur-la-tempete-eric-en-haute-saone",
@@ -2855,7 +2855,7 @@
       "tags": [
         "estrepublicain-env",
         "atteintes",
-        "flore"
+        "ecosystemes"
       ]
     },
     {
@@ -2928,6 +2928,294 @@
         "bienpublic-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-519d0a9cd70c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Tempête Eric : les images de son passage sur les côtes bretonnes",
+      "summary": "Dans la nuit du Nouvel An, la tempête Eric s’est abattue sur les côtes françaises. A la mi-journée, des rafales atteignant 140 km/h ont été relevées.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/videos/video/2027/01/01/tempete-eric-les-images-de-son-passage-sur-les-cotes-bretonnes_6827318_1669088.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.912,
+      "lng": 2.337,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e221ad52d85f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "L'incendie survenu lors du réveillon serait d'origine criminelle",
+      "summary": "Un violent incendie s'est déclaré lors du réveillon du 31 décembre 2026 dans un immeuble du quartier Matabiau à Toulouse (Haute-Garonne). Deux hommes ont été hospitalisés et un autre a été interpellé et placé en garde à vue. \"Dieu va tous vous brûler\" aurait-il crié depuis sa fenêtre. L'origine serait donc criminelle.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/haute-garonne/toulouse/l-incendie-survenu-lors-du-reveillon-serait-d-origine-criminelle-3474197.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Haute-Garonne (31)"
+      },
+      "lat": 43.347,
+      "lng": 1.1715,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-04c19107ef8a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "\"Je ne voyais pas ma vie autrement\" : 538 nouvelles installations agricoles aidées en Bretagne en 2026",
+      "summary": "En 2026, 538 agriculteurs ont bénéficié d'une aide de la région pour s'installer en Bretagne, contre 479 l'année précédente. Malgré cette hausse, le monde agricole doit toujours faire face au défi du renouvellement des générations.",
+      "source": "France 3 — Bretagne & Pays de la Loire",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/cotes-d-armor/saint-brieuc/je-ne-voyais-pas-ma-vie-autrement-538-nouvelles-installations-agricoles-aidees-en-bretagne-en-2026-3474098.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Ille-et-Vilaine (35)"
+      },
+      "lat": 48.177,
+      "lng": -1.618,
+      "tags": [
+        "fr3-bretagne-pdl",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f26a9614f6d9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Météo SAMEDI 2 janvier : retour au calme dans la fraîcheur",
+      "summary": "La dépression Eric s'éloigne en nous laissant un ciel de traîne, des averses plus rares et des températures en baisse. Le vent se calmera, ne restant sensible que vers la mer.",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/meteo-samedi-2-janvier-retour-au-calme-dans-la-fraicheur-3474188.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "lat": 49.459,
+      "lng": 1.019,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bbfe887f2bf8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Le Deschaux. Deux nouvelles haies pour favoriser la biodiversité",
+      "summary": "L’employé communal, des élus et des bénévoles ont entrepris une vaste opération de plantations de haies.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/deux-nouvelles-haies-pour-favoriser-la-biodiversite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.74,
+      "lng": 4.885,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4390328b0f1f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Jura. Tempête Eric : des rafales à 99 km/h déjà relevées et des foyers privés de courant",
+      "summary": "Comme l’indique Météo Franc comtoise sur Facebook, la phase maximale de la tempête est attendue entre 17 et 22 heures, alors des foyers sont déjà privés d’électricité, notamment à Lons-le-Saunier, Champagnole, Dole et Saint-Claude.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-des-rafales-a-99-km-h-deja-relevees-et-des-foyers-prives-de-courant",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.723,
+      "lng": 5.6815,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-71fb2d915242",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Ain. Bourg-en-Bresse : le covoiturage va s’étendre dans l'Agglo, les conducteurs rémunérés jusqu'à 100 euros par mois",
+      "summary": "Les règles du covoiturage sur les trajets domicile-travail vont peu évoluer, à partir de ce 1er janvier, dans l’agglomération de Bourg. Mais les incitations pour développer ce mode de transport en plein essor restent réelles, avec un élargissement aux communautés de communes voisines.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2027/01/01/bourg-en-bresse-le-covoiturage-va-s-etendre-dans-l-agglo-les-conducteurs-remuneres-jusqu-a-100-euros-par-mois",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.0978,
+      "lng": 5.367,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-df989bbe6ec0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Métropole de Lyon. Tempête Éric : une rafale à 93,6 km/h bat le record de 2026 dès le 1er janvier",
+      "summary": "La tempête Éric a fait tomber un record à Lyon dès le 1er janvier 2027. À la station de Lyon-Bron, une rafale de 93,6 km/h a été relevée selon Infoclimat. Elle dépasse les 93,2 km/h du 28 août, qui était la valeur maximale de 2026. Le Rhône est en vigilance jaune jusqu’à 21 heures.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-une-rafale-a-93-6-km-h-bat-le-record-de-2026-des-le-1er-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.858,
+      "lng": 4.656,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-627a7db2df52",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Habère-Poche. Pendant les vacances, les jeunes conseillers municipaux ont fabriqué des nichoirs",
+      "summary": "Les jeunes conseillers d’Habère-Poche se sont réunis dans le bâtiment technique pour la fabrication de douze nichoirs.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/pendant-les-vacances-les-jeunes-conseillers-municipaux-ont-fabrique-des-nichoirs",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.176,
+      "lng": 5.724,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-78a6f57e0416",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Prospective. Une présidentielle hors-norme, des Coupes du monde, la menace El Niño... ce qui vous attend en 2027",
+      "summary": "Des élections majeures en France et dans le monde, des guerres qui n’en finissent pas, des événements culturels à suivre ou encore des anniversaires notables... On fait le point sur ce qui vous attend pour la nouvelle année.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2027/01/01/une-presidentielle-hors-norme-des-coupes-du-monde-la-menace-el-nino-ce-qui-vous-attend-en-2027",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.505,
+      "lng": 7.742,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-701171c00d00",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Meurthe-et-Moselle. Tempête Éric : des rafales à 95 km/h en Meurthe-et-Moselle, 1 000 clients privés d’électricité",
+      "summary": "Coupures de courant, arbres et branches au sol, circulation ferroviaire perturbée et rues désertées. Les conditions météorologiques de ce vendredi 1er janvier ont déjà des impacts dans le département.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/tempete-eric-des-rafales-a-95-km-h-en-meurthe-et-moselle-1-000-clients-prives-d-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.798,
+      "lng": 6.135,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-89903ba667af",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Vaucouleurs. Tempête Eric : un arbre tombe sur un véhicule des pompiers",
+      "summary": "Le coup de vent était attendu mais il a quelque peu pris au dépourvu les pompiers de Vaucouleurs.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/tempete-eric-un-arbre-tombe-sur-un-vehicule-des-pompiers",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.724,
+      "lng": 6.174,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -8139,6 +8427,54 @@
       ]
     },
     {
+      "id": "osint-93460e085503",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLU5Fc3Q4cXZlN0Jyb1lYdHhXRDR5NnFQV0M2eFZjbldRTktCd2p2aVVxMm9BZlA5a0lGbUVZbWh4enFMZXU5SDdzOE9TMndnSjl0NFlST0E2d0FsQlJFUjZnLVBnY24yRHVRYXVIYTVZcmVMbmJUWi1wcUhKYk0ySHdlRllZWGZQd2NYTXFaYW5MNUdYT2pzc0VSQ1R2bDJfa01lSDg0NEpvbVdhR2ZkTks3bU1iWmxwR29ZUzJOeHQ5c0x4ckRXZlFNdURsMm4tSExRdGtGMk1HYVY1Z0hLVEJvSVd3VzdkVTA1MEx4NDFIVHNKMlRDNFlidw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0048,
+      "lng": 5.1975,
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ef1ea04f7cce",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9964,
+      "lng": 5.1675,
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-71844db3f827",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -12647,6 +12983,30 @@
       "tags": [
         "inst-etat-france",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0cec8c207ef2",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
+      "summary": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUl9teGw1SXZ5NG1Vd0RzVkU4dWc1V3oxM3JZT1piNFlxTENaRFQxZ0lzUXh3MVdTdVVuVTBfNlh1MFZpLWppeG5LTE41bVJUa0tNa1JmdnRDbExBak9RNUtRRnY0LUVLVzE3dl8wTlFaZENwN2tOUE1SVGs2MzJyX29Ed0g5MWxkVkpVYVpZN3l2MnZoWGE3QXZTeHpoMVE1NWUtWGZoUGFBdVNGemZGOF9Fc2dmWjk0NTlZbXdkRFZWZVNicWstWV94NzFsallXeXh2MQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.78,
+      "lng": 2.322,
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
         "ecosystemes"
       ]
     },

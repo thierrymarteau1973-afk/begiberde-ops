@@ -1,9 +1,9 @@
 {
-  "generated_at": "2027-01-01T15:45:08Z",
+  "generated_at": "2027-01-01T16:39:58Z",
   "summary": {
     "total_feeds": 56,
-    "healthy": 39,
-    "fallback_active": 0,
+    "healthy": 38,
+    "fallback_active": 1,
     "retry_scheduled": 17,
     "paused_cooldown": 0,
     "retention_days": 15,
@@ -14,15 +14,15 @@
       "id": "rss-inst-etat-france",
       "name": "Institutionnels France — Ministère Écologie, OFB, Préfectures, DREAL & ANSES",
       "primary_url": "https://news.google.com/rss/search?q=(site:ecologie.gouv.fr+OR+site:ofb.gouv.fr+OR+site:anses.fr+OR+site:prefectures-regions.gouv.fr+OR+site:eaufrance.fr+OR+site:georisques.gouv.fr)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
-      "active_url": "https://infos.ademe.fr/feed/",
+      "active_url": "https://news.google.com/rss/search?q=(site:ecologie.gouv.fr+OR+site:ofb.gouv.fr+OR+site:anses.fr+OR+site:prefectures-regions.gouv.fr+OR+site:eaufrance.fr+OR+site:georisques.gouv.fr)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 4508,
-      "last_success": "2027-01-01T15:43:23Z",
+      "latency_ms": 1806,
+      "last_success": "2027-01-01T16:39:53Z",
       "cooldown_until": null,
-      "items_fetched": 0,
-      "note": "Flux sain (0 nouvel article dans les 15 derniers jours)"
+      "items_fetched": 16,
+      "note": "Nominal"
     },
     {
       "id": "rss-inst-recherche-publique",
@@ -36,21 +36,21 @@
       "last_success": "2027-01-01T14:44:29Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (Réponse XML/RSS invalide) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-inst-europe-onu",
       "name": "Institutionnels Europe & ONU — Copernicus, EEA, UNEP, GIEC & Commission UE",
       "primary_url": "https://news.google.com/rss/search?q=(climat+OR+biodiversit%C3%A9+OR+environnement)+(Copernicus+OR+%22Agence+europ%C3%A9enne+pour+l%27environnement%22+OR+PNUE+OR+UNEP+OR+GIEC+OR+IPCC+OR+%22Commission+europ%C3%A9enne%22)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
-      "active_url": "https://climate.copernicus.eu/rss.xml",
+      "active_url": "https://news.google.com/rss/search?q=(climat+OR+biodiversit%C3%A9+OR+environnement)+(Copernicus+OR+%22Agence+europ%C3%A9enne+pour+l%27environnement%22+OR+PNUE+OR+UNEP+OR+GIEC+OR+IPCC+OR+%22Commission+europ%C3%A9enne%22)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1160,
-      "last_success": "2027-01-01T15:43:20Z",
+      "latency_ms": 1396,
+      "last_success": "2027-01-01T16:39:53Z",
       "cooldown_until": null,
-      "items_fetched": 0,
-      "note": "Flux sain (0 nouvel article dans les 15 derniers jours)"
+      "items_fetched": 14,
+      "note": "Nominal"
     },
     {
       "id": "rss-lemonde-planete",
@@ -60,8 +60,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 422,
-      "last_success": "2027-01-01T15:42:53Z",
+      "latency_ms": 217,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 15,
       "note": "Nominal"
@@ -74,8 +74,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1271,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 724,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 15,
       "note": "Nominal"
@@ -88,8 +88,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 259,
-      "last_success": "2027-01-01T15:42:53Z",
+      "latency_ms": 84,
+      "last_success": "2027-01-01T16:39:51Z",
       "cooldown_until": null,
       "items_fetched": 4,
       "note": "Nominal"
@@ -102,8 +102,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 813,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 354,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 15,
       "note": "Nominal"
@@ -116,8 +116,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 238,
-      "last_success": "2027-01-01T15:42:53Z",
+      "latency_ms": 799,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -130,8 +130,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 733,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 696,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -144,8 +144,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 257,
-      "last_success": "2027-01-01T15:42:53Z",
+      "latency_ms": 399,
+      "last_success": "2027-01-01T16:39:52Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -158,8 +158,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 479,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 809,
+      "last_success": "2027-01-01T16:39:53Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -172,8 +172,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 915,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 749,
+      "last_success": "2027-01-01T16:39:53Z",
       "cooldown_until": null,
       "items_fetched": 1,
       "note": "Nominal"
@@ -186,8 +186,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1783,
-      "last_success": "2027-01-01T15:42:56Z",
+      "latency_ms": 1760,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -200,8 +200,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 305,
-      "last_success": "2027-01-01T15:42:54Z",
+      "latency_ms": 952,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -210,15 +210,15 @@
       "id": "rss-actu-environnement",
       "name": "Actu-Environnement / ADEME",
       "primary_url": "https://www.actu-environnement.com/flux/rss/environnement/",
-      "active_url": "https://infos.ademe.fr/feed/",
+      "active_url": "https://www.actu-environnement.com/flux/rss/environnement/",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 25251,
-      "last_success": "2027-01-01T15:44:00Z",
+      "latency_ms": 2631,
+      "last_success": "2027-01-01T16:39:55Z",
       "cooldown_until": null,
-      "items_fetched": 0,
-      "note": "HTTP Error 503: Service Unavailable"
+      "items_fetched": 9,
+      "note": "Nominal"
     },
     {
       "id": "rss-gnews-biodiversite-fr",
@@ -232,7 +232,7 @@
       "last_success": "2027-01-01T14:44:30Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-initiatives-fr",
@@ -246,7 +246,7 @@
       "last_success": "2027-01-01T14:44:29Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-fr3-nouvelle-aquitaine",
@@ -256,10 +256,10 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 932,
-      "last_success": "2027-01-01T15:42:55Z",
+      "latency_ms": 1556,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
-      "items_fetched": 10,
+      "items_fetched": 9,
       "note": "Nominal"
     },
     {
@@ -270,8 +270,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 441,
-      "last_success": "2027-01-01T15:42:56Z",
+      "latency_ms": 1094,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
       "items_fetched": 5,
       "note": "Nominal"
@@ -284,10 +284,10 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 809,
-      "last_success": "2027-01-01T15:42:56Z",
+      "latency_ms": 925,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
-      "items_fetched": 3,
+      "items_fetched": 4,
       "note": "Nominal"
     },
     {
@@ -298,8 +298,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 821,
-      "last_success": "2027-01-01T15:42:57Z",
+      "latency_ms": 541,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -312,10 +312,10 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 696,
-      "last_success": "2027-01-01T15:42:57Z",
+      "latency_ms": 783,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
-      "items_fetched": 7,
+      "items_fetched": 8,
       "note": "Nominal"
     },
     {
@@ -326,8 +326,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 646,
-      "last_success": "2027-01-01T15:42:58Z",
+      "latency_ms": 422,
+      "last_success": "2027-01-01T16:39:54Z",
       "cooldown_until": null,
       "items_fetched": 2,
       "note": "Nominal"
@@ -340,8 +340,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1225,
-      "last_success": "2027-01-01T15:42:59Z",
+      "latency_ms": 1756,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -354,8 +354,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1840,
-      "last_success": "2027-01-01T15:42:59Z",
+      "latency_ms": 2047,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -368,8 +368,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1580,
-      "last_success": "2027-01-01T15:43:00Z",
+      "latency_ms": 1464,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -382,8 +382,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1774,
-      "last_success": "2027-01-01T15:43:01Z",
+      "latency_ms": 1572,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -396,8 +396,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1239,
-      "last_success": "2027-01-01T15:43:02Z",
+      "latency_ms": 1663,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -414,7 +414,7 @@
       "last_success": "2027-01-01T14:44:31Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-drom-com",
@@ -428,7 +428,7 @@
       "last_success": "2027-01-01T14:44:31Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-guardian-env",
@@ -438,8 +438,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 86,
-      "last_success": "2027-01-01T15:43:11Z",
+      "latency_ms": 132,
+      "last_success": "2027-01-01T16:39:55Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -452,8 +452,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 150,
-      "last_success": "2027-01-01T15:43:11Z",
+      "latency_ms": 193,
+      "last_success": "2027-01-01T16:39:55Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -466,8 +466,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 71,
-      "last_success": "2027-01-01T15:43:11Z",
+      "latency_ms": 239,
+      "last_success": "2027-01-01T16:39:56Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -480,8 +480,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 60,
-      "last_success": "2027-01-01T15:43:12Z",
+      "latency_ms": 860,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -494,8 +494,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 270,
-      "last_success": "2027-01-01T15:43:12Z",
+      "latency_ms": 376,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -508,8 +508,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 185,
-      "last_success": "2027-01-01T15:43:13Z",
+      "latency_ms": 894,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 4,
       "note": "Nominal"
@@ -522,8 +522,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 184,
-      "last_success": "2027-01-01T15:43:13Z",
+      "latency_ms": 1324,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 4,
       "note": "Nominal"
@@ -532,29 +532,29 @@
       "id": "rss-lemonde-decodeurs",
       "name": "Le Monde — Les Décodeurs (Fact-Check)",
       "primary_url": "https://www.lemonde.fr/les-decodeurs/rss_full.xml",
-      "active_url": "https://www.lemonde.fr/les-decodeurs/rss_full.xml",
-      "status": "ok",
+      "active_url": "https://news.google.com/rss/search?q=site:lemonde.fr+(climat+OR+environnement+OR+biodiversit%C3%A9)+when:14d&hl=fr&gl=FR&ceid=FR:fr",
+      "status": "fallback",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 23332,
-      "last_success": "2027-01-01T15:43:36Z",
+      "latency_ms": 1020,
+      "last_success": "2027-01-01T16:39:58Z",
       "cooldown_until": null,
-      "items_fetched": 0,
-      "note": "HTTP Error 503: Service Unavailable"
+      "items_fetched": 10,
+      "note": "Bascule automatique sur miroir réussie."
     },
     {
       "id": "rss-gnews-fakenews-climat",
       "name": "Veille Fact-Check — Désinformation Climat & Écologie",
       "primary_url": "https://news.google.com/rss/search?q=(intox+OR+%22fact-check%22+OR+d%C3%A9sinformation+OR+%22vrai+ou+faux%22+OR+climatosceptique)+(climat+OR+%C3%A9cologie+OR+%C3%A9olienne+OR+biodiversit%C3%A9+OR+%C3%A9nergie)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
-      "active_url": "https://science.feedback.org/feed/",
+      "active_url": "https://news.google.com/rss/search?q=(intox+OR+%22fact-check%22+OR+d%C3%A9sinformation+OR+%22vrai+ou+faux%22+OR+climatosceptique)+(climat+OR+%C3%A9cologie+OR+%C3%A9olienne+OR+biodiversit%C3%A9+OR+%C3%A9nergie)+when:15d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1134,
-      "last_success": "2027-01-01T15:43:43Z",
+      "latency_ms": 569,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
-      "items_fetched": 0,
-      "note": "Flux sain (0 nouvel article dans les 15 derniers jours)"
+      "items_fetched": 14,
+      "note": "Nominal"
     },
     {
       "id": "rss-vigicrues-fr",
@@ -568,7 +568,7 @@
       "last_success": "2027-01-01T14:44:33Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-vigie-incendies-fr",
@@ -582,7 +582,7 @@
       "last_success": "2027-01-01T14:44:33Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-vigieau-secheresse-fr",
@@ -596,7 +596,7 @@
       "last_success": "2027-01-01T14:44:33Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-reporterre",
@@ -606,8 +606,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 830,
-      "last_success": "2027-01-01T15:43:28Z",
+      "latency_ms": 963,
+      "last_success": "2027-01-01T16:39:58Z",
       "cooldown_until": null,
       "items_fetched": 12,
       "note": "Nominal"
@@ -616,29 +616,29 @@
       "id": "rss-natura-sciences",
       "name": "Natura Sciences — Écologie & Climat",
       "primary_url": "https://www.natura-sciences.com/feed",
-      "active_url": "https://www.natura-sciences.com/feed",
+      "active_url": "https://news.google.com/rss/search?q=site:natura-sciences.com+(climat+OR+environnement+OR+biodiversit%C3%A9)+when:14d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 21490,
-      "last_success": "2027-01-01T15:44:19Z",
+      "latency_ms": 259,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "HTTP Error 503: Service Unavailable"
+      "note": "Flux sain (0 nouvel article dans les 15 derniers jours)"
     },
     {
       "id": "rss-goodplanet",
       "name": "GoodPlanet Mag' — Biodiversité & Solutions",
       "primary_url": "https://www.goodplanet.info/feed/",
-      "active_url": "https://www.goodplanet.info/feed/",
+      "active_url": "https://news.google.com/rss/search?q=site:goodplanet.info+(climat+OR+environnement+OR+biodiversit%C3%A9)+when:14d&hl=fr&gl=FR&ceid=FR:fr",
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 27984,
-      "last_success": "2027-01-01T15:44:31Z",
+      "latency_ms": 193,
+      "last_success": "2027-01-01T16:39:58Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "HTTP Error 503: Service Unavailable"
+      "note": "Flux sain (0 nouvel article dans les 15 derniers jours)"
     },
     {
       "id": "rss-connaissance-energies",
@@ -648,8 +648,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 95,
-      "last_success": "2027-01-01T15:43:43Z",
+      "latency_ms": 307,
+      "last_success": "2027-01-01T16:39:57Z",
       "cooldown_until": null,
       "items_fetched": 3,
       "note": "Nominal"
@@ -662,8 +662,8 @@
       "status": "ok",
       "consecutive_failures": 0,
       "retry_after": null,
-      "latency_ms": 1182,
-      "last_success": "2027-01-01T15:43:45Z",
+      "latency_ms": 1155,
+      "last_success": "2027-01-01T16:39:58Z",
       "cooldown_until": null,
       "items_fetched": 10,
       "note": "Nominal"
@@ -680,7 +680,7 @@
       "last_success": "2027-01-01T14:44:37Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-lpo-fne-aspas",
@@ -694,7 +694,7 @@
       "last_success": "2027-01-01T14:44:34Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 404: Not Found) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-onf-forets",
@@ -708,7 +708,7 @@
       "last_success": "2027-01-01T14:44:34Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-euractiv-env",
@@ -722,7 +722,7 @@
       "last_success": "2027-01-01T14:44:38Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-nasa-earth",
@@ -736,7 +736,7 @@
       "last_success": "2027-01-01T14:44:36Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-ops-activisme",
@@ -750,7 +750,7 @@
       "last_success": "2027-01-01T14:44:34Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-ops-sabotages",
@@ -764,7 +764,7 @@
       "last_success": "2027-01-01T14:44:35Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-ops-penal-env",
@@ -778,7 +778,7 @@
       "last_success": "2027-01-01T14:44:35Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     },
     {
       "id": "rss-gnews-ops-industriel",
@@ -792,7 +792,7 @@
       "last_success": "2027-01-01T14:44:35Z",
       "cooldown_until": null,
       "items_fetched": 0,
-      "note": "Échec (HTTP Error 503: Service Unavailable) — tentative forcée 1/3 dans 2h (2027-01-01T17:42:52Z)."
+      "note": "Tentative forcée 1/3 programmée à 2027-01-01T17:42:52Z (intervalle 2h)."
     }
   ]
 }
