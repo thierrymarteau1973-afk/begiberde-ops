@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:51:42Z",
+  "generated_at": "2027-01-01T14:44:38Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1208,18 +1208,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
+      "title": "EN DIRECT – Tempête Eric : la Gironde face à une situation «inédite», plus de 50 000 foyers privés d’électricité en France",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
-      "lat": 48.862,
-      "lng": 2.365,
+      "lat": 44.826,
+      "lng": -0.576,
       "tags": [
         "liberation-env",
         "atteintes",
@@ -2384,8 +2384,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : la préfecture de Gironde appelle à « la plus grande vigilance », face aux risques de pluie-inondations mais aussi de vent, de crues et de vagues-submersion",
-      "summary": "Les Landes et la Gironde passeront en vigilance « rouge » à 18 heures. La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange ou rouge. Dans le nord-est, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
+      "title": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
+      "summary": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
       "geo": {
@@ -2592,6 +2592,174 @@
         "mongabay",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-1c7ec71c6d43",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+      "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principales conséquences d’El Niño à travers le monde dans un globe interactif.",
+      "source": "Vert — Média Écologie",
+      "url": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.786,
+      "lng": 2.295,
+      "tags": [
+        "vert-eco",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9dca2a7e56b6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "EN DIRECT Tempête Eric : 52.000 foyers privés d’électricité…",
+      "summary": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
+      "source": "20 Minutes — Planète",
+      "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.882,
+      "lng": 2.325,
+      "tags": [
+        "20min-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2b2df24fd8a9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
+      "summary": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHVWUkl2Q1Q3RzRBc0FwajItbEFYRG5yNU1SakFtcVpzOUtRaGN3NjNid1FiWmNpcEhIdkVENldWWklmMXZxeTF4dVN3T21JZ1ZlZG9MQzRzVHcxS09wMVdyVWdKSG93d0dYZmhWOTc0T3g1Smx4WnVZQUpwV0VQR2hKcW5GcjRLQnFsUDRpcW1JQUMtbmZYUGhYTUlPMVMtdV9DV3BBbW5WV3A2ZmRsV01pRjFYc2E5MWs4UmdQVkdIUWRyTjJuNXBycHlpUmRObS1qeGlqdVVrYU84Y3FtOG5kb0RpQ2hHWlRyWm93SmhrUXVHamVqT0F3?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8428,
+      "lng": -0.6015,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-aa82085d6915",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric - franceinfo",
+      "summary": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric franceinfo",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPU1hkVGE4U3ZweTluazBGVjNHSHplY3VERU1DNEVTQ1ExeXBzSXlpWEpTci02ZkNfOEJINnBYWmJwX3B2NDNZNWktNFEwMmJWTVBXSUFTdXFBTVVXRDVZRFlhdi15Ykp0amxZRnJ0bXl5V0ZmZE44TEhEblVtMF90bzZULTRGZTRmQjVyY1lKVlNqc0NaaEJRVkp2dEZjcGZzbUZZbjhQa1BDek1LVENPM2pTX1VXV09ZNlV6cWJicHppUXhRRDNyNk5HVGdJTUxqaWlTWGxOMU82clQ4RG83bGx0UHptUjhGaVhFNmNNazkwMXpMNG82SS1aRF9BY2pveWRxOVAyYmdpQTVSbXUyMkl0TnBiNVpsY1BMUHE2Zm9aUDdtc3IySV9xZktLZGQ4dEgyN2JtNFk?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8284,
+      "lng": -0.564,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-e31a23e0c858",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Saint-Denis-lès-Bourg. Les pêcheurs prévoient plusieurs alevinages au cours de l’année",
+      "summary": "L’assemblée générale ordinaire de l’AAPPMA (Association agréée de la pêche et de la protection du milieu aquatique) Les amis de la Veyle se tiendra dimanche 24 janvier à 9 h 30 à la salle communale, dénommée La Fabrique, rue du Village, place de l’Église à Saint-Denis-lès-Bourg.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/les-pecheurs-prevoient-plusieurs-alevinages-au-cours-de-l-annee",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Seine-Saint-Denis (93)"
+      },
+      "lat": 48.923,
+      "lng": 2.466,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d0448100a54e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Strasbourg Campagne (3/5). Retour sur 2026 : éclipse, sécheresse et fêtes, les temps forts du troisième trimestre",
+      "summary": "L’année 2026 n’a pas manqué de relief dans le secteur Strasbourg-Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale de juillet à septembre.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/culture-loisirs/2027/01/01/eclipse-secheresse-et-grandes-fetes-les-temps-forts-du-troisieme-trimestre",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.6602,
+      "lng": 7.5285,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2974ce5057a6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Ludres. Reconnaissance de l'état de catastrophe naturelle",
+      "summary": "Ludres a été reconnue en état de catastrophe naturelle suite aux mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols pour la période du 1er janvier au 31 décembre 2026.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/reconnaissance-de-l-etat-de-catastrophe-naturelle",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.64,
+      "lng": 6.084,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -7751,6 +7919,54 @@
       "tags": [
         "inst-etat-france",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ac774b55b344",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
+      "summary": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/tempetes-eric-routes-trains-avions-quelles-sont-les-recommandations-du-gouvernement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9964,
+      "lng": 5.181,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-74575e1bb08a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal - Outre-mer La 1ère",
+      "summary": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal Outre-mer La 1ère",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS29yblk1TGRNdEhmM0xpMEFmd3BhWnQ1VmEwUHNEblpfQ0ZUbDZoOUY1WDJ0MzVNSjF5eTF0WFE3TWZyQ3JSdFR3S2o0ZEgteFI3bVFuSElIRGlaYTNPTG5SR3A0YWNvSkpjTGZ5SVlvakVFRS1aUHpUdURwZTRZTW1BNnVMVlBDam1nVXRHOHhhMHZEQWRJeEtnTklPZzBpSjZNYVhjQmZhMUY5anJaTUV1aGFkYkVTQ3gzTWdkTjJFQWZkcmxwNGtYUGtqeXRX?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guyane (DOM)",
+        "departement": "Guyane (973)"
+      },
+      "lat": 3.9282,
+      "lng": -53.155,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
         "ecosystemes"
       ]
     },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T13:51:42Z",
+  "generated_at": "2027-01-01T14:44:38Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -7,10 +7,10 @@
     {
       "id": "osint-cba3e8d2dc71",
       "category": "atteintes",
-      "title": "EN DIRECT, tempête Eric : la préfecture de Gironde appelle à « la plus grande vigilance », face aux risques de pluie-inondations mais aussi de vent, de crues et de vagues-submersion",
-      "title_fr": "EN DIRECT, tempête Eric : la préfecture de Gironde appelle à « la plus grande vigilance », face aux risques de pluie-inondations mais aussi de vent, de crues et de vagues-submersion",
-      "summary": "Les Landes et la Gironde passeront en vigilance « rouge » à 18 heures. La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange ou rouge. Dans le nord-est, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
-      "summary_fr": "Les Landes et la Gironde passeront en vigilance « rouge » à 18 heures. La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange ou rouge. Dans le nord-est, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
+      "title": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
+      "title_fr": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
+      "summary": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
+      "summary_fr": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
       "lang": "fr",
       "date": "2027-01-01",
       "source": "Le Monde — Planète",
@@ -295,21 +295,21 @@
     {
       "id": "osint-b9cdb122916f",
       "category": "atteintes",
-      "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
-      "title_fr": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
+      "title": "EN DIRECT – Tempête Eric : la Gironde face à une situation «inédite», plus de 50 000 foyers privés d’électricité en France",
+      "title_fr": "EN DIRECT – Tempête Eric : la Gironde face à une situation «inédite», plus de 50 000 foyers privés d’électricité en France",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "summary_fr": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "lang": "fr",
       "date": "2027-01-01",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
-      "lat": 48.862,
-      "lng": 2.365,
+      "lat": 44.826,
+      "lng": -0.576,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -869,6 +869,38 @@
       ]
     },
     {
+      "id": "osint-1c7ec71c6d43",
+      "category": "atteintes",
+      "title": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+      "title_fr": "Incendies, sécheresse, inondations… Retrouvez toutes les conséquences d’El Niño sur notre carte du monde interactive",
+      "summary": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principales conséquences d’El Niño à travers le monde dans un globe interactif.",
+      "summary_fr": "L’année 2026 a été marquée par les catastrophes climatiques liées à l’anomalie océanique El Niño. Ce phénomène naturel, dont l’épisode actuel est particulièrement virulent, devrait atteindre son pic début 2027. Vert a recensé les principales conséquences d’El Niño à travers le monde dans un globe interactif.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Vert — Média Écologie",
+      "url": "https://vert.eco/climat/incendies-secheresse-inondations-retrouvez-toutes-les-consequences-del-nino-sur-notre-carte-du-monde-interactive/",
+      "lat": 48.786,
+      "lng": 2.295,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "vert-eco",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-bd1c9fefe634",
       "category": "atteintes",
       "title": "Surveillance des PFAS, réduction du cadmium et tirs de loups : tout ce qui change au 1er janvier 2027 sur l’écologie",
@@ -896,6 +928,38 @@
       },
       "tags": [
         "vert-eco",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9dca2a7e56b6",
+      "category": "atteintes",
+      "title": "EN DIRECT Tempête Eric : 52.000 foyers privés d’électricité…",
+      "title_fr": "EN DIRECT Tempête Eric : 52.000 foyers privés d’électricité…",
+      "summary": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
+      "summary_fr": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "20 Minutes — Planète",
+      "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
+      "lat": 48.882,
+      "lng": 2.325,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "20min-planete",
         "atteintes",
         "ecosystemes"
       ]
@@ -1061,6 +1125,38 @@
       ]
     },
     {
+      "id": "osint-1381d9170159",
+      "category": "atteintes",
+      "title": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 - BFM",
+      "title_fr": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 - BFM",
+      "summary": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 BFM",
+      "summary_fr": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 BFM",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "BFM (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZERIc0tFc0oxQXNJaDVWMkhrQjVJSWJYYS1NaHFVNV9zRU1wOTRRZ0NOUWMxcmc1UXR0X084RGxNb3NyU3Q0Y01nUE13T0RJbzRNQ0Y2ZGh0S1JhamZLLUEwZjdqTkdkOWJNLW5KY2xyZS1DcU81RjluN29meW9HdkloM0RPLUlfOUNhc09XVzlkMEYwcDM0RC1UZTh5WWVSZFc5RExzb012SG1rTUhXN0tlZjNibEg3WmJtOVVPU00wVFdtalIteWprY0g2OUtkS09mQ1d4V0F1R2hjcTZ3eGFyczRVSDVQbEh3UEFZT2Rrb1RSYmV3X1VaM2N6N0c0YWdQSnFuMUVWTzFCUjBVMXlHT0VJNk5OOEJSTkJB?oc=5",
+      "lat": 46.623,
+      "lng": 1.898,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-33665f14a37e",
       "category": "atteintes",
       "title": "Tempête Éric : vigilance rouge pluie-inondation en Gironde et dans les Landes - Radio VINCI Autoroutes",
@@ -1093,23 +1189,55 @@
       ]
     },
     {
-      "id": "osint-1381d9170159",
+      "id": "osint-2b2df24fd8a9",
       "category": "atteintes",
-      "title": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 - BFM",
-      "title_fr": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 - BFM",
-      "summary": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 BFM",
-      "summary_fr": "Rafales à plus de 140 km/h, vigilance rouge inondation... La France balayée par la tempête Éric pour la première journée de l'année 2027 BFM",
+      "title": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
+      "title_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
+      "summary": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
+      "summary_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "BFM (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxQZERIc0tFc0oxQXNJaDVWMkhrQjVJSWJYYS1NaHFVNV9zRU1wOTRRZ0NOUWMxcmc1UXR0X084RGxNb3NyU3Q0Y01nUE13T0RJbzRNQ0Y2ZGh0S1JhamZLLUEwZjdqTkdkOWJNLW5KY2xyZS1DcU81RjluN29meW9HdkloM0RPLUlfOUNhc09XVzlkMEYwcDM0RC1UZTh5WWVSZFc5RExzb012SG1rTUhXN0tlZjNibEg3WmJtOVVPU00wVFdtalIteWprY0g2OUtkS09mQ1d4V0F1R2hjcTZ3eGFyczRVSDVQbEh3UEFZT2Rrb1RSYmV3X1VaM2N6N0c0YWdQSnFuMUVWTzFCUjBVMXlHT0VJNk5OOEJSTkJB?oc=5",
-      "lat": 46.623,
-      "lng": 1.898,
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHVWUkl2Q1Q3RzRBc0FwajItbEFYRG5yNU1SakFtcVpzOUtRaGN3NjNid1FiWmNpcEhIdkVENldWWklmMXZxeTF4dVN3T21JZ1ZlZG9MQzRzVHcxS09wMVdyVWdKSG93d0dYZmhWOTc0T3g1Smx4WnVZQUpwV0VQR2hKcW5GcjRLQnFsUDRpcW1JQUMtbmZYUGhYTUlPMVMtdV9DV3BBbW5WV3A2ZmRsV01pRjFYc2E5MWs4UmdQVkdIUWRyTjJuNXBycHlpUmRObS1qeGlqdVVrYU84Y3FtOG5kb0RpQ2hHWlRyWm93SmhrUXVHamVqT0F3?oc=5",
+      "lat": 44.8428,
+      "lng": -0.6015,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "",
-        "departement": ""
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-aa82085d6915",
+      "category": "atteintes",
+      "title": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric - franceinfo",
+      "title_fr": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric - franceinfo",
+      "summary": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric franceinfo",
+      "summary_fr": "Les départements des Landes et de la Gironde placés en vigilance rouge pour \"pluie-inondation\" à partir de 18 heures vendredi en raison du passage de la tempête Eric franceinfo",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPU1hkVGE4U3ZweTluazBGVjNHSHplY3VERU1DNEVTQ1ExeXBzSXlpWEpTci02ZkNfOEJINnBYWmJwX3B2NDNZNWktNFEwMmJWTVBXSUFTdXFBTVVXRDVZRFlhdi15Ykp0amxZRnJ0bXl5V0ZmZE44TEhEblVtMF90bzZULTRGZTRmQjVyY1lKVlNqc0NaaEJRVkp2dEZjcGZzbUZZbjhQa1BDek1LVENPM2pTX1VXV09ZNlV6cWJicHppUXhRRDNyNk5HVGdJTUxqaWlTWGxOMU82clQ4RG83bGx0UHptUjhGaVhFNmNNazkwMXpMNG82SS1aRF9BY2pveWRxOVAyYmdpQTVSbXUyMkl0TnBiNVpsY1BMUHE2Zm9aUDdtc3IySV9xZktLZGQ4dEgyN2JtNFk?oc=5",
+      "lat": 44.8284,
+      "lng": -0.564,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
       "domain": "faune",
       "severity": "moyenne",
@@ -1314,6 +1442,38 @@
         "fr3-paca-corse",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e31a23e0c858",
+      "category": "atteintes",
+      "title": "Saint-Denis-lès-Bourg. Les pêcheurs prévoient plusieurs alevinages au cours de l’année",
+      "title_fr": "Saint-Denis-lès-Bourg. Les pêcheurs prévoient plusieurs alevinages au cours de l’année",
+      "summary": "L’assemblée générale ordinaire de l’AAPPMA (Association agréée de la pêche et de la protection du milieu aquatique) Les amis de la Veyle se tiendra dimanche 24 janvier à 9 h 30 à la salle communale, dénommée La Fabrique, rue du Village, place de l’Église à Saint-Denis-lès-Bourg.",
+      "summary_fr": "L’assemblée générale ordinaire de l’AAPPMA (Association agréée de la pêche et de la protection du milieu aquatique) Les amis de la Veyle se tiendra dimanche 24 janvier à 9 h 30 à la salle communale, dénommée La Fabrique, rue du Village, place de l’Église à Saint-Denis-lès-Bourg.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/les-pecheurs-prevoient-plusieurs-alevinages-au-cours-de-l-annee",
+      "lat": 48.923,
+      "lng": 2.466,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Seine-Saint-Denis (93)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -1861,6 +2021,38 @@
       ]
     },
     {
+      "id": "osint-d0448100a54e",
+      "category": "atteintes",
+      "title": "Strasbourg Campagne (3/5). Retour sur 2026 : éclipse, sécheresse et fêtes, les temps forts du troisième trimestre",
+      "title_fr": "Strasbourg Campagne (3/5). Retour sur 2026 : éclipse, sécheresse et fêtes, les temps forts du troisième trimestre",
+      "summary": "L’année 2026 n’a pas manqué de relief dans le secteur Strasbourg-Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale de juillet à septembre.",
+      "summary_fr": "L’année 2026 n’a pas manqué de relief dans le secteur Strasbourg-Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale de juillet à septembre.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/culture-loisirs/2027/01/01/eclipse-secheresse-et-grandes-fetes-les-temps-forts-du-troisieme-trimestre",
+      "lat": 48.6602,
+      "lng": 7.5285,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-6ba060f98c94",
       "category": "atteintes",
       "title": "Alsace. Aéroport de Strasbourg-Entzheim : le Conseil constitutionnel valide la suppression d’une taxe aérienne",
@@ -1952,6 +2144,38 @@
       },
       "tags": [
         "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2974ce5057a6",
+      "category": "atteintes",
+      "title": "Ludres. Reconnaissance de l'état de catastrophe naturelle",
+      "title_fr": "Ludres. Reconnaissance de l'état de catastrophe naturelle",
+      "summary": "Ludres a été reconnue en état de catastrophe naturelle suite aux mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols pour la période du 1er janvier au 31 décembre 2026.",
+      "summary_fr": "Ludres a été reconnue en état de catastrophe naturelle suite aux mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols pour la période du 1er janvier au 31 décembre 2026.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/reconnaissance-de-l-etat-de-catastrophe-naturelle",
+      "lat": 48.64,
+      "lng": 6.084,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -2144,6 +2368,38 @@
       },
       "tags": [
         "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-31a87ca6bf40",
+      "category": "atteintes",
+      "title": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin - Ouest-France",
+      "title_fr": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin - Ouest-France",
+      "summary": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin Ouest-France",
+      "summary_fr": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin Ouest-France",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzJ2UTQ2Z3lzbVcyUmI0S1ZWWFFseFM1OTg2dUFUd2dFNno0SDRVSTVDb19qb3ZpWmdKWWp5WlRBS2RXSEtMWjRFak5WTzJYeElSVEVqcVJsa21oMWUwSHp0ejE4bEdpLXZHRUR2M2tzLW5DUDlkaGtVTGE2TV94QVJqdGtpYVgyYWFDWGtndWtnRDZiRVB4U3pCWmZLWmxMdW9LTTJlZHZOenRETlpGVWg1WlE4ZU1KWlBTZ2txd1pqZnpqcFZJeHFad2hfQmZ5NzJsTUZJUVZHS3E5V25HWWFIUHVPemtM?oc=5",
+      "lat": 46.583,
+      "lng": 1.988,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
       ]
@@ -3237,38 +3493,6 @@
       ]
     },
     {
-      "id": "osint-31a87ca6bf40",
-      "category": "atteintes",
-      "title": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin - Ouest-France",
-      "title_fr": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin - Ouest-France",
-      "summary": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin Ouest-France",
-      "summary_fr": "VIDEO. La tempête Éric a touché Saint-Gilles-Croix-de-Vie, ce mercredi matin Ouest-France",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTzJ2UTQ2Z3lzbVcyUmI0S1ZWWFFseFM1OTg2dUFUd2dFNno0SDRVSTVDb19qb3ZpWmdKWWp5WlRBS2RXSEtMWjRFak5WTzJYeElSVEVqcVJsa21oMWUwSHp0ejE4bEdpLXZHRUR2M2tzLW5DUDlkaGtVTGE2TV94QVJqdGtpYVgyYWFDWGtndWtnRDZiRVB4U3pCWmZLWmxMdW9LTTJlZHZOenRETlpGVWg1WlE4ZU1KWlBTZ2txd1pqZnpqcFZJeHFad2hfQmZ5NzJsTUZJUVZHS3E5V25HWWFIUHVPemtM?oc=5",
-      "lat": 46.583,
-      "lng": 1.988,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-60d184229960",
       "category": "atteintes",
       "title": "DIRECT. Tempête Eric : 68 départements en vigilance orange, vigilance “crues” dans le Sud-Ouest, premières rafales à 130km/h sur la pointe bretonne... Suivez l’évolution - Sud Ouest",
@@ -3441,38 +3665,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
       "lat": 48.936,
       "lng": 2.437,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-6e08abfa318c",
-      "category": "initiatives",
-      "title": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre - Ministère de la Transition écologique",
-      "title_fr": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre - Ministère de la Transition écologique",
-      "summary": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre Ministère de la Transition écologique",
-      "summary_fr": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGFwVHlVajVreDNFV3VkSXZNNjR0VjF4bFg3TjJRczVaSzlEMG90ekx1SWM5WG5ZZVVKQ2owUTU5ektVdVVJcUV1QUg5eWRUTGlSWk5mZ2U5MXBjSmRqcHR3bjF0OHo2YU1OU2N1aVlraEtZU0N4VE1TUi1iZWNUQk5RM0kyQUwzZEJsdzVXS1cxWDM4MWxEVDJzZXVIaTNMWjdFNnI0OWJxUnVENERtQ2R2cmxaZExjR3B6WUxnOTQwRW44aWc?oc=5",
-      "lat": 48.928,
-      "lng": 2.277,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -4485,6 +4677,38 @@
       ]
     },
     {
+      "id": "osint-e38424e02797",
+      "category": "atteintes",
+      "title": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 - VINCI Autoroutes",
+      "title_fr": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 - VINCI Autoroutes",
+      "summary": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 VINCI Autoroutes",
+      "summary_fr": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 VINCI Autoroutes",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "VINCI Autoroutes (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDBNLWtDUHp5amdsT25nLVZmN1RiMzkyREJMUzZRRmdfcVNENmNMajgxZ2oxNDRNUzNici1UZ25oN2JfWEhEVjJCdDdWVVp6NnVPWk9oRmlCRUVyYXVUd2RoLVl4bDhaSGxJTjdHbVptaDR1aW1uLTRGUjBDWWlwQ1BGZEh5cWNsaWM3MDNDRVl3Y3NSbVQtS0s4LVNSSmNZOTRac2l1MzROUVhkUnNSU1VQRXV4UF9JZW5tWG41dG45SE4wWGNRWkRNR1QwQQ?oc=5",
+      "lat": 44.0204,
+      "lng": 5.2005,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-f8bf8ec4a6db",
       "category": "atteintes",
       "title": "Tempête Éric : vigilance rouge déclenchée pour pluie-inondation, Météo-France alerte sur des \"phénomènes dangereux\" - Actu.fr",
@@ -4529,38 +4753,6 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1NnRHQySVQ4ZEQ2emZFYm9Ta0ZwSGUxcnVCVGk5U1pObXR0VkI1Q0t6OEY2T3ZneWRHdHFibXh2M05pZ1RFSXplVWNwOWQ3dktDN1laZkdwaWtVYlljUzhKQzRFbktCSWxZZVpkZ3JlOTB0WXRyYmFmWldLT2pvVE1aWkVlc055bVlveFF5M3ItTnAxQnFWT2tnM05hSDdSNTZXdlhlT3JLelFFSi1RcHRwWmJLRVZxSC1j?oc=5",
       "lat": 44.0204,
       "lng": 5.1615,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-e38424e02797",
-      "category": "atteintes",
-      "title": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 - VINCI Autoroutes",
-      "title_fr": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 - VINCI Autoroutes",
-      "summary": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 VINCI Autoroutes",
-      "summary_fr": "Ouest de la France : vigilances orange pluie-inondation et vent le 1er janvier 2027 VINCI Autoroutes",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "VINCI Autoroutes (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDBNLWtDUHp5amdsT25nLVZmN1RiMzkyREJMUzZRRmdfcVNENmNMajgxZ2oxNDRNUzNici1UZ25oN2JfWEhEVjJCdDdWVVp6NnVPWk9oRmlCRUVyYXVUd2RoLVl4bDhaSGxJTjdHbVptaDR1aW1uLTRGUjBDWWlwQ1BGZEh5cWNsaWM3MDNDRVl3Y3NSbVQtS0s4LVNSSmNZOTRac2l1MzROUVhkUnNSU1VQRXV4UF9JZW5tWG41dG45SE4wWGNRWkRNR1QwQQ?oc=5",
-      "lat": 44.0204,
-      "lng": 5.2005,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -5157,38 +5349,6 @@
       ]
     },
     {
-      "id": "osint-566463a6ff86",
-      "category": "atteintes",
-      "title": "Montrevel-en-Bresse. Trois couples de brochets introduits dans la frayère",
-      "title_fr": "Montrevel-en-Bresse. Trois couples de brochets introduits dans la frayère",
-      "summary": "Jeudi 31 décembre dans la matinée, Jean Bernard, pisciculteur à Lescheroux et la société de pêche La Semeuse, présidée par Philippe Favre ont déversé dans la frayère trois couples de brochets pour assurer la reproduction, et une trentaine de kilos de poissons blancs afin de subvenir à leur alimentation.",
-      "summary_fr": "Jeudi 31 décembre dans la matinée, Jean Bernard, pisciculteur à Lescheroux et la société de pêche La Semeuse, présidée par Philippe Favre ont déversé dans la frayère trois couples de brochets pour assurer la reproduction, et une trentaine de kilos de poissons blancs afin de subvenir à leur alimentation.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/31/trois-couples-de-brochets-introduits-dans-la-frayere",
-      "lat": 45.8,
-      "lng": 4.815,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-962335b97c4d",
       "category": "atteintes",
       "title": "Trois frontières. À Saint-Louis, Village-Neuf ou Helfrantzkirch, 2026 à travers 10 coups de coeurs de nos correspondants",
@@ -5317,38 +5477,6 @@
       ]
     },
     {
-      "id": "osint-227321a73d6d",
-      "category": "atteintes",
-      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
-      "title_fr": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
-      "summary": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
-      "summary_fr": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/31/tempetes-eric-routes-trains-avions-quelles-sont-les-recommandations-du-gouvernement",
-      "lat": 44.0036,
-      "lng": 5.181,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-a1ac2aae2542",
       "category": "atteintes",
       "title": "Haute-Saône. Tempête Éric : le département en alerte orange pour des vents violents",
@@ -5462,6 +5590,38 @@
         "pays": "France",
         "region": "Bourgogne-Franche-Comté",
         "departement": "Côte-d'Or (21)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ac774b55b344",
+      "category": "atteintes",
+      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
+      "title_fr": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
+      "summary": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
+      "summary_fr": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/tempetes-eric-routes-trains-avions-quelles-sont-les-recommandations-du-gouvernement",
+      "lat": 43.9964,
+      "lng": 5.181,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -5718,6 +5878,38 @@
         "pays": "France",
         "region": "Mayotte (DOM)",
         "departement": "Mayotte (976)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-74575e1bb08a",
+      "category": "atteintes",
+      "title": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal - Outre-mer La 1ère",
+      "title_fr": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal - Outre-mer La 1ère",
+      "summary": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal Outre-mer La 1ère",
+      "summary_fr": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal Outre-mer La 1ère",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS29yblk1TGRNdEhmM0xpMEFmd3BhWnQ1VmEwUHNEblpfQ0ZUbDZoOUY1WDJ0MzVNSjF5eTF0WFE3TWZyQ3JSdFR3S2o0ZEgteFI3bVFuSElIRGlaYTNPTG5SR3A0YWNvSkpjTGZ5SVlvakVFRS1aUHpUdURwZTRZTW1BNnVMVlBDam1nVXRHOHhhMHZEQWRJeEtnTklPZzBpSjZNYVhjQmZhMUY5anJaTUV1aGFkYkVTQ3gzTWdkTjJFQWZkcmxwNGtYUGtqeXRX?oc=5",
+      "lat": 3.9282,
+      "lng": -53.155,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guyane (DOM)",
+        "departement": "Guyane (973)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -6818,6 +7010,70 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-6e08abfa318c",
+      "category": "initiatives",
+      "title": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre - Ministère de la Transition écologique",
+      "title_fr": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre - Ministère de la Transition écologique",
+      "summary": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre Ministère de la Transition écologique",
+      "summary_fr": "Episode de neige attendu les 1er et 2 janvier : rappel du dispositif de viabilité hivernale en vigueur depuis le 12 novembre Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGFwVHlVajVreDNFV3VkSXZNNjR0VjF4bFg3TjJRczVaSzlEMG90ekx1SWM5WG5ZZVVKQ2owUTU5ektVdVVJcUV1QUg5eWRUTGlSWk5mZ2U5MXBjSmRqcHR3bjF0OHo2YU1OU2N1aVlraEtZU0N4VE1TUi1iZWNUQk5RM0kyQUwzZEJsdzVXS1cxWDM4MWxEVDJzZXVIaTNMWjdFNnI0OWJxUnVENERtQ2R2cmxaZExjR3B6WUxnOTQwRW44aWc?oc=5",
+      "lat": 48.928,
+      "lng": 2.277,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-566463a6ff86",
+      "category": "atteintes",
+      "title": "Montrevel-en-Bresse. Trois couples de brochets introduits dans la frayère",
+      "title_fr": "Montrevel-en-Bresse. Trois couples de brochets introduits dans la frayère",
+      "summary": "Jeudi 31 décembre dans la matinée, Jean Bernard, pisciculteur à Lescheroux et la société de pêche La Semeuse, présidée par Philippe Favre ont déversé dans la frayère trois couples de brochets pour assurer la reproduction, et une trentaine de kilos de poissons blancs afin de subvenir à leur alimentation.",
+      "summary_fr": "Jeudi 31 décembre dans la matinée, Jean Bernard, pisciculteur à Lescheroux et la société de pêche La Semeuse, présidée par Philippe Favre ont déversé dans la frayère trois couples de brochets pour assurer la reproduction, et une trentaine de kilos de poissons blancs afin de subvenir à leur alimentation.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/trois-couples-de-brochets-introduits-dans-la-frayere",
+      "lat": 45.8,
+      "lng": 4.815,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -9829,38 +10085,6 @@
       ]
     },
     {
-      "id": "osint-2874ee047711",
-      "category": "initiatives",
-      "title": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri - Ministère de la Transition écologique",
-      "title_fr": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri - Ministère de la Transition écologique",
-      "summary": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri Ministère de la Transition écologique",
-      "summary_fr": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTZXeHk2SjRsZzhJLXZHbm9xdC1sY2E2ZUg5Q3k3MTNrd2Q5Z3lxbnJMN24yQzlRZXlWdnppOUNfSkdPN0UxbFU0cFd5LXdEVHJxS0xvRUFUX0I5N1dHQ2dHeTlGTzNneXE5NEwwY0c0SzlGWG45aVZtNmMxYzB4bHo2SXRjMnFQSV9jY3RiUjZrdUtlaGZ5cDA5OGU0N1Y4VGhQNDQzR1I1UWZweHUwbTBIeXdsUQ?oc=5",
-      "lat": 48.904,
-      "lng": 2.412,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-d8175f17d24b",
       "category": "initiatives",
       "title": "Montagne : enneigement contrasté, de nouvelles chutes attendues - meteo france",
@@ -10710,38 +10934,6 @@
         "pays": "France",
         "region": "Pays de la Loire",
         "departement": "Loire-Atlantique (44)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-a1f32cd52426",
-      "category": "atteintes",
-      "title": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "title_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "summary": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "summary_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "France 3 Régions (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2R2Q0hrNkc5NzJMRU1iandHcGYtUEhCSFBDa2dNWE5JQlVVQWZBTm5MY3oxb2R0REVkLWRIZ0hFQ050Q19QcVp3T1F1aHdpQXR2REQwUkdLUDJjMkNSNEFsY2FydGZpWmxfZmszN3BVVjh3S05xXzAtVTRZOTI2QmFKRW1xcE4yT3lYQmRHaHY1N05QWnpmcENLSHd0d1B0YkdhVkhibjlULVdFNklCb2N4VU14VlBvSDZhS2gySUxFaEdYOXZZdFFHS3NMR29HWVZ4OHg3RTdkcW5aWkR3YUNTaXhDSF9ibUFzOTRsT3RCNm9KU2c?oc=5",
-      "lat": 49.6006,
-      "lng": 4.6605,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Ardennes (08)"
       },
       "domain": "faune",
       "severity": "moyenne",
@@ -11617,6 +11809,70 @@
       "tags": [
         "lpo-fne-aspas",
         "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-2874ee047711",
+      "category": "initiatives",
+      "title": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri - Ministère de la Transition écologique",
+      "title_fr": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri - Ministère de la Transition écologique",
+      "summary": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri Ministère de la Transition écologique",
+      "summary_fr": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdTZXeHk2SjRsZzhJLXZHbm9xdC1sY2E2ZUg5Q3k3MTNrd2Q5Z3lxbnJMN24yQzlRZXlWdnppOUNfSkdPN0UxbFU0cFd5LXdEVHJxS0xvRUFUX0I5N1dHQ2dHeTlGTzNneXE5NEwwY0c0SzlGWG45aVZtNmMxYzB4bHo2SXRjMnFQSV9jY3RiUjZrdUtlaGZ5cDA5OGU0N1Y4VGhQNDQzR1I1UWZweHUwbTBIeXdsUQ?oc=5",
+      "lat": 48.904,
+      "lng": 2.412,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a1f32cd52426",
+      "category": "atteintes",
+      "title": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
+      "title_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
+      "summary": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
+      "summary_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 Régions (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2R2Q0hrNkc5NzJMRU1iandHcGYtUEhCSFBDa2dNWE5JQlVVQWZBTm5MY3oxb2R0REVkLWRIZ0hFQ050Q19QcVp3T1F1aHdpQXR2REQwUkdLUDJjMkNSNEFsY2FydGZpWmxfZmszN3BVVjh3S05xXzAtVTRZOTI2QmFKRW1xcE4yT3lYQmRHaHY1N05QWnpmcENLSHd0d1B0YkdhVkhibjlULVdFNklCb2N4VU14VlBvSDZhS2gySUxFaEdYOXZZdFFHS3NMR29HWVZ4OHg3RTdkcW5aWkR3YUNTaXhDSF9ibUFzOTRsT3RCNm9KU2c?oc=5",
+      "lat": 49.6006,
+      "lng": 4.6605,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Ardennes (08)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
         "faune"
       ]
     },
@@ -15744,262 +16000,6 @@
       },
       "tags": [
         "rfi-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-a4c4bd0fd460",
-      "category": "atteintes",
-      "title": "L’histoire secrète de ces îles perdues au milieu de l’océan que Donald Trump refuse d’abandonner et qui cachent un lourd héritage de la guerre froide",
-      "title_fr": "L’histoire secrète de ces îles perdues au milieu de l’océan que Donald Trump refuse d’abandonner et qui cachent un lourd héritage de la guerre froide",
-      "summary": "En 1966, un haut responsable britannique souhaitait qu’il ne reste sur ces îles d’autres habitants que des mouettes. Soixante ans plus tard, elles se retrouvent au cœur d’un bras de fer international auquel Donald Trump n’est pas étranger.",
-      "summary_fr": "En 1966, un haut responsable britannique souhaitait qu’il ne reste sur ces îles d’autres habitants que des mouettes. Soixante ans plus tard, elles se retrouvent au cœur d’un bras de fer international auquel Donald Trump n’est pas étranger.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Futura — Planète & Sciences",
-      "url": "https://www.futura-sciences.com/sciences/actualites/histoire-histoire-secrete-ces-iles-perdues-milieu-ocean-donald-trump-refuse-abandonner-cachent-lourd-heritage-guerre-froide-140583/#xtor%3DRSS-8",
-      "lat": 43.393,
-      "lng": 6.788,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Var (83)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "futura-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f9090e1cb581",
-      "category": "atteintes",
-      "title": "Des chercheurs du MIT ont fabriqué des barres protéinées avec des ingrédients issus de déchets plastiques !",
-      "title_fr": "Des chercheurs du MIT ont fabriqué des barres protéinées avec des ingrédients issus de déchets plastiques !",
-      "summary": "Et si les déchets plastiques pouvaient devenir une ressource alimentaire ? Des chercheurs du MIT ont mis au point une technique qui permet de transformer certains plastiques en composés utiles. Une avancée qui pourrait ouvrir de nouvelles perspectives dans la lutte contre la pollution plastique.",
-      "summary_fr": "Et si les déchets plastiques pouvaient devenir une ressource alimentaire ? Des chercheurs du MIT ont mis au point une technique qui permet de transformer certains plastiques en composés utiles. Une avancée qui pourrait ouvrir de nouvelles perspectives dans la lutte contre la pollution plastique.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Futura — Planète & Sciences",
-      "url": "https://www.futura-sciences.com/sciences/actualites/chimie-chercheurs-mit-ont-fabrique-barres-proteinees-ingredients-issus-dechets-plastiques-140563/#xtor%3DRSS-8",
-      "lat": 43.373,
-      "lng": 6.778,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Var (83)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "futura-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b387d1dbb392",
-      "category": "atteintes",
-      "title": "Au large du Brésil, des chercheurs cartographient une forêt d'algues de 14 500 km² : c'est la plus grande forêt marine tropicale du monde, plus vaste que l'Île-de-France",
-      "title_fr": "Au large du Brésil, des chercheurs cartographient une forêt d'algues de 14 500 km² : c'est la plus grande forêt marine tropicale du monde, plus vaste que l'Île-de-France",
-      "summary": "Au large des côtes brésiliennes, près d’une décennie de recherches a permis de révéler l’existence d’un écosystème sous-marin aux dimensions insoupçonnées. Une découverte qui témoigne de la richesse des fonds marins tropicaux et souligne l’importance de leur préservation.",
-      "summary_fr": "Au large des côtes brésiliennes, près d’une décennie de recherches a permis de révéler l’existence d’un écosystème sous-marin aux dimensions insoupçonnées. Une découverte qui témoigne de la richesse des fonds marins tropicaux et souligne l’importance de leur préservation.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Futura — Planète & Sciences",
-      "url": "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/#xtor%3DRSS-8",
-      "lat": -11.07,
-      "lng": -52.966,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "futura-planete",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
-      "id": "osint-a07079992140",
-      "category": "atteintes",
-      "title": "On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs",
-      "title_fr": "On le croyait chaotique : ce cancer du cerveau suit en fait des trajectoires prévisibles, montrent des chercheurs",
-      "summary": "Le glioblastome tue presque tous ses patients. Tumeur cérébrale la plus agressive chez l'adulte, elle résiste aux traitements grâce à une capacité déconcertante : ses cellules changent constamment d'état. Une découverte publiée dans Nature en novembre 2026 par des équipes de l'EMBL, du DKFZ et...",
-      "summary_fr": "Le glioblastome tue presque tous ses patients. Tumeur cérébrale la plus agressive chez l'adulte, elle résiste aux traitements grâce à une capacité déconcertante : ses cellules changent constamment d'état. Une découverte publiée dans Nature en novembre 2026 par des équipes de l'EMBL, du DKFZ et...",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Futura — Planète & Sciences",
-      "url": "https://www.futura-sciences.com/sante/actualites/cancer-cerveau-on-croyait-chaotique-ce-cancer-cerveau-suit-fait-trajectoires-previsibles-montrent-chercheurs-k8p9-140493/#xtor%3DRSS-8",
-      "lat": 43.445,
-      "lng": 6.863,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Var (83)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "futura-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bb311cab4431",
-      "category": "initiatives",
-      "title": "La sobriété n’est plus taboue - 2026 vue par la rédaction",
-      "title_fr": "La sobriété n’est plus taboue - 2026 vue par la rédaction",
-      "summary": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union européenne, ont placé la souveraineté au cœur de leurs politiques. En France, le débat monte particulièrement autour de",
-      "summary_fr": "L’année 2026 aura été marquée par d’importants chocs géopolitiques, venus renforcer nos vulnérabilités. Blocage du détroit d'Ormuz, pénuries, flambée des prix, tensions commerciales... Pour y faire face, les Etats, et en particulier l’Union européenne, ont placé la souveraineté au cœur de leurs politiques. En France, le débat monte particulièrement autour de",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Novethic — Transition Écologique",
-      "url": "https://www.novethic.fr/environnement/climat/la-sobriete-nest-plus-taboue-2026-vue-par-la-redaction",
-      "lat": 48.788,
-      "lng": 2.435,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "novethic",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-73c11c89cd1d",
-      "category": "initiatives",
-      "title": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards de dollars",
-      "title_fr": "En 2026, les dix plus grandes catastrophes climatiques ont coûté 136 milliards de dollars",
-      "summary": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements climatiques les plus coûteux de l’année au niveau mondial ont ainsi porté l’addition à plus de […] L’article En 2026, les di",
-      "summary_fr": "Tous les ans, le climat bat de nouveaux records. Record de température en Europe, record de température des eaux de surface des océans… mais aussi, record en termes de coût des catastrophes climatiques dans le monde. Les dix événements climatiques les plus coûteux de l’année au niveau mondial ont ainsi porté l’addition à plus de […] L’article En 2026, les di",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Novethic — Transition Écologique",
-      "url": "https://www.novethic.fr/environnement/climat/2026-dix-grandes-catastrophes-climatiques-coute-136-milliardsdollars",
-      "lat": 48.808,
-      "lng": 2.435,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "novethic",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5164763cd429",
-      "category": "initiatives",
-      "title": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
-      "title_fr": "Pourquoi est-il si difficile de prévoir le futur des océans ?",
-      "summary": "Anticiper les transformations de l’océan face au changement climatique est un défi de taille. Les modèles numériques, en palliant les lacunes des données d’observation, peuvent y participer.",
-      "summary_fr": "Anticiper les transformations de l’océan face au changement climatique est un défi de taille. Les modèles numériques, en palliant les lacunes des données d’observation, peuvent y participer.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "The Conversation FR — Environnement",
-      "url": "https://theconversation.com/pourquoi-est-il-si-difficile-de-prevoir-le-futur-des-oceans-294827",
-      "lat": 48.897,
-      "lng": 2.424,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "theconversation-env",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-209884645439",
-      "category": "atteintes",
-      "title": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
-      "title_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France - PetitBleu.fr",
-      "summary": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
-      "summary_fr": "\"On est face à une petite bombe démographique\" : Un chercheur sur les comportements et l'écologie de la faune sauvage raconte l'explosion de la prolifération du sanglier en France PetitBleu.fr",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "PetitBleu.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOMnlKZlVUcHk0VWdCYjA3c194UWdTQzMzLUk3WGFFUE5waG1xTFB3YW9RRUF2LTJKWmh5OVRVUnU4Y2pWNHUyZUtSRGhkakhwb3NFT2U0dHJFYU1ieF9RY3c4eVFkMW00SnZMS0FFNkFvS2lBSmJhZnBzMklpQXpQeEpnV1d3ZF9CUHhoTGFPd1VyYUM4RXladUg2VWdscVdNQnpRcHQzVk8xbjZBMUlvSUZmZGNDNXNNQWVCUUFIc0tsaF94XzV2VzIyNElmQ2I2Y0FMZjM0bWh1Z3dPOEh2YkpCTDZYZ0FtSDM1Q2hSR25nVGcxMjc4ampTU0c2RkVsd25hYlR2c1lFTXVURU1hYjN0N2M?oc=5",
-      "lat": 46.639,
-      "lng": 1.823,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
         "atteintes",
         "faune"
       ]
