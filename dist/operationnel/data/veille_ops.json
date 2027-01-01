@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:44:17Z",
+  "generated_at": "2027-01-01T10:42:45Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -1646,47 +1646,6 @@
       }
     },
     {
-      "id": "osint-5fc0905b9120",
-      "category": "activisme",
-      "title": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
-      "title_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
-      "summary": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
-      "summary_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "TF1 Info (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRklhM0pHZlFOWk5hbWdBMURJMm1FNjNNMDBZWlZQTHlVQXJicFY5Q3kxekt1UXUzckdqa0piSG9RNkp1VmczQndvVEQ0TThhWDVoYUlSVGVieGoxVWVPMDVsS1l0dWpFcWhpN3Axblc2czI2YTJINlFkSWQ3ckhYX20tYndTZVgyQWtLV1hLRHFwNWgxUmVNSVZfLUx5QXZhZ0EybGxMdlg1TUtwa2w2Q3ZLUl81M1JjbF9CYnlEX0tNNTM2ODdTaEhMR05wMVpETmJ4Y3VMamszRHNLQktjaVd6SXNyNUoyRkhoOTZOelUyRUx4UXVXWkNIc2RUUmc?oc=5",
-      "lat": 48.665,
-      "lng": 7.5525,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
       "id": "osint-b2e4c39088ae",
       "category": "activisme",
       "title": "Feu maîtrisé, au moins cinq blessés, produits chimiques… Ce que l’on sait de l’incendie sur un site Seveso de Safran en Alsace - Ouest-France",
@@ -1728,15 +1687,56 @@
       }
     },
     {
-      "id": "osint-458bda926033",
+      "id": "osint-d3a77840d9e5",
       "category": "activisme",
-      "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - Franceinfo",
-      "title_fr": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - Franceinfo",
-      "summary": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés Franceinfo",
-      "summary_fr": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés Franceinfo",
+      "title": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
+      "title_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
+      "summary": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
+      "summary_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
       "lang": "fr",
       "date": "2026-12-19",
-      "source": "Franceinfo (OSINT)",
+      "source": "TF1 Info (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGd5SXpfM3ZGbDJzVENrdEdDRmpVX2FDTUVmYzc4REdtZzVCS3A3d2tiS3dGWjVXdDFnRUw4b2FSZ3ZFblBISTNTOVlkTy1oVXNmTnBKR2RwTU9HcFFEc3hJYmZUU3ZVRGRXRmtHVlh0VkZtb09QWXZmeVJtc0ZZcU1nWEtja1hpR0RkTkItclNNZ014SXhUU3NfZ3JPQ2gxcVNVN3EzWkVXMllKdVRZY05TNGJPWnZPRkV2N05famRWdEUtUld3NGk2bENLdnRfbm9vb19MOXpSRHpVam5KbnhoZllGdEp5X2RMMGtIeVAtMDlNajgySG9kRmdtRFZWdEE?oc=5",
+      "lat": 48.6758,
+      "lng": 7.56,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-458bda926033",
+      "category": "activisme",
+      "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - franceinfo",
+      "title_fr": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - franceinfo",
+      "summary": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés franceinfo",
+      "summary_fr": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés franceinfo",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTnZEQkdqVXUzS3hxR3FPb2l4aUw4V3RWSUwyOThMVTlwUmNVbnBxc1hHQmtPMUxJRy01SHRRb2RqWVplMXBYNGpaWndVajdvbFNMSnBVUU1oVnRTWmtqbzNQN1U5dUdQcmNib09IQkN0cjRiMmpvNmxFT1QwSFJNRnBuZEc3ZWt6QWdVQlVLMkk1Qms3N3E2Ri1aS3pucGJkSTdzUmJSMFZOZUl3TEZhYV9rUmx2SE1kNzdVMVc4SGNhRHVWM1NIVEdia1llQmhIYTY1RVAyVHl2NTJraG5WZnJKbVNQYlQy?oc=5",
       "lat": 48.653,
       "lng": 7.521,
@@ -1769,18 +1769,18 @@
       }
     },
     {
-      "id": "osint-d3a77840d9e5",
+      "id": "osint-5fc0905b9120",
       "category": "activisme",
-      "title": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
-      "title_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
-      "summary": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
-      "summary_fr": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
+      "title": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "title_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin - TF1 Info",
+      "summary": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
+      "summary_fr": "Incendie dans un site Safran classé Seveso : ce que l'on sait de l'incident qui a eu lieu dans le Bas-Rhin TF1 Info",
       "lang": "fr",
       "date": "2026-12-19",
       "source": "TF1 Info (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGd5SXpfM3ZGbDJzVENrdEdDRmpVX2FDTUVmYzc4REdtZzVCS3A3d2tiS3dGWjVXdDFnRUw4b2FSZ3ZFblBISTNTOVlkTy1oVXNmTnBKR2RwTU9HcFFEc3hJYmZUU3ZVRGRXRmtHVlh0VkZtb09QWXZmeVJtc0ZZcU1nWEtja1hpR0RkTkItclNNZ014SXhUU3NfZ3JPQ2gxcVNVN3EzWkVXMllKdVRZY05TNGJPWnZPRkV2N05famRWdEUtUld3NGk2bENLdnRfbm9vb19MOXpSRHpVam5KbnhoZllGdEp5X2RMMGtIeVAtMDlNajgySG9kRmdtRFZWdEE?oc=5",
-      "lat": 48.6758,
-      "lng": 7.56,
+      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRklhM0pHZlFOWk5hbWdBMURJMm1FNjNNMDBZWlZQTHlVQXJicFY5Q3kxekt1UXUzckdqa0piSG9RNkp1VmczQndvVEQ0TThhWDVoYUlSVGVieGoxVWVPMDVsS1l0dWpFcWhpN3Axblc2czI2YTJINlFkSWQ3ckhYX20tYndTZVgyQWtLV1hLRHFwNWgxUmVNSVZfLUx5QXZhZ0EybGxMdlg1TUtwa2w2Q3ZLUl81M1JjbF9CYnlEX0tNNTM2ODdTaEhMR05wMVpETmJ4Y3VMamszRHNLQktjaVd6SXNyNUoyRkhoOTZOelUyRUx4UXVXWkNIc2RUUmc?oc=5",
+      "lat": 48.665,
+      "lng": 7.5525,
       "geo": {
         "continent": "Europe",
         "pays": "France",
