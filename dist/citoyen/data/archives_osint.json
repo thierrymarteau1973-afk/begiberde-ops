@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:39:58Z",
+  "generated_at": "2027-01-01T17:31:49Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -1544,18 +1544,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tempête Eric. 127 km/h à Barneville-Carteret : la Manche sous de violentes rafales de vents ce 1er janvier 2027",
-      "summary": "L’année 2027 commence dans la tourmente. Placé en vigilance orange \"vents violents\" depuis 6 heures ce matin et jusqu'à 16 heures, le département de la Manche est particulièrement exposé à la tempête Eric, avec des rafales frôlant les 130 km/h sur le littoral.",
+      "title": "Tempête Eric. Un homme grièvement blessé en tombant d'un toit, 127 km/h de vent à Barneville-Carteret, 14 000 foyers sans électricité en Manche",
+      "summary": "La tempête a frappé fort en ce début d'année 2027 dans la Manche. Avec des rafales frôlant les 130 km/h sur le littoral, Eric a laissé des milliers de foyers sans électricité et un homme s'est blessé gravement en tombant d'un toit.",
       "source": "France 3 — Normandie & Hauts-de-France",
       "url": "https://france3-regions.franceinfo.fr/normandie/manche/tempete-eric-la-manche-sous-de-violentes-rafales-de-vent-127-km-h-a-barneville-carteret-ce-1er-janvier-2027-3474026.html",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
       },
-      "lat": 43.9868,
-      "lng": 5.181,
+      "lat": 49.379,
+      "lng": 1.109,
       "tags": [
         "fr3-normandie-hdf",
         "atteintes",
@@ -2384,8 +2384,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; la tempête quitte la Bretagne et se dirige vers l’Est",
-      "summary": "La tempête touche vendredi plus des deux tiers de la France hexagonale : 60 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des submersions sur les côtes.",
+      "title": "EN DIRECT, la tempête Eric quitte la Bretagne et se dirige vers l’est ; des craintes autour des déplacements des vacanciers en montagne",
+      "summary": "La tempête touche vendredi plus des deux tiers de la France hexagonale : une soixantaine de départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
       "geo": {
@@ -2480,7 +2480,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Eric en Pays de Savoie : 3 heures pour faire Bourg-Saint-Maurice/Moûtiers, des routes fermées et des coupures d'électricité",
+      "title": "Météo. Tempête Eric en Pays de Savoie : encore de grosses difficultés sur les routes, un centre d'accueil ouvert sur la RN90",
       "summary": "C'était prévu. La tempête Eric est arrivée en Pays de Savoie et avec elle, les premières conséquences. Plusieurs cols sont déjà fermés ainsi que des routes, des domaines skiables commencent également à fermer. Suivez la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-en-pays-de-savoie-vallorcine-isolee-des-cols-des-domaines-et-des-routes-fermees",
@@ -2552,8 +2552,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "News of Kashmir avalanche did not reach outside world for days, locals tell BBC",
-      "summary": "Villagers say they were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -3056,7 +3056,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Jura. Tempête Eric : des rafales à 99 km/h déjà relevées et des foyers privés de courant",
+      "title": "Jura. Tempête Eric : des rafales à 101,5 km/h déjà relevées et des foyers privés de courant",
       "summary": "Comme l’indique Météo Franc comtoise sur Facebook, la phase maximale de la tempête est attendue entre 17 et 22 heures, alors des foyers sont déjà privés d’électricité, notamment à Lons-le-Saunier, Champagnole, Dole et Saint-Claude.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-des-rafales-a-99-km-h-deja-relevees-et-des-foyers-prives-de-courant",
@@ -3216,6 +3216,246 @@
         "estrepublicain-env",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-dd203b5780b3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "\"On ne pensait pas qu'on le ferait\", des centaines de Marseillais à l'eau pour le traditionnel bain du 1er janvier",
+      "summary": "Plusieurs centaines de Marseillais se sont réunis sur la plage des Catalans, dans le 7e arrondissement de Marseille, pour le traditionnel bain du 1er janvier. Malgré une eau à 14 °C et une température extérieure de 13 °C, les baigneurs se sont élancés simultanément dans la mer pour bien commencer l'année.",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/on-ne-pensait-pas-qu-on-le-ferait-des-centaines-de-marseillais-a-l-eau-pour-le-traditionnel-bain-du-1er-janvier-3474215.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
+      },
+      "lat": 43.5334,
+      "lng": 5.084,
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-af838f6006f6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
+      "summary": "Prévus de janvier à mai, les travaux, maintes fois repoussés en raison des gênes qu’ils pourraient engendrer, vont démarrer.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2027/01/01/les-travaux-du-pont-de-la-foule-vont-demarrer-pour-cinq-mois",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.764,
+      "lng": 4.78,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4a9bf722a316",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Gap. Au cœur des premières chutes de neige dans les rues de la ville",
+      "summary": "Les premiers flocons ont fait leur apparition dans les rues de Gap ce vendredi 1er janvier, avant de recouvrir progressivement la ville d’un manteau blanc. Entre scènes de vie hivernales, enfants ravis et agents municipaux mobilisés, reportage au cœur d’un épisode neigeux qui a déjà déposé plus de 10 cm en centre-ville.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/au-coeur-des-premieres-chutes-de-neige-dans-les-rues-de-la-ville",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6448,
+      "lng": 6.2765,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-19178cef7695",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Haute-Savoie. Le grand sapin de Noël de Bonneville s'écrase sous la tempête",
+      "summary": "Conséquence de la tempête Eric et de ses vents violents, le grand sapin de Noël de Bonneville s'est écrasé sur la chaussée.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/01/le-grand-sapin-de-noel-de-bonneville-s-ecrase-sous-la-tempete",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4914,
+      "lng": 6.4205,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-558317765d54",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Les Déserts. Mélinda Regairaz, de la terre à l’humain, une même philosophie",
+      "summary": "Mélinda Regairaz dirige, avec son mari Christophe, le GAEC des Quatre saisons. Portrait d’une femme passionnée par son métier, pour qui le bien-être de ses vaches et l’accompagnement humain sont primordiaux.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/melinda-regairaz-de-la-terre-a-l-humain-une-meme-philosophie",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.168,
+      "lng": 5.684,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c40c106e9328",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Sisteron. Où se débarrasser de son sapin ?",
+      "summary": "Comme chaque année, la Ville de Sisteron propose plusieurs points de collecte des sapins de Noël naturels.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/ou-se-debarrasser-de-son-sapin",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.188,
+      "lng": 5.689,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3b8ca70d9253",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Meysse. Des éclairages LED pour les terrains de pétanque et de tennis",
+      "summary": "La commune a remplacé des éclairages sur les terrains de pétanque et de tennis.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/des-eclairages-led-pour-les-terrains-de-petanque-et-de-tennis",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.144,
+      "lng": 5.624,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0484739d15da",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Aubenas. Êtes-vous incollable sur l’actualité locale de 2026 ? Les réponses à notre quiz",
+      "summary": "Pour tester vos connaissances de l’actualité d’Aubenas au fil de l’année 2026, la rédaction locale du Dauphiné Libéré vous a proposé 20 questions, cinq par saison dans notre édition du 31 décembre. Voici les réponses.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/culture-loisirs/2027/01/01/etes-vous-incollable-sur-l-actualite-locale-de-2026-les-reponses-a-notre-quiz",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ardèche (07)"
+      },
+      "lat": 44.7652,
+      "lng": 4.443,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6c598cc9727a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Communauté de communes Montagne d’Ardèche. Sapins, nappes et guirlandes hors d’usage : les bonnes pratiques à adopter pour le tri d’après-fêtes",
+      "summary": "Alors qu’il est bientôt l’heure de ranger les décorations de fêtes, la communauté de communes Montagne d’Ardèche a publié un guide des bonnes pratiques pour trier au mieux les déchets en lien avec les festivités de fin d’année, y compris le sapin de Noël.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/sapins-nappes-et-guirlandes-hors-d-usage-les-bonnes-pratiques-a-adopter-pour-le-tri-d-apres-fetes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ardèche (07)"
+      },
+      "lat": 44.7412,
+      "lng": 4.4325,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-95b849252d5b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Meuse. Nuit du réveillon : à sept dans la voiture ils tentent de prendre la fuite",
+      "summary": "Calme. C’est certainement le mot qui qualifie le mieux le réveillon de la Saint-Sylvestre dans le département. Entre sécurité et secours, les services de l’État n’ont pas eu à gérer d’importants et fâcheux événements. Un refus d’obtempérer a toutefois conduit deux personnes en garde à vue.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/nuit-du-reveillon-a-sept-dans-la-voiture-ils-tentent-de-prendre-la-fuite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "lat": 48.9854,
+      "lng": 5.397,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
