@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T17:31:49Z",
+  "generated_at": "2027-01-01T18:37:44Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -826,6 +826,47 @@
       }
     },
     {
+      "id": "osint-0c6293b33105",
+      "category": "activisme",
+      "title": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel - France 24",
+      "title_fr": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel - France 24",
+      "summary": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel France 24",
+      "summary_fr": "Liban : explosions au sud de Beyrouth, le Hezbollah invoque un accident industriel France 24",
+      "lang": "fr",
+      "date": "2026-12-28",
+      "source": "France 24 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdThGZEtmNkFfUUhCdDQ3WjNWVU00ei1DNFk0STNCbks5M0VPRk5YRFRqTnNSYUxMZXJ2WEpROE9FZWJqNGlJZjlOWjZtX0psMHB3YjBZMlJtYy1ya213MXlVZmdGQVBla0NXNkJyWjVvMXNza0M1TTN6SXdBUW9yc08yMHJ0ekx3R3BiMU1MWmpMTG4yMHpuYjR4UWhOLWZ5M0dhRDlrVk8wZy1OZ3dHbTBDb1dnR181bzdSODV4UjU0Tm5iMGc?oc=5",
+      "lat": 46.659,
+      "lng": 1.803,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
       "id": "osint-42e4dcc067d7",
       "category": "activisme",
       "title": "Blocage de l'autoroute par les agriculteurs, retour des Gilets jaunes sur les ronds-points, révolte lycéenne... retour sur une année 2026 riche en mobilisations dans le Lot - Head Topics",
@@ -1564,47 +1605,6 @@
       }
     },
     {
-      "id": "osint-4635d6539683",
-      "category": "activisme",
-      "title": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
-      "title_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
-      "summary": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
-      "summary_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "lanouvellerepublique.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcE81Mmx3c05QbUkwZnF2MzZyWXFmZDJCOHlpOUpWR1pkbkJ4Q3FoVFd6R19rY2ZDc0p3TkxWU3JoX3VGUnVxV0YwNEFKeURtaHQ3RTBMWGIzSGlpZ2Y3X2pkblNrZVBuRS1TbWhlVWs5TnpjUl8tcmpwcjJPZTVFX2hrVjhDMWlFWTJjRnZaXzE4LXdIZFpIcFdjcjRWQlNnd1hpMjJmUS1jMldVYk00d3Y4ZVNHbkM5SUdkNzhwcEpVME9Sb1hqQWNPelYtT0s5bE9fTHlzcVJvTVQ4a2pqSXVMcmZ1dVdkMU9Ic05xTEZRM1hB?oc=5",
-      "lat": 46.587,
-      "lng": 1.878,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
       "id": "osint-5f854d94fd97",
       "category": "activisme",
       "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
@@ -1745,6 +1745,47 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
+      "id": "osint-4635d6539683",
+      "category": "activisme",
+      "title": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "title_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "summary": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "summary_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "lanouvellerepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcE81Mmx3c05QbUkwZnF2MzZyWXFmZDJCOHlpOUpWR1pkbkJ4Q3FoVFd6R19rY2ZDc0p3TkxWU3JoX3VGUnVxV0YwNEFKeURtaHQ3RTBMWGIzSGlpZ2Y3X2pkblNrZVBuRS1TbWhlVWs5TnpjUl8tcmpwcjJPZTVFX2hrVjhDMWlFWTJjRnZaXzE4LXdIZFpIcFdjcjRWQlNnd1hpMjJmUS1jMldVYk00d3Y4ZVNHbkM5SUdkNzhwcEpVME9Sb1hqQWNPelYtT0s5bE9fTHlzcVJvTVQ4a2pqSXVMcmZ1dVdkMU9Ic05xTEZRM1hB?oc=5",
+      "lat": 46.587,
+      "lng": 1.878,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
