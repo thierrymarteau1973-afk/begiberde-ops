@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T14:44:38Z",
+  "generated_at": "2027-01-01T15:45:08Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -905,8 +905,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : des vents jusqu'à 140km/h, déjà 52000 foyers sans électricité, appels à la prudence en montagne",
-      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi. 68 départements sont placés en vigilance pour vents violents, pluie-inondation, neige-verglas ou avalanches. Suivez l'évolution de la situation en direct.",
+      "title": "Météo. Tempête Éric : un blessé grave dans la Manche, déjà 400 000 foyers sans électricité",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi. 59 départements restent placés en vigilance pour vents violents, pluie-inondation, neige-verglas ou avalanches. Suivez l'évolution de la situation en direct.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
       "geo": {
@@ -1274,18 +1274,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT – Tempête Eric : la Gironde face à une situation «inédite», plus de 50 000 foyers privés d’électricité en France",
+      "title": "EN DIRECT – Tempête Eric : 400 000 foyers sont privés d’électricité en France, selon Enedis",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
       },
-      "lat": 44.826,
-      "lng": -0.576,
+      "lat": 48.862,
+      "lng": 2.365,
       "tags": [
         "liberation-env",
         "atteintes",
@@ -2450,18 +2450,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : le ministre des transports détaille les mesures prises et rappelle qu’un « pic de vent et de précipitations est attendu au milieu de la journée »",
-      "summary": "La tempête touchera vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Dans le Nord-Ouest, 52 000 foyers étaient privés d’électricité ce matin. Des rafales de vent ont été enregistrées à 140 km/h sur la pointe bretonne.",
+      "title": "EN DIRECT, tempête Eric : 400 000 foyers étaient privés d’électricité en France à 15 heures, selon Enedis ; suivez l’avancée de la tempête du Finistère aux Bouches-du-Rhône",
+      "summary": "La tempête devrait toucher vendredi plus des deux tiers de la France hexagonale : 68 départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. La pluie et le vent fort pourraient provoquer des inondations et des submersions sur les côtes.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-la-prefecture-de-gironde-appelle-a-la-plus-grande-vigilance-face-aux-risques-de-pluie-inondations-mais-aussi-de-vent-de-crues-et-de-vagues-submersion_6827295_3244.html",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
       },
-      "lat": 44.8248,
-      "lng": -0.582,
+      "lat": 43.5418,
+      "lng": 5.081,
       "tags": [
         "lemonde-planete",
         "atteintes",
@@ -2546,7 +2546,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Eric en Pays de Savoie : Vallorcine isolée, des cols, des domaines et des routes fermées",
+      "title": "Météo. Tempête Eric en Pays de Savoie : 3 heures pour faire Bourg-Saint-Maurice/Moûtiers, des premières coupures d'électricité",
       "summary": "C'était prévu. La tempête Eric est arrivée en Pays de Savoie et avec elle, les premières conséquences. Plusieurs cols sont déjà fermés ainsi que des routes, des domaines skiables commencent également à fermer. Suivez la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-en-pays-de-savoie-vallorcine-isolee-des-cols-des-domaines-et-des-routes-fermees",
@@ -2824,6 +2824,174 @@
       "lng": 6.084,
       "tags": [
         "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7b1778cb179a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.442,
+      "lng": -0.113,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-829cc20507ad",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Pins détruits, pluies intenses et vigilance rouge : sur le bassin d’Arcachon, la commune d’Arès redoute des inondations majeures avec la tempête Éric",
+      "summary": "La tempête \"Eric\" aborde les côtes françaises en ce début d'année. 68 départements sont placés en vigilance orange. En Aquitaine, la Gironde et les Landes basculeront en vigilance rouge à 18 heures. En Gironde, dans les zones incendiées cet été, les sols fragilisés peinent à absorber l'eau et font craindre des inondations, comme à Arès où des points stratégi",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/arcachon/pins-detruits-pluies-intenses-et-vigilance-rouge-sur-le-bassin-d-arcachon-la-commune-d-ares-redoute-des-inondations-majeures-avec-la-tempete-eric-3474047.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8488,
+      "lng": -0.5655,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-3ce8917b85d6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Weckolsheim. Crémation des sapins et moment convivial entre habitants samedi 9 janvier",
+      "summary": "L'Amicale des anciens sapeurs-pompiers de Weckolsheim organise samedi 9 janvier, à partir de 18 h, sa traditionnelle crémation des sapins.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/culture-loisirs/2027/01/01/cremation-des-sapins-et-moment-convivial-entre-habitants-samedi-9-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.617,
+      "lng": 7.752,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ca058c23e512",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Haute-Saône. Arbres déracinés, trafic ferroviaire coupé, le point sur la tempête Eric en Haute-Saône",
+      "summary": "La tempête Eric a causé des dégâts matériels sur le département, vendredi 1er janvier. Quelques coupures d’électricité sont à noter.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/arbres-deracines-trafic-ferroviaire-coupe-le-point-sur-la-tempete-eric-en-haute-saone",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Haute-Saône (70)"
+      },
+      "lat": 47.6578,
+      "lng": 6.095,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-6f4f1cfe3cbe",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Communauté de Communes.. Ordures ménagères : Un an pour réduire ses déchets et alléger sa facture",
+      "summary": "La communauté de communes Seille et Grand Couronné lance la première édition du Défi familles. Dix foyers volontaires seront accompagnés pendant un an pour réduire leur production de déchets et réaliser des économies.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/ordures-menageres-un-an-pour-reduire-ses-dechets-et-alleger-sa-facture",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.68,
+      "lng": 6.154,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-042545ad3342",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Lepuix. La neige est tombée pour le Nouvel An sur le Ballon d'Alsace",
+      "summary": "Plus de dix centimètres de neige sont tombés, dans la nuit du 31 décembre au 1er janvier, sur le sommet du Ballon d'Alsace, dont les pistes de ski se préparent à rouvrir dès le 2 janvier.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2027/01/01/la-neige-est-tombee-pour-le-nouvel-an-sur-le-ballon-d-alsace",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.712,
+      "lng": 6.269,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fb5dd62bdfd9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Faits divers. Tempête Éric : un sapin de 30 mètres tombe sur leur maison en Saône-et-Loire",
+      "summary": "En Saône-et-Loire, près de la frontière avec le Jura, des habitants ont eu une belle frayeur en ce jour de l'an. Un grand morceau de sapin est tombé sur leur toit. Les secours sont venus à leur chevet.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/faits-divers-justice/2027/01/01/tempete-eric-un-sapin-de-30-metres-tombe-sur-leur-maison-en-saone-et-loire",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7086,
+      "lng": 5.692,
+      "tags": [
+        "bienpublic-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -4336,30 +4504,6 @@
       "lng": 4.7765,
       "tags": [
         "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-7b1778cb179a",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-31",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 51.442,
-      "lng": -0.113,
-      "tags": [
-        "bbc-sci-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -8131,6 +8275,30 @@
       "lng": -53.155,
       "tags": [
         "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b3f96ce91ec6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Inde. « Une immense tragédie » : une avalanche meurtrière ravage le Cachemire, des dizaines de morts et disparus",
+      "summary": "Au moins 28 personnes ont péri et 60 autres sont portées disparues après une avalanche survenue le 27 décembre dans le village de Gurez, au Cachemire indien. La région est frappée depuis plusieurs jours par une tempête hivernale d'une intensité inédite.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2026/12/31/une-immense-tragedie-des-dizaines-de-morts-et-disparus-une-avalanche-meurtriere-ravage-le-cachemire",
+      "geo": {
+        "continent": "Asie",
+        "pays": "Inde",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 20.428,
+      "lng": 79.214,
+      "tags": [
+        "bienpublic-env",
         "atteintes",
         "ecosystemes"
       ]
