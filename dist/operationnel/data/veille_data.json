@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:30:40Z",
+  "generated_at": "2027-01-01T21:29:09Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -1767,8 +1767,8 @@
     {
       "id": "osint-ab93df133091",
       "category": "atteintes",
-      "title": "Ain. Tempête Eric : plus de 150 interventions, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
-      "title_fr": "Ain. Tempête Eric : plus de 150 interventions, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
+      "title": "Météo. Tempête Eric : plus de 150 interventions dans l'Ain, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
+      "title_fr": "Météo. Tempête Eric : plus de 150 interventions dans l'Ain, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
       "summary": "La tempête Eric n’a pas épargné l’Ain qui était placé en vigilance vent violent ce vendredi 1er janvier 2027. Les rafales ont provoqué de nombreux dégâts, mais surtout on redoutait l’arrivée de la neige qui devait tomber dans la nuit.",
       "summary_fr": "La tempête Eric n’a pas épargné l’Ain qui était placé en vigilance vent violent ce vendredi 1er janvier 2027. Les rafales ont provoqué de nombreux dégâts, mais surtout on redoutait l’arrivée de la neige qui devait tomber dans la nuit.",
       "lang": "fr",
@@ -1925,6 +1925,134 @@
       ]
     },
     {
+      "id": "osint-c25726553489",
+      "category": "atteintes",
+      "title": "Isère. Après la tempête Éric : vers un samedi noir sur les routes et en montagne ?",
+      "title_fr": "Isère. Après la tempête Éric : vers un samedi noir sur les routes et en montagne ?",
+      "summary": "Ce vendredi, l’arrivée de la tempête Éric a occasionné de premiers dégâts dans le nord du département. La persistance du phénomène dans la nuit de vendredi à samedi, conjuguée au départ des vacanciers venus en station pour les fêtes, fait craindre une journée compliquée ce samedi.",
+      "summary_fr": "Ce vendredi, l’arrivée de la tempête Éric a occasionné de premiers dégâts dans le nord du département. La persistance du phénomène dans la nuit de vendredi à samedi, conjuguée au départ des vacanciers venus en station pour les fêtes, fait craindre une journée compliquée ce samedi.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2027/01/01/apres-la-tempete-eric-vers-un-samedi-noir-sur-les-routes-et-en-montagne",
+      "lat": 45.2798,
+      "lng": 5.585,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e327370fad57",
+      "category": "atteintes",
+      "title": "Isère. Des vents violents atteignant les 113 km/h et de nombreux dégâts avec le passage de la tempête Éric",
+      "title_fr": "Isère. Des vents violents atteignant les 113 km/h et de nombreux dégâts avec le passage de la tempête Éric",
+      "summary": "Avec des rafales à 113 km/h, mesurées à Bourgoin-Jallieu, la tempête Éric a balayé le Nord-Isère en ce premier jour de l’année 2027. Occasionnant sur son passage des dégâts matériels : arbres couchés, routes entravées, toitures et voitures endommagées. De nombreux services sont restés à pied d’œuvre sur le terrain, jusque tard dans la soirée.",
+      "summary_fr": "Avec des rafales à 113 km/h, mesurées à Bourgoin-Jallieu, la tempête Éric a balayé le Nord-Isère en ce premier jour de l’année 2027. Occasionnant sur son passage des dégâts matériels : arbres couchés, routes entravées, toitures et voitures endommagées. De nombreux services sont restés à pied d’œuvre sur le terrain, jusque tard dans la soirée.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/des-vents-violents-atteignant-les-113-km-h-et-de-nombreux-degats-avec-le-passage-de-la-tempete-eric",
+      "lat": 45.2702,
+      "lng": 5.549,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-e729f819b378",
+      "category": "atteintes",
+      "title": "Vaucluse. Le mythique gouffre de la fontaine de la Sorgue a versé 134 jours en 2026, c'est plus que ces dernières années",
+      "title_fr": "Vaucluse. Le mythique gouffre de la fontaine de la Sorgue a versé 134 jours en 2026, c'est plus que ces dernières années",
+      "summary": "Le gouffre de la fontaine, source de la Sorgue, a déversé ses eaux tumultueuses sur les cascades à six reprises en cette année 2026.",
+      "summary_fr": "Le gouffre de la fontaine, source de la Sorgue, a déversé ses eaux tumultueuses sur les cascades à six reprises en cette année 2026.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-sorgue-a-verse-134-jours-en-2026",
+      "lat": 43.9916,
+      "lng": 5.163,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-58c2c4776e21",
+      "category": "atteintes",
+      "title": "Savoie. Tempête Éric : galère sur la route pour le retour des vacances",
+      "title_fr": "Savoie. Tempête Éric : galère sur la route pour le retour des vacances",
+      "summary": "La tempête Éric a touché la Savoie ce vendredi 1er janvier, alors que ce week-end, 141 300 véhicules étaient attendus sur les routes savoyardes, dont 90 000 à la descente (78 000 en Tarentaise). Malgré les appels à anticiper les départs avant vendredi midi, la neige et le vent ont énormément compliqué la circulation sur les routes à partir de la fin d’après-",
+      "summary_fr": "La tempête Éric a touché la Savoie ce vendredi 1er janvier, alors que ce week-end, 141 300 véhicules étaient attendus sur les routes savoyardes, dont 90 000 à la descente (78 000 en Tarentaise). Malgré les appels à anticiper les départs avant vendredi midi, la neige et le vent ont énormément compliqué la circulation sur les routes à partir de la fin d’après-",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-galere-sur-la-route-pour-le-retour-des-vacances",
+      "lat": 45.4842,
+      "lng": 6.4295,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-4041a18d119a",
       "category": "atteintes",
       "title": "Pays de Savoie | L’info en +. Le col des Aravis fermé jusqu’au 3 ou 4 janvier",
@@ -2070,134 +2198,6 @@
         "pays": "France",
         "region": "Occitanie",
         "departement": "Gard (30)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-4edcf4dff962",
-      "category": "atteintes",
-      "title": "Saint-Didier. La sécurisation du Cours s’invite au conseil",
-      "title_fr": "Saint-Didier. La sécurisation du Cours s’invite au conseil",
-      "summary": "Une fois encore, le sujet de la sécurité sur le Cours, axe principal de circulation, s’est invité au conseil municipal, par une question de Jean-Pierre Boite, conseiller d’opposition.",
-      "summary_fr": "Une fois encore, le sujet de la sécurité sur le Cours, axe principal de circulation, s’est invité au conseil municipal, par une question de Jean-Pierre Boite, conseiller d’opposition.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-securisation-du-cours-s-invite-au-conseil",
-      "lat": 45.232,
-      "lng": 5.804,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a66c8ba86f67",
-      "category": "atteintes",
-      "title": "Violès. Un lieu pour déposer les sapins de Noël",
-      "title_fr": "Violès. Un lieu pour déposer les sapins de Noël",
-      "summary": "Pour la 6e année consécutive, la communauté de communes Aygues Ouvèze en Provence (CCAOP) renouvelle son opération de collecte de sapins de Noël.",
-      "summary_fr": "Pour la 6e année consécutive, la communauté de communes Aygues Ouvèze en Provence (CCAOP) renouvelle son opération de collecte de sapins de Noël.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/un-lieu-pour-deposer-les-sapins-de-noel",
-      "lat": 45.26,
-      "lng": 5.689,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-dcf4a7b25205",
-      "category": "atteintes",
-      "title": "Tresserve. La collecte des sapins est ouverte jusqu’au 20 janvier",
-      "title_fr": "Tresserve. La collecte des sapins est ouverte jusqu’au 20 janvier",
-      "summary": "C’est maintenant une habitude bien ancrée.",
-      "summary_fr": "C’est maintenant une habitude bien ancrée.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-collecte-des-sapins-est-ouverte-jusqu-au-20-janvier",
-      "lat": 45.144,
-      "lng": 5.634,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-4bfc6c8271fc",
-      "category": "atteintes",
-      "title": "Alpes du Sud. Épisode neigeux : une fin de vacances chaotique sur les routes",
-      "title_fr": "Alpes du Sud. Épisode neigeux : une fin de vacances chaotique sur les routes",
-      "summary": "La neige annoncée est bien là. Avec son lot de galères, pour le premier jour de l’année, notamment sur les routes. Et les Hautes-Alpes devraient connaître encore une matinée du samedi 2 janvier compliquée avant le retour du beau temps et du froid. Point de situation pour ce week-end.",
-      "summary_fr": "La neige annoncée est bien là. Avec son lot de galères, pour le premier jour de l’année, notamment sur les routes. Et les Hautes-Alpes devraient connaître encore une matinée du samedi 2 janvier compliquée avant le retour du beau temps et du froid. Point de situation pour ce week-end.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/episode-neigeux-une-fin-de-vacances-chaotique-sur-les-routes",
-      "lat": 44.6712,
-      "lng": 6.2675,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Hautes-Alpes (05)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -3557,6 +3557,134 @@
       ]
     },
     {
+      "id": "osint-4edcf4dff962",
+      "category": "atteintes",
+      "title": "Saint-Didier. La sécurisation du Cours s’invite au conseil",
+      "title_fr": "Saint-Didier. La sécurisation du Cours s’invite au conseil",
+      "summary": "Une fois encore, le sujet de la sécurité sur le Cours, axe principal de circulation, s’est invité au conseil municipal, par une question de Jean-Pierre Boite, conseiller d’opposition.",
+      "summary_fr": "Une fois encore, le sujet de la sécurité sur le Cours, axe principal de circulation, s’est invité au conseil municipal, par une question de Jean-Pierre Boite, conseiller d’opposition.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-securisation-du-cours-s-invite-au-conseil",
+      "lat": 45.232,
+      "lng": 5.804,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a66c8ba86f67",
+      "category": "atteintes",
+      "title": "Violès. Un lieu pour déposer les sapins de Noël",
+      "title_fr": "Violès. Un lieu pour déposer les sapins de Noël",
+      "summary": "Pour la 6e année consécutive, la communauté de communes Aygues Ouvèze en Provence (CCAOP) renouvelle son opération de collecte de sapins de Noël.",
+      "summary_fr": "Pour la 6e année consécutive, la communauté de communes Aygues Ouvèze en Provence (CCAOP) renouvelle son opération de collecte de sapins de Noël.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/un-lieu-pour-deposer-les-sapins-de-noel",
+      "lat": 45.26,
+      "lng": 5.689,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dcf4a7b25205",
+      "category": "atteintes",
+      "title": "Tresserve. La collecte des sapins est ouverte jusqu’au 20 janvier",
+      "title_fr": "Tresserve. La collecte des sapins est ouverte jusqu’au 20 janvier",
+      "summary": "C’est maintenant une habitude bien ancrée.",
+      "summary_fr": "C’est maintenant une habitude bien ancrée.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-collecte-des-sapins-est-ouverte-jusqu-au-20-janvier",
+      "lat": 45.144,
+      "lng": 5.634,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bfc6c8271fc",
+      "category": "atteintes",
+      "title": "Alpes du Sud. Épisode neigeux : une fin de vacances chaotique sur les routes",
+      "title_fr": "Alpes du Sud. Épisode neigeux : une fin de vacances chaotique sur les routes",
+      "summary": "La neige annoncée est bien là. Avec son lot de galères, pour le premier jour de l’année, notamment sur les routes. Et les Hautes-Alpes devraient connaître encore une matinée du samedi 2 janvier compliquée avant le retour du beau temps et du froid. Point de situation pour ce week-end.",
+      "summary_fr": "La neige annoncée est bien là. Avec son lot de galères, pour le premier jour de l’année, notamment sur les routes. Et les Hautes-Alpes devraient connaître encore une matinée du samedi 2 janvier compliquée avant le retour du beau temps et du froid. Point de situation pour ce week-end.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/episode-neigeux-une-fin-de-vacances-chaotique-sur-les-routes",
+      "lat": 44.6712,
+      "lng": 6.2675,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-af838f6006f6",
       "category": "atteintes",
       "title": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
@@ -4000,38 +4128,6 @@
       },
       "tags": [
         "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-e729f819b378",
-      "category": "atteintes",
-      "title": "Fontaine-de-Vaucluse. La Sorgue a versé 134 jours en 2026",
-      "title_fr": "Fontaine-de-Vaucluse. La Sorgue a versé 134 jours en 2026",
-      "summary": "Le gouffre de la fontaine, source de la Sorgue, a déversé ses eaux tumultueuses sur les cascades à six reprises en cette année 2026.",
-      "summary_fr": "Le gouffre de la fontaine, source de la Sorgue, a déversé ses eaux tumultueuses sur les cascades à six reprises en cette année 2026.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-sorgue-a-verse-134-jours-en-2026",
-      "lat": 43.9916,
-      "lng": 5.163,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -15906,102 +16002,6 @@
         "bienpublic-env",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-f79f7794d326",
-      "category": "atteintes",
-      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
-      "title_fr": "Cacti, the plants built for drought, can’t cope with climate extremes",
-      "summary": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One […]",
-      "summary_fr": "Across the U.S. Southwest, cacti that have evolved to survive the desert are dying. Drought has already caused large-scale die-offs of chollas, prickly pears, and even the iconic saguaros in the state of Arizona, according to Brian Enquist, a plant ecology professor at the University of Arizona. The deaths rarely come all at once. One […]",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
-      "lat": 39.903,
-      "lng": -98.525,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-052d371d11b5",
-      "category": "atteintes",
-      "title": "Saint-Victor-sur-Rhins. Reins ou Rhins ? L’un des rares cours d’eau dont le nom change",
-      "title_fr": "Saint-Victor-sur-Rhins. Reins ou Rhins ? L’un des rares cours d’eau dont le nom change",
-      "summary": "Après plusieurs mois de sécheresse, au retour des fortes pluies comme en ce moment, le Rhins sort de son lit à différents endroits.",
-      "summary_fr": "Après plusieurs mois de sécheresse, au retour des fortes pluies comme en ce moment, le Rhins sort de son lit à différents endroits.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/reins-ou-rhins-l-un-des-rares-cours-d-eau-dont-le-nom-change",
-      "lat": 45.684,
-      "lng": 4.84,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-88a5659e1bae",
-      "category": "atteintes",
-      "title": "Briennon. Un nouveau kiosque au port de plaisance vient de voir le jour dans la commune",
-      "title_fr": "Briennon. Un nouveau kiosque au port de plaisance vient de voir le jour dans la commune",
-      "summary": "En cette fin d’année, la municipalité a fait installer un nouveau kiosque à l’emplacement de l’ancien qui n’était plus aux normes des bâtiments de France.",
-      "summary_fr": "En cette fin d’année, la municipalité a fait installer un nouveau kiosque à l’emplacement de l’ancien qui n’était plus aux normes des bâtiments de France.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/30/un-nouveau-kiosque-au-port-de-plaisance-vient-de-voir-le-jour-dans-la-commune",
-      "lat": 45.736,
-      "lng": 4.875,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
       ]
     }
   ]

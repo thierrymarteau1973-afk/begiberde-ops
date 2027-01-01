@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T20:30:40Z",
+  "generated_at": "2027-01-01T21:29:09Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -3776,7 +3776,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Fontaine-de-Vaucluse. La Sorgue a versé 134 jours en 2026",
+      "title": "Vaucluse. Le mythique gouffre de la fontaine de la Sorgue a versé 134 jours en 2026, c'est plus que ces dernières années",
       "summary": "Le gouffre de la fontaine, source de la Sorgue, a déversé ses eaux tumultueuses sur les cascades à six reprises en cette année 2026.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/la-sorgue-a-verse-134-jours-en-2026",
@@ -4064,7 +4064,7 @@
       "visibility": "citoyen",
       "domain": "flore",
       "date": "2027-01-01",
-      "title": "Ain. Tempête Eric : plus de 150 interventions, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
+      "title": "Météo. Tempête Eric : plus de 150 interventions dans l'Ain, des arbres à terre et des rafales qui ont dépassé les 100 km/h",
       "summary": "La tempête Eric n’a pas épargné l’Ain qui était placé en vigilance vent violent ce vendredi 1er janvier 2027. Les rafales ont provoqué de nombreux dégâts, mais surtout on redoutait l’arrivée de la neige qui devait tomber dans la nuit.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-plus-de-150-interventions-des-arbres-a-terre-et-des-rafales-qui-ont-depasse-les-100-km-h",
@@ -4342,6 +4342,78 @@
       "lng": 6.3545,
       "tags": [
         "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c25726553489",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Isère. Après la tempête Éric : vers un samedi noir sur les routes et en montagne ?",
+      "summary": "Ce vendredi, l’arrivée de la tempête Éric a occasionné de premiers dégâts dans le nord du département. La persistance du phénomène dans la nuit de vendredi à samedi, conjuguée au départ des vacanciers venus en station pour les fêtes, fait craindre une journée compliquée ce samedi.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2027/01/01/apres-la-tempete-eric-vers-un-samedi-noir-sur-les-routes-et-en-montagne",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2798,
+      "lng": 5.585,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e327370fad57",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Isère. Des vents violents atteignant les 113 km/h et de nombreux dégâts avec le passage de la tempête Éric",
+      "summary": "Avec des rafales à 113 km/h, mesurées à Bourgoin-Jallieu, la tempête Éric a balayé le Nord-Isère en ce premier jour de l’année 2027. Occasionnant sur son passage des dégâts matériels : arbres couchés, routes entravées, toitures et voitures endommagées. De nombreux services sont restés à pied d’œuvre sur le terrain, jusque tard dans la soirée.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/des-vents-violents-atteignant-les-113-km-h-et-de-nombreux-degats-avec-le-passage-de-la-tempete-eric",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2702,
+      "lng": 5.549,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-58c2c4776e21",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Savoie. Tempête Éric : galère sur la route pour le retour des vacances",
+      "summary": "La tempête Éric a touché la Savoie ce vendredi 1er janvier, alors que ce week-end, 141 300 véhicules étaient attendus sur les routes savoyardes, dont 90 000 à la descente (78 000 en Tarentaise). Malgré les appels à anticiper les départs avant vendredi midi, la neige et le vent ont énormément compliqué la circulation sur les routes à partir de la fin d’après-",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-galere-sur-la-route-pour-le-retour-des-vacances",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4842,
+      "lng": 6.4295,
+      "tags": [
+        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
