@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:53:44Z",
+  "generated_at": "2027-01-01T05:52:25Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -33,6 +33,70 @@
       "tags": [
         "inst-etat-france",
         "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9e366472d1bf",
+      "category": "atteintes",
+      "title": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+      "title_fr": "Tempête Eric : vents forts, pluies et inondations attendus le jour de l’An sur une grande partie de la France",
+      "summary": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige-verglas.",
+      "summary_fr": "Météo-France a placé vendredi 52 départements en vigilance orange vent et sept en vigilance orange pluie-inondation, des Landes à la Somme, de la Bretagne à l’Alsace. Cinq départements des Alpes ont été placés en vigilance orange neige-verglas.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/01/tempete-eric-vents-forts-pluies-et-inondations-attendus-le-jour-de-l-an-sur-une-grande-partie-de-la-france_6827242_3244.html",
+      "lat": 43.978,
+      "lng": -0.7585,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Landes (40)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4a8b4cebef46",
+      "category": "atteintes",
+      "title": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
+      "title_fr": "Les tempêtes comme Eric, qui traverse la France pour le Nouvel an, sont-elles dopées par le réchauffement ?",
+      "summary": "De fortes rafales, localement à plus de 100 km/h, sont attendues sur le pays ce vendredi 1er janvier, notamment en Normandie et en Bretagne. Si le dérèglement du climat ne semble pas avoir, dans l’Hexagone, d’incidence sur le nombre de tempêtes, les coups de vent hivernaux peuvent charrier des pluies plus extrêmes.",
+      "summary_fr": "De fortes rafales, localement à plus de 100 km/h, sont attendues sur le pays ce vendredi 1er janvier, notamment en Normandie et en Bretagne. Si le dérèglement du climat ne semble pas avoir, dans l’Hexagone, d’incidence sur le nombre de tempêtes, les coups de vent hivernaux peuvent charrier des pluies plus extrêmes.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/climat/les-tempetes-comme-eric-qui-traverse-la-france-pour-le-nouvel-an-sont-elles-dopees-par-le-rechauffement-20270101_JGNH5QCZOJEEVCQMSBPGTDG6MU/",
+      "lat": 48.794,
+      "lng": 2.375,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "liberation-env",
+        "atteintes",
         "ecosystemes"
       ]
     },
@@ -517,6 +581,166 @@
       ]
     },
     {
+      "id": "osint-042327e5c8b6",
+      "category": "atteintes",
+      "title": "Rhône. Baignade à Confluence, tramways T9 et T10, musées à prix libre : ce qui vous attend à Lyon en 2027",
+      "title_fr": "Rhône. Baignade à Confluence, tramways T9 et T10, musées à prix libre : ce qui vous attend à Lyon en 2027",
+      "summary": "Salons, concours et événements liés à la cuisine et la gastronomie, nouveaux tramways, lieu de baignade supplémentaire pour l’été prochain, musées quasi gratuits, implantation d’un géant du commerce... sont au menu de 2027.",
+      "summary_fr": "Salons, concours et événements liés à la cuisine et la gastronomie, nouveaux tramways, lieu de baignade supplémentaire pour l’été prochain, musées quasi gratuits, implantation d’un géant du commerce... sont au menu de 2027.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/societe/2027/01/01/baignade-a-confluence-tramways-t9-et-t10-musees-a-prix-libre-ce-qui-vous-attend-a-lyon-en-2027",
+      "lat": 45.876,
+      "lng": 4.653,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-23402168c23b",
+      "category": "atteintes",
+      "title": "Prospective. Une présidentielle hors-norme, des Coupes du monde, la menace El Niño... ce qui s'annonce en 2027",
+      "title_fr": "Prospective. Une présidentielle hors-norme, des Coupes du monde, la menace El Niño... ce qui s'annonce en 2027",
+      "summary": "Des élections majeures en France et dans le monde, des guerres qui n’en finissent pas, des événements culturels à suivre ou encore des anniversaires notables... On fait le point sur ce qui vous attend pour la nouvelle année.",
+      "summary_fr": "Des élections majeures en France et dans le monde, des guerres qui n’en finissent pas, des événements culturels à suivre ou encore des anniversaires notables... On fait le point sur ce qui vous attend pour la nouvelle année.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/societe/2027/01/01/une-presidentielle-hors-norme-des-coupes-du-monde-la-menace-el-nino-ce-qui-vous-attend-en-2027",
+      "lat": 45.808,
+      "lng": 4.9,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-53b892677e72",
+      "category": "atteintes",
+      "title": "Ain. Vigilance jaune neige-verglas, coupures d’électricité, saleuses de sortie : la tempête Eric fait déjà effet sur les routes",
+      "title_fr": "Ain. Vigilance jaune neige-verglas, coupures d’électricité, saleuses de sortie : la tempête Eric fait déjà effet sur les routes",
+      "summary": "Entre rafales de vent, intempéries et verglas, les automobilistes devront faire preuve de prudence sur les routes du département pour le jour de l'An.",
+      "summary_fr": "Entre rafales de vent, intempéries et verglas, les automobilistes devront faire preuve de prudence sur les routes du département pour le jour de l'An.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/vigilance-jaune-neige-verglas-coupures-d-electricite-saleuses-de-sortie-la-tempete-eric-fait-deja-effet-sur-les-routes",
+      "lat": 46.1074,
+      "lng": 5.3505,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-39d7f5028966",
+      "category": "atteintes",
+      "title": "Roannais. Ce qui vous attend en 2027 : une année décisive pour le projet d'agrivoltaïsme à Luré et Grézolles",
+      "title_fr": "Roannais. Ce qui vous attend en 2027 : une année décisive pour le projet d'agrivoltaïsme à Luré et Grézolles",
+      "summary": "La balle est dans le camp de l'Etat, qui doit instruire le dossier et donner son avis sur ce projet de panneaux photovoltaïques sur 16 hectares.",
+      "summary_fr": "La balle est dans le camp de l'Etat, qui doit instruire le dossier et donner son avis sur ce projet de panneaux photovoltaïques sur 16 hectares.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/ce-qui-vous-attend-en-2027-une-annee-decisive-pour-le-projet-d-agrivoltaisme-a-lure-et-grezolles",
+      "lat": 45.776,
+      "lng": 4.875,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c91882644bd9",
+      "category": "atteintes",
+      "title": "Perspectives. Une présidentielle hors-norme, des Coupes du monde, la menace El Niño... ce qui vous attend en 2027",
+      "title_fr": "Perspectives. Une présidentielle hors-norme, des Coupes du monde, la menace El Niño... ce qui vous attend en 2027",
+      "summary": "Des élections majeures en France et dans le monde, des guerres qui n’en finissent pas, des événements culturels à suivre ou encore des anniversaires notables... On fait le point sur ce qui vous attend pour la nouvelle année.",
+      "summary_fr": "Des élections majeures en France et dans le monde, des guerres qui n’en finissent pas, des événements culturels à suivre ou encore des anniversaires notables... On fait le point sur ce qui vous attend pour la nouvelle année.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2027/01/01/une-presidentielle-hors-norme-des-coupes-du-monde-la-menace-el-nino-ce-qui-vous-attend-en-2027",
+      "lat": 45.184,
+      "lng": 5.649,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-1986b4afbf0e",
       "category": "atteintes",
       "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
@@ -645,6 +869,38 @@
       ]
     },
     {
+      "id": "osint-d228bac0288e",
+      "category": "atteintes",
+      "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+      "title_fr": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+      "summary": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from […]",
+      "summary_fr": "A growing rush to mine rare earths in southern Chile gained renewed momentum after a March 2026 deal between the United States and right-wing Chilean President José Antonio Kast. The joint declaration aims to identify “actions that promote the resilience and security of critical mineral supply chains.” But the mining push has put locals from […]",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+      "lat": 39.528,
+      "lng": -98.579,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-2abe79232adc",
       "category": "atteintes",
       "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
@@ -769,38 +1025,6 @@
       "tags": [
         "mongabay",
         "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-a74f574b93e7",
-      "category": "initiatives",
-      "title": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end - meteo france",
-      "title_fr": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end - meteo france",
-      "summary": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end meteo france",
-      "summary_fr": "Météo du Nouvel An : la tempête Eric traverse le pays vendredi 1er janvier et le temps reste très perturbé tout le week-end meteo france",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYnBfM21zNGRDRUtpZThfeWFnclRfUVFqekkwbGNiT3dscldXanpNSnNFQlJrSkc5RE9IdFlqRDItRmpmNWN3S1hVMFdNcnR5SmgzZUlvNGJHcGpRU0V4YW9nUk9ScG5kcEFlOV9FREhUOHRWN3J5RTZNaV9acUhoZXFXRkhJZGQ0ZEI2UkNpTURVclV3RUZMWUFBZU9VSTdJZEZLQWRaSTVCaFgtdlhqUDB3Sm9ZS29pMHZN?oc=5",
-      "lat": 48.806,
-      "lng": 2.416,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
         "faune"
       ]
     },
@@ -2341,6 +2565,38 @@
       ]
     },
     {
+      "id": "osint-1bf0e01de4a5",
+      "category": "atteintes",
+      "title": "\"On pensait en recevoir une trentaine\" : plus de 500 cartes de vœux pour les résidents de cet Ehpad après l'appel d'une soignante sur Facebook",
+      "title_fr": "\"On pensait en recevoir une trentaine\" : plus de 500 cartes de vœux pour les résidents de cet Ehpad après l'appel d'une soignante sur Facebook",
+      "summary": "À Hennebont (Morbihan), l'appel d'une soignante sur le groupe Facebook « Les Cartes Joviales » a fait affluer plus de 500 cartes de vœux à l'Ehpad La Colline, de toute la France et d'outre-mer. Un souffle de douceur pour les résidents, et une chaîne de solidarité qui continue.",
+      "summary_fr": "À Hennebont (Morbihan), l'appel d'une soignante sur le groupe Facebook « Les Cartes Joviales » a fait affluer plus de 500 cartes de vœux à l'Ehpad La Colline, de toute la France et d'outre-mer. Un souffle de douceur pour les résidents, et une chaîne de solidarité qui continue.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "France 3 — Bretagne & Pays de la Loire",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/on-pensait-en-recevoir-une-trentaine-plus-de-500-cartes-de-v-ux-pour-les-residents-de-cet-ehpad-apres-l-appel-d-une-soignante-sur-facebook-3473744.html",
+      "lat": 47.8664,
+      "lng": -2.8115,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Morbihan (56)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-bretagne-pdl",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-9dadb961487a",
       "category": "atteintes",
       "title": "Le plus grand bain du Nouvel An maintenu malgré la tempête Éric, 2 000 personnes déguisées en clowns se jettent à l'eau",
@@ -2437,6 +2693,38 @@
       ]
     },
     {
+      "id": "osint-a906895f71b8",
+      "category": "atteintes",
+      "title": "L'inquiétude grandit dans ces communes où les maisons et les routes se fissurent depuis cet été : \"Ce constat nous impose d'agir rapidement\"",
+      "title_fr": "L'inquiétude grandit dans ces communes où les maisons et les routes se fissurent depuis cet été : \"Ce constat nous impose d'agir rapidement\"",
+      "summary": "Dans le bocage normand, plusieurs habitations subissent les conséquences de la sécheresse et du retrait-gonflement des sols argileux. Dans une dizaine de communes de la Manche, l'état de catastrophe naturelle a été reconnu. Les sinistrés espèrent désormais obtenir une indemnisation pour financer les réparations",
+      "summary_fr": "Dans le bocage normand, plusieurs habitations subissent les conséquences de la sécheresse et du retrait-gonflement des sols argileux. Dans une dizaine de communes de la Manche, l'état de catastrophe naturelle a été reconnu. Les sinistrés espèrent désormais obtenir une indemnisation pour financer les réparations",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/manche/l-inquietude-grandit-dans-ces-communes-ou-les-maisons-et-les-routes-se-fissurent-depuis-cet-ete-ce-constat-nous-impose-d-agir-rapidement-3473969.html",
+      "lat": 49.519,
+      "lng": 1.164,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-cfb7fda994a9",
       "category": "atteintes",
       "title": "Reconversion écologique : la tourbière de Baupte en passe de devenir le plus grand réservoir de carbone français",
@@ -2528,38 +2816,6 @@
       },
       "tags": [
         "fr3-normandie-hdf",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0d3272ad9c5f",
-      "category": "atteintes",
-      "title": "Un garage automobile partiellement détruit par un incendie à Aléria",
-      "title_fr": "Un garage automobile partiellement détruit par un incendie à Aléria",
-      "summary": "Un incendie s'est déclaré dans la nuit du lundi 28 au mardi 29 décembre dans un garage automobile situé à la sortie nord d'Aléria. Dix-sept sapeurs-pompiers ont été mobilisés pour venir à bout des flammes.",
-      "summary_fr": "Un incendie s'est déclaré dans la nuit du lundi 28 au mardi 29 décembre dans un garage automobile situé à la sortie nord d'Aléria. Dix-sept sapeurs-pompiers ont été mobilisés pour venir à bout des flammes.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "France 3 — PACA & Corse",
-      "url": "https://france3-regions.franceinfo.fr/corse/haute-corse/grand-bastia/haute-corse-un-garage-automobile-partiellement-detruit-par-un-incendie-a-aleria-3472667.html",
-      "lat": 43.24,
-      "lng": 5.324,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Bouches-du-Rhône (13)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-paca-corse",
         "atteintes",
         "ecosystemes"
       ]
@@ -2757,134 +3013,6 @@
       ]
     },
     {
-      "id": "osint-53960369970f",
-      "category": "atteintes",
-      "title": "Métropole de Lyon. Vents violents : Villeurbanne ferme ses parcs jusqu’au 2 janvier",
-      "title_fr": "Métropole de Lyon. Vents violents : Villeurbanne ferme ses parcs jusqu’au 2 janvier",
-      "summary": "Face au risque de vents violents, la Ville de Villeurbanne a fermé au public ses parcs, jardins et cimetières. La réouverture est prévue samedi 2 janvier, si la météo le permet.",
-      "summary_fr": "Face au risque de vents violents, la Ville de Villeurbanne a fermé au public ses parcs, jardins et cimetières. La réouverture est prévue samedi 2 janvier, si la météo le permet.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/31/vents-violents-villeurbanne-ferme-ses-parcs-jusqu-au-2-janvier",
-      "lat": 45.876,
-      "lng": 4.644,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-7405c53805b1",
-      "category": "atteintes",
-      "title": "Jura. Tempête Eric : neige, vents violents… à quelle météo s’attendre pour ce début d’année 2027 ?",
-      "title_fr": "Jura. Tempête Eric : neige, vents violents… à quelle météo s’attendre pour ce début d’année 2027 ?",
-      "summary": "Le passage de la tempête Eric devrait secouer le département pour ce premier jour de l’année 2027. Le département a été placé en vigilance orange « vent violent » par Météo-France. De fortes précipitations sont attendues en plaine et de la neige en montagne : à quel temps s’attendre ce week-end ?",
-      "summary_fr": "Le passage de la tempête Eric devrait secouer le département pour ce premier jour de l’année 2027. Le département a été placé en vigilance orange « vent violent » par Météo-France. De fortes précipitations sont attendues en plaine et de la neige en montagne : à quel temps s’attendre ce week-end ?",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/economie/2026/12/31/tempete-eric-neige-vents-violents-a-quelle-meteo-s-attendre-pour-ce-debut-d-annee-2027",
-      "lat": 46.7182,
-      "lng": 5.6695,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Jura (39)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-94701b50729e",
-      "category": "atteintes",
-      "title": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
-      "title_fr": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
-      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
-      "summary_fr": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
-      "lat": 44.0276,
-      "lng": 5.1885,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-59d315ce2f1c",
-      "category": "atteintes",
-      "title": "Rhône. Six mois après l’incendie de ses ruches, cet apiculteur de 89 ans reprend du service",
-      "title_fr": "Rhône. Six mois après l’incendie de ses ruches, cet apiculteur de 89 ans reprend du service",
-      "summary": "Le 19 juin, un incendie a détruit 27 des 31 ruches d'Alexandre Savy, apiculteur de 89 ans à Chazay-d'Azergues. Six mois plus tard, aidé par ses proches et par une cagnotte, l'ancien pompier volontaire a tout reconstruit de ses mains. Quatre essaims viennent d'être commandés : il espère que 2027 aura le goût du miel.",
-      "summary_fr": "Le 19 juin, un incendie a détruit 27 des 31 ruches d'Alexandre Savy, apiculteur de 89 ans à Chazay-d'Azergues. Six mois plus tard, aidé par ses proches et par une cagnotte, l'ancien pompier volontaire a tout reconstruit de ses mains. Quatre essaims viennent d'être commandés : il espère que 2027 aura le goût du miel.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2026/12/31/six-mois-apres-l-incendie-de-ses-ruches-cet-apiculteur-de-89-ans-reprend-du-service",
-      "lat": 45.8484,
-      "lng": 4.626,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-114df6ba903c",
       "category": "atteintes",
       "title": "Isère. Tempête Éric : le domaine alpin de Villard-Corrençon fermé ce vendredi, les autres stations en alerte",
@@ -2966,6 +3094,38 @@
         "pays": "France",
         "region": "Auvergne-Rhône-Alpes",
         "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-da83e36739fc",
+      "category": "atteintes",
+      "title": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
+      "title_fr": "Météo. Tempête Éric : 63 départements en vigilance orange vendredi, Sébastien Lecornu appelle à la « prudence »",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
+      "summary_fr": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France vendredi, premier jour de 2027, avec désormais 63 départements placés en vigilance orange par Météo-France.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2026/12/31/tempete-eric-six-departements-places-en-vigilance-orange-pour-la-premiere-journee-de-l-annee-2027",
+      "lat": 43.9952,
+      "lng": 5.1645,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -3109,82 +3269,18 @@
       ]
     },
     {
-      "id": "osint-ec6246a5c917",
-      "category": "atteintes",
-      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
-      "title_fr": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ?",
-      "summary": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
-      "summary_fr": "63 départements seront placés vendredi en vigilance orange pour des vents violents et pluie-inondations. La tempête Éric concerne 40 millions d'habitants dans ces départements.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/31/tempetes-eric-routes-trains-avions-quelles-sont-les-recommandations-du-gouvernement",
-      "lat": 43.994,
-      "lng": 5.16,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-962335b97c4d",
-      "category": "atteintes",
-      "title": "Trois frontières. À Saint-Louis, Village-Neuf ou Helfrantzkirch, 2026 à travers 10 coups de coeurs de nos correspondants",
-      "title_fr": "Trois frontières. À Saint-Louis, Village-Neuf ou Helfrantzkirch, 2026 à travers 10 coups de coeurs de nos correspondants",
-      "summary": "Toute l'année, les correspondantes et correspondants locaux arpentent le territoire des Trois frontières pour rendre compte d'événements petits ou grands. Au seuil de l'an neuf, 10 de ces plumes partagent le moment ou l'action qui les a le plus marqués en 2026.",
-      "summary_fr": "Toute l'année, les correspondantes et correspondants locaux arpentent le territoire des Trois frontières pour rendre compte d'événements petits ou grands. Au seuil de l'an neuf, 10 de ces plumes partagent le moment ou l'action qui les a le plus marqués en 2026.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/culture-loisirs/2026/12/31/a-saint-louis-village-neuf-ou-helfrantzkirch-2026-a-travers-10-coups-de-coeurs-de-nos-correspondants",
-      "lat": 48.589,
-      "lng": 7.657,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-d37408f0922c",
+      "id": "osint-3d2c7665985e",
       "category": "initiatives",
-      "title": "Heiligenstein. Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore",
-      "title_fr": "Heiligenstein. Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore",
-      "summary": "Le Collectif heiligensteinois d’initiative citoyenne (Chic) a lancé fin 2026 son projet d’Atlas de la biodiversité communale. L’objectif est de sensibiliser à la diversité de la faune et de la flore présentes sur la commune pour mieux les préserver. Un travail titanesque pour lequel chaque contribution est la bienvenue.",
-      "summary_fr": "Le Collectif heiligensteinois d’initiative citoyenne (Chic) a lancé fin 2026 son projet d’Atlas de la biodiversité communale. L’objectif est de sensibiliser à la diversité de la faune et de la flore présentes sur la commune pour mieux les préserver. Un travail titanesque pour lequel chaque contribution est la bienvenue.",
+      "title": "Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore - Les Dernières Nouvelles d'Alsace",
+      "summary": "Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore Les Dernières Nouvelles d'Alsace",
       "lang": "fr",
       "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2027/01/01/le-collectif-heiligenstein-d-initiative-citoyenne-lance-un-atlas-participatif-pour-recenser-la-faune-et-la-flore",
-      "lat": 48.577,
-      "lng": 7.687,
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNjFsM0IwUjh1ZDJZMy04dFZqaVF1MXlKby1SNV9pYlNja1p5elBtWXFIeEdyT3MtdlVsbXNYUHRQOXhNRkFVeXVXaW96S3hidmRyZGJzLXpaZE4wWEpwdlRHc3VhV1pUdXFNZE51MjNjNzlzZFFTNzRRQ29vUFpvS1FKR1pjdHhISVlBb0pXblVmay1iRlFEazYxeGFudHFGTjhnaW9LM01idksybFhaWDFtbmZFRU12UDUtcEpmSGFsb1RLZE5OQVJwN2JLWk92VnJmOXZyQzBSX1VPTUlCZHQ3cVhYT3Y5MWJfdg?oc=5",
+      "lat": 48.633,
+      "lng": 7.817,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -3205,146 +3301,18 @@
       ]
     },
     {
-      "id": "osint-4090a746597b",
+      "id": "osint-cb0452f9f4b7",
       "category": "atteintes",
-      "title": "Alsace. Tempête Éric : le Haut-Rhin et le Bas-Rhin placés en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
-      "title_fr": "Alsace. Tempête Éric : le Haut-Rhin et le Bas-Rhin placés en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
-      "summary": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin et le Bas-Rhin ont été placés en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la",
-      "summary_fr": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin et le Bas-Rhin ont été placés en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la",
+      "title": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ? - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ? - Les Dernières Nouvelles d'Alsace",
+      "summary": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ? Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Transports. Tempête Éric : routes, trains, avions... À quoi faut-il s'attendre le 1er janvier ? Les Dernières Nouvelles d'Alsace",
       "lang": "fr",
       "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
-      "lat": 48.6566,
-      "lng": 7.5255,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-90df934ac283",
-      "category": "atteintes",
-      "title": "Strasbourg Campagne (2/5). Retour sur 2026 : écharpe historique, statues et macarons, le bilan d’avril à juin",
-      "title_fr": "Strasbourg Campagne (2/5). Retour sur 2026 : écharpe historique, statues et macarons, le bilan d’avril à juin",
-      "summary": "L’année 2026 a été particulièrement dense dans le secteur de Strasbourg Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale d’avril à juin.",
-      "summary_fr": "L’année 2026 a été particulièrement dense dans le secteur de Strasbourg Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale d’avril à juin.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/economie/2026/12/31/echarpe-historique-statues-et-macarons-le-bilan-d-avril-a-juin-2026",
-      "lat": 48.6722,
-      "lng": 7.536,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5e5fe90e2dbd",
-      "category": "atteintes",
-      "title": "Rétrospective. Éclipse, 17 octobre, incendies, cyberattaques... ces mots et expressions qui ont fait l’année 2026",
-      "title_fr": "Rétrospective. Éclipse, 17 octobre, incendies, cyberattaques... ces mots et expressions qui ont fait l’année 2026",
-      "summary": "Un début de campagne présidentielle en France, le déclenchement d’une guerre en Iran, une colère sociale qui gronde, des conséquences du réchauffement climatique de plus en plus visibles… Difficile de résumer 2026. Mais des mots ont tout de même façonné l’actualité cette année. Voici ceux que nous avons retenus.",
-      "summary_fr": "Un début de campagne présidentielle en France, le déclenchement d’une guerre en Iran, une colère sociale qui gronde, des conséquences du réchauffement climatique de plus en plus visibles… Difficile de résumer 2026. Mais des mots ont tout de même façonné l’actualité cette année. Voici ceux que nous avons retenus.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/societe/2026/12/31/eclipse-17-octobre-incendies-cyberattaques-ces-mots-et-expressions-qui-ont-fait-l-annee-2026",
-      "lat": 48.625,
-      "lng": 7.722,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-14217e3ce3d7",
-      "category": "atteintes",
-      "title": "Strasbourg. Où déposer son sapin de Noël sans recevoir une amende ? On fait le point sur les collectes",
-      "title_fr": "Strasbourg. Où déposer son sapin de Noël sans recevoir une amende ? On fait le point sur les collectes",
-      "summary": "C’est la fin des fêtes et l’heure de se séparer du sapin qui a trôné dans l’entrée ou dans le salon tout le mois de décembre. Voici une liste non exhaustive des lieux strasbourgeois où déposer votre roi des forêts, en toute légalité.",
-      "summary_fr": "C’est la fin des fêtes et l’heure de se séparer du sapin qui a trôné dans l’entrée ou dans le salon tout le mois de décembre. Voici une liste non exhaustive des lieux strasbourgeois où déposer votre roi des forêts, en toute légalité.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/31/ou-deposer-son-sapin-etiole-sans-prendre-une-amende-on-fait-le-point-sur-les-collectes",
-      "lat": 48.689,
-      "lng": 7.5405,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f173d8dd2933",
-      "category": "atteintes",
-      "title": "Thur et Doller. Élection et polémique municipales, Tour de France, chantiers terminés, l’année 2026 de juillet à décembre",
-      "title_fr": "Thur et Doller. Élection et polémique municipales, Tour de France, chantiers terminés, l’année 2026 de juillet à décembre",
-      "summary": "La seconde partie de notre rétrospective de l’année 2026 dans le secteur Thur et Doller explore les mois de juillet à décembre, marqués par une actualité particulièrement dense, entre canicule, événements politiques, sport ou encore patrimoine.",
-      "summary_fr": "La seconde partie de notre rétrospective de l’année 2026 dans le secteur Thur et Doller explore les mois de juillet à décembre, marqués par une actualité particulièrement dense, entre canicule, événements politiques, sport ou encore patrimoine.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/societe/2026/12/31/election-et-polemique-municipales-tour-de-france-chantiers-termines-l-annee-2026-de-juillet-a-decembre",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSGttbkJVUzBWMVBXd09NRnpkcTBER2R1eWNvSHp2cERCUFJBN21DV2tralNFdnZ4T0JuYTROWHM4MG1IdXEyWVZlU1QwQnI2QnNfZWZ2dDJQYzZGVFhzSHRZX29uelFzWGNVbV9IS1dVZ0JxbnFIbmNlQVJuU0hLOUtQcERKTDBoUUJ5bm8zS0tMdjlFci05SXh1ckNkNUswTFlHUzNZTHZXTERZd29XU1NlTDJOeDJJSWx0a055aVR3WHNCREE?oc=5",
       "lat": 48.529,
-      "lng": 7.652,
+      "lng": 7.852,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -3542,38 +3510,6 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Meurthe-et-Moselle (54)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-07c129ccccc1",
-      "category": "atteintes",
-      "title": "Franche-Comté. Tempête Éric : le Doubs placé en vigilance orange, des rafales à plus de 110 km/h possibles",
-      "title_fr": "Franche-Comté. Tempête Éric : le Doubs placé en vigilance orange, des rafales à plus de 110 km/h possibles",
-      "summary": "Le Doubs sera placé en vigilance orange pour vents violents ce vendredi 1er janvier, de 14 h à 22 h. Des rafales dépassant localement les 110 km/h sont possibles. Des chutes de neige sont également attendues sur les reliefs.",
-      "summary_fr": "Le Doubs sera placé en vigilance orange pour vents violents ce vendredi 1er janvier, de 14 h à 22 h. Des rafales dépassant localement les 110 km/h sont possibles. Des chutes de neige sont également attendues sur les reliefs.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-des-rafales-jusqu-a-110-km-h-attendues-dans-le-doubs-le-1er-janvier",
-      "lat": 47.1432,
-      "lng": 6.347,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Doubs (25)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -3926,6 +3862,38 @@
         "pays": "France",
         "region": "Nouvelle-Aquitaine",
         "departement": "Landes (40)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4fb7243c7ca5",
+      "category": "atteintes",
+      "title": "Donald Trump choisit Lee Zeldin, chef de l’Agence de protection de l’environnement, comme ambassadeur à l’ONU par intérim - Ouest-France",
+      "title_fr": "Donald Trump choisit Lee Zeldin, chef de l’Agence de protection de l’environnement, comme ambassadeur à l’ONU par intérim - Ouest-France",
+      "summary": "Donald Trump choisit Lee Zeldin, chef de l’Agence de protection de l’environnement, comme ambassadeur à l’ONU par intérim Ouest-France",
+      "summary_fr": "Donald Trump choisit Lee Zeldin, chef de l’Agence de protection de l’environnement, comme ambassadeur à l’ONU par intérim Ouest-France",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQZlU0andJX2cya0dMOVNOdV9Qc1F2NVpKVmgySXBmOGpfaGV0YTRqTDRaZVRZUmRaXzBoSC1GTVZCNFJBd2tWZG1QaGg0WmNBU3R5X1Vmdm5jZzJWT0RleldNU2h6b2w2eF9HbTJiVEVfWkEyUlRuT3RFbUtod0s3WTMxZVZlT3pSbVQyWUFKVHN3aWpsLVNmSzN1bTlEXzlyUWtydkp5akdkc1JmbUZnZmtmbnBoYXRYSE1jYk5XMVlCdk02eUsxOWFxRzRIYWF5d3ltVktRekt6NVhwUzdaZFRqYUdPNUJNNDZtSFNMcWJXbFBVYy1wWDItaDA1cWszbXBMbEtmcDYwd0dWenc4aTRiX3FyWm5WRDB3aVdiS0hFdUg1?oc=5",
+      "lat": 46.539,
+      "lng": 1.908,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -4596,38 +4564,6 @@
       "geo": {
         "continent": "Afrique",
         "pays": "Kenya",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-117819beb44a",
-      "category": "atteintes",
-      "title": "Satellites are getting better at telling forests from plantations",
-      "title_fr": "Satellites are getting better at telling forests from plantations",
-      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with thes",
-      "summary_fr": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with thes",
-      "lang": "en",
-      "date": "2026-12-31",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
-      "lat": -3.067,
-      "lng": -60.006,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
         "region": "",
         "departement": ""
       },
@@ -5378,6 +5314,454 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-1e47d67e1124",
+      "category": "initiatives",
+      "title": "Forêt domaniale du Saut Grand Kanouri - Office national des forêts",
+      "title_fr": "Forêt domaniale du Saut Grand Kanouri - Office national des forêts",
+      "summary": "Forêt domaniale du Saut Grand Kanouri Office national des forêts",
+      "summary_fr": "Forêt domaniale du Saut Grand Kanouri Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTUNmTVRJVlRnbUNoRkV6QV90aUljQU5oOXA1RTR3clpVaFptSzBnbEVDTldKRU5MVVdVOG00bjBTc09OUTEwTzRoLXA1S05kWGZwbk42aTlkMmxkNS05ZFNfaVFWdktxbkdfZWNoRUFxWEVaeERmVzY0TWZXUno4eVg5ZXhzUE9KQlJlYTctWmkyLS05aThzZmV3YlZtcHVTRXFrdWJVb2o4MkZicko0bVJXbENqbnhpc1MtVWJHNFFYOFMyQ0Y3akxhNFpnUQ?oc=5",
+      "lat": 48.856,
+      "lng": 2.527,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-0d3272ad9c5f",
+      "category": "atteintes",
+      "title": "Un garage automobile partiellement détruit par un incendie à Aléria",
+      "title_fr": "Un garage automobile partiellement détruit par un incendie à Aléria",
+      "summary": "Un incendie s'est déclaré dans la nuit du lundi 28 au mardi 29 décembre dans un garage automobile situé à la sortie nord d'Aléria. Dix-sept sapeurs-pompiers ont été mobilisés pour venir à bout des flammes.",
+      "summary_fr": "Un incendie s'est déclaré dans la nuit du lundi 28 au mardi 29 décembre dans un garage automobile situé à la sortie nord d'Aléria. Dix-sept sapeurs-pompiers ont été mobilisés pour venir à bout des flammes.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/corse/haute-corse/grand-bastia/haute-corse-un-garage-automobile-partiellement-detruit-par-un-incendie-a-aleria-3472667.html",
+      "lat": 43.24,
+      "lng": 5.324,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-53960369970f",
+      "category": "atteintes",
+      "title": "Métropole de Lyon. Vents violents : Villeurbanne ferme ses parcs jusqu’au 2 janvier",
+      "title_fr": "Métropole de Lyon. Vents violents : Villeurbanne ferme ses parcs jusqu’au 2 janvier",
+      "summary": "Face au risque de vents violents, la Ville de Villeurbanne a fermé au public ses parcs, jardins et cimetières. La réouverture est prévue samedi 2 janvier, si la météo le permet.",
+      "summary_fr": "Face au risque de vents violents, la Ville de Villeurbanne a fermé au public ses parcs, jardins et cimetières. La réouverture est prévue samedi 2 janvier, si la météo le permet.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/vents-violents-villeurbanne-ferme-ses-parcs-jusqu-au-2-janvier",
+      "lat": 45.876,
+      "lng": 4.644,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7405c53805b1",
+      "category": "atteintes",
+      "title": "Jura. Tempête Eric : neige, vents violents… à quelle météo s’attendre pour ce début d’année 2027 ?",
+      "title_fr": "Jura. Tempête Eric : neige, vents violents… à quelle météo s’attendre pour ce début d’année 2027 ?",
+      "summary": "Le passage de la tempête Eric devrait secouer le département pour ce premier jour de l’année 2027. Le département a été placé en vigilance orange « vent violent » par Météo-France. De fortes précipitations sont attendues en plaine et de la neige en montagne : à quel temps s’attendre ce week-end ?",
+      "summary_fr": "Le passage de la tempête Eric devrait secouer le département pour ce premier jour de l’année 2027. Le département a été placé en vigilance orange « vent violent » par Météo-France. De fortes précipitations sont attendues en plaine et de la neige en montagne : à quel temps s’attendre ce week-end ?",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2026/12/31/tempete-eric-neige-vents-violents-a-quelle-meteo-s-attendre-pour-ce-debut-d-annee-2027",
+      "lat": 46.7182,
+      "lng": 5.6695,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-59d315ce2f1c",
+      "category": "atteintes",
+      "title": "Rhône. Six mois après l’incendie de ses ruches, cet apiculteur de 89 ans reprend du service",
+      "title_fr": "Rhône. Six mois après l’incendie de ses ruches, cet apiculteur de 89 ans reprend du service",
+      "summary": "Le 19 juin, un incendie a détruit 27 des 31 ruches d'Alexandre Savy, apiculteur de 89 ans à Chazay-d'Azergues. Six mois plus tard, aidé par ses proches et par une cagnotte, l'ancien pompier volontaire a tout reconstruit de ses mains. Quatre essaims viennent d'être commandés : il espère que 2027 aura le goût du miel.",
+      "summary_fr": "Le 19 juin, un incendie a détruit 27 des 31 ruches d'Alexandre Savy, apiculteur de 89 ans à Chazay-d'Azergues. Six mois plus tard, aidé par ses proches et par une cagnotte, l'ancien pompier volontaire a tout reconstruit de ses mains. Quatre essaims viennent d'être commandés : il espère que 2027 aura le goût du miel.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2026/12/31/six-mois-apres-l-incendie-de-ses-ruches-cet-apiculteur-de-89-ans-reprend-du-service",
+      "lat": 45.8484,
+      "lng": 4.626,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-962335b97c4d",
+      "category": "atteintes",
+      "title": "Trois frontières. À Saint-Louis, Village-Neuf ou Helfrantzkirch, 2026 à travers 10 coups de coeurs de nos correspondants",
+      "title_fr": "Trois frontières. À Saint-Louis, Village-Neuf ou Helfrantzkirch, 2026 à travers 10 coups de coeurs de nos correspondants",
+      "summary": "Toute l'année, les correspondantes et correspondants locaux arpentent le territoire des Trois frontières pour rendre compte d'événements petits ou grands. Au seuil de l'an neuf, 10 de ces plumes partagent le moment ou l'action qui les a le plus marqués en 2026.",
+      "summary_fr": "Toute l'année, les correspondantes et correspondants locaux arpentent le territoire des Trois frontières pour rendre compte d'événements petits ou grands. Au seuil de l'an neuf, 10 de ces plumes partagent le moment ou l'action qui les a le plus marqués en 2026.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/culture-loisirs/2026/12/31/a-saint-louis-village-neuf-ou-helfrantzkirch-2026-a-travers-10-coups-de-coeurs-de-nos-correspondants",
+      "lat": 48.589,
+      "lng": 7.657,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d37408f0922c",
+      "category": "initiatives",
+      "title": "Heiligenstein. Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore",
+      "title_fr": "Heiligenstein. Le Collectif heiligensteinois d’initiative citoyenne lance un atlas participatif pour recenser la faune et la flore",
+      "summary": "Le Collectif heiligensteinois d’initiative citoyenne (Chic) a lancé fin 2026 son projet d’Atlas de la biodiversité communale. L’objectif est de sensibiliser à la diversité de la faune et de la flore présentes sur la commune pour mieux les préserver. Un travail titanesque pour lequel chaque contribution est la bienvenue.",
+      "summary_fr": "Le Collectif heiligensteinois d’initiative citoyenne (Chic) a lancé fin 2026 son projet d’Atlas de la biodiversité communale. L’objectif est de sensibiliser à la diversité de la faune et de la flore présentes sur la commune pour mieux les préserver. Un travail titanesque pour lequel chaque contribution est la bienvenue.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/01/le-collectif-heiligenstein-d-initiative-citoyenne-lance-un-atlas-participatif-pour-recenser-la-faune-et-la-flore",
+      "lat": 48.577,
+      "lng": 7.687,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-4090a746597b",
+      "category": "atteintes",
+      "title": "Alsace. Tempête Éric : le Haut-Rhin et le Bas-Rhin placés en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
+      "title_fr": "Alsace. Tempête Éric : le Haut-Rhin et le Bas-Rhin placés en vigilance orange, la circulation sur la ligne TER Strasbourg-Mulhouse-Bâle adaptée ce 1er janvier",
+      "summary": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin et le Bas-Rhin ont été placés en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la",
+      "summary_fr": "La tempête Éric, qui va toucher l’Ouest de la France ce vendredi, va avoir des répercussions en Alsace, où des fortes rafales de vent, de la pluie et de la neige sont attendues à partir de vendredi. Le Haut-Rhin et le Bas-Rhin ont été placés en vigilance orange à compter du 1er janvier à 16h et la SNCF a annoncé prendre des mesures préventives en adaptant la",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/faits-divers-justice/2026/12/31/la-neige-de-retour-sur-le-massif-vosgien",
+      "lat": 48.6566,
+      "lng": 7.5255,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-90df934ac283",
+      "category": "atteintes",
+      "title": "Strasbourg Campagne (2/5). Retour sur 2026 : écharpe historique, statues et macarons, le bilan d’avril à juin",
+      "title_fr": "Strasbourg Campagne (2/5). Retour sur 2026 : écharpe historique, statues et macarons, le bilan d’avril à juin",
+      "summary": "L’année 2026 a été particulièrement dense dans le secteur de Strasbourg Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale d’avril à juin.",
+      "summary_fr": "L’année 2026 a été particulièrement dense dans le secteur de Strasbourg Campagne. Du Kochersberg à la Basse-Zorn en passant par Brumath, retour sur les moments clés qui ont rythmé la vie locale d’avril à juin.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/economie/2026/12/31/echarpe-historique-statues-et-macarons-le-bilan-d-avril-a-juin-2026",
+      "lat": 48.6722,
+      "lng": 7.536,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5e5fe90e2dbd",
+      "category": "atteintes",
+      "title": "Rétrospective. Éclipse, 17 octobre, incendies, cyberattaques... ces mots et expressions qui ont fait l’année 2026",
+      "title_fr": "Rétrospective. Éclipse, 17 octobre, incendies, cyberattaques... ces mots et expressions qui ont fait l’année 2026",
+      "summary": "Un début de campagne présidentielle en France, le déclenchement d’une guerre en Iran, une colère sociale qui gronde, des conséquences du réchauffement climatique de plus en plus visibles… Difficile de résumer 2026. Mais des mots ont tout de même façonné l’actualité cette année. Voici ceux que nous avons retenus.",
+      "summary_fr": "Un début de campagne présidentielle en France, le déclenchement d’une guerre en Iran, une colère sociale qui gronde, des conséquences du réchauffement climatique de plus en plus visibles… Difficile de résumer 2026. Mais des mots ont tout de même façonné l’actualité cette année. Voici ceux que nous avons retenus.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2026/12/31/eclipse-17-octobre-incendies-cyberattaques-ces-mots-et-expressions-qui-ont-fait-l-annee-2026",
+      "lat": 48.625,
+      "lng": 7.722,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-14217e3ce3d7",
+      "category": "atteintes",
+      "title": "Strasbourg. Où déposer son sapin de Noël sans recevoir une amende ? On fait le point sur les collectes",
+      "title_fr": "Strasbourg. Où déposer son sapin de Noël sans recevoir une amende ? On fait le point sur les collectes",
+      "summary": "C’est la fin des fêtes et l’heure de se séparer du sapin qui a trôné dans l’entrée ou dans le salon tout le mois de décembre. Voici une liste non exhaustive des lieux strasbourgeois où déposer votre roi des forêts, en toute légalité.",
+      "summary_fr": "C’est la fin des fêtes et l’heure de se séparer du sapin qui a trôné dans l’entrée ou dans le salon tout le mois de décembre. Voici une liste non exhaustive des lieux strasbourgeois où déposer votre roi des forêts, en toute légalité.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2026/12/31/ou-deposer-son-sapin-etiole-sans-prendre-une-amende-on-fait-le-point-sur-les-collectes",
+      "lat": 48.689,
+      "lng": 7.5405,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f173d8dd2933",
+      "category": "atteintes",
+      "title": "Thur et Doller. Élection et polémique municipales, Tour de France, chantiers terminés, l’année 2026 de juillet à décembre",
+      "title_fr": "Thur et Doller. Élection et polémique municipales, Tour de France, chantiers terminés, l’année 2026 de juillet à décembre",
+      "summary": "La seconde partie de notre rétrospective de l’année 2026 dans le secteur Thur et Doller explore les mois de juillet à décembre, marqués par une actualité particulièrement dense, entre canicule, événements politiques, sport ou encore patrimoine.",
+      "summary_fr": "La seconde partie de notre rétrospective de l’année 2026 dans le secteur Thur et Doller explore les mois de juillet à décembre, marqués par une actualité particulièrement dense, entre canicule, événements politiques, sport ou encore patrimoine.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/societe/2026/12/31/election-et-polemique-municipales-tour-de-france-chantiers-termines-l-annee-2026-de-juillet-a-decembre",
+      "lat": 48.529,
+      "lng": 7.652,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-07c129ccccc1",
+      "category": "atteintes",
+      "title": "Franche-Comté. Tempête Éric : le Doubs placé en vigilance orange, des rafales à plus de 110 km/h possibles",
+      "title_fr": "Franche-Comté. Tempête Éric : le Doubs placé en vigilance orange, des rafales à plus de 110 km/h possibles",
+      "summary": "Le Doubs sera placé en vigilance orange pour vents violents ce vendredi 1er janvier, de 14 h à 22 h. Des rafales dépassant localement les 110 km/h sont possibles. Des chutes de neige sont également attendues sur les reliefs.",
+      "summary_fr": "Le Doubs sera placé en vigilance orange pour vents violents ce vendredi 1er janvier, de 14 h à 22 h. Des rafales dépassant localement les 110 km/h sont possibles. Des chutes de neige sont également attendues sur les reliefs.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2026/12/31/tempete-eric-des-rafales-jusqu-a-110-km-h-attendues-dans-le-doubs-le-1er-janvier",
+      "lat": 47.1432,
+      "lng": 6.347,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-117819beb44a",
+      "category": "atteintes",
+      "title": "Satellites are getting better at telling forests from plantations",
+      "title_fr": "Satellites are getting better at telling forests from plantations",
+      "summary": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with thes",
+      "summary_fr": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. Clear a hectare of rainforest and plant it with oil palms and, within a few years, some satellite-based monitoring systems will register the land as having regained its tree cover. The statistics generated from systems with thes",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2026/12/satellites-are-getting-better-at-telling-forests-from-plantations/",
+      "lat": -3.067,
+      "lng": -60.006,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -6981,38 +7365,6 @@
       ]
     },
     {
-      "id": "osint-7a2346802749",
-      "category": "initiatives",
-      "title": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
-      "title_fr": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
-      "summary": "Capneidae Gosse, 1860 Muséum national d'Histoire naturelle",
-      "summary_fr": "Capneidae Gosse, 1860 Muséum national d'Histoire naturelle",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Muséum national d'Histoire naturelle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yUGYtS2tDdXlleGZRcThteWpMUzVfZFYyclB1SFhQT0I5d0dfTTJ1RUo2TW8zclh4TXRYM2t4NzVMOFVvLXN0dzBrSDZDVXRCZjdZM0RFTEVhMnAyNFoxNklIcEM?oc=5",
-      "lat": 48.87,
-      "lng": 2.346,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-c5a6bf938036",
       "category": "atteintes",
       "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
@@ -7153,38 +7505,6 @@
       "url": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
       "lat": 48.824,
       "lng": 2.427,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-71fd068279aa",
-      "category": "atteintes",
-      "title": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
-      "title_fr": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
-      "summary": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souveraineté, observe dans sa chronique Gilles Paris, éditorialiste au « Monde »",
-      "summary_fr": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souveraineté, observe dans sa chronique Gilles Paris, éditorialiste au « Monde »",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
-      "lat": 48.8548,
-      "lng": 2.3415,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -7973,6 +8293,38 @@
       ]
     },
     {
+      "id": "osint-5930e986306d",
+      "category": "atteintes",
+      "title": "\"Je viens pour le goût et le lingotin\" : un couple de boulangers remercie ses clients en mettant de l'or dans ses galettes",
+      "title_fr": "\"Je viens pour le goût et le lingotin\" : un couple de boulangers remercie ses clients en mettant de l'or dans ses galettes",
+      "summary": "Après l’incendie qui a ravagé leur boulangerie en 2022, le couple Gaborieau a tenu à remercier sa clientèle de son précieux soutien dans l'épreuve. Alors que la saison de la galette des rois débute, ils ont choisi de glisser des lingotins d'un gramme d'or avec la fève.",
+      "summary_fr": "Après l’incendie qui a ravagé leur boulangerie en 2022, le couple Gaborieau a tenu à remercier sa clientèle de son précieux soutien dans l'épreuve. Alors que la saison de la galette des rois débute, ils ont choisi de glisser des lingotins d'un gramme d'or avec la fève.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/deux-sevres/niort/je-viens-pour-le-gout-et-le-lingotin-un-couple-de-boulangers-remercie-ses-clients-en-mettant-de-l-or-dans-ses-galettes-3473423.html",
+      "lat": 44.889,
+      "lng": -0.539,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e509e2afa5d8",
       "category": "atteintes",
       "title": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
@@ -8197,23 +8549,23 @@
       ]
     },
     {
-      "id": "osint-1fd5eb14ef47",
+      "id": "osint-4c550b89360a",
       "category": "atteintes",
-      "title": "Prix de l'énergie, montant des aides, logement... ce qui change en Corse à partir du 1er janvier",
-      "title_fr": "Prix de l'énergie, montant des aides, logement... ce qui change en Corse à partir du 1er janvier",
-      "summary": "Chaque nouvelle année s'accompagne de changements dans les tarifications et réglementations. Voici les principaux changements qui entrent en vigueur pour cette nouvelle année, en Corse et sur le continent.",
-      "summary_fr": "Chaque nouvelle année s'accompagne de changements dans les tarifications et réglementations. Voici les principaux changements qui entrent en vigueur pour cette nouvelle année, en Corse et sur le continent.",
+      "title": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi - Les Dernières Nouvelles d'Alsace",
+      "summary": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi Les Dernières Nouvelles d'Alsace",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "France 3 — PACA & Corse",
-      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/prix-de-l-energie-montant-des-aides-logement-ce-qui-change-en-corse-a-partir-du-1er-janvier-3472490.html",
-      "lat": 42.3904,
-      "lng": 9.2345,
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTTl1RDM1SjJKeVpNaUdXQlh2TXpsTUtteFFwMXY5a2FVandMT1hwRHcxX0c3TUNBME0tOVBqNFRMYTJCaG95ZzczYWd0VUtLY0EySkE4MTBQcXNlc1B0SzYtTjk3anZKcEEtTmRZQ2I2OUFyZi1xSUkwOU5MZ2Z1cm9BclNQYXczRHFHeHJ3MmpQSjRFX0RtUG42bl9lNDJFVlg3cmxRYXhPOVBjY2luT2pvTlVpNFpjc2F3Ym94R2Jia1ZySy1nZko2ektJYmNVa3ZiaEI2N3MxdEZr?oc=5",
+      "lat": 48.621,
+      "lng": 7.752,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Corse",
-        "departement": "Haute-Corse (2B)"
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -8223,29 +8575,29 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "fr3-paca-corse",
+        "dna-env",
         "atteintes",
         "ecosystemes"
       ]
     },
     {
-      "id": "osint-ebe7bf6a03ec",
+      "id": "osint-98c94ac35702",
       "category": "atteintes",
-      "title": "Pollution de l'air : de nouveaux seuils d'alerte",
-      "title_fr": "Pollution de l'air : de nouveaux seuils d'alerte",
-      "summary": "À partir du 6 janvier 2027, de nouveaux seuils d’information et d’alerte concernant les particules fines entreront en vigueur. L’objectif : mieux détecter les épisodes de pollution de l’air en Corse et alerter plus rapidement les populations les plus vulnérables.",
-      "summary_fr": "À partir du 6 janvier 2027, de nouveaux seuils d’information et d’alerte concernant les particules fines entreront en vigueur. L’objectif : mieux détecter les épisodes de pollution de l’air en Corse et alerter plus rapidement les populations les plus vulnérables.",
+      "title": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdit à la vente en Europe - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdit à la vente en Europe - Les Dernières Nouvelles d'Alsace",
+      "summary": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdit à la vente en Europe Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdit à la vente en Europe Les Dernières Nouvelles d'Alsace",
       "lang": "fr",
       "date": "2026-12-30",
-      "source": "France 3 — PACA & Corse",
-      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/pollution-de-l-air-de-nouveaux-seuils-d-alerte-3473330.html",
-      "lat": 42.3724,
-      "lng": 9.1985,
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM1VaejNQZUhBWlBBaHYyMzJHbFNDZW41T2JPOThMd3k5TDBleFh3cHgyYUw5LVBPSFNiNWg1dmp6MWFOWTBJS3o0dzdlaWhEVlA3V1JzRXlLOWhlZXh3QnpGMEhiZGh6UGhVOExaanpSSFNqQ0I0ZGVUYTUzV2ZFTUNSOVJscjIyMk9UcUZoWTM2TzVvWGFJNk01SXdJdjBmRUpQZGhUSFBwSXBzaDY1MlRQQkcxSmppa2hVYWhvdzZLbVBrdWlrQTRJYU14ZFdHS0sxVDRjNA?oc=5",
+      "lat": 48.593,
+      "lng": 7.652,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Corse",
-        "departement": "Haute-Corse (2B)"
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -8255,7 +8607,135 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "fr3-paca-corse",
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-395be9cd7749",
+      "category": "atteintes",
+      "title": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison - Les Dernières Nouvelles d'Alsace",
+      "summary": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison Les Dernières Nouvelles d'Alsace",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNEZYbjdBcnpyWDFlbWxESUc3SVotSGFjOFRwalpBNVI4cnFrb25aRWVtdDhYLVJaVHpfektpTzRzVVVqY2xqM2NtTUdaNWYzQnZEcEI0MHlCdUpPTWlzbHU5TjA5RkZnc0hmQlM0U3VIWVpHQzdmOFQxOHFzbS1KbklpNGp1b2pzeVpGOXhadlhueUZvUDZEY1ozb0xuQzltb2JLcGlNYnotMnRTQlNyOTE1aFFVcHVrZFVydDRtMUlTSm1GX0tQdkF4T2xYdF92aG5V?oc=5",
+      "lat": 48.553,
+      "lng": 7.727,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d54c3d2d9025",
+      "category": "atteintes",
+      "title": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments - Les Dernières Nouvelles d'Alsace",
+      "summary": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments Les Dernières Nouvelles d'Alsace",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEJHSG5YOVFvUk85eXF6aE9hbzJlU3RxaWd0VkZYeE90MHZZcXlYMUZHS2tWYnAxLUxRb2pJQkFCbFBHUUVMMzNZN0M0Wmx1VFdUMmVXVHV4VVlGbHdFd2FfeEMxcnZsU0lFYlc4SkF3eE1IbnFxc3RmLS1SZGtKSFVCNEZOcmc4d0loekFHT2tJSEhYVFc5U0t1WGpLT0sxVzdVeEdncEl3ZUstVUVObzVEdzFIX1h6eUJRTEdROA?oc=5",
+      "lat": 48.529,
+      "lng": 7.737,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-eea428ab4986",
+      "category": "atteintes",
+      "title": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg - Les Dernières Nouvelles d'Alsace",
+      "summary": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg Les Dernières Nouvelles d'Alsace",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEFPaHNLQWhBRC1uWE1rUkxlTEY1NlhRb1hLX18wWTFLa1RURUdKaWlkV1QwakxXbG9xVGttSVNTWV8wOUUtRmx3MjJ1VVdMbE93ZFNDY2xJR1R5VjlvVExXLWhZb1B5cU1pNHVPQzZ2S1FZRGIwa3dQdUJDNGhNR3ZKN2J6UlJMeGN6Y1V0YUhPT3plcUktWnA4RHBnNzJvZnRLajAtWEtTTXdicjNnQV9fa3pMUEU?oc=5",
+      "lat": 48.513,
+      "lng": 7.847,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e715dae4b7f7",
+      "category": "atteintes",
+      "title": "Météo. Tempête Éric : pluie, neige et rafales jusqu'à 120 km/h en France, l'Alsace pas épargnée pour le Nouvel An - Les Dernières Nouvelles d'Alsace",
+      "title_fr": "Météo. Tempête Éric : pluie, neige et rafales jusqu'à 120 km/h en France, l'Alsace pas épargnée pour le Nouvel An - Les Dernières Nouvelles d'Alsace",
+      "summary": "Météo. Tempête Éric : pluie, neige et rafales jusqu'à 120 km/h en France, l'Alsace pas épargnée pour le Nouvel An Les Dernières Nouvelles d'Alsace",
+      "summary_fr": "Météo. Tempête Éric : pluie, neige et rafales jusqu'à 120 km/h en France, l'Alsace pas épargnée pour le Nouvel An Les Dernières Nouvelles d'Alsace",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYnJTaTJHZFRQQ2hWUFRGX05xT3VrQVoxeVdrTUdMcDJ0V2FudVF6bFhNakQwSDRDUDVzQjA0TFlLUmNmNmtnWnhRZHJEYmFaN29ZNWVMWjJNRWRIc1RVeTNPV3ViRlFTVEo1RGdBRjlZeEJST3pSWkRtX01aVzFodVZNWmV6N0MzUXJoN2d0ZkwzSzROS3dmUlN3OGRka3lFTlZzMHZyUTB1M1BXZ3NJMXg3LXQ3T0xKWVQwSHVRWHI0NXgtb3JiX21oRlBuTkhLd1B1ZUZRNUdmRHZuS0VSZEd3YVNlQQ?oc=5",
+      "lat": 48.521,
+      "lng": 7.762,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "dna-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -9061,6 +9541,134 @@
       ]
     },
     {
+      "id": "osint-7a2346802749",
+      "category": "initiatives",
+      "title": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
+      "title_fr": "Capneidae Gosse, 1860 - Muséum national d'Histoire naturelle",
+      "summary": "Capneidae Gosse, 1860 Muséum national d'Histoire naturelle",
+      "summary_fr": "Capneidae Gosse, 1860 Muséum national d'Histoire naturelle",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Muséum national d'Histoire naturelle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yUGYtS2tDdXlleGZRcThteWpMUzVfZFYyclB1SFhQT0I5d0dfTTJ1RUo2TW8zclh4TXRYM2t4NzVMOFVvLXN0dzBrSDZDVXRCZjdZM0RFTEVhMnAyNFoxNklIcEM?oc=5",
+      "lat": 48.87,
+      "lng": 2.346,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-71fd068279aa",
+      "category": "atteintes",
+      "title": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
+      "title_fr": "« Le droit international n’est pas affaibli par les seules puissances prédatrices, le dérèglement climatique contribue aussi à son érosion »",
+      "summary": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souveraineté, observe dans sa chronique Gilles Paris, éditorialiste au « Monde »",
+      "summary_fr": "La montée du niveau des océans soumet au défi de l’adaptation les populations les plus exposées au risque de submersion de tout ou partie de leur territoire, et conduit jusqu’à la redéfinition même de ce que peuvent être un Etat et sa souveraineté, observe dans sa chronique Gilles Paris, éditorialiste au « Monde »",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/idees/article/2026/12/30/le-droit-international-n-est-pas-affaibli-par-les-seules-puissances-predatrices-le-dereglement-climatique-contribue-aussi-a-son-erosion_6826591_3232.html",
+      "lat": 48.8548,
+      "lng": 2.3415,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1fd5eb14ef47",
+      "category": "atteintes",
+      "title": "Prix de l'énergie, montant des aides, logement... ce qui change en Corse à partir du 1er janvier",
+      "title_fr": "Prix de l'énergie, montant des aides, logement... ce qui change en Corse à partir du 1er janvier",
+      "summary": "Chaque nouvelle année s'accompagne de changements dans les tarifications et réglementations. Voici les principaux changements qui entrent en vigueur pour cette nouvelle année, en Corse et sur le continent.",
+      "summary_fr": "Chaque nouvelle année s'accompagne de changements dans les tarifications et réglementations. Voici les principaux changements qui entrent en vigueur pour cette nouvelle année, en Corse et sur le continent.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/prix-de-l-energie-montant-des-aides-logement-ce-qui-change-en-corse-a-partir-du-1er-janvier-3472490.html",
+      "lat": 42.3904,
+      "lng": 9.2345,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Corse",
+        "departement": "Haute-Corse (2B)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ebe7bf6a03ec",
+      "category": "atteintes",
+      "title": "Pollution de l'air : de nouveaux seuils d'alerte",
+      "title_fr": "Pollution de l'air : de nouveaux seuils d'alerte",
+      "summary": "À partir du 6 janvier 2027, de nouveaux seuils d’information et d’alerte concernant les particules fines entreront en vigueur. L’objectif : mieux détecter les épisodes de pollution de l’air en Corse et alerter plus rapidement les populations les plus vulnérables.",
+      "summary_fr": "À partir du 6 janvier 2027, de nouveaux seuils d’information et d’alerte concernant les particules fines entreront en vigueur. L’objectif : mieux détecter les épisodes de pollution de l’air en Corse et alerter plus rapidement les populations les plus vulnérables.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/pollution-de-l-air-de-nouveaux-seuils-d-alerte-3473330.html",
+      "lat": 42.3724,
+      "lng": 9.1985,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Corse",
+        "departement": "Haute-Corse (2B)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-2df23f8cef37",
       "category": "atteintes",
       "title": "'The space mission that's kept me awake at night'",
@@ -9184,70 +9792,6 @@
       },
       "tags": [
         "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b97c9140ff7a",
-      "category": "atteintes",
-      "title": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi - Le Dauphiné Libéré",
-      "title_fr": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi - Le Dauphiné Libéré",
-      "summary": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi Le Dauphiné Libéré",
-      "summary_fr": "Épandage : la loi européenne pourrait empêcher de savoir quels produits sont déversés près de chez soi Le Dauphiné Libéré",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc1VJTkRkZGdma3FqUDRkV3BBbFlFZGxCdks4NHR6LXRlOWUxM3IyaExSTXBBS1dUWFJtN2k0a3kyYWlDOFFSbHJYM3hTQUQzdzVzZDVTWnFGSS1ZZS04RkhHOTh3b0NTejNWaVVTTWdSNWhoenFONGdlaFRIUFFWX1BlUVY2YW5XRFpHZjFCZWdtLU1adVpOZFUxQnpwSmFYQ09KZVBoNXMtcE9MSWRYYWVfUFlmM2k0aEdlTTV2Y3V0MUlNdFYxSEs0TEg5YnBSSm5XelNJa0dHenZLb242dThmdGthTVE?oc=5",
-      "lat": 45.168,
-      "lng": 5.719,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-7239aa9b1e37",
-      "category": "atteintes",
-      "title": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe - Le Dauphiné Libéré",
-      "title_fr": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe - Le Dauphiné Libéré",
-      "summary": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe Le Dauphiné Libéré",
-      "summary_fr": "Environnement. Cacao, café, soja... Les produits issus de terres déforestées désormais interdits à la vente en Europe Le Dauphiné Libéré",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZ1FTUXVPNlp2b2xQM1hSMnk2VW9KTTNmVmx0ZG1ERHVMZHNNRml5Wld4T0psQVZoM1RDaDV4Tll0Wl9SbHdfdmxpaXMyRnQ2WTdwQXU3WWZNTHBfbThfUHBhejZLUWZqc2gzaHk4NUpaaHNDTHR0WFU2Nk5oTTlMQ2xpTUxvbDg1T3doSXdkX2NGN2dIREN1TTdQMGRLV2M3Zl9kY3FMZWNKc3hBdDJCak53ZXQ3YXhjYWNHUG96U0lOYkFWcEhoUmZBTUNvaUtlRnhpUkVsendlVmxManZGU05B?oc=5",
-      "lat": 45.2,
-      "lng": 5.694,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -10373,38 +10917,6 @@
       ]
     },
     {
-      "id": "osint-3943350eef27",
-      "category": "atteintes",
-      "title": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
-      "title_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg",
-      "summary": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
-      "summary_fr": "Des élections municipales à rebondissement, un musée unique en France qui ferme (temporairement) ses portes, un parcours de champion en Coupe de France pour Oberlauterbach… 2026 a eu droit à son lot de temps forts dans le secteur de Wissembourg. Retour sur l’année écoulée en photos.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/30/les-temps-forts-de-l-annee-2026-en-photos-dans-le-secteur-de-wissembourg",
-      "lat": 48.549,
-      "lng": 7.657,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-93b490553d3b",
       "category": "atteintes",
       "title": "Pagney-derrière-Barine. Méthanisation : polémique autour d’une future unité dans la campagne touloise",
@@ -10656,38 +11168,6 @@
       },
       "tags": [
         "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-6cc71c3e4dc0",
-      "category": "atteintes",
-      "title": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments",
-      "title_fr": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments",
-      "summary": "Équipée de ses cuissardes et d’une barque, Élodie Martini arpente les berges d’Alsace Bossue et du Pays de Bitche comme une véritable aventurière. À 35 ans, cette animatrice nature à La Grange aux paysages (GAP) à Lorentzen a réalisé une prouesse naturaliste : prouver le retour de la loutre d’Europe dans le secteur.",
-      "summary_fr": "Équipée de ses cuissardes et d’une barque, Élodie Martini arpente les berges d’Alsace Bossue et du Pays de Bitche comme une véritable aventurière. À 35 ans, cette animatrice nature à La Grange aux paysages (GAP) à Lorentzen a réalisé une prouesse naturaliste : prouver le retour de la loutre d’Europe dans le secteur.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/30/dans-le-sillage-de-la-loutre-les-explorations-d-elodie-martini-au-fil-de-l-eau",
-      "lat": 44.6616,
-      "lng": 6.257,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Hautes-Alpes (05)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -12613,38 +13093,6 @@
       ]
     },
     {
-      "id": "osint-e7ad8612802b",
-      "category": "atteintes",
-      "title": "Les forêts marines antarctiques, vulnérables «explosions de couleurs» de mieux en mieux protégées",
-      "title_fr": "Les forêts marines antarctiques, vulnérables «explosions de couleurs» de mieux en mieux protégées",
-      "summary": "Grâce à l’expédition scientifique Under The Pole, l’une d’elles a été classée «écosystème marin vulnérable» dans l’océan Austral. En parallèle, alors que plusieurs Etats espèrent pêcher davantage de krills dans la région, la bataille géopolitique à propos de la création de nouveaux grands sanctuaires continue.",
-      "summary_fr": "Grâce à l’expédition scientifique Under The Pole, l’une d’elles a été classée «écosystème marin vulnérable» dans l’océan Austral. En parallèle, alors que plusieurs Etats espèrent pêcher davantage de krills dans la région, la bataille géopolitique à propos de la création de nouveaux grands sanctuaires continue.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/environnement/biodiversite/les-forets-marines-antarctiques-vulnerables-explosions-de-couleurs-de-mieux-en-mieux-protegees-20261229_QZBOXE74EVEK3C4RYL3BDBEWXM/",
-      "lat": 48.846,
-      "lng": 2.355,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-4f6fd42c0d22",
       "category": "atteintes",
       "title": "Le grand bêtisier écolo de l’année 2026",
@@ -13157,25 +13605,25 @@
       ]
     },
     {
-      "id": "osint-04b3627be9a7",
+      "id": "osint-b0ee5a43bfe7",
       "category": "atteintes",
-      "title": "Entre protection des oursins et quotas de pêche, les professionnels corses cherchent un équilibre",
-      "title_fr": "Entre protection des oursins et quotas de pêche, les professionnels corses cherchent un équilibre",
-      "summary": "Alors que la pêche aux oursins reste suspendue jusqu'à la mi-février 2027, les chalutiers corses ont échappé à une réduction de leurs jours de mer. Les professionnels réclament toutefois de nouvelles mesures pour préserver la ressource et défendre les particularités de leur activité.",
-      "summary_fr": "Alors que la pêche aux oursins reste suspendue jusqu'à la mi-février 2027, les chalutiers corses ont échappé à une réduction de leurs jours de mer. Les professionnels réclament toutefois de nouvelles mesures pour préserver la ressource et défendre les particularités de leur activité.",
+      "title": "VIDÉO. Rincer à l'eau le pipi de son chien, une nouvelle règle dans les rues de Monaco",
+      "title_fr": "VIDÉO. Rincer à l'eau le pipi de son chien, une nouvelle règle dans les rues de Monaco",
+      "summary": "Alerte propreté sur le rocher ! Pour garder ses trottoirs irréprochables, Monaco dégaine une nouvelle arme gratuite contre les petits oublis de nos toutous: de l'eau pour rincer le pipi de votre chien",
+      "summary_fr": "Alerte propreté sur le rocher ! Pour garder ses trottoirs irréprochables, Monaco dégaine une nouvelle arme gratuite contre les petits oublis de nos toutous: de l'eau pour rincer le pipi de votre chien",
       "lang": "fr",
       "date": "2026-12-29",
       "source": "France 3 — PACA & Corse",
-      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/entre-protection-des-oursins-et-quotas-de-peche-les-professionnels-corses-cherchent-un-equilibre-3472772.html",
-      "lat": 43.352,
-      "lng": 5.294,
+      "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/menton/video-rincer-a-l-eau-le-pipi-de-son-chien-une-nouvelle-regle-dans-les-rues-de-monaco-3473039.html",
+      "lat": 43.22,
+      "lng": 5.394,
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "Provence-Alpes-Côte d'Azur",
         "departement": "Bouches-du-Rhône (13)"
       },
-      "domain": "faune",
+      "domain": "ecosystemes",
       "severity": "moyenne",
       "priority_watch": false,
       "source_reliability": {
@@ -13185,7 +13633,7 @@
       "tags": [
         "fr3-paca-corse",
         "atteintes",
-        "faune"
+        "ecosystemes"
       ]
     },
     {
@@ -14178,6 +14626,70 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-e7ad8612802b",
+      "category": "atteintes",
+      "title": "Les forêts marines antarctiques, vulnérables «explosions de couleurs» de mieux en mieux protégées",
+      "title_fr": "Les forêts marines antarctiques, vulnérables «explosions de couleurs» de mieux en mieux protégées",
+      "summary": "Grâce à l’expédition scientifique Under The Pole, l’une d’elles a été classée «écosystème marin vulnérable» dans l’océan Austral. En parallèle, alors que plusieurs Etats espèrent pêcher davantage de krills dans la région, la bataille géopolitique à propos de la création de nouveaux grands sanctuaires continue.",
+      "summary_fr": "Grâce à l’expédition scientifique Under The Pole, l’une d’elles a été classée «écosystème marin vulnérable» dans l’océan Austral. En parallèle, alors que plusieurs Etats espèrent pêcher davantage de krills dans la région, la bataille géopolitique à propos de la création de nouveaux grands sanctuaires continue.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/biodiversite/les-forets-marines-antarctiques-vulnerables-explosions-de-couleurs-de-mieux-en-mieux-protegees-20261229_QZBOXE74EVEK3C4RYL3BDBEWXM/",
+      "lat": 48.846,
+      "lng": 2.355,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-04b3627be9a7",
+      "category": "atteintes",
+      "title": "Entre protection des oursins et quotas de pêche, les professionnels corses cherchent un équilibre",
+      "title_fr": "Entre protection des oursins et quotas de pêche, les professionnels corses cherchent un équilibre",
+      "summary": "Alors que la pêche aux oursins reste suspendue jusqu'à la mi-février 2027, les chalutiers corses ont échappé à une réduction de leurs jours de mer. Les professionnels réclament toutefois de nouvelles mesures pour préserver la ressource et défendre les particularités de leur activité.",
+      "summary_fr": "Alors que la pêche aux oursins reste suspendue jusqu'à la mi-février 2027, les chalutiers corses ont échappé à une réduction de leurs jours de mer. Les professionnels réclament toutefois de nouvelles mesures pour préserver la ressource et défendre les particularités de leur activité.",
+      "lang": "fr",
+      "date": "2026-12-29",
+      "source": "France 3 — PACA & Corse",
+      "url": "https://france3-regions.franceinfo.fr/corse/corse-du-sud/ajaccio/entre-protection-des-oursins-et-quotas-de-peche-les-professionnels-corses-cherchent-un-equilibre-3472772.html",
+      "lat": 43.352,
+      "lng": 5.294,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-paca-corse",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -15489,518 +16001,6 @@
       "tags": [
         "leprogres-env",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0c5a1cc05199",
-      "category": "atteintes",
-      "title": "Vieux-Thann. Conférence-débat avec Serge Zaka le 18 janvier",
-      "title_fr": "Vieux-Thann. Conférence-débat avec Serge Zaka le 18 janvier",
-      "summary": "Le Pays Thur Doller et le Pays de Remiremont et de ses vallées proposent une conférence-débat animée de Serge Zaka, agroclimatologue et docteur en sciences, spécialiste des impacts du changement climatique, le lundi 18 janvier à 18 h 30, à la salle Sainte-Odile rue de l’Artois à Vieux-Thann.",
-      "summary_fr": "Le Pays Thur Doller et le Pays de Remiremont et de ses vallées proposent une conférence-débat animée de Serge Zaka, agroclimatologue et docteur en sciences, spécialiste des impacts du changement climatique, le lundi 18 janvier à 18 h 30, à la salle Sainte-Odile rue de l’Artois à Vieux-Thann.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/29/conference-debat-avec-serge-zaka-le-18-janvier",
-      "lat": 48.625,
-      "lng": 7.677,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-cdd2bbc0aad7",
-      "category": "atteintes",
-      "title": "Vallée de Munster. Des polluants éternels à l’épilogue électoral de Soultzbach, une année 2026 dans le rétroviseur",
-      "title_fr": "Vallée de Munster. Des polluants éternels à l’épilogue électoral de Soultzbach, une année 2026 dans le rétroviseur",
-      "summary": "▶ 6 février : des citoyens face aux polluants éternels.",
-      "summary_fr": "▶ 6 février : des citoyens face aux polluants éternels.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/culture-loisirs/2026/12/29/des-polluants-eternels-a-l-epilogue-electoral-de-soultzbach-une-annee-2026-dans-le-retroviseur",
-      "lat": 48.545,
-      "lng": 7.662,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-706a558078d3",
-      "category": "atteintes",
-      "title": "Région de Guebwiller. Distribution des sacs de tri et de biodéchets",
-      "title_fr": "Région de Guebwiller. Distribution des sacs de tri et de biodéchets",
-      "summary": "La communauté de communes de la région de Guebwiller informe ses habitants de la tenue des distributions de sacs de tri et biodéchets dans les mairies aux dates suivantes :Bergholtz : salle des associations, mardi 9 février : 9 h-13 h.",
-      "summary_fr": "La communauté de communes de la région de Guebwiller informe ses habitants de la tenue des distributions de sacs de tri et biodéchets dans les mairies aux dates suivantes :Bergholtz : salle des associations, mardi 9 février : 9 h-13 h.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/29/distribution-des-sacs-de-tri-et-de-biodechets-smiw",
-      "lat": 48.633,
-      "lng": 7.757,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-57ae93fea924",
-      "category": "atteintes",
-      "title": "Alsace. « Aucun lâcher de grand hamster en 2027 » dans le Haut-Rhin : appel aux dons et aux agriculteurs volontaires",
-      "title_fr": "Alsace. « Aucun lâcher de grand hamster en 2027 » dans le Haut-Rhin : appel aux dons et aux agriculteurs volontaires",
-      "summary": "L'association ''Sauvegarde Faune Sauvage'' lance un appel aux dons pour mettre en place des conventions privées avec des agriculteurs haut-rhinois volontaires, et sauver ainsi ce qui peut l’être de l'espèce.",
-      "summary_fr": "L'association ''Sauvegarde Faune Sauvage'' lance un appel aux dons pour mettre en place des conventions privées avec des agriculteurs haut-rhinois volontaires, et sauver ainsi ce qui peut l’être de l'espèce.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/economie/2026/12/29/aucun-lacher-de-grand-hamster-en-2027-dans-le-haut-rhin-appel-aux-dons-et-aux-agriculteurs-volontaires",
-      "lat": 47.8446,
-      "lng": 7.244,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Haut-Rhin (68)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-cf56d087d86f",
-      "category": "atteintes",
-      "title": "Alsace. Data center à Petit-Landau : Alsace nature dépose deux nouveaux recours contre les permis de construire",
-      "title_fr": "Alsace. Data center à Petit-Landau : Alsace nature dépose deux nouveaux recours contre les permis de construire",
-      "summary": "Après l’autorisation environnementale délivrée par le préfet du Haut-Rhin et la délibération de Mulhouse Alsace agglomération approuvant la mise en compatibilité du plan local d’urbanisme de Petit-Landau, ce sont les permis de construire signés par les maires de Petit-Landau et Hombourg qui font l’objet de recours. Ces recours ont été déposés par Alsace natu",
-      "summary_fr": "Après l’autorisation environnementale délivrée par le préfet du Haut-Rhin et la délibération de Mulhouse Alsace agglomération approuvant la mise en compatibilité du plan local d’urbanisme de Petit-Landau, ce sont les permis de construire signés par les maires de Petit-Landau et Hombourg qui font l’objet de recours. Ces recours ont été déposés par Alsace natu",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/economie/2026/12/29/data-center-a-petit-landau-alsace-nature-depose-deux-nouveaux-recours-contre-les-permis-de-construire",
-      "lat": 47.8794,
-      "lng": 7.277,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Haut-Rhin (68)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-cb2e89a9a431",
-      "category": "atteintes",
-      "title": "Haut-Doubs. « C’est l’horreur, c’est catastrophique » : deux charniers découverts dans des gouffres du Doubs par des spéléologues",
-      "title_fr": "Haut-Doubs. « C’est l’horreur, c’est catastrophique » : deux charniers découverts dans des gouffres du Doubs par des spéléologues",
-      "summary": "Dimanche 27 décembre, deux spéléologues, qui procédaient à une mission de reconnaissance, sont tombés fortuitement sur deux charniers à La Longeville (Pays-de-Montbenoît). Christophe Rognon, président du comité de spéléologie du Doubs, s’inquiète d’un risque de pollution de précieuses réserves d’eau souterraines, jusqu’à très récemment insoupçonnées.",
-      "summary_fr": "Dimanche 27 décembre, deux spéléologues, qui procédaient à une mission de reconnaissance, sont tombés fortuitement sur deux charniers à La Longeville (Pays-de-Montbenoît). Christophe Rognon, président du comité de spéléologie du Doubs, s’inquiète d’un risque de pollution de précieuses réserves d’eau souterraines, jusqu’à très récemment insoupçonnées.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2026/12/29/c-est-l-horreur-c-est-catastrophique-deux-charniers-decouverts-dans-des-gouffres-du-doubs-par-des-speleologues",
-      "lat": 47.1552,
-      "lng": 6.3785,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Doubs (25)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a7c32e31b993",
-      "category": "atteintes",
-      "title": "Haute-Saône. Sécheresse : les restrictions d’usage de l’eau levées malgré une ressource encore fragile",
-      "title_fr": "Haute-Saône. Sécheresse : les restrictions d’usage de l’eau levées malgré une ressource encore fragile",
-      "summary": "Les dernières restrictions d’usage de l’eau ont été levées ce mardi 29 décembre en Haute-Saône. L’ensemble du département est désormais placé au niveau de vigilance, mais la situation des nappes phréatiques reste préoccupante.",
-      "summary_fr": "Les dernières restrictions d’usage de l’eau ont été levées ce mardi 29 décembre en Haute-Saône. L’ensemble du département est désormais placé au niveau de vigilance, mais la situation des nappes phréatiques reste préoccupante.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2026/12/29/secheresse-les-restrictions-d-usage-de-l-eau-levees-malgre-une-ressource-encore-fragile",
-      "lat": 47.6398,
-      "lng": 6.1085,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Haute-Saône (70)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-787df5e068c9",
-      "category": "atteintes",
-      "title": "Société. Les Côte-d'Oriens partagent leurs voeux pour 2027 : « Je ne suis pas très optimiste pour l’avenir »",
-      "title_fr": "Société. Les Côte-d'Oriens partagent leurs voeux pour 2027 : « Je ne suis pas très optimiste pour l’avenir »",
-      "summary": "Lundi 28 décembre, à l’aube de 2027, des Côte-d’Oriennes et Côte-d’Oriens de Sombernon, Vitteaux, Montbard et Flavigny-sur-Ozerain ont exprimé leurs vœux pour cette nouvelle année qui s’annonce incertaine.",
-      "summary_fr": "Lundi 28 décembre, à l’aube de 2027, des Côte-d’Oriennes et Côte-d’Oriens de Sombernon, Vitteaux, Montbard et Flavigny-sur-Ozerain ont exprimé leurs vœux pour cette nouvelle année qui s’annonce incertaine.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Bien Public — Environnement (Bourgogne)",
-      "url": "https://www.bienpublic.com/economie/2026/12/29/voeux-2027-je-ne-suis-pas-tres-optimiste-pour-l-avenir",
-      "lat": 48.28,
-      "lng": 4.141,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Aube (10)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-78fff604684d",
-      "category": "atteintes",
-      "title": "Laignes. Le projet de verger conservatoire, lancé par la commune, est sur de bons rails",
-      "title_fr": "Laignes. Le projet de verger conservatoire, lancé par la commune, est sur de bons rails",
-      "summary": "Lors du dernier conseil municipal, les élus de Laignes ont voté une demande de subvention relative au projet de création d’un verger de sauvegarde dans la commune complété par des plantations à plusieurs endroits du village.",
-      "summary_fr": "Lors du dernier conseil municipal, les élus de Laignes ont voté une demande de subvention relative au projet de création d’un verger de sauvegarde dans la commune complété par des plantations à plusieurs endroits du village.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Bien Public — Environnement (Bourgogne)",
-      "url": "https://www.bienpublic.com/environnement/2026/12/29/le-projet-de-verger-conservatoire-lance-par-la-commune-est-sur-de-bons-rails",
-      "lat": 47.274,
-      "lng": 5.076,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Côte-d'Or (21)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-6e5584b7c5c1",
-      "category": "atteintes",
-      "title": "Flavigny-sur-Ozerain. Plus de 8 000 euros de recettes : une aire de camping-cars qui rapporte",
-      "title_fr": "Flavigny-sur-Ozerain. Plus de 8 000 euros de recettes : une aire de camping-cars qui rapporte",
-      "summary": "Ouverte le 17 mai, la nouvelle aire de camping-cars de Flavigny-sur-Ozerain a accueilli 683 véhicules jusqu’à fin octobre. Un premier bilan encourageant qui incite la petite commune de l’Auxois à poursuivre ses aménagements pour faciliter l’accès à la cité médiévale.",
-      "summary_fr": "Ouverte le 17 mai, la nouvelle aire de camping-cars de Flavigny-sur-Ozerain a accueilli 683 véhicules jusqu’à fin octobre. Un premier bilan encourageant qui incite la petite commune de l’Auxois à poursuivre ses aménagements pour faciliter l’accès à la cité médiévale.",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Le Bien Public — Environnement (Bourgogne)",
-      "url": "https://www.bienpublic.com/economie/2026/12/29/plus-de-8-000-euros-de-recettes-une-aire-de-camping-cars-qui-rapporte",
-      "lat": 47.25,
-      "lng": 5.031,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Côte-d'Or (21)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5a5091f36813",
-      "category": "atteintes",
-      "title": "Mortalité des dauphins dans le golfe de Gascogne : alors qu’une nouvelle fermeture de la pêche se profile, France Nature Environnement saisit la justice - Sud Ouest",
-      "title_fr": "Mortalité des dauphins dans le golfe de Gascogne : alors qu’une nouvelle fermeture de la pêche se profile, France Nature Environnement saisit la justice - Sud Ouest",
-      "summary": "Mortalité des dauphins dans le golfe de Gascogne : alors qu’une nouvelle fermeture de la pêche se profile, France Nature Environnement saisit la justice Sud Ouest",
-      "summary_fr": "Mortalité des dauphins dans le golfe de Gascogne : alors qu’une nouvelle fermeture de la pêche se profile, France Nature Environnement saisit la justice Sud Ouest",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "Sud Ouest (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNNnk5S0JpNUVyWVR5QUhPcmIwTE80Um5TTGR3LUIwZUlxZTh6bnhORzF2SXlHWkczZG41cWt4VFRmdHBrU1NKemUzUmE3Z2JLWmJCMU1taGFURGRRdzZuWlI4ZUdvakJ5dHUzbG5MNDE0QlpOb0dfVlBlVUEwUE5BT2t5ejNvd2xQOW9vLV95anJRTklIaVJmVHVmN0kxWnBhbktNVVRVMUZDTTZfbUNaN2JYVmQ4bm5vN2t5OFVibUJHZUFvX245Nk9xRjBwNm1iV3ZkNjZ6Z2ZTMWVhVUNwVW1rUkVwdDVxd1h2b204UFQtV2JZNjhzRkN2bkxXczNUZnZwbkF2R2hsQk9lYTRZbjRGeEJMa2owcXpqTzEyOVQ3MW9NQzAwQ282WG1lZEU?oc=5",
-      "lat": 46.563,
-      "lng": 1.898,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-632c1d0095b6",
-      "category": "atteintes",
-      "title": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
-      "title_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois - ladepeche.fr",
-      "summary": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
-      "summary_fr": "\"Que tout le monde puisse toucher l'or\" : dans cette ville du Lot, deux boulangers vont cacher quatre petits lingots d'or dans leur galette des rois ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-29",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQQ0xhSzdmUE1MTXpGZVo2akRQYkFESmRNUXV0M3RPaFFOcHA4V0Jya2Y0YzVpc3pDVEk3YzN1T3NWNTlrV2cwek5wTFBjRm5FUV96NzVYZnhrN2FUUlFhU19YYzR2WEx3bkFSd1RJMlRHSk50NWVIY194a2tOQ3VDLXpiNEEyd0xkYi0xX0VIV2t0MDI0T3J6U2cxb1ZJZFlNYTVKWDlFUmdqclRkSTRMcU5IMmItaVR1R3BtWXp0LWc4X1RoVVFPV2FvNWxrN2d4MGpEQlc2T29HVjExZWEwS1Q0V3kzQWJlVXlrUEROd2c1WjdVU2V6Q0NxcGVXeDNral9oNTlsdFhXZXFjZVNJUUtmd3Y1YmZQOXc?oc=5",
-      "lat": 46.635,
-      "lng": 1.918,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-8fc29ff5e2a6",
-      "category": "atteintes",
-      "title": "A ‘plop’ and tiny footprints: water vole scheme brings Ratty back to the Wey",
-      "title_fr": "A ‘plop’ and tiny footprints: water vole scheme brings Ratty back to the Wey",
-      "summary": "Shy rodent depicted in The Wind in the Willows has returned to Hampshire and Surrey riverbanks – helped by water firm fines The tiny, star-shaped footprints in the riverbank form a little line. It is faint, but evidence enough that a famously shy semi-aquatic rodent is living once more in the banks and waters of the River Wey in Hampshire. For more than two ",
-      "summary_fr": "Shy rodent depicted in The Wind in the Willows has returned to Hampshire and Surrey riverbanks – helped by water firm fines The tiny, star-shaped footprints in the riverbank form a little line. It is faint, but evidence enough that a famously shy semi-aquatic rodent is living once more in the banks and waters of the River Wey in Hampshire. For more than two ",
-      "lang": "en",
-      "date": "2026-12-29",
-      "source": "The Guardian — Environment (International)",
-      "url": "https://www.theguardian.com/environment/2026/dec/29/water-vole-scheme-brings-ratty-back-river-wey",
-      "lat": 51.443,
-      "lng": -0.152,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "guardian-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-d58f6f1abb23",
-      "category": "initiatives",
-      "title": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
-      "title_fr": "Offshore generators could turn ocean waves into electricity while helping beaches hold onto sand",
-      "summary": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.",
-      "summary_fr": "Ocean waves constantly reshape Australia's coast. They sweep sand along the shores, eroding some beaches while building others up. But as sea levels slowly rise, erosion is gaining the upper hand on many of the world's beaches. By 2100, the world could lose half its sandy beaches due to coastal erosion and sea level rise.",
-      "lang": "en",
-      "date": "2026-12-29",
-      "source": "Phys.org — Earth & Environment (International)",
-      "url": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html",
-      "lat": -25.379,
-      "lng": 133.685,
-      "geo": {
-        "continent": "Océanie",
-        "pays": "Australie",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "physorg-earth",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5dca469f2f97",
-      "category": "initiatives",
-      "title": "Corncob waste can produce valuable industrial chemicals",
-      "title_fr": "Corncob waste can produce valuable industrial chemicals",
-      "summary": "Corncobs, the hard, woody parts of ears of corn that hold the seeds, are mostly treated as useless garbage. After the kernels are removed, the cob is discarded. Nigeria produces more than 12 million metric tons (13.2 million U.S. tons) of corn each year. For every kilogram (2.2 pounds) of corn, about 0.22 kg (7.8 ounces) of corncob waste is produced. A lot o",
-      "summary_fr": "Corncobs, the hard, woody parts of ears of corn that hold the seeds, are mostly treated as useless garbage. After the kernels are removed, the cob is discarded. Nigeria produces more than 12 million metric tons (13.2 million U.S. tons) of corn each year. For every kilogram (2.2 pounds) of corn, about 0.22 kg (7.8 ounces) of corncob waste is produced. A lot o",
-      "lang": "en",
-      "date": "2026-12-29",
-      "source": "Phys.org — Earth & Environment (International)",
-      "url": "https://phys.org/news/2026-12-corncob-valuable-industrial-chemicals.html",
-      "lat": 39.888,
-      "lng": -98.831,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "physorg-earth",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a28460a7e047",
-      "category": "initiatives",
-      "title": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
-      "title_fr": "Waste sheep blood could give traditional lime mortars a water-resistant makeover",
-      "summary": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals and turning them into building materials that stand the test of time. These include egg whites, milk",
-      "summary_fr": "Standing tall in Rome, China, Egypt and other parts of the world are examples of human architecture that predate modern cement and synthetic additives by centuries. Ancient masons were masters of mixing unassuming, naturally available substances with minerals and turning them into building materials that stand the test of time. These include egg whites, milk",
-      "lang": "en",
-      "date": "2026-12-29",
-      "source": "Phys.org — Earth & Environment (International)",
-      "url": "https://phys.org/news/2026-12-sheep-blood-traditional-lime-mortars.html",
-      "lat": 42.459,
-      "lng": 12.447,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Italie",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "physorg-earth",
-        "initiatives",
         "ecosystemes"
       ]
     }
