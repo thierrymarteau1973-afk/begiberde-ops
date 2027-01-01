@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:49:59Z",
+  "generated_at": "2027-01-01T04:53:44Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -512,6 +512,38 @@
       },
       "tags": [
         "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1986b4afbf0e",
+      "category": "atteintes",
+      "title": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "title_fr": "Storm Eric to bring snow and strong winds as warnings issued for parts of UK on New Year's Day",
+      "summary": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "summary_fr": "Some snow, ice and strong winds are in the forecast as people celebrate the new year.",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+      "lat": 53.785,
+      "lng": -2.23,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bbc-sci-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1969,38 +2001,6 @@
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
       "lat": 44.0,
       "lng": 5.1795,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0a2b9ecb45c0",
-      "category": "atteintes",
-      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
-      "title_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
-      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
-      "summary_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "franceinfo (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
-      "lat": 44.0288,
-      "lng": 5.181,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -4261,38 +4261,6 @@
       ]
     },
     {
-      "id": "osint-1986b4afbf0e",
-      "category": "atteintes",
-      "title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "title_fr": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
-      "summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "summary_fr": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
-      "lang": "en",
-      "date": "2026-12-31",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
-      "lat": 53.785,
-      "lng": -2.23,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-9670ce5bc429",
       "category": "atteintes",
       "title": "Yellow weather warning for icy surfaces across NI on NYE",
@@ -5317,6 +5285,38 @@
       ]
     },
     {
+      "id": "osint-96e577dcd4e5",
+      "category": "initiatives",
+      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUlENm02cE1pME1oRnBBU09pdXBoZExSWlE0bEpQYlotUlBnR3JuLVhLc1J5TTJKZUdqY3ZGbGpvWVhQVDhTMEtRbGpQQmZCdnpMN1BaZ2FtY2lzTFRjQmFHemduQ21OTXB1Y0hOM0hPeWk4TzlubHdMRXk2dHd6MG9uMjZQR3FsblhkcGltN1ZiVUlxclAzbzRQVG43a0hiOTZ6YVlVRWxpUEtpVnJObjExblZVN2JoTDM3RGlzdzFSWDBXSmc?oc=5",
+      "lat": 48.868,
+      "lng": 2.362,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-9967a574f30c",
       "category": "initiatives",
       "title": "Forêt domaniale de la Bouloire - Office national des forêts",
@@ -5378,6 +5378,38 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-0a2b9ecb45c0",
+      "category": "atteintes",
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "title_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "summary_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
+      "lat": 44.0288,
+      "lng": 5.181,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -7909,6 +7941,38 @@
       ]
     },
     {
+      "id": "osint-a1f32cd52426",
+      "category": "atteintes",
+      "title": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
+      "title_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
+      "summary": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
+      "summary_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 Régions (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2R2Q0hrNkc5NzJMRU1iandHcGYtUEhCSFBDa2dNWE5JQlVVQWZBTm5MY3oxb2R0REVkLWRIZ0hFQ050Q19QcVp3T1F1aHdpQXR2REQwUkdLUDJjMkNSNEFsY2FydGZpWmxfZmszN3BVVjh3S05xXzAtVTRZOTI2QmFKRW1xcE4yT3lYQmRHaHY1N05QWnpmcENLSHd0d1B0YkdhVkhibjlULVdFNklCb2N4VU14VlBvSDZhS2gySUxFaEdYOXZZdFFHS3NMR29HWVZ4OHg3RTdkcW5aWkR3YUNTaXhDSF9ibUFzOTRsT3RCNm9KU2c?oc=5",
+      "lat": 49.6006,
+      "lng": 4.6605,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Ardennes (08)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-e509e2afa5d8",
       "category": "atteintes",
       "title": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
@@ -8997,38 +9061,6 @@
       ]
     },
     {
-      "id": "osint-c109e9283d48",
-      "category": "initiatives",
-      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Office national des forêts (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0FlZ1g1NmdBdDJSQ0lrX0VobnF0ek1KRmU2S2VjUzRaQ09qdnFObE43enJ3UmUxMzNNTlg3ZzVDdmZTeGZXdHd2VFR6THVCNWR5LTZqRmFlRS1MUUJIdWF5Z05OeWF2MmhnbzVHWE5KQVE3VGlkXzBFMHlQQ3lHRlNKY2hYVkpjajhPVUdEQkVQdEpPRnBtaWZWZVg0S3d0WjRkRWVuMnNHSUZfZlJTZWZUdVRreTBQbFg1bGFKRUtWQms?oc=5",
-      "lat": 48.776,
-      "lng": 2.517,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Val-de-Marne (94)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "onf-forets",
-        "initiatives",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-2df23f8cef37",
       "category": "atteintes",
       "title": "'The space mission that's kept me awake at night'",
@@ -9154,38 +9186,6 @@
         "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a1f32cd52426",
-      "category": "atteintes",
-      "title": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "title_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "summary": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "summary_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "France 3 Régions (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2R2Q0hrNkc5NzJMRU1iandHcGYtUEhCSFBDa2dNWE5JQlVVQWZBTm5MY3oxb2R0REVkLWRIZ0hFQ050Q19QcVp3T1F1aHdpQXR2REQwUkdLUDJjMkNSNEFsY2FydGZpWmxfZmszN3BVVjh3S05xXzAtVTRZOTI2QmFKRW1xcE4yT3lYQmRHaHY1N05QWnpmcENLSHd0d1B0YkdhVkhibjlULVdFNklCb2N4VU14VlBvSDZhS2gySUxFaEdYOXZZdFFHS3NMR29HWVZ4OHg3RTdkcW5aWkR3YUNTaXhDSF9ibUFzOTRsT3RCNm9KU2c?oc=5",
-      "lat": 49.6006,
-      "lng": 4.6605,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Ardennes (08)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
