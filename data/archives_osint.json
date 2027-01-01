@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:41:34Z",
+  "generated_at": "2027-01-01T20:30:40Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -4106,7 +4106,7 @@
       "visibility": "citoyen",
       "domain": "flore",
       "date": "2027-01-01",
-      "title": "Jura. Coupures de courant, TGV bloqué... la tempête Éric nous fait entrer en 2027 avec fracas",
+      "title": "Jura. Coupures de courant, TGV bloqué, naufragés de la route... La tempête Éric nous fait entrer en 2027 avec fracas",
       "summary": "Les météorologues ne s’étaient pas trompés. La tempête Éric a bel et bien frappé le Jura comme prévu vendredi 1er janvier. Arbres tombés, conditions de circulation difficiles, coupures d’électricité… La violence de la tempête a poussé la préfecture du Jura à activer un centre opérationnel départemental (COD).",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/01/coupures-de-courant-tgv-bloque-la-tempete-eric-nous-fait-entrer-en-2027-avec-fracas",
@@ -4251,7 +4251,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-01",
       "title": "Franche-Comté. « Jusqu’à 150 km/h au Ballon de Servance » : la tempête Eric fait des dégâts, 82 000 foyers sans électricité",
-      "summary": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 500 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
+      "summary": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 000 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2027/01/01/jusqu-a-150-km-h-au-ballon-de-servance-la-tempete-eric-fait-des-degats-82-000-foyers-sans-electricite",
       "geo": {
@@ -4262,6 +4262,150 @@
       },
       "lat": 47.1504,
       "lng": 6.3815,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-336e073010d2",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Zoom. ▶ Pourquoi certaines coupures sont rapidement rétablies ?",
+      "summary": "Khalid Najibe, directeur territorial Jura et Haute-Saône",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/pourquoi-certaines-coupures-sont-rapidement-retablies",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7074,
+      "lng": 5.704,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bf29bc8d98a2",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Rhône. Tempête Éric : 41 interventions dans la métropole de Lyon et 36 dans le reste du département",
+      "summary": "Entre 12 h et 18 h ce vendredi 1er janvier 2027, le SDMIS du Rhône a reçu 731 appels et mené 77 interventions, surtout des chutes d’arbres, de branches ou d’éléments de façade.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-77-interventions-41-dans-la-metropole-de-lyon-et-36-dans-le-departement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.8748,
+      "lng": 4.659,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-4041a18d119a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Pays de Savoie | L’info en +. Le col des Aravis fermé jusqu’au 3 ou 4 janvier",
+      "summary": "Ce vendredi 1er janvier, la mairie de La Clusaz a confirmé la fermture de la route du col des Aravis, à partir de 13 heures, en raison des fortes chutes de neige et des vents violents attendus en altitude.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/le-col-des-aravis-ferme-jusqu-au-3-ou-4-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4566,
+      "lng": 6.4235,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9bdde7128d5e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Alpes du Sud. Chutes de neige : des naufragés de la route trahis par leur GPS",
+      "summary": "La neige tombée sur tout le département des Hautes-Alpes ce vendredi 1er janvier a sérieusement compliqué les conditions de circulation. Et certains usagers, pensant trouver sur leur GPS une échappatoire se sont trouvés pris au piège sur de petites routes, notamment vers Réotier et Saint-Apollinaire.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/chutes-de-neige-des-naufrages-de-la-route-trahis-par-leur-gps",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6796,
+      "lng": 6.2825,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-714350ec9b28",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Haute-Savoie. La tempête s’éloigne et la neige continue sa percée",
+      "summary": "Stations en alerte, chutes d’arbres et de blocs rocheux sur les chaussées, neige en pagaille sur les routes rendant les retours compliqués pour des milliers de vacanciers, nul doute que le 1er janvier 2027 balayé par des rafales tempétueuses et de grosses chutes de neige restera marqué dans les annales. On fait le point sur la situation et sur les prévisions",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-tempete-s-eloigne-et-la-neige-continue-sa-percee",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4626,
+      "lng": 6.455,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-960f462f5ea1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Besançon. Tempête Eric : 250 interventions des secouristes et 20 500 foyers touchés par des coupures d’électricité",
+      "summary": "Vendredi 1er janvier, le passage dans le Doubs de la tempête Eric a occupé pompiers, gendarmes et agents d’Enedis durant toute la journée. Les soldats du feu ont reçu au moins 250 interventions de secours pour l’ensemble du département. Les coupures de courant ont touché 20 500 clients.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/tempete-eric-250-interventions-des-secouristes-et-20-500-foyers-touches-par-des-coupures-d-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1684,
+      "lng": 6.3545,
       "tags": [
         "estrepublicain-env",
         "atteintes",
@@ -14439,6 +14583,30 @@
       ]
     },
     {
+      "id": "osint-83298c505850",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.804,
+      "lng": 2.377,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-3f8ce5338964",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -19709,30 +19877,6 @@
       "tags": [
         "ledauphine-env",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-83298c505850",
-      "category": "fakenews",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2026-12-27",
-      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "source": "L'Hémicycle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.804,
-      "lng": 2.377,
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },

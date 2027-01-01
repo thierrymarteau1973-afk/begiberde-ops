@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:41:34Z",
+  "generated_at": "2027-01-01T20:30:40Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -1605,6 +1605,70 @@
       ]
     },
     {
+      "id": "osint-336e073010d2",
+      "category": "atteintes",
+      "title": "Zoom. ▶ Pourquoi certaines coupures sont rapidement rétablies ?",
+      "title_fr": "Zoom. ▶ Pourquoi certaines coupures sont rapidement rétablies ?",
+      "summary": "Khalid Najibe, directeur territorial Jura et Haute-Saône",
+      "summary_fr": "Khalid Najibe, directeur territorial Jura et Haute-Saône",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/pourquoi-certaines-coupures-sont-rapidement-retablies",
+      "lat": 46.7074,
+      "lng": 5.704,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bf29bc8d98a2",
+      "category": "atteintes",
+      "title": "Rhône. Tempête Éric : 41 interventions dans la métropole de Lyon et 36 dans le reste du département",
+      "title_fr": "Rhône. Tempête Éric : 41 interventions dans la métropole de Lyon et 36 dans le reste du département",
+      "summary": "Entre 12 h et 18 h ce vendredi 1er janvier 2027, le SDMIS du Rhône a reçu 731 appels et mené 77 interventions, surtout des chutes d’arbres, de branches ou d’éléments de façade.",
+      "summary_fr": "Entre 12 h et 18 h ce vendredi 1er janvier 2027, le SDMIS du Rhône a reçu 731 appels et mené 77 interventions, surtout des chutes d’arbres, de branches ou d’éléments de façade.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-77-interventions-41-dans-la-metropole-de-lyon-et-36-dans-le-departement",
+      "lat": 45.8748,
+      "lng": 4.659,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-71d2ce235385",
       "category": "atteintes",
       "title": "Yssingeaux. Une seconde vie pour les sapins, transformés en compost ou en paillage",
@@ -1671,8 +1735,8 @@
     {
       "id": "osint-36d2d81270eb",
       "category": "atteintes",
-      "title": "Jura. Coupures de courant, TGV bloqué... la tempête Éric nous fait entrer en 2027 avec fracas",
-      "title_fr": "Jura. Coupures de courant, TGV bloqué... la tempête Éric nous fait entrer en 2027 avec fracas",
+      "title": "Jura. Coupures de courant, TGV bloqué, naufragés de la route... La tempête Éric nous fait entrer en 2027 avec fracas",
+      "title_fr": "Jura. Coupures de courant, TGV bloqué, naufragés de la route... La tempête Éric nous fait entrer en 2027 avec fracas",
       "summary": "Les météorologues ne s’étaient pas trompés. La tempête Éric a bel et bien frappé le Jura comme prévu vendredi 1er janvier. Arbres tombés, conditions de circulation difficiles, coupures d’électricité… La violence de la tempête a poussé la préfecture du Jura à activer un centre opérationnel départemental (COD).",
       "summary_fr": "Les météorologues ne s’étaient pas trompés. La tempête Éric a bel et bien frappé le Jura comme prévu vendredi 1er janvier. Arbres tombés, conditions de circulation difficiles, coupures d’électricité… La violence de la tempête a poussé la préfecture du Jura à activer un centre opérationnel départemental (COD).",
       "lang": "fr",
@@ -1861,23 +1925,23 @@
       ]
     },
     {
-      "id": "osint-af838f6006f6",
+      "id": "osint-4041a18d119a",
       "category": "atteintes",
-      "title": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
-      "title_fr": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
-      "summary": "Prévus de janvier à mai, les travaux, maintes fois repoussés en raison des gênes qu’ils pourraient engendrer, vont démarrer.",
-      "summary_fr": "Prévus de janvier à mai, les travaux, maintes fois repoussés en raison des gênes qu’ils pourraient engendrer, vont démarrer.",
+      "title": "Pays de Savoie | L’info en +. Le col des Aravis fermé jusqu’au 3 ou 4 janvier",
+      "title_fr": "Pays de Savoie | L’info en +. Le col des Aravis fermé jusqu’au 3 ou 4 janvier",
+      "summary": "Ce vendredi 1er janvier, la mairie de La Clusaz a confirmé la fermture de la route du col des Aravis, à partir de 13 heures, en raison des fortes chutes de neige et des vents violents attendus en altitude.",
+      "summary_fr": "Ce vendredi 1er janvier, la mairie de La Clusaz a confirmé la fermture de la route du col des Aravis, à partir de 13 heures, en raison des fortes chutes de neige et des vents violents attendus en altitude.",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/economie/2027/01/01/les-travaux-du-pont-de-la-foule-vont-demarrer-pour-cinq-mois",
-      "lat": 45.764,
-      "lng": 4.78,
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/le-col-des-aravis-ferme-jusqu-au-3-ou-4-janvier",
+      "lat": 45.4566,
+      "lng": 6.4235,
       "geo": {
         "continent": "Europe",
         "pays": "France",
         "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
+        "departement": "Savoie (73)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1887,29 +1951,29 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "leprogres-env",
+        "ledauphine-env",
         "atteintes",
         "ecosystemes"
       ]
     },
     {
-      "id": "osint-bbfe887f2bf8",
+      "id": "osint-9bdde7128d5e",
       "category": "atteintes",
-      "title": "Le Deschaux. Deux nouvelles haies pour favoriser la biodiversité",
-      "title_fr": "Le Deschaux. Deux nouvelles haies pour favoriser la biodiversité",
-      "summary": "L’employé communal, des élus et des bénévoles ont entrepris une vaste opération de plantations de haies.",
-      "summary_fr": "L’employé communal, des élus et des bénévoles ont entrepris une vaste opération de plantations de haies.",
+      "title": "Alpes du Sud. Chutes de neige : des naufragés de la route trahis par leur GPS",
+      "title_fr": "Alpes du Sud. Chutes de neige : des naufragés de la route trahis par leur GPS",
+      "summary": "La neige tombée sur tout le département des Hautes-Alpes ce vendredi 1er janvier a sérieusement compliqué les conditions de circulation. Et certains usagers, pensant trouver sur leur GPS une échappatoire se sont trouvés pris au piège sur de petites routes, notamment vers Réotier et Saint-Apollinaire.",
+      "summary_fr": "La neige tombée sur tout le département des Hautes-Alpes ce vendredi 1er janvier a sérieusement compliqué les conditions de circulation. Et certains usagers, pensant trouver sur leur GPS une échappatoire se sont trouvés pris au piège sur de petites routes, notamment vers Réotier et Saint-Apollinaire.",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2027/01/01/deux-nouvelles-haies-pour-favoriser-la-biodiversite",
-      "lat": 45.74,
-      "lng": 4.885,
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/chutes-de-neige-des-naufrages-de-la-route-trahis-par-leur-gps",
+      "lat": 44.6796,
+      "lng": 6.2825,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1919,9 +1983,41 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "leprogres-env",
+        "ledauphine-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-714350ec9b28",
+      "category": "atteintes",
+      "title": "Haute-Savoie. La tempête s’éloigne et la neige continue sa percée",
+      "title_fr": "Haute-Savoie. La tempête s’éloigne et la neige continue sa percée",
+      "summary": "Stations en alerte, chutes d’arbres et de blocs rocheux sur les chaussées, neige en pagaille sur les routes rendant les retours compliqués pour des milliers de vacanciers, nul doute que le 1er janvier 2027 balayé par des rafales tempétueuses et de grosses chutes de neige restera marqué dans les annales. On fait le point sur la situation et sur les prévisions",
+      "summary_fr": "Stations en alerte, chutes d’arbres et de blocs rocheux sur les chaussées, neige en pagaille sur les routes rendant les retours compliqués pour des milliers de vacanciers, nul doute que le 1er janvier 2027 balayé par des rafales tempétueuses et de grosses chutes de neige restera marqué dans les annales. On fait le point sur la situation et sur les prévisions",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/la-tempete-s-eloigne-et-la-neige-continue-sa-percee",
+      "lat": 45.4626,
+      "lng": 6.455,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -2102,70 +2198,6 @@
         "pays": "France",
         "region": "Provence-Alpes-Côte d'Azur",
         "departement": "Hautes-Alpes (05)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-1fa8b7dc4591",
-      "category": "atteintes",
-      "title": "Hautes-Alpes. « On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
-      "title_fr": "Hautes-Alpes. « On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
-      "summary": "La D 942 traverse Tallard et réceptionne les flux d’automobilistes provenant des stations de ski. Sous la neige de ce vendredi 1er janvier 2027, certains visiteurs ont préféré anticiper et rogner sur la fin des congés.",
-      "summary_fr": "La D 942 traverse Tallard et réceptionne les flux d’automobilistes provenant des stations de ski. Sous la neige de ce vendredi 1er janvier 2027, certains visiteurs ont préféré anticiper et rogner sur la fin des congés.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/on-avait-des-chaussettes-mais-elles-ont-lache-automobilistes-et-riverains-racontent-leur-journee-sous-la-neige",
-      "lat": 44.6568,
-      "lng": 6.2585,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Hautes-Alpes (05)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-7140e31cda30",
-      "category": "atteintes",
-      "title": "Saint-Savin. Une seconde vie pour les sapins de Noël",
-      "title_fr": "Saint-Savin. Une seconde vie pour les sapins de Noël",
-      "summary": "Les fêtes de fin d’année touchant à leur fin, la municipalité organise une collecte des sapins de Noël.",
-      "summary_fr": "Les fêtes de fin d’année touchant à leur fin, la municipalité organise une collecte des sapins de Noël.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/01/une-seconde-vie-pour-les-sapins-de-noel",
-      "lat": 45.14,
-      "lng": 5.734,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -2373,12 +2405,44 @@
       ]
     },
     {
+      "id": "osint-960f462f5ea1",
+      "category": "atteintes",
+      "title": "Besançon. Tempête Eric : 250 interventions des secouristes et 20 500 foyers touchés par des coupures d’électricité",
+      "title_fr": "Besançon. Tempête Eric : 250 interventions des secouristes et 20 500 foyers touchés par des coupures d’électricité",
+      "summary": "Vendredi 1er janvier, le passage dans le Doubs de la tempête Eric a occupé pompiers, gendarmes et agents d’Enedis durant toute la journée. Les soldats du feu ont reçu au moins 250 interventions de secours pour l’ensemble du département. Les coupures de courant ont touché 20 500 clients.",
+      "summary_fr": "Vendredi 1er janvier, le passage dans le Doubs de la tempête Eric a occupé pompiers, gendarmes et agents d’Enedis durant toute la journée. Les soldats du feu ont reçu au moins 250 interventions de secours pour l’ensemble du département. Les coupures de courant ont touché 20 500 clients.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/tempete-eric-250-interventions-des-secouristes-et-20-500-foyers-touches-par-des-coupures-d-electricite",
+      "lat": 47.1684,
+      "lng": 6.3545,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-312474df793b",
       "category": "atteintes",
       "title": "Franche-Comté. « Jusqu’à 150 km/h au Ballon de Servance » : la tempête Eric fait des dégâts, 82 000 foyers sans électricité",
       "title_fr": "Franche-Comté. « Jusqu’à 150 km/h au Ballon de Servance » : la tempête Eric fait des dégâts, 82 000 foyers sans électricité",
-      "summary": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 500 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
-      "summary_fr": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 500 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
+      "summary": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 000 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
+      "summary_fr": "Au plus fort de la tempête, 82 000 foyers étaient privés d’électricité vendredi 1er janvier en Franche-Comté dont 20 500 clients dans le Doubs, 20 000 en Haute-Saône, 9 500 dans le Territoire de Belfort et 32 000 dans le Jura. Notre région est l’une des plus impactées.",
       "lang": "fr",
       "date": "2027-01-01",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
@@ -2582,38 +2646,6 @@
         "pays": "France",
         "region": "Bourgogne-Franche-Comté",
         "departement": "Haute-Saône (70)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-6f4f1cfe3cbe",
-      "category": "atteintes",
-      "title": "Communauté de Communes.. Ordures ménagères : Un an pour réduire ses déchets et alléger sa facture",
-      "title_fr": "Communauté de Communes.. Ordures ménagères : Un an pour réduire ses déchets et alléger sa facture",
-      "summary": "La communauté de communes Seille et Grand Couronné lance la première édition du Défi familles. Dix foyers volontaires seront accompagnés pendant un an pour réduire leur production de déchets et réaliser des économies.",
-      "summary_fr": "La communauté de communes Seille et Grand Couronné lance la première édition du Défi familles. Dix foyers volontaires seront accompagnés pendant un an pour réduire leur production de déchets et réaliser des économies.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/ordures-menageres-un-an-pour-reduire-ses-dechets-et-alleger-sa-facture",
-      "lat": 48.68,
-      "lng": 6.154,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Meurthe-et-Moselle (54)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -3520,6 +3552,166 @@
       },
       "tags": [
         "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-af838f6006f6",
+      "category": "atteintes",
+      "title": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
+      "title_fr": "Bletterans. Les travaux du pont de la Foule vont démarrer pour cinq mois",
+      "summary": "Prévus de janvier à mai, les travaux, maintes fois repoussés en raison des gênes qu’ils pourraient engendrer, vont démarrer.",
+      "summary_fr": "Prévus de janvier à mai, les travaux, maintes fois repoussés en raison des gênes qu’ils pourraient engendrer, vont démarrer.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2027/01/01/les-travaux-du-pont-de-la-foule-vont-demarrer-pour-cinq-mois",
+      "lat": 45.764,
+      "lng": 4.78,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bbfe887f2bf8",
+      "category": "atteintes",
+      "title": "Le Deschaux. Deux nouvelles haies pour favoriser la biodiversité",
+      "title_fr": "Le Deschaux. Deux nouvelles haies pour favoriser la biodiversité",
+      "summary": "L’employé communal, des élus et des bénévoles ont entrepris une vaste opération de plantations de haies.",
+      "summary_fr": "L’employé communal, des élus et des bénévoles ont entrepris une vaste opération de plantations de haies.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/deux-nouvelles-haies-pour-favoriser-la-biodiversite",
+      "lat": 45.74,
+      "lng": 4.885,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1fa8b7dc4591",
+      "category": "atteintes",
+      "title": "Hautes-Alpes. « On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
+      "title_fr": "Hautes-Alpes. « On avait des chaussettes, mais elles ont lâché » : automobilistes et riverains racontent leur journée sous la neige",
+      "summary": "La D 942 traverse Tallard et réceptionne les flux d’automobilistes provenant des stations de ski. Sous la neige de ce vendredi 1er janvier 2027, certains visiteurs ont préféré anticiper et rogner sur la fin des congés.",
+      "summary_fr": "La D 942 traverse Tallard et réceptionne les flux d’automobilistes provenant des stations de ski. Sous la neige de ce vendredi 1er janvier 2027, certains visiteurs ont préféré anticiper et rogner sur la fin des congés.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/on-avait-des-chaussettes-mais-elles-ont-lache-automobilistes-et-riverains-racontent-leur-journee-sous-la-neige",
+      "lat": 44.6568,
+      "lng": 6.2585,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7140e31cda30",
+      "category": "atteintes",
+      "title": "Saint-Savin. Une seconde vie pour les sapins de Noël",
+      "title_fr": "Saint-Savin. Une seconde vie pour les sapins de Noël",
+      "summary": "Les fêtes de fin d’année touchant à leur fin, la municipalité organise une collecte des sapins de Noël.",
+      "summary_fr": "Les fêtes de fin d’année touchant à leur fin, la municipalité organise une collecte des sapins de Noël.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/une-seconde-vie-pour-les-sapins-de-noel",
+      "lat": 45.14,
+      "lng": 5.734,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6f4f1cfe3cbe",
+      "category": "atteintes",
+      "title": "Communauté de Communes.. Ordures ménagères : Un an pour réduire ses déchets et alléger sa facture",
+      "title_fr": "Communauté de Communes.. Ordures ménagères : Un an pour réduire ses déchets et alléger sa facture",
+      "summary": "La communauté de communes Seille et Grand Couronné lance la première édition du Défi familles. Dix foyers volontaires seront accompagnés pendant un an pour réduire leur production de déchets et réaliser des économies.",
+      "summary_fr": "La communauté de communes Seille et Grand Couronné lance la première édition du Défi familles. Dix foyers volontaires seront accompagnés pendant un an pour réduire leur production de déchets et réaliser des économies.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/ordures-menageres-un-an-pour-reduire-ses-dechets-et-alleger-sa-facture",
+      "lat": 48.68,
+      "lng": 6.154,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -5541,6 +5733,38 @@
       ]
     },
     {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "lat": 48.936,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-a70a03335ec8",
       "category": "atteintes",
       "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
@@ -7557,6 +7781,198 @@
       ]
     },
     {
+      "id": "osint-fb05769dc04f",
+      "category": "fakenews",
+      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
+      "title_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
+      "summary": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
+      "summary_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
+      "lat": 48.932,
+      "lng": 2.272,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-93460e085503",
+      "category": "fakenews",
+      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "title_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "summary_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLU5Fc3Q4cXZlN0Jyb1lYdHhXRDR5NnFQV0M2eFZjbldRTktCd2p2aVVxMm9BZlA5a0lGbUVZbWh4enFMZXU5SDdzOE9TMndnSjl0NFlST0E2d0FsQlJFUjZnLVBnY24yRHVRYXVIYTVZcmVMbmJUWi1wcUhKYk0ySHdlRllZWGZQd2NYTXFaYW5MNUdYT2pzc0VSQ1R2bDJfa01lSDg0NEpvbVdhR2ZkTks3bU1iWmxwR29ZUzJOeHQ5c0x4ckRXZlFNdURsMm4tSExRdGtGMk1HYVY1Z0hLVEJvSVd3VzdkVTA1MEx4NDFIVHNKMlRDNFlidw?oc=5",
+      "lat": 44.0048,
+      "lng": 5.1975,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ef1ea04f7cce",
+      "category": "fakenews",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "title_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "summary_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
+      "lat": 43.9964,
+      "lng": 5.1675,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8f766071ed37",
+      "category": "fakenews",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Reporterre, le média de l'écologie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
+      "lat": 48.936,
+      "lng": 2.417,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a98063e7ad69",
+      "category": "fakenews",
+      "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "title_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "summary": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "summary_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
+      "lat": 39.618,
+      "lng": -98.633,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-db2cf83301f7",
+      "category": "fakenews",
+      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - franceinfo",
+      "title_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - franceinfo",
+      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat franceinfo",
+      "summary_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat franceinfo",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
+      "lat": 48.86,
+      "lng": 2.452,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-8b10112c0a8c",
       "category": "atteintes",
       "title": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
@@ -7873,38 +8289,6 @@
       "tags": [
         "reporterre",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "lat": 48.936,
-      "lng": 2.437,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
         "ecosystemes"
       ]
     },
@@ -8353,198 +8737,6 @@
       "tags": [
         "gnews-drom-com",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-fb05769dc04f",
-      "category": "fakenews",
-      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
-      "title_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
-      "summary": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
-      "summary_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
-      "lat": 48.932,
-      "lng": 2.272,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-93460e085503",
-      "category": "fakenews",
-      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "title_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "summary": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "summary_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLU5Fc3Q4cXZlN0Jyb1lYdHhXRDR5NnFQV0M2eFZjbldRTktCd2p2aVVxMm9BZlA5a0lGbUVZbWh4enFMZXU5SDdzOE9TMndnSjl0NFlST0E2d0FsQlJFUjZnLVBnY24yRHVRYXVIYTVZcmVMbmJUWi1wcUhKYk0ySHdlRllZWGZQd2NYTXFaYW5MNUdYT2pzc0VSQ1R2bDJfa01lSDg0NEpvbVdhR2ZkTks3bU1iWmxwR29ZUzJOeHQ5c0x4ckRXZlFNdURsMm4tSExRdGtGMk1HYVY1Z0hLVEJvSVd3VzdkVTA1MEx4NDFIVHNKMlRDNFlidw?oc=5",
-      "lat": 44.0048,
-      "lng": 5.1975,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-ef1ea04f7cce",
-      "category": "fakenews",
-      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "title_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "summary_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
-      "lat": 43.9964,
-      "lng": 5.1675,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-8f766071ed37",
-      "category": "fakenews",
-      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Reporterre, le média de l'écologie (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
-      "lat": 48.936,
-      "lng": 2.417,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a98063e7ad69",
-      "category": "fakenews",
-      "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
-      "title_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
-      "summary": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
-      "summary_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le HuffPost (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
-      "lat": 39.618,
-      "lng": -98.633,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-db2cf83301f7",
-      "category": "fakenews",
-      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - franceinfo",
-      "title_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - franceinfo",
-      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat franceinfo",
-      "summary_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat franceinfo",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "franceinfo (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
-      "lat": 48.86,
-      "lng": 2.452,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
@@ -11941,6 +12133,70 @@
       ]
     },
     {
+      "id": "osint-c5a6bf938036",
+      "category": "atteintes",
+      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Humanité (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
+      "lat": 50.79,
+      "lng": 4.277,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5f5bc3ba0f16",
+      "category": "atteintes",
+      "title": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
+      "title_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
+      "summary": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
+      "summary_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "laclepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUNtMkhhYXBEUFBnZFJ4eTFpYjNzLTRpaUVVUlhpQ2o3TTlTZzlVaEp6dzUtdXR2b2NPLUhTQjJSNU9ST0ZkNkxhZUNwVG9MYklZTHNXdDBIeGQ5YVFvYzFsbkNSaWFKdXZZb01UY29MdmxWSTRNVTd5Yl9GQV9JN25SMXl4Q2lydW5ZaVlaYw?oc=5",
+      "lat": 50.802,
+      "lng": 4.342,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e17d123a386f",
       "category": "atteintes",
       "title": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
@@ -13061,6 +13317,102 @@
       ]
     },
     {
+      "id": "osint-0cec8c207ef2",
+      "category": "fakenews",
+      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
+      "title_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
+      "summary": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
+      "summary_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUl9teGw1SXZ5NG1Vd0RzVkU4dWc1V3oxM3JZT1piNFlxTENaRFQxZ0lzUXh3MVdTdVVuVTBfNlh1MFZpLWppeG5LTE41bVJUa0tNa1JmdnRDbExBak9RNUtRRnY0LUVLVzE3dl8wTlFaZENwN2tOUE1SVGs2MzJyX29Ed0g5MWxkVkpVYVpZN3l2MnZoWGE3QXZTeHpoMVE1NWUtWGZoUGFBdVNGemZGOF9Fc2dmWjk0NTlZbXdkRFZWZVNicWstWV94NzFsallXeXh2MQ?oc=5",
+      "lat": 48.78,
+      "lng": 2.322,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0da9b7de1b70",
+      "category": "fakenews",
+      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Radio France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
+      "lat": -9.295,
+      "lng": -74.889,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Pérou",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-83298c505850",
+      "category": "fakenews",
+      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
+      "lat": 48.804,
+      "lng": 2.377,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-2874ee047711",
       "category": "initiatives",
       "title": "Plan plastique : des contrats de performance sur mesure pour atteindre nos objectifs de collecte et de tri - Ministère de la Transition écologique",
@@ -13154,70 +13506,6 @@
         "inst-recherche-publique",
         "initiatives",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-c5a6bf938036",
-      "category": "atteintes",
-      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Humanité (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
-      "lat": 50.79,
-      "lng": 4.277,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5f5bc3ba0f16",
-      "category": "atteintes",
-      "title": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
-      "title_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
-      "summary": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
-      "summary_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "laclepublique.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUNtMkhhYXBEUFBnZFJ4eTFpYjNzLTRpaUVVUlhpQ2o3TTlTZzlVaEp6dzUtdXR2b2NPLUhTQjJSNU9ST0ZkNkxhZUNwVG9MYklZTHNXdDBIeGQ5YVFvYzFsbkNSaWFKdXZZb01UY29MdmxWSTRNVTd5Yl9GQV9JN25SMXl4Q2lydW5ZaVlaYw?oc=5",
-      "lat": 50.802,
-      "lng": 4.342,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
       ]
     },
     {
@@ -13473,70 +13761,6 @@
       "tags": [
         "gnews-drom-com",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0cec8c207ef2",
-      "category": "fakenews",
-      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
-      "title_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
-      "summary": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
-      "summary_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUl9teGw1SXZ5NG1Vd0RzVkU4dWc1V3oxM3JZT1piNFlxTENaRFQxZ0lzUXh3MVdTdVVuVTBfNlh1MFZpLWppeG5LTE41bVJUa0tNa1JmdnRDbExBak9RNUtRRnY0LUVLVzE3dl8wTlFaZENwN2tOUE1SVGs2MzJyX29Ed0g5MWxkVkpVYVpZN3l2MnZoWGE3QXZTeHpoMVE1NWUtWGZoUGFBdVNGemZGOF9Fc2dmWjk0NTlZbXdkRFZWZVNicWstWV94NzFsallXeXh2MQ?oc=5",
-      "lat": 48.78,
-      "lng": 2.322,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0da9b7de1b70",
-      "category": "fakenews",
-      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Radio France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
-      "lat": -9.295,
-      "lng": -74.889,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Pérou",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
@@ -15778,230 +16002,6 @@
         "leprogres-env",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c3dd2b29c472",
-      "category": "atteintes",
-      "title": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
-      "title_fr": "Saint-Étienne-de-Saint-Geoirs. Le chantier de La Ricandelle avance",
-      "summary": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
-      "summary_fr": "Les entreprises ont momentanément cessé leurs activités au cours de cette trêve de fin d’année.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2026/12/30/le-chantier-de-la-ricandelle-avance",
-      "lat": 45.7234,
-      "lng": 4.1485,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Loire (42)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-70fb8c62e168",
-      "category": "atteintes",
-      "title": "Altkirch. Frelon à pattes jaunes : 246 reines piégées en 2026, « une progression énorme »",
-      "title_fr": "Altkirch. Frelon à pattes jaunes : 246 reines piégées en 2026, « une progression énorme »",
-      "summary": "Dès le printemps 2025, la ville d’Altkirch s’est engagée dans la lutte contre le frelon à pattes jaunes, aussi appelé frelon asiatique. Le bilan de la campagne 2026 a été présenté à la Halle au blé. Grâce à la mobilisation des habitants, 246 reines ont été capturées. La commune entend renforcer son réseau de pièges.",
-      "summary_fr": "Dès le printemps 2025, la ville d’Altkirch s’est engagée dans la lutte contre le frelon à pattes jaunes, aussi appelé frelon asiatique. Le bilan de la campagne 2026 a été présenté à la Halle au blé. Grâce à la mobilisation des habitants, 246 reines ont été capturées. La commune entend renforcer son réseau de pièges.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "DNA — Environnement (Grand Est / Alsace)",
-      "url": "https://www.dna.fr/environnement/2026/12/30/frelon-a-pattes-jaunes-246-reines-piegees-en-2026-un-chiffre-enorme",
-      "lat": 48.505,
-      "lng": 7.672,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-c5555fbb0163",
-      "category": "atteintes",
-      "title": "Belleville-sur-Meuse. Une zone interdite à la circulation pour cause de battue aux sangliers le 2 janvier 2027",
-      "title_fr": "Belleville-sur-Meuse. Une zone interdite à la circulation pour cause de battue aux sangliers le 2 janvier 2027",
-      "summary": "L’étang du Wameau sera notamment interdit dans la matinée de ce samedi 2 janvier 2027, en raison de l’organisation d’une battue aux sangliers dans ce secteur, entre Verdun et Bras-sur-Meuse. La circulation sera aussi restreinte.",
-      "summary_fr": "L’étang du Wameau sera notamment interdit dans la matinée de ce samedi 2 janvier 2027, en raison de l’organisation d’une battue aux sangliers dans ce secteur, entre Verdun et Bras-sur-Meuse. La circulation sera aussi restreinte.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/culture-loisirs/2026/12/30/une-zone-interdite-a-la-circulation-pour-cause-de-battue-aux-sangliers-le-2-janvier-2027",
-      "lat": 48.965,
-      "lng": 5.385,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Meuse (55)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-acb3dbe16159",
-      "category": "atteintes",
-      "title": "📸 En images. Ces 20 photos qui ont fait l'actualité en Côte-d'Or en 2026",
-      "title_fr": "📸 En images. Ces 20 photos qui ont fait l'actualité en Côte-d'Or en 2026",
-      "summary": "Au revoir 2026 ! Des agriculteurs au DFCO, des élections municipales aux victoires sportives, en passant par des incendies, de grands rassemblements et des manifestations, on a sélectionné pour vous 20 photos fortes de cette année. Et vous, quel événement vous a marqué en Côte-d'Or ?",
-      "summary_fr": "Au revoir 2026 ! Des agriculteurs au DFCO, des élections municipales aux victoires sportives, en passant par des incendies, de grands rassemblements et des manifestations, on a sélectionné pour vous 20 photos fortes de cette année. Et vous, quel événement vous a marqué en Côte-d'Or ?",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Bien Public — Environnement (Bourgogne)",
-      "url": "https://www.bienpublic.com/societe/2026/12/30/ces-20-photos-qui-ont-fait-l-actualite-en-cote-d-or-en-2026",
-      "lat": 47.4202,
-      "lng": 4.7465,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Côte-d'Or (21)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bienpublic-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b73c21750919",
-      "category": "atteintes",
-      "title": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "title_fr": "Sydney swelters ahead of cool change as BoM forecasts chilly ‘jacket’ weather for many on New Year’s Eve",
-      "summary": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert came as a ",
-      "summary_fr": "Bureau of Meteorology records 36.4C at Sydney’s Observatory Hill weather station at about 11am on Wednesday Get our Change by Degrees email , free app or daily news podcast Residents along Australia’s east coast have been warned to brace for severe storms driven by hot, humid air that is providing “ample energy needed for thunderstorms”. The alert came as a ",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "The Guardian — Environment (International)",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/30/sydney-swelters-ahead-of-cool-change-as-bom-forecasts-chilly-jacket-weather-for-many-on-new-years-eve",
-      "lat": -25.274,
-      "lng": 133.955,
-      "geo": {
-        "continent": "Océanie",
-        "pays": "Australie",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "guardian-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5678916d4707",
-      "category": "atteintes",
-      "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
-      "title_fr": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
-      "summary": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-known mammals — and the fact that Indonesia still doesn’t have an active conservation action plan for this “forgotten” species. “The tapir is a protected and endangered animal, but it’s been forgotten,” said […]",
-      "summary_fr": "JAKARTA — The killing this year of an endangered Malayan tapir in southern Sumatra highlighted the threats facing one of South-east Asia’s lesser-known mammals — and the fact that Indonesia still doesn’t have an active conservation action plan for this “forgotten” species. “The tapir is a protected and endangered animal, but it’s been forgotten,” said […]",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
-      "lat": -0.639,
-      "lng": 113.921,
-      "geo": {
-        "continent": "Asie",
-        "pays": "Indonésie",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0f99dacfa9bc",
-      "category": "atteintes",
-      "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
-      "title_fr": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
-      "summary": "More than two decades after Giant Mine, a former gold mine in Canada’s Northwest Territories, ceased operations, contaminated soils near the territory’s capital Yellowknife continue to release toxic arsenic into surrounding waterways through rainfall and snowmelt, according to recent research. Analysis published in the Northwest Territories Environmental Res",
-      "summary_fr": "More than two decades after Giant Mine, a former gold mine in Canada’s Northwest Territories, ceased operations, contaminated soils near the territory’s capital Yellowknife continue to release toxic arsenic into surrounding waterways through rainfall and snowmelt, according to recent research. Analysis published in the Northwest Territories Environmental Res",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
-      "lat": 55.875,
-      "lng": -106.328,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "Canada",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
       ]
     }
   ]
