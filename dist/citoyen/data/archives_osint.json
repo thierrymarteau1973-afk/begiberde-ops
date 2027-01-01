@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:39:21Z",
+  "generated_at": "2027-01-01T12:44:32Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -387,37 +387,13 @@
       ]
     },
     {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.936,
-      "lng": 2.437,
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-f025fb2dd89b",
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
       "title": "More than 40 dead and dozens missing in Kashmir avalanche that buried village",
-      "summary": "The death toll is expected to go up as rescue operations at the remote village in Gurez valley enter the second day.",
+      "summary": "The death toll is expected to go up as rescue operations continue at the remote village in Indian-administered Kashmir.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -945,7 +921,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-01",
       "title": "Région de Colmar. Le zapping politique : les 12 dessins qui ont marqué l'année 2026",
-      "summary": "Tous les samedis de l'année, la rédaction vous a proposé sa rubrique « Zapping », réunissant indiscrétions et clins d'oeil autour des personnalités poltiques locales. Avec, chaque semaine, un dessin de Phil Umbdenstock, treès attendu de tous, lecteurs comme politiques. Voici une sélection de 12 dessins qui sont autant de regards en arrière sur l'année 2026.",
+      "summary": "Tous les samedis de l'année, la rédaction vous a proposé sa rubrique « Zapping », réunissant indiscrétions et clins d'oeil autour des personnalités politiques locales. Avec, chaque semaine, un dessin de Phil Umbdenstock, très attendu de tous, lecteurs comme politiques. Voici une sélection de 12 dessins qui sont autant de regards en arrière sur l'année 2026.",
       "source": "DNA — Environnement (Grand Est / Alsace)",
       "url": "https://www.dna.fr/politique/2027/01/01/le-zapping-politique-les-12-dessins-qui-ont-marque-l-annee-2026",
       "geo": {
@@ -1232,7 +1208,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité en France, signale Enedis",
+      "title": "EN DIRECT – Tempête Eric : 52 000 foyers privés d’électricité, des vents à 140 km/h...",
       "summary": "De puissantes rafales ont été enregistrées ce vendredi 1er janvier sur les côtes bretonnes et normandes. D’importantes perturbations sont à prévoir dans les transports, alors que le gouvernement appelle à limiter les déplacements.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/en-direct-tempete-eric-la-france-balayee-par-des-vents-violents-63-departements-en-vigilance-orange-20270101_TNEGPWYGIRBS7AGXCLPGTWGPJA/",
@@ -1736,8 +1712,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Tempête Eric : la Bretagne balayée par des rafales à plus de 130 km/h, les transports perturbés",
-      "summary": "La tempête Eric frappe la Bretagne ce vendredi 1er janvier, avec des rafales dépassant les 130 km/h sur le littoral. Les quatre départements sont placés en vigilance orange.",
+      "title": "Tempête Eric : la Bretagne balayée par des rafales à plus de 140 km/h, les transports perturbés",
+      "summary": "La tempête Eric frappe la Bretagne ce vendredi 1er janvier, avec des rafales dépassant les 140 km/h sur le littoral. Les quatre départements sont placés en vigilance orange.",
       "source": "France 3 — Bretagne & Pays de la Loire",
       "url": "https://france3-regions.franceinfo.fr/bretagne/ille-et-vilaine/rennes/tempete-eric-la-bretagne-balayee-par-des-rafales-a-plus-de-130-km-h-les-transports-perturbes-3474014.html",
       "geo": {
@@ -2111,6 +2087,318 @@
       "tags": [
         "gnews-pqr-ouest-sud",
         "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a906895f71b8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "L'inquiétude grandit dans ces communes où les maisons et les routes se fissurent depuis cet été : \"Ce constat nous impose d'agir rapidement\"",
+      "summary": "Dans le bocage normand, plusieurs habitations subissent les conséquences de la sécheresse et du retrait-gonflement des sols argileux. Dans une dizaine de communes de la Manche, l'état de catastrophe naturelle a été reconnu. Les sinistrés espèrent désormais obtenir une indemnisation pour financer les réparations",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/manche/l-inquietude-grandit-dans-ces-communes-ou-les-maisons-et-les-routes-se-fissurent-depuis-cet-ete-ce-constat-nous-impose-d-agir-rapidement-3473969.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "lat": 49.519,
+      "lng": 1.164,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-9800dd604288",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+      "summary": "A compter de ce 1ᵉʳ janvier, l’Union européenne arrête d’importer du gaz naturel liquéfié en provenance de Russie. Un embargo qui va entraîner une redistribution complexe des cargaisons russes vers l’Asie et pourrait attiser les tensions sur un marché perturbé par la guerre au Moyen-Orient.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Russie",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 61.419,
+      "lng": 105.246,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b8a2ed763b2d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "En 2026, Tesla et les marques chinoises ont profité de la bascule du marché automobile français vers les voitures électriques",
+      "summary": "Les ventes de voitures électriques représentent désormais près d’un modèle sur deux. Les constructeurs chinois vont accélérer leurs implantations d’usines en 2027, face aux quotas d’importations concernant leurs voitures hybrides.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/01/en-2026-tesla-et-les-marques-chinoises-ont-profite-de-la-bascule-du-marche-automobile-francais-vers-les-voitures-electriques_6827303_3234.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.784,
+      "lng": 2.307,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-33665f14a37e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Tempête Éric : vigilance rouge pluie-inondation en Gironde et dans les Landes - Radio VINCI Autoroutes",
+      "summary": "Tempête Éric : vigilance rouge pluie-inondation en Gironde et dans les Landes Radio VINCI Autoroutes",
+      "source": "Radio VINCI Autoroutes (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONl9aemdXU1BxcVZZM25UQnZvWW1ZVUFDazQtOC1MVFpyT1V6c0VxREUtdGc5WVdYOVhjazdDZHhBTHBkcEstdGpUZ0ltWjhZYUFkTG0wWXJZNlN3N19yN2ZjV1hvV2VEb2todHU2WW1OZ0JOUGtYZG9sRFJGM2J4WEY5OGhvWFV6R09zbnMwanNnREt5clRxaG8zX1gxWm10TTQ0U3hDNG1ETXg5TmlPNnNBT0JUMUVQQjMxMTZNUVJEZw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8044,
+      "lng": -0.558,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-7e5f7e76633d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Jura. Tempête Éric : Enedis déclenche sa force d’intervention rapide électricité",
+      "summary": "Alors que la tempête Eric traverse la France et que le vent commence à souffler fort en plaine et sur le premier plateau, Enedis annonce des renforts, 1 500 personnes sur l’Alsace et la Franche-Comté.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/tempete-eric-enedis-declenche-sa-force-d-intervention-rapide-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7194,
+      "lng": 5.713,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b8298b64d0fc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Grenoble. Tempête Eric : la Ville ferme ses parcs en raison d'un risque de vent fort",
+      "summary": "La Ville de Grenoble vient d’annoncer via un post sur les réseaux sociaux la fermeture des parcs de la capitale des Alpes en raison d’un risque de vent fort.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-la-ville-ferme-ses-parcs-en-raison-d-un-risque-de-vent-fort",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.281,
+      "lng": 5.582,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-01a19402093d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Annecy. Les règles du déneigement en ville",
+      "summary": "Un dispositif communal de viabilité hivernale est activé jusqu’au 31 mars.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/les-regles-du-deneigement-en-ville",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Savoie (74)"
+      },
+      "lat": 46.0412,
+      "lng": 6.4505,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ff2b1100fa37",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Chambéry. Dans le centre ancien, la collecte des sapins en calèche revient pour deux samedis",
+      "summary": "Comme chaque début d’année, l’Agglomération Grand Chambéry organise la récupération des sapins de Noël dans le centre ancien de Chambéry , en calèche.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/01/dans-le-centre-ancien-la-collecte-des-sapins-en-caleche-revient-pour-deux-samedis",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.4806,
+      "lng": 6.419,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6ba060f98c94",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Alsace. Aéroport de Strasbourg-Entzheim : le Conseil constitutionnel valide la suppression d’une taxe aérienne",
+      "summary": "Inscrite dans la loi de finances 2027, la suppression de la taxe de solidarité sur les billets d’avion (TSBA), sur certains vols au départ et à destination de l’aéroport de Strasbourg-Entzheim, a été validée par le Conseil constitutionnel. Elle entre donc en vigueur ce vendredi 1er janvier. Sans que les passagers ne s’en aperçoivent forcément…",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/economie/2027/01/02/aeroport-de-strasbourg-entzheim-le-conseil-constitutionnel-valide-la-suppression-d-une-taxe-aerienne",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.647,
+      "lng": 7.542,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b946c6e58b33",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Franche-Comté. Une enquête ouverte après la découverte des charniers d’animaux à la Longeville",
+      "summary": "Le parquet de Besançon a annoncé qu’une enquête avait été ouverte après la découverte des deux charniers d’animaux à La Longeville (Pays-de-Montbenoît). Les corps de ces animaux ont été retrouvés le 27 décembre dans deux gouffres par des spéléologues qui faisaient une mission de reconnaissance.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/01/une-enquete-ouverte-apres-la-decouverte-des-charniers-d-animaux-a-la-longeville",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Doubs (25)"
+      },
+      "lat": 47.1564,
+      "lng": 6.35,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-f57c9471c9a5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "summary": "Georgia has established a new nature reserve to protect a spawning and nursery hotspot for critically endangered sturgeon species in the nation’s Rioni River. The Rioni Managed Reserve, a 554-hectare (1,369-acre) area in western Georgia’s Samtredia municipality, came into force on Jan. 1, following its approval by parliament in May 2026. “The Rioni River is ",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -3.071,
+      "lng": -60.011,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-c8f32b6d20bf",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 - Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "summary": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "source": "Météo Paris 75000 – Prévisions à 15 jours fiables (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbm5BN0luVUZEdV81MU9XankybTY2SF9LZzMtcXh5eTdsT0Zwb1lyakpUd1QxSlRsRlRlUHpyTjh4VGxTQWVLdjIwVXJwVW1nMV9sRzlNMEg0TEZ2TUE2LW42WV8wajZsVTRYYnhCNUJXdF9CdWFyY1FLTDdDSVFJTXZicm92cGVyS3R2czRhM1o1dUJnR2xtdHN1eDhDMTdxSG53UW5ZTl9jVTIwdmF0TXpSak9EVGhRMl9j?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.8524,
+      "lng": 2.37,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.936,
+      "lng": 2.437,
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
         "ecosystemes"
       ]
     },
@@ -5792,9 +6080,9 @@
       "visibility": "citoyen",
       "domain": "faune",
       "date": "2026-12-31",
-      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - Franceinfo",
-      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" Franceinfo",
-      "source": "Franceinfo (OSINT)",
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
       "geo": {
         "continent": "Europe",
@@ -6963,30 +7251,6 @@
       ]
     },
     {
-      "id": "osint-a906895f71b8",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "flore",
-      "date": "2026-12-31",
-      "title": "L'inquiétude grandit dans ces communes où les maisons et les routes se fissurent depuis cet été : \"Ce constat nous impose d'agir rapidement\"",
-      "summary": "Dans le bocage normand, plusieurs habitations subissent les conséquences de la sécheresse et du retrait-gonflement des sols argileux. Dans une dizaine de communes de la Manche, l'état de catastrophe naturelle a été reconnu. Les sinistrés espèrent désormais obtenir une indemnisation pour financer les réparations",
-      "source": "France 3 — Normandie & Hauts-de-France",
-      "url": "https://france3-regions.franceinfo.fr/normandie/manche/l-inquietude-grandit-dans-ces-communes-ou-les-maisons-et-les-routes-se-fissurent-depuis-cet-ete-ce-constat-nous-impose-d-agir-rapidement-3473969.html",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Normandie",
-        "departement": "Seine-Maritime (76)"
-      },
-      "lat": 49.519,
-      "lng": 1.164,
-      "tags": [
-        "fr3-normandie-hdf",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-3d2c7665985e",
       "category": "initiatives",
       "visibility": "citoyen",
@@ -7224,6 +7488,30 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-f8bf8ec4a6db",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Tempête Éric : vigilance rouge déclenchée pour pluie-inondation, Météo-France alerte sur des \"phénomènes dangereux\" - Actu.fr",
+      "summary": "Tempête Éric : vigilance rouge déclenchée pour pluie-inondation, Météo-France alerte sur des \"phénomènes dangereux\" Actu.fr",
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT21WTjczMXpldTVYbHk0SGZic3MtWW14V0RnX1R5TkpKZkVfbE9zc29sMXVXV251bFNsV1ZHU05iZHFSWW02RGlJMEFIby1NeHlBbU9JVS05Rk1UQXFlNTdkYXItdUNZUnJDcWFFaWFfY3Vsa1phSEdzS0ZyUlVBNmxHRm9mR2lPdUIyOTJvT3R3czNSVEhTOTBkdm9aSTNCeElkRXVBWUQ1cE9rZnNWbFFWcHl2SXFOZTFMSVR6ZmNEeXEzcXFDcUVUZmpVWVEzSTdWeVN4MWVma1ByTUZz?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.531,
+      "lng": 1.813,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
       ]
     },
     {
