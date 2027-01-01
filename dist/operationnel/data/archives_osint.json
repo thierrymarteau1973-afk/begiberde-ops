@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:51:34Z",
+  "generated_at": "2027-01-01T03:49:59Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -504,6 +504,54 @@
         "mongabay",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-aa5f96b0dc4f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.514,
+      "lng": -0.178,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2abe79232adc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-01",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "summary": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more […]",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6724,
+      "lng": 6.2555,
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -5449,6 +5497,30 @@
       "lng": -0.784,
       "tags": [
         "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b81010afeb69",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Reims: vigilance orange tempête Éric, rafales à 100 km/h - L'Hebdo du Vendredi",
+      "summary": "Reims: vigilance orange tempête Éric, rafales à 100 km/h L'Hebdo du Vendredi",
+      "source": "L'Hebdo du Vendredi (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNElzVUc5Z01QeEJ4b1ZvanZuN1R2Skt6YTlRenhaM1dJejlrYjJYQ1pvYXljSy1kTXF1UHlyRl9LRVpTVDZPS2VkMTRQbHNpUkVaRmJDOWZXZXJlcjRnaWwtbXViT3BhLU54UHM5cnhLdnRDYnpacVdiMDRrdWNMWERwQXdQazh1OWZ3SWVDT2kwRjN4SU5IcFlLMlJ4aW91X0w0VEJOMHQzTnJfY25Lbg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Marne (51)"
+      },
+      "lat": 48.9658,
+      "lng": 4.232,
+      "tags": [
+        "vigieau-secheresse-fr",
         "atteintes",
         "ecosystemes"
       ]
@@ -20099,6 +20171,39 @@
       },
       "lat": 48.653,
       "lng": 7.521,
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d3a77840d9e5",
+      "category": "activisme",
+      "visibility": "operationnel",
+      "domain": "ecosystemes",
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      },
+      "date": "2026-12-19",
+      "title": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin - TF1 Info",
+      "summary": "Fumées lors d'un incendie dans une usine classée Seveso : \"Aucune toxicité révélée\", assure la préfecture du Bas-Rhin TF1 Info",
+      "source": "TF1 Info (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQTGd5SXpfM3ZGbDJzVENrdEdDRmpVX2FDTUVmYzc4REdtZzVCS3A3d2tiS3dGWjVXdDFnRUw4b2FSZ3ZFblBISTNTOVlkTy1oVXNmTnBKR2RwTU9HcFFEc3hJYmZUU3ZVRGRXRmtHVlh0VkZtb09QWXZmeVJtc0ZZcU1nWEtja1hpR0RkTkItclNNZ014SXhUU3NfZ3JPQ2gxcVNVN3EzWkVXMllKdVRZY05TNGJPWnZPRkV2N05famRWdEUtUld3NGk2bENLdnRfbm9vb19MOXpSRHpVam5KbnhoZllGdEp5X2RMMGtIeVAtMDlNajgySG9kRmdtRFZWdEE?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.6758,
+      "lng": 7.56,
       "tags": [
         "gnews-ops-industriel",
         "activisme",

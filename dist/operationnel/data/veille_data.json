@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:51:34Z",
+  "generated_at": "2027-01-01T03:49:59Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -517,6 +517,38 @@
       ]
     },
     {
+      "id": "osint-aa5f96b0dc4f",
+      "category": "atteintes",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "title_fr": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "summary_fr": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "lat": 51.514,
+      "lng": -0.178,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-4bdd3dad133c",
       "category": "atteintes",
       "title": "California's Rose Parade postponed for first time ever over relentless storm",
@@ -578,6 +610,38 @@
         "bbc-sci-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2abe79232adc",
+      "category": "atteintes",
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "title_fr": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "summary": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more […]",
+      "summary_fr": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces has shed light on levels of poaching — and drawn concern from experts. In addition to finding that more […]",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "lat": 44.6724,
+      "lng": 6.2555,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -1905,6 +1969,38 @@
       "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
       "lat": 44.0,
       "lng": 5.1795,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0a2b9ecb45c0",
+      "category": "atteintes",
+      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "title_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
+      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "summary_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
+      "lat": 44.0288,
+      "lng": 5.181,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -4581,38 +4677,6 @@
       ]
     },
     {
-      "id": "osint-80e988d293c5",
-      "category": "atteintes",
-      "title": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
-      "title_fr": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
-      "summary": "Every March, Mohammad Shafi Guchoo begins preparing for the nadru harvesting season. Along with other harvesters, he starts clearing the upper surface of Dal Lake, which becomes covered with mangol, a local term he uses to describe the foreign material accumulating on the water. Nadru is the edible underwater stem of the lotus plant (Nelumbo […]",
-      "summary_fr": "Every March, Mohammad Shafi Guchoo begins preparing for the nadru harvesting season. Along with other harvesters, he starts clearing the upper surface of Dal Lake, which becomes covered with mangol, a local term he uses to describe the foreign material accumulating on the water. Nadru is the edible underwater stem of the lotus plant (Nelumbo […]",
-      "lang": "en",
-      "date": "2026-12-31",
-      "source": "Mongabay — Biodiversité Mondiale",
-      "url": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
-      "lat": -3.151,
-      "lng": -60.016,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Brésil",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "mongabay",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-883756d1b254",
       "category": "initiatives",
       "title": "California storms force Rose Parade delay as worst yet to come",
@@ -4726,6 +4790,38 @@
         "pays": "France",
         "region": "",
         "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigieau-secheresse-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b81010afeb69",
+      "category": "atteintes",
+      "title": "Reims: vigilance orange tempête Éric, rafales à 100 km/h - L'Hebdo du Vendredi",
+      "title_fr": "Reims: vigilance orange tempête Éric, rafales à 100 km/h - L'Hebdo du Vendredi",
+      "summary": "Reims: vigilance orange tempête Éric, rafales à 100 km/h L'Hebdo du Vendredi",
+      "summary_fr": "Reims: vigilance orange tempête Éric, rafales à 100 km/h L'Hebdo du Vendredi",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "L'Hebdo du Vendredi (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNElzVUc5Z01QeEJ4b1ZvanZuN1R2Skt6YTlRenhaM1dJejlrYjJYQ1pvYXljSy1kTXF1UHlyRl9LRVpTVDZPS2VkMTRQbHNpUkVaRmJDOWZXZXJlcjRnaWwtbXViT3BhLU54UHM5cnhLdnRDYnpacVdiMDRrdWNMWERwQXdQazh1OWZ3SWVDT2kwRjN4SU5IcFlLMlJ4aW91X0w0VEJOMHQzTnJfY25Lbg?oc=5",
+      "lat": 48.9658,
+      "lng": 4.232,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Marne (51)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -5221,38 +5317,6 @@
       ]
     },
     {
-      "id": "osint-96e577dcd4e5",
-      "category": "initiatives",
-      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
-      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Office national des forêts (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRUlENm02cE1pME1oRnBBU09pdXBoZExSWlE0bEpQYlotUlBnR3JuLVhLc1J5TTJKZUdqY3ZGbGpvWVhQVDhTMEtRbGpQQmZCdnpMN1BaZ2FtY2lzTFRjQmFHemduQ21OTXB1Y0hOM0hPeWk4TzlubHdMRXk2dHd6MG9uMjZQR3FsblhkcGltN1ZiVUlxclAzbzRQVG43a0hiOTZ6YVlVRWxpUEtpVnJObjExblZVN2JoTDM3RGlzdzFSWDBXSmc?oc=5",
-      "lat": 48.868,
-      "lng": 2.362,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Val-de-Marne (94)"
-      },
-      "domain": "flore",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "onf-forets",
-        "initiatives",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-9967a574f30c",
       "category": "initiatives",
       "title": "Forêt domaniale de la Bouloire - Office national des forêts",
@@ -5314,6 +5378,38 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-80e988d293c5",
+      "category": "atteintes",
+      "title": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
+      "title_fr": "As Dal Lake changes, Kashmir’s lotus harvesters face a shrinking livelihood",
+      "summary": "Every March, Mohammad Shafi Guchoo begins preparing for the nadru harvesting season. Along with other harvesters, he starts clearing the upper surface of Dal Lake, which becomes covered with mangol, a local term he uses to describe the foreign material accumulating on the water. Nadru is the edible underwater stem of the lotus plant (Nelumbo […]",
+      "summary_fr": "Every March, Mohammad Shafi Guchoo begins preparing for the nadru harvesting season. Along with other harvesters, he starts clearing the upper surface of Dal Lake, which becomes covered with mangol, a local term he uses to describe the foreign material accumulating on the water. Nadru is the edible underwater stem of the lotus plant (Nelumbo […]",
+      "lang": "en",
+      "date": "2026-12-31",
+      "source": "Mongabay — Biodiversité Mondiale",
+      "url": "https://news.mongabay.com/2026/12/as-dal-lake-changes-kashmirs-lotus-harvesters-face-a-shrinking-livelihood/",
+      "lat": -3.151,
+      "lng": -60.016,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Brésil",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "mongabay",
+        "atteintes",
+        "faune"
       ]
     },
     {
@@ -5570,38 +5666,6 @@
         "estrepublicain-env",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0a2b9ecb45c0",
-      "category": "atteintes",
-      "title": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
-      "title_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" - franceinfo",
-      "summary": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
-      "summary_fr": "Tempête Eric : 63 départements désormais concernés par la vigilance orange pour \"vent\", \"pluie-inondation\", \"neige-verglas\" ou \"avalanches\" franceinfo",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "franceinfo (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNQXprb1JyVnkzWnN3UHRxRVUyb09uTG1OZVBqWWxfTVFoajd6SURNNmo0dVFZNk9pbzVjdkgwYUZPRUkyZGVLSWJiNElaQ0lCZENFYU1wWWkyRWdEXzZFX0IxTEJRMmQtbi1Ea3FfemdRVm9wU01IdnJ5WU5nTDlvcGFKLWFJVEg1b0ZDZ0lDeThMVHdJU2lqUm5RTFNTQ09qU1VpSXZjUTdSZXdhQ291VGtwMEZTMk84M1hJbW5CcGZEYTIyMU9YWTZ6RnFzNTM5UTFQeWExSGRuUmg2d2VKUDdlOC1vTDRVRkthU3k5VnhJemFnM0Y1NDAyZDZfUUpzMml5QWhJc2NnclhXZ3hKOEk1aUxucHJGV1J1eTA5LVNKQWdRUWc?oc=5",
-      "lat": 44.0288,
-      "lng": 5.181,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
@@ -8453,38 +8517,6 @@
       ]
     },
     {
-      "id": "osint-2df23f8cef37",
-      "category": "atteintes",
-      "title": "'The space mission that's kept me awake at night'",
-      "title_fr": "'The space mission that's kept me awake at night'",
-      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "summary_fr": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
-      "lat": 51.59,
-      "lng": -0.238,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-d32ffacdc2cf",
       "category": "atteintes",
       "title": "The Environmental Consequences of Desalination in Corpus Christi",
@@ -8962,6 +8994,70 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-c109e9283d48",
+      "category": "initiatives",
+      "title": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "title_fr": "Dépliant : agir contre les nouvelles invasions végétales - Office national des forêts",
+      "summary": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "summary_fr": "Dépliant : agir contre les nouvelles invasions végétales Office national des forêts",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb0FlZ1g1NmdBdDJSQ0lrX0VobnF0ek1KRmU2S2VjUzRaQ09qdnFObE43enJ3UmUxMzNNTlg3ZzVDdmZTeGZXdHd2VFR6THVCNWR5LTZqRmFlRS1MUUJIdWF5Z05OeWF2MmhnbzVHWE5KQVE3VGlkXzBFMHlQQ3lHRlNKY2hYVkpjajhPVUdEQkVQdEpPRnBtaWZWZVg0S3d0WjRkRWVuMnNHSUZfZlJTZWZUdVRreTBQbFg1bGFKRUtWQms?oc=5",
+      "lat": 48.776,
+      "lng": 2.517,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-2df23f8cef37",
+      "category": "atteintes",
+      "title": "'The space mission that's kept me awake at night'",
+      "title_fr": "'The space mission that's kept me awake at night'",
+      "summary": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "summary_fr": "Luca Parmitano is training as the pilot for Nasa's next Artemis launch in 2027.",
+      "lang": "en",
+      "date": "2026-12-30",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/c95yy5vpmmnlo?at_medium=RSS&at_campaign=rss",
+      "lat": 51.59,
+      "lng": -0.238,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -15905,102 +16001,6 @@
       "tags": [
         "physorg-earth",
         "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9516d6ed53f8",
-      "category": "initiatives",
-      "title": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle - Jardin des Plantes",
-      "title_fr": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle - Jardin des Plantes",
-      "summary": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle Jardin des Plantes",
-      "summary_fr": "30.12.2026 - 15:00 | Grande Galerie de l'Évolution] - Muséum National d'Histoire Naturelle Jardin des Plantes",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Jardin des Plantes (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTJCdHJ0a3Ywc0hoRThiYTdxTktWUmpRbEZIbS1ibFdEN2pTdnJUclJBT3AzWnpXQXZYUURRSXlWV09wMjdpYVRNQS1nR0F3YTdoVVNjbUEwUm84d0xNM1hvdXB3MHlLUTlfZFVqRkh0ampod1A4cVExeXBXSnhDUl9SSVBCclE5cUV2RmtiT2JNbmJERFNJU0JMWXJvNDlPaVlSaElrS0g5UQ?oc=5",
-      "lat": 48.79,
-      "lng": 2.396,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-8e57930966a2",
-      "category": "initiatives",
-      "title": "Communiqué de presse : Le Muséum présent à la COP 1 du Traité sur la Haute Mer - Muséum national d'Histoire naturelle",
-      "title_fr": "Communiqué de presse : Le Muséum présent à la COP 1 du Traité sur la Haute Mer - Muséum national d'Histoire naturelle",
-      "summary": "Communiqué de presse : Le Muséum présent à la COP 1 du Traité sur la Haute Mer Muséum national d'Histoire naturelle",
-      "summary_fr": "Communiqué de presse : Le Muséum présent à la COP 1 du Traité sur la Haute Mer Muséum national d'Histoire naturelle",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Muséum national d'Histoire naturelle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTVNrQ1RNSVBZS2FYQk1tLU5EbDVSYUdaQ2U5SlI0M25xNlBPOURsMGtkSU0tV2pmTG1FSzc0X1NDUmtwSTRDZC03RXZaZ3FCbmQ3MG9NXzBOM1NDMno5SGVCdDFFNWxGcnlCMVhRWDN1eXpuSGRQNUFwanRwakR3Y1dLZTRmbkVqcG1pQVp4TVFUbmVhYXU2a2RUb0xWOHJx?oc=5",
-      "lat": 48.85,
-      "lng": 2.316,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-f8539026a1cd",
-      "category": "atteintes",
-      "title": "giec - Plein Air",
-      "title_fr": "giec - Plein Air",
-      "summary": "giec Plein Air",
-      "summary_fr": "giec Plein Air",
-      "lang": "fr",
-      "date": "2026-12-28",
-      "source": "Plein Air (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9tX3pmY3ZyYWM0MVU3MkRWbWtUSUEyVE1lZWhueWdnZENSdU1MbnIyeENYVWFQbEs1RnRyUUl4VEtuN1o3U0ltRnBwcTZobmc2S3pMN2cxaFdBSWQ1aml3TVZqcw?oc=5",
-      "lat": 50.918,
-      "lng": 4.302,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
         "ecosystemes"
       ]
     }
