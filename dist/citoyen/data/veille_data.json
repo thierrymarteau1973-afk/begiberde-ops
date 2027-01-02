@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T13:41:08Z",
+  "generated_at": "2027-01-02T14:29:22Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -167,10 +167,10 @@
     {
       "id": "osint-85446ce5c485",
       "category": "atteintes",
-      "title": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
-      "title_fr": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
-      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées.",
-      "summary_fr": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées.",
+      "title": "Tempête Eric : une personne est morte et une autre est portée disparue, alors que 13 départements sont toujours en vigilance orange",
+      "title_fr": "Tempête Eric : une personne est morte et une autre est portée disparue, alors que 13 départements sont toujours en vigilance orange",
+      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins huit personnes ont été blessées depuis vendredi, et 200 ont été évacuées en Gironde.",
+      "summary_fr": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins huit personnes ont été blessées depuis vendredi, et 200 ont été évacuées en Gironde.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Libération — Environnement",
@@ -933,10 +933,42 @@
       ]
     },
     {
+      "id": "osint-afd5035b425e",
+      "category": "atteintes",
+      "title": "En images. Tempête Eric : les stigmates après des heures de vents violents et de pluie ce samedi",
+      "title_fr": "En images. Tempête Eric : les stigmates après des heures de vents violents et de pluie ce samedi",
+      "summary": "La tempête Eric n’a pas épargné le Jura ce vendredi 1er janvier. Avec des rafales de vent atteignant les 118 km/h, les intempéries ont provoqué des chutes d’arbres et d'autres dégâts sur les routes ou dans les habitations, et des coupures d’électricité dans le département. Retour en images sur les dégâts occasionnés par le passage de la tempête.",
+      "summary_fr": "La tempête Eric n’a pas épargné le Jura ce vendredi 1er janvier. Avec des rafales de vent atteignant les 118 km/h, les intempéries ont provoqué des chutes d’arbres et d'autres dégâts sur les routes ou dans les habitations, et des coupures d’électricité dans le département. Retour en images sur les dégâts occasionnés par le passage de la tempête.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/02/tempete-eric-les-stigmates-apres-des-heures-de-vents-violents-et-de-pluie-ce-samedi",
+      "lat": 46.735,
+      "lng": 5.686,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-98d40b60db62",
       "category": "atteintes",
-      "title": "Météo. Après les rafales, les flocons blanchissent la Haute-Loire",
-      "title_fr": "Météo. Après les rafales, les flocons blanchissent la Haute-Loire",
+      "title": "Météo. 20 cm de neige aux Estables : après les rafales de vent, les flocons blanchissent la Haute-Loire",
+      "title_fr": "Météo. 20 cm de neige aux Estables : après les rafales de vent, les flocons blanchissent la Haute-Loire",
       "summary": "Le vent a laissé place à la pluie et la neige dans la nuit de vendredi à samedi 2 janvier. Jusqu’à 20 centimètres sont tombés aux Estables. Les températures resteront hivernales tout le week-end avec des routes à surveiller.",
       "summary_fr": "Le vent a laissé place à la pluie et la neige dans la nuit de vendredi à samedi 2 janvier. Jusqu’à 20 centimètres sont tombés aux Estables. Les températures resteront hivernales tout le week-end avec des routes à surveiller.",
       "lang": "fr",
@@ -1063,8 +1095,8 @@
     {
       "id": "osint-1a462f253a0a",
       "category": "atteintes",
-      "title": "Haute-Loire. Ce qui vous attend en 2027 : la remise en eau complète du barrage de Lavalette est prévue fin mars 2027",
-      "title_fr": "Haute-Loire. Ce qui vous attend en 2027 : la remise en eau complète du barrage de Lavalette est prévue fin mars 2027",
+      "title": "Haute-Loire. Ce qui vous attend en 2027 : la remise en eau complète du barrage de Lavalette est prévue fin mars",
+      "title_fr": "Haute-Loire. Ce qui vous attend en 2027 : la remise en eau complète du barrage de Lavalette est prévue fin mars",
       "summary": "Après presque deux ans de travaux (le changement de trois vannes de crue et la rénovation de la quatrième), l’édifice verra sa capacité doubler pour arriver à 41 millions de mètres cubes d’eau.",
       "summary_fr": "Après presque deux ans de travaux (le changement de trois vannes de crue et la rénovation de la quatrième), l’édifice verra sa capacité doubler pour arriver à 41 millions de mètres cubes d’eau.",
       "lang": "fr",
@@ -1221,38 +1253,6 @@
       ]
     },
     {
-      "id": "osint-2bf88a65fba3",
-      "category": "atteintes",
-      "title": "Villars. Une tornade a dévasté sa maison l'été dernier : « Pas de retour possible avant fin 2027 »",
-      "title_fr": "Villars. Une tornade a dévasté sa maison l'été dernier : « Pas de retour possible avant fin 2027 »",
-      "summary": "Le 16 juillet, le passage d’une tornade au-dessus de la commune de Villars ravage la maison de Julie et de sa famille. Le bâtiment est alors visé par un arrêté de mise en péril interdisant aux cinq occupants d’y retourner. Après avoir été logée chez des proches, la famille occupe un logement provisoire sur la commune et attend toujours la fin des travaux, pa",
-      "summary_fr": "Le 16 juillet, le passage d’une tornade au-dessus de la commune de Villars ravage la maison de Julie et de sa famille. Le bâtiment est alors visé par un arrêté de mise en péril interdisant aux cinq occupants d’y retourner. Après avoir été logée chez des proches, la famille occupe un logement provisoire sur la commune et attend toujours la fin des travaux, pa",
-      "lang": "fr",
-      "date": "2027-01-02",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2027/01/02/une-tornade-devaste-sa-maison-cet-ete-pas-de-retour-possible-avant-fin-2027",
-      "lat": 45.708,
-      "lng": 4.8,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-5ccdfbb54b70",
       "category": "atteintes",
       "title": "Droisy. Tempête Éric : une alimentation de secours pour préserver l’alimentation d’eau du réservoir du mont des Princes",
@@ -1287,8 +1287,8 @@
     {
       "id": "osint-a0f9a6b98c1c",
       "category": "atteintes",
-      "title": "Météo. Tempête Éric dans les Alpes du Sud : 176 naufragés de la route hébergés à Gap, un risque d'avalanche maximal",
-      "title_fr": "Météo. Tempête Éric dans les Alpes du Sud : 176 naufragés de la route hébergés à Gap, un risque d'avalanche maximal",
+      "title": "Météo. Tempête Éric dans les Alpes du Sud : 9 000 foyers privés d'électricité, un risque d'avalanche maximal",
+      "title_fr": "Météo. Tempête Éric dans les Alpes du Sud : 9 000 foyers privés d'électricité, un risque d'avalanche maximal",
       "summary": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 5, le col du Lautaret a été fermé. Suivez la situation en direct.",
       "summary_fr": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 5, le col du Lautaret a été fermé. Suivez la situation en direct.",
       "lang": "fr",
@@ -1509,6 +1509,38 @@
       ]
     },
     {
+      "id": "osint-2ce1796a3a6f",
+      "category": "atteintes",
+      "title": "Nord-Ardèche. Le parc naturel régional du Pilat a officiellement un avenir ardéchois",
+      "title_fr": "Nord-Ardèche. Le parc naturel régional du Pilat a officiellement un avenir ardéchois",
+      "summary": "Le Premier ministre Sébastien Lecornu a signé début décembre le décret renouvelant le classement du parc du Pilat en parc naturel régional (PNR). Cette signature enclenche officiellement le début d’une nouvelle histoire pour le parc qui va se mettre comme jamais à l’heure ardéchoise.",
+      "summary_fr": "Le Premier ministre Sébastien Lecornu a signé début décembre le décret renouvelant le classement du parc du Pilat en parc naturel régional (PNR). Cette signature enclenche officiellement le début d’une nouvelle histoire pour le parc qui va se mettre comme jamais à l’heure ardéchoise.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/economie/2027/01/02/le-parc-naturel-regional-du-pilat-a-officiellement-un-avenir-ardechois",
+      "lat": 44.7532,
+      "lng": 4.407,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ardèche (07)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-6b45493049e7",
       "category": "atteintes",
       "title": "Montagne. « Le vent et la neige, c’est le cocktail pour créer de l’instabilité » : le hors-piste très fortement déconseillé en Pays de Savoie",
@@ -1541,23 +1573,23 @@
       ]
     },
     {
-      "id": "osint-94013ba1ff09",
+      "id": "osint-0ab1d429b8a7",
       "category": "atteintes",
-      "title": "Hautes-Alpes. Neige : à Gap, 176 naufragés de la route accueillis au campus des Trois fontaines dans la nuit de vendredi à samedi",
-      "title_fr": "Hautes-Alpes. Neige : à Gap, 176 naufragés de la route accueillis au campus des Trois fontaines dans la nuit de vendredi à samedi",
-      "summary": "La municipalité de Gap à ouvert le campus des Trois fontaines à 176 usagers de la route en difficulté en raison des chutes de neige survenues entre vendredi 1er et samedi 2 janvier.",
-      "summary_fr": "La municipalité de Gap à ouvert le campus des Trois fontaines à 176 usagers de la route en difficulté en raison des chutes de neige survenues entre vendredi 1er et samedi 2 janvier.",
+      "title": "Vaivre-et-Montoille. Autour du lac, l’après tempête n’obstrue plus le passage des coureurs",
+      "title_fr": "Vaivre-et-Montoille. Autour du lac, l’après tempête n’obstrue plus le passage des coureurs",
+      "summary": "Certain(e) s ont leurs rituels, bien rodés, pour commencer une nouvelle année.",
+      "summary_fr": "Certain(e) s ont leurs rituels, bien rodés, pour commencer une nouvelle année.",
       "lang": "fr",
       "date": "2027-01-02",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/environnement/2027/01/02/neige-a-gap-176-naufrages-de-la-route-accueillis-au-campus-des-trois-fontaines-dans-la-nuit-de-vendredi-a-samedi",
-      "lat": 44.6772,
-      "lng": 6.275,
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/autour-du-lac-l-apres-tempete-n-obstrue-plus-le-passage-des-coureurs",
+      "lat": 48.64,
+      "lng": 6.169,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Hautes-Alpes (05)"
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1567,7 +1599,7 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "ledauphine-env",
+        "estrepublicain-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1829,44 +1861,12 @@
       ]
     },
     {
-      "id": "osint-d0e9ce870fc6",
-      "category": "atteintes",
-      "title": "Haute-Saône. Tempête Éric : « La vie s’est arrêtée à 15 h », une famille attend toujours le retour du courant à Montarlot-lès-Rioz",
-      "title_fr": "Haute-Saône. Tempête Éric : « La vie s’est arrêtée à 15 h », une famille attend toujours le retour du courant à Montarlot-lès-Rioz",
-      "summary": "Depuis jeudi après-midi, une famille de Montarlot-lès-Rioz est privée d’électricité. Si elle a réussi à sauver les produits surgelés grâce à un groupe électrogène, la famille commence à trouver le temps très long. En Haute-Saône, 11 600 clients étaient encore privés de courant ce samedi 2 janvier, selon Enedis. Les pompiers sont intervenus 250 fois pour des ",
-      "summary_fr": "Depuis jeudi après-midi, une famille de Montarlot-lès-Rioz est privée d’électricité. Si elle a réussi à sauver les produits surgelés grâce à un groupe électrogène, la famille commence à trouver le temps très long. En Haute-Saône, 11 600 clients étaient encore privés de courant ce samedi 2 janvier, selon Enedis. Les pompiers sont intervenus 250 fois pour des ",
-      "lang": "fr",
-      "date": "2027-01-02",
-      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
-      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-la-vie-s-est-arretee-a-15-h-une-famille-attend-toujours-le-retour-du-courant-a-montarlot-les-rioz",
-      "lat": 47.6422,
-      "lng": 6.0695,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Bourgogne-Franche-Comté",
-        "departement": "Haute-Saône (70)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "estrepublicain-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-1fb2c0810a23",
       "category": "atteintes",
       "title": "Météo. De la neige pour la rentrée ce lundi : à quoi s’attendre en Côte-d’Or ?",
       "title_fr": "Météo. De la neige pour la rentrée ce lundi : à quoi s’attendre en Côte-d’Or ?",
-      "summary": "Un petit épisode neigeux est attendu en Côte-d’Or ce lundi 4 décembre, avec 1 à 3 centimètres de neige au sol.",
-      "summary_fr": "Un petit épisode neigeux est attendu en Côte-d’Or ce lundi 4 décembre, avec 1 à 3 centimètres de neige au sol.",
+      "summary": "Un petit épisode neigeux est attendu en Côte-d’Or pour la rentrée scolaire, lundi 4 décembre. On fait le point.",
+      "summary_fr": "Un petit épisode neigeux est attendu en Côte-d’Or pour la rentrée scolaire, lundi 4 décembre. On fait le point.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Le Bien Public — Environnement (Bourgogne)",
@@ -1897,8 +1897,8 @@
       "category": "atteintes",
       "title": "Météo. Baisse des températures, chutes de neige, verglas : la Côte-d’Or placée en vigilance jaune",
       "title_fr": "Météo. Baisse des températures, chutes de neige, verglas : la Côte-d’Or placée en vigilance jaune",
-      "summary": "Une baisse des températures est attendue en Côte-d’Or ce samedi. Ces conditions météorologiques entraîneront notamment des risques de verglas. Des chutes de neige sont également annoncées.",
-      "summary_fr": "Une baisse des températures est attendue en Côte-d’Or ce samedi. Ces conditions météorologiques entraîneront notamment des risques de verglas. Des chutes de neige sont également annoncées.",
+      "summary": "Une baisse des températures est attendue en Côte-d’Or ce samedi 2 janvier. Ces conditions météorologiques entraîneront notamment des risques de verglas. Des chutes de neige sont également annoncées.",
+      "summary_fr": "Une baisse des températures est attendue en Côte-d’Or ce samedi 2 janvier. Ces conditions météorologiques entraîneront notamment des risques de verglas. Des chutes de neige sont également annoncées.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Le Bien Public — Environnement (Bourgogne)",
@@ -2245,6 +2245,38 @@
       ]
     },
     {
+      "id": "osint-8f766071ed37",
+      "category": "fakenews",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Reporterre, le média de l'écologie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
+      "lat": 48.936,
+      "lng": 2.417,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-d1ca3ba0536e",
       "category": "fakenews",
       "title": "Ces Bleus-là font encore trembler la planète : voici l’équipe de France des ennemis de l’écologie - Reporterre, le média de l'écologie",
@@ -2326,38 +2358,6 @@
         "pays": "France",
         "region": "Nouvelle-Aquitaine",
         "departement": "Gironde (33)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigicrues-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-6f9364ea8fb7",
-      "category": "atteintes",
-      "title": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi - La Montagne",
-      "title_fr": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi - La Montagne",
-      "summary": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi La Montagne",
-      "summary_fr": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi La Montagne",
-      "lang": "fr",
-      "date": "2027-01-02",
-      "source": "La Montagne (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTzJsdkZSMkZMZDZvazJBQ0JCdmoydWpMZ1dUbl9uNloyTkVjdm9WS1pOT3lvX2pWRk4wWkRtYnB6SXlLTDgxNm04NUJuYW1SbnlWaU5TdXV5Vm9MUlduQi1lekwydmxWR1RuRG56Ml9TZ2VzRkFsV2pGcVhKcy10LTZZd0tEczY1VDEyMGhrdXpaSTZZejhIOXFpbndrV0FFbTZCZVBXMjQzREFhempITC1NeTRCRDBOOVd2YUZLMTVrNkZ5SHotMjRNTUlHQmE2TWhJQks3ai1kS1U2Qmc4aHdsUmZGLW5FSjd3c0VlelJJZXM?oc=5",
-      "lat": 46.611,
-      "lng": 1.823,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -2471,8 +2471,8 @@
     {
       "id": "osint-357040177009",
       "category": "atteintes",
-      "title": "« Je ne pouvais pas arrêter, parce que ce combat était tellement nécessaire » : unies contre la fabrique des cancers",
-      "title_fr": "« Je ne pouvais pas arrêter, parce que ce combat était tellement nécessaire » : unies contre la fabrique des cancers",
+      "title": "« Ta colère, faut que tu en fasses un truc » : unies contre la fabrique des cancers",
+      "title_fr": "« Ta colère, faut que tu en fasses un truc » : unies contre la fabrique des cancers",
       "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
       "summary_fr": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
       "lang": "fr",
@@ -2530,6 +2530,134 @@
         "geo-env",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-2bf88a65fba3",
+      "category": "atteintes",
+      "title": "Villars. Une tornade a dévasté sa maison l'été dernier : « Pas de retour possible avant fin 2027 »",
+      "title_fr": "Villars. Une tornade a dévasté sa maison l'été dernier : « Pas de retour possible avant fin 2027 »",
+      "summary": "Le 16 juillet, le passage d’une tornade au-dessus de la commune de Villars ravage la maison de Julie et de sa famille. Le bâtiment est alors visé par un arrêté de mise en péril interdisant aux cinq occupants d’y retourner. Après avoir été logée chez des proches, la famille occupe un logement provisoire sur la commune et attend toujours la fin des travaux, pa",
+      "summary_fr": "Le 16 juillet, le passage d’une tornade au-dessus de la commune de Villars ravage la maison de Julie et de sa famille. Le bâtiment est alors visé par un arrêté de mise en péril interdisant aux cinq occupants d’y retourner. Après avoir été logée chez des proches, la famille occupe un logement provisoire sur la commune et attend toujours la fin des travaux, pa",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/une-tornade-devaste-sa-maison-cet-ete-pas-de-retour-possible-avant-fin-2027",
+      "lat": 45.708,
+      "lng": 4.8,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-94013ba1ff09",
+      "category": "atteintes",
+      "title": "Hautes-Alpes. Neige : à Gap, 176 naufragés de la route accueillis au campus des Trois fontaines dans la nuit de vendredi à samedi",
+      "title_fr": "Hautes-Alpes. Neige : à Gap, 176 naufragés de la route accueillis au campus des Trois fontaines dans la nuit de vendredi à samedi",
+      "summary": "La municipalité de Gap à ouvert le campus des Trois fontaines à 176 usagers de la route en difficulté en raison des chutes de neige survenues entre vendredi 1er et samedi 2 janvier.",
+      "summary_fr": "La municipalité de Gap à ouvert le campus des Trois fontaines à 176 usagers de la route en difficulté en raison des chutes de neige survenues entre vendredi 1er et samedi 2 janvier.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/neige-a-gap-176-naufrages-de-la-route-accueillis-au-campus-des-trois-fontaines-dans-la-nuit-de-vendredi-a-samedi",
+      "lat": 44.6772,
+      "lng": 6.275,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d0e9ce870fc6",
+      "category": "atteintes",
+      "title": "Haute-Saône. Tempête Éric : « La vie s’est arrêtée à 15 h », une famille attend toujours le retour du courant à Montarlot-lès-Rioz",
+      "title_fr": "Haute-Saône. Tempête Éric : « La vie s’est arrêtée à 15 h », une famille attend toujours le retour du courant à Montarlot-lès-Rioz",
+      "summary": "Depuis jeudi après-midi, une famille de Montarlot-lès-Rioz est privée d’électricité. Si elle a réussi à sauver les produits surgelés grâce à un groupe électrogène, la famille commence à trouver le temps très long. En Haute-Saône, 11 600 clients étaient encore privés de courant ce samedi 2 janvier, selon Enedis. Les pompiers sont intervenus 250 fois pour des ",
+      "summary_fr": "Depuis jeudi après-midi, une famille de Montarlot-lès-Rioz est privée d’électricité. Si elle a réussi à sauver les produits surgelés grâce à un groupe électrogène, la famille commence à trouver le temps très long. En Haute-Saône, 11 600 clients étaient encore privés de courant ce samedi 2 janvier, selon Enedis. Les pompiers sont intervenus 250 fois pour des ",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-la-vie-s-est-arretee-a-15-h-une-famille-attend-toujours-le-retour-du-courant-a-montarlot-les-rioz",
+      "lat": 47.6422,
+      "lng": 6.0695,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Haute-Saône (70)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6f9364ea8fb7",
+      "category": "atteintes",
+      "title": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi - La Montagne",
+      "title_fr": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi - La Montagne",
+      "summary": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi La Montagne",
+      "summary_fr": "Tempête Eric : des routes fermées dans le bassin de Brive, la décrue attendue cet après-midi La Montagne",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "La Montagne (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQTzJsdkZSMkZMZDZvazJBQ0JCdmoydWpMZ1dUbl9uNloyTkVjdm9WS1pOT3lvX2pWRk4wWkRtYnB6SXlLTDgxNm04NUJuYW1SbnlWaU5TdXV5Vm9MUlduQi1lekwydmxWR1RuRG56Ml9TZ2VzRkFsV2pGcVhKcy10LTZZd0tEczY1VDEyMGhrdXpaSTZZejhIOXFpbndrV0FFbTZCZVBXMjQzREFhempITC1NeTRCRDBOOVd2YUZLMTVrNkZ5SHotMjRNTUlHQmE2TWhJQks3ai1kS1U2Qmc4aHdsUmZGLW5FSjd3c0VlelJJZXM?oc=5",
+      "lat": 46.611,
+      "lng": 1.823,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -5541,12 +5669,44 @@
       ]
     },
     {
+      "id": "osint-4d72fc0bd52c",
+      "category": "atteintes",
+      "title": "Tempête Éric : Landes et Gironde en vigilance rouge, 400.000 foyers dans le noir - Boursorama",
+      "title_fr": "Tempête Éric : Landes et Gironde en vigilance rouge, 400.000 foyers dans le noir - Boursorama",
+      "summary": "Tempête Éric : Landes et Gironde en vigilance rouge, 400.000 foyers dans le noir Boursorama",
+      "summary_fr": "Tempête Éric : Landes et Gironde en vigilance rouge, 400.000 foyers dans le noir Boursorama",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Boursorama (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPaXJjWVNpMHNtSVFYc1RtZ1MtN2ZYbkhlb3hDZUlRcHo3N3M4a29fcUQzMC03WUZHUXg4djBiZW9obkNEZDRSWmZFc3d2MlBpNld4NDJxNHJaY0JQTVRReUticDR1UHJfVmdWNnlxTTUyUmJaaGFoUWZRcUNaUkVIbzE0eXVFejc2WFBwd2pfck5DM1hGb1prcU1Nb1ZUM3I0QzJqem1vVWNZRTRyUkJRMnBNb19BT09HTjFPQ3lRaEFLOFZMbnVQMVJleVVHS0JXUHRucFd6cHpHMXRBbXhkdEFlQmZHYnFRbGhkM3p6eF9UeVpBekctT3VwQjFwazZHOFVXbHZwSkFNTlBQUHZ5YdIBkAJBVV95cUxPaXJjWVNpMHNtSVFYc1RtZ1MtN2ZYbkhlb3hDZUlRcHo3N3M4a29fcUQzMC03WUZHUXg4djBiZW9obkNEZDRSWmZFc3d2MlBpNld4NDJxNHJaY0JQTVRReUticDR1UHJfVmdWNnlxTTUyUmJaaGFoUWZRcUNaUkVIbzE0eXVFejc2WFBwd2pfck5DM1hGb1prcU1Nb1ZUM3I0QzJqem1vVWNZRTRyUkJRMnBNb19BT09HTjFPQ3lRaEFLOFZMbnVQMVJleVVHS0JXUHRucFd6cHpHMXRBbXhkdEFlQmZHYnFRbGhkM3p6eF9UeVpBekctT3VwQjFwazZHOFVXbHZwSkFNTlBQUHZ5YQ?oc=5",
+      "lat": 44.8128,
+      "lng": -0.567,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-c8f32b6d20bf",
       "category": "atteintes",
-      "title": "Vigilance rouge dans le Sud-Ouest : jusqu'à 200 mm de pluie possibles en 24 heures ! - Météo Paris 75000 – Prévisions à 15 jours fiables",
-      "title_fr": "Vigilance rouge dans le Sud-Ouest : jusqu'à 200 mm de pluie possibles en 24 heures ! - Météo Paris 75000 – Prévisions à 15 jours fiables",
-      "summary": "Vigilance rouge dans le Sud-Ouest : jusqu'à 200 mm de pluie possibles en 24 heures ! Météo Paris 75000 – Prévisions à 15 jours fiables",
-      "summary_fr": "Vigilance rouge dans le Sud-Ouest : jusqu'à 200 mm de pluie possibles en 24 heures ! Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "title": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 - Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "title_fr": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 - Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "summary": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 Météo Paris 75000 – Prévisions à 15 jours fiables",
+      "summary_fr": "Vigilance rouge : jusqu'à 200 mm de pluie en 24 heures, des inondations majeures redoutées 01/01/2027 Météo Paris 75000 – Prévisions à 15 jours fiables",
       "lang": "fr",
       "date": "2027-01-01",
       "source": "Météo Paris 75000 – Prévisions à 15 jours fiables (OSINT)",
@@ -9349,18 +9509,178 @@
       ]
     },
     {
-      "id": "osint-426fdb292289",
+      "id": "osint-e9f9a2133ee1",
       "category": "initiatives",
-      "title": "Loi de finances 2027 : ce qui a été voté en matière d'environnement - Actu-Environnement",
-      "title_fr": "Loi de finances 2027 : ce qui a été voté en matière d'environnement - Actu-Environnement",
-      "summary": "Loi de finances 2027 : ce qui a été voté en matière d'environnement Actu-Environnement",
-      "summary_fr": "Loi de finances 2027 : ce qui a été voté en matière d'environnement Actu-Environnement",
+      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
+      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
+      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
       "lang": "fr",
       "date": "2026-12-31",
-      "source": "Actu-Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qT1BjTmsybFJETUlBTEc2UUlPalR1YUVDNXh3RUZncWhjMk84OTQyWVp4N3hyOTBhMy1lREF1OTZUZUhkTUFvY3FLaGZHYTlaQnhwdnRaMjVLNDktMlR0LVJPcjJWbEdRUGFuQmZxN3RkNUtYVDRsNg?oc=5",
-      "lat": 48.914,
-      "lng": 2.274,
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
+      "lat": 16.2404,
+      "lng": -61.571,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f660d0fd5b7a",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
+      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
+      "lat": 48.79,
+      "lng": 2.289,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9d61ebd6ebf9",
+      "category": "initiatives",
+      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
+      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
+      "lat": 48.834,
+      "lng": 2.474,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5684b5d7292e",
+      "category": "initiatives",
+      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
+      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
+      "lat": 48.89,
+      "lng": 2.354,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-477bf6117b63",
+      "category": "initiatives",
+      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
+      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
+      "lat": 48.91,
+      "lng": 2.414,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-0670fea746d5",
+      "category": "initiatives",
+      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
+      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement / ADEME",
+      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
+      "lat": 48.85,
+      "lng": 2.314,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -10629,38 +10949,6 @@
       ]
     },
     {
-      "id": "osint-8f766071ed37",
-      "category": "fakenews",
-      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Reporterre, le média de l'écologie (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
-      "lat": 48.936,
-      "lng": 2.417,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-a98063e7ad69",
       "category": "fakenews",
       "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
@@ -11237,6 +11525,38 @@
       ]
     },
     {
+      "id": "osint-426fdb292289",
+      "category": "initiatives",
+      "title": "Loi de finances 2027 : ce qui a été voté en matière d'environnement - Actu-Environnement",
+      "title_fr": "Loi de finances 2027 : ce qui a été voté en matière d'environnement - Actu-Environnement",
+      "summary": "Loi de finances 2027 : ce qui a été voté en matière d'environnement Actu-Environnement",
+      "summary_fr": "Loi de finances 2027 : ce qui a été voté en matière d'environnement Actu-Environnement",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Actu-Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qT1BjTmsybFJETUlBTEc2UUlPalR1YUVDNXh3RUZncWhjMk84OTQyWVp4N3hyOTBhMy1lREF1OTZUZUhkTUFvY3FLaGZHYTlaQnhwdnRaMjVLNDktMlR0LVJPcjJWbEdRUGFuQmZxN3RkNUtYVDRsNg?oc=5",
+      "lat": 48.914,
+      "lng": 2.274,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-34a0a910323e",
       "category": "atteintes",
       "title": "Tempête Eric : en Savoie, l’accès aux stations de ski rendu difficile par de fortes chutes de neige",
@@ -11393,198 +11713,6 @@
       "tags": [
         "gnews-fakenews-climat",
         "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-e9f9a2133ee1",
-      "category": "initiatives",
-      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "title_fr": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires",
-      "summary": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "summary_fr": "Le Conseil constitutionnel a rendu, le 30 décembre, sa décision sur la loi de finances pour 2027. Il écarte la réforme de l'incitation à verdir les carburants et l'aide à l'eau en Guadeloupe, mais admet la fin anticipée de contrats photovoltaïques.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conseil-constitutionnel-iricc-contrats-photovoltaique-2027-48974.php4#xtor=RSS-6",
-      "lat": 16.2404,
-      "lng": -61.571,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Guadeloupe (DOM)",
-        "departement": "Guadeloupe (971)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f660d0fd5b7a",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "title_fr": "Lire notre dossier d'actu \"Loi de finances 2027 : ce qui a été voté en matière d'environnement\"",
-      "summary": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "summary_fr": "Présenté le 1er octobre 2026, le projet de loi de finances pour 2027 a été adopté en décembre par le recours au 49.3, après son rejet par l'Assemblée et l'échec de la commission mixte paritaire. Crédits de la mission Écologie en baisse, Fonds chal...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/loi-finances-2027-138#xtor=RSS-6",
-      "lat": 48.79,
-      "lng": 2.289,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9d61ebd6ebf9",
-      "category": "initiatives",
-      "title": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "title_fr": "« Un des leviers pour faire évoluer les choses est d'aborder la situation à travers le prix du manque d'eau »",
-      "summary": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "summary_fr": "Après la première édition en 1977, la troisième conférence des Nations unies sur l'eau douce s'est tenue à Abou Dhabi. Le prisme du manque d'eau s'est invité dans les discussions. Explications de Barbara Pompili, ambassadrice déléguée à l'environn...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/conference-onu-eau-abou-dhabi-gouvernance-48961.php4#xtor=RSS-6",
-      "lat": 48.834,
-      "lng": 2.474,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5684b5d7292e",
-      "category": "initiatives",
-      "title": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "title_fr": "Lire notre dossier d'actu \"REP bâtiment : du moratoire à la refondation\"",
-      "summary": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "summary_fr": "Prévue par la loi Agec, la REP des produits et matériaux de construction du bâtiment (PMCB) a démarré fin 2022 dans la difficulté : guerre des prix entre éco-organismes, écocontributions en hausse, reprise gratuite des déchets inaboutie. Après un ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/dossier-actu/rep-produits-contruction-materiaux-batiment-pmcb-139#xtor=RSS-6",
-      "lat": 48.89,
-      "lng": 2.354,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-477bf6117b63",
-      "category": "initiatives",
-      "title": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "title_fr": "1er janvier 2027 : gaz, déchets, cadmium, loup... ce qui change pour l'environnement",
-      "summary": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "summary_fr": "Chaudières à gaz écartées des logements neufs, filières de déchets remaniées, engrais moins chargés en cadmium : 2027 s'ouvre sur un tour de vis réglementaire. La faune sauvage, elle, circulera plus librement, mais les tirs de loups seront facilités.",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/reglementation-environnement-janvier-2027-48973.php4#xtor=RSS-6",
-      "lat": 48.91,
-      "lng": 2.414,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0670fea746d5",
-      "category": "initiatives",
-      "title": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "title_fr": "REP PMCB : la refondation publiée dans la version du Conseil d'État",
-      "summary": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "summary_fr": "Le décret qui refonde la filière à responsabilité élargie des producteurs (REP) des produits et matériaux de construction du bâtiment (PMCB) est paru au Journal officiel du 30 décembre. Il s'applique dès le 1er janvier 2027. Le Gouvernement a publ...",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Actu-Environnement / ADEME",
-      "url": "https://www.actu-environnement.com/ae/news/decret-rep-pmcb-refondation-batiment-48972.php4#xtor=RSS-6",
-      "lat": 48.85,
-      "lng": 2.314,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
         "ecosystemes"
       ]
     },
@@ -15872,134 +16000,6 @@
       },
       "tags": [
         "novethic",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-4806230e61ea",
-      "category": "initiatives",
-      "title": "Vivons-nous vraiment la « Grande accélération » des activités humaines ?",
-      "title_fr": "Vivons-nous vraiment la « Grande accélération » des activités humaines ?",
-      "summary": "La période ouverte en 1950 est souvent décrite comme une « Grande Accélération ». Pourtant, dans de nombreux domaines, la croissance a ralenti.",
-      "summary_fr": "La période ouverte en 1950 est souvent décrite comme une « Grande Accélération ». Pourtant, dans de nombreux domaines, la croissance a ralenti.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "The Conversation FR — Environnement",
-      "url": "https://theconversation.com/vivons-nous-vraiment-la-grande-acceleration-des-activites-humaines-297590",
-      "lat": 48.789,
-      "lng": 2.314,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "theconversation-env",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-2e04255cc976",
-      "category": "initiatives",
-      "title": "Quand l’État durcit les règles climatiques, les ONG intensifient leur pression sur les entreprises",
-      "title_fr": "Quand l’État durcit les règles climatiques, les ONG intensifient leur pression sur les entreprises",
-      "summary": "La montée en puissance de la régulation publique rend-elle la vigilance des ONG moins nécessaire ? Ou chaque nouvelle politique climatique s’accompagne-t-elle d’une hausse des campagnes d’ONG ?",
-      "summary_fr": "La montée en puissance de la régulation publique rend-elle la vigilance des ONG moins nécessaire ? Ou chaque nouvelle politique climatique s’accompagne-t-elle d’une hausse des campagnes d’ONG ?",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "The Conversation FR — Environnement",
-      "url": "https://theconversation.com/quand-letat-durcit-les-regles-climatiques-les-ong-intensifient-leur-pression-sur-les-entreprises-298900",
-      "lat": 48.929,
-      "lng": 2.429,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "theconversation-env",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-9e73c918892c",
-      "category": "initiatives",
-      "title": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
-      "title_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction - Actu-Environnement",
-      "summary": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
-      "summary_fr": "Digues : le Gouvernement a présenté, le 21 décembre, le calendrier du seul décret d'application de la loi Montagne III. Le texte précisera l'article 19 sur les ouvrages de protection contre les inondations en montagne, dont des digues et ouvrages de correction Actu-Environnement",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV1JCc3ZsY2JqUVF0THZVTWxoY25uQVFsalBHRGhoZ0xyVUM3QjUxVUNSczEwT2dSYWlDUEJjQ3FIRkpTQml5NlBUS2VtaHFPbTFjLWlEQWljaVdZWERaLXNoNzJVZlczRlY0RWlqNVlhbTJDTWlQNGlzQjRsc21EQmtLemQ4WjRTNkxoSzlYMTQ?oc=5",
-      "lat": 48.902,
-      "lng": 2.404,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
-        "initiatives",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-523361e6ec4d",
-      "category": "initiatives",
-      "title": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
-      "title_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 - Actu-Environnement",
-      "summary": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
-      "summary_fr": "Conseil constitutionnel, 30 décembre 2026, n° 2026-919 Actu-Environnement",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Actu-Environnement (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOENVVkN0UWdncFk5N3BmUEdkeG5lREtJVkxLS3F6MGNWSmVpUGc5bnNfNUdubm9FbEkzU1Zqa0VlVk1ONGpmcDM2T0YzUUFhYS1odHRZWjJMS3dNTFhUMlVyM3MtU180RHk2RzU2R05DWW9tN2VTQ1d5VkxlX0paYmFHMVUwMkxCdzRoVGtnQ0ZVQXpKWGxNOUFfeFl4RFota2FXbEkzS1RfR2ZFcFNYRV9XbnB6QQ?oc=5",
-      "lat": 48.778,
-      "lng": 2.294,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "actu-environnement",
         "initiatives",
         "ecosystemes"
       ]
