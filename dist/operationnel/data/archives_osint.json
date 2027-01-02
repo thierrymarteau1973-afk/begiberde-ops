@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:43:04Z",
+  "generated_at": "2027-01-02T01:52:43Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -382,6 +382,30 @@
       "lng": 2.32,
       "tags": [
         "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-768f2b03a3f5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+      "summary": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.478,
+      "lng": -0.098,
+      "tags": [
+        "bbc-sci-env",
         "atteintes",
         "ecosystemes"
       ]
