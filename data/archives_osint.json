@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T16:29:46Z",
+  "generated_at": "2027-01-02T17:26:23Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -968,7 +968,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric en Pays de Savoie : Moûtiers-Val Thorens, c'est 2h30 minimum",
+      "title": "Météo. Tempête Eric en Pays de Savoie : 3 400 foyers toujours sans électricité, la situation s’améliore",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-en-pays-de-savoie-de-nombreuses-interventions-plusieurs-routes-fermees-suivez-l-evolution-de-la-situation",
@@ -2456,8 +2456,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric : toujours 41 700 foyers privés d’électricité en Franche-Comté",
-      "summary": "Au soir du passage de la tempête Eric, ce vendredi, 82 000 foyers francs-comtois s’étaient retrouvés privés d’électricité. La situation s’est améliorée ce samedi en milieu de journée, même si le courant n’est toujours pas revenu pour 41 700 d’entre eux à midi.",
+      "title": "Météo. Tempête Eric : toujours 23 000 foyers privés d’électricité en Franche-Comté",
+      "summary": "Au soir du passage de la tempête Eric, ce vendredi, 82 000 foyers francs-comtois s’étaient retrouvés privés d’électricité. La situation s’est améliorée ce samedi en fin de journée, même si le courant n’est toujours pas revenu pour 23 000 d’entre eux à 17h.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-toujours-41-700-foyers-prives-d-electricite-en-franche-comte",
       "geo": {
@@ -2888,7 +2888,7 @@
       "visibility": "citoyen",
       "domain": "flore",
       "date": "2027-01-02",
-      "title": "Thur et Doller. Entre chutes d’arbres et retour de la neige, un 1er janvier intense",
+      "title": "Thur et Doller. Entre chutes d’arbres et retour de la neige, un 1er janvier agité",
       "summary": "La tempête Éric a secoué les vallées de Thur et Doller mais, heureusement, sans faire de blessé. Au lendemain de son passage, élus, agents et techniciens s’affairaient pour faire le bilan des dégâts.",
       "source": "DNA — Environnement (Grand Est / Alsace)",
       "url": "https://www.dna.fr/environnement/2027/01/02/entre-chutes-d-arbres-et-retour-de-la-neige-un-1er-janvier-intense",
@@ -3072,6 +3072,486 @@
         "vigie-incendies-fr",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-2a80375ffd22",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Espagne : en Andalousie, un important incendie de forêt entraîne l’évacuation de deux villages",
+      "summary": "Plus d’une centaine de pompiers luttaient toujours samedi contre l’incendie qui s’est déclaré vendredi après-midi près de Velez de Benaudalla, dans la province de Grenade.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/espagne-en-andalousie-un-important-incendie-de-foret-entraine-l-evacuation-de-deux-villages_6827499_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Espagne",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 40.476,
+      "lng": -3.811,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-356149ff5a84",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Inondations dues à la tempête Eric en Gironde : «Cela fait plus de cinquante ans qu’on vit ici et on n’a jamais vu ça»",
+      "summary": "A Latresne, 250 habitants ont été évacués à cause de l’«inondation atypique» causée par la tempête Eric dans la nuit du 1er au 2 janvier.",
+      "source": "Libération — Environnement",
+      "url": "https://www.liberation.fr/environnement/inondations-dues-a-la-tempete-eric-en-gironde-cela-fait-plus-de-cinquante-ans-quon-vit-ici-et-on-na-jamais-vu-ca-20270102_5NBZQFOYSBFFZDBPPXLONLWYQY/",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8428,
+      "lng": -0.6045,
+      "tags": [
+        "liberation-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c5d016dd4c41",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Intoxication au monoxyde de carbone : une femme de 73 ans hospitalisée après un malaise",
+      "summary": "Une femme de 73 ans a été prise en charge par les secours, samedi 2 janvier, à Baud (Morbihan), après une intoxication au monoxyde de carbone.",
+      "source": "France 3 — Bretagne & Pays de la Loire",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/pontivy/intoxication-au-monoxyde-de-carbone-une-femme-de-73-ans-hospitalisee-apres-un-malaise-3474524.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Morbihan (56)"
+      },
+      "lat": 47.8316,
+      "lng": -2.807,
+      "tags": [
+        "fr3-bretagne-pdl",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5739f86b3879",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Charix. Après la tempête, la neige recouvre le plateau",
+      "summary": "Les premiers flocons de neige ont fait leur apparition ce samedi matin, au grand bonheur des plus jeunes, et des plus âgés.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/apres-la-tempete-la-neige-recouvre-le-plateau",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.688,
+      "lng": 4.785,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-edcc1eab2a55",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Le Poizat-Lalleyriat. Les premières neiges ouvrent le bal des activités hivernales",
+      "summary": "Ils étaient attendus avec impatience par les locaux, ces premiers flocons qui leur permet enfin de s'adonner aux loisirs d'hiver en immersion dans les grands espaces, avec comme aire de jeux la nature blanchie par de la neige fraîche.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/les-premieres-neiges-ouvrent-le-bal-des-activites-hivernales",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.812,
+      "lng": 4.87,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a5b12eda9bfc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Jura. « J’ai vidé mon congélateur » : après la tempête Eric, des coupures d’électricité qui durent",
+      "summary": "Arbres tombés, toitures endommagées… Au lendemain du passage de la tempête Eric, l’heure est au décompte des dégâts. Samedi 2 janvier, certains villages étaient encore privés d’électricité, plus de 24 heures après la tempête.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/j-ai-vide-mon-congelateur-apres-la-tempete-eric-des-coupures-d-electricite-qui-durent",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7374,
+      "lng": 5.6905,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-c1882fc73f9a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Bourgoin-Jallieu. « On a tout perdu » : ses deux voitures écrasées après le passage de la tempête Éric, sa Fiat n’avait que 10 jours",
+      "summary": "La tempête Éric a laissé des traces de son passage vendredi 1er janvier, à Bourgoin-Jallieu. Entre les arbres à terre et les routes obstruées, les dégâts sont bien visibles. Et notamment à la résidence Le parc Brunet-Lecomte, où six voitures ont été touchées par la chute d’une grosse branche.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/on-a-tout-perdu-ses-deux-voitures-ecrasees-apres-le-passage-de-la-tempete-eric-sa-fiat-n-avait-que-10-jours",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.192,
+      "lng": 5.644,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-6d7f19e4189e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Des points de collecte pour les sapins de Noël naturels",
+      "summary": "Comme chaque année, la Ville propose plusieurs points de collecte des sapins de Noël naturels.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/des-points-de-collecte-pour-les-sapins-de-noel-naturels",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.224,
+      "lng": 5.679,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d8176b507934",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "Métropole de Grenoble. Un spécialiste du loup récompensé d'un prix : « Certains se réjouissent de son retour, d’autres le maudissent »",
+      "summary": "Récompensé du prix Clément-Bressou pour son livre Un loup, ça sert à quoi ?, Ricardo Nouailhetas-Simon, habitant des environs de Vizille, revient sur son parcours. De son doctorat au Canada à la création de Stokastikos, il suit le loup depuis plus d’une dizaine d’années.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2027/01/02/isere-vizille-un-specialiste-du-loup-recompense-d-un-prix-certains-se-rejouissent-de-son-retour-d-autres-le-maudissent",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2546,
+      "lng": 5.5655,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-e80dc68b3ab6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Seyssel. La tempête Éric a provoqué plusieurs dégâts sur Seyssel",
+      "summary": "Le jour de l’An, la commune de Seyssel n’a pas été épargnée par le passage de la tempête Éric.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/la-tempete-eric-a-provoque-plusieurs-degats-sur-seyssel",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.196,
+      "lng": 5.624,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2cd6ef4b9339",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Brézins. Vents forts et solidarité au village pour le jour de l’an",
+      "summary": "La tempête Éric a fait des dégâts à Brézins lors de son passage ce vendredi. Mais la solidarité a joué à plein pour que les rues bloquées le soient le moins longtemps possible.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/isere-brezins-vents-forts-et-solidarite-au-village-pour-le-jour-de-l-an",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.188,
+      "lng": 5.684,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8e5c3e213261",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Pays voironnais. Les sapins naturels collectés jusqu’au 10 janvier dans des zones dédiées",
+      "summary": "La collecte des sapins de Noël des habitants du territoire se poursuit jusqu’au 10 janvier 2027. Voici les consignes du Pays voironnais.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/les-sapins-naturels-collectes-jusqu-au-10-janvier-dans-des-zones-dediees",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.196,
+      "lng": 5.714,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e1db2c61fdf1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Les Abrets-en-Dauphiné. Trois points de collecte pour les sapins jusqu’au 15 janvier",
+      "summary": "La municipalité propose trois points de collecte pour ne pas que les sapins soient jetés n’importe où.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/trois-points-de-collecte-pour-les-sapins-jusqu-au-15-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.128,
+      "lng": 5.779,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-4bdd548e16a6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Méribel. La vallée sous un manteau neigeux",
+      "summary": "Il y avait bien longtemps qu’on n’avait plus connu de chutes de neige d’une telle intensité sur plusieurs jours consécutifs.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/la-vallee-sous-un-manteau-neigeux",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.204,
+      "lng": 5.669,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0df099bfee53",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Sélestat. Le patrimoine arboré du cimetière renouvelé",
+      "summary": "À partir du 5 janvier 2027, la Ville de Sélestat engagera une opération de renouvellement des arbres de son cimetière.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/02/le-patrimoine-arbore-du-cimetiere-renouvele",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.6686,
+      "lng": 7.566,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-b36dd134ccf5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Stutzheim-Offenheim. Le pont en bois sur la Souffel détruit par la chute d’un arbre",
+      "summary": "Dans la nuit du vendredi 1er au samedi 2 janvier, lors du passage de la tempête Éric , un arbre est tombé sur le petit pont en bois qui enjambe la Souffel, à proximité de l’école, à Stutzheim-Offenheim.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/02/le-pont-en-bois-sur-la-souffel-detruit-par-la-chute-d-un-arbre",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.493,
+      "lng": 7.707,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-0ef4bdeb90ff",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Isère. Une avalanche emporte une voiture, sa conductrice survit miraculeusement",
+      "summary": "Après les fortes chutes de neige, une avalanche a traversé samedi matin la route menant à la station de Vaujany (Isère), rapporte Le Dauphiné Libéré. Une voiture a été emportée sur une cinquantaine de mètres.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/faits-divers-justice/2027/01/02/une-avalanche-emporte-une-voiture-sa-conductrice-survit-miraculeusement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2798,
+      "lng": 5.582,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f14694ac7e40",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Photos. On a fait le tour de Bar-le-Duc au lendemain du passage de la tempête Eric",
+      "summary": "Si le passage de la tempête Eric n'a pas fait, et heureusement, de gros dégâts dans la cité, pendant 24 heures, les agents de la Ville qui sont d'astreinte ont mulitplié les interventions pour tronçonner les arbres tombés à terre sur la chaussée. Avec pour objectif de rétablir la circulation aussi vite que possible mais de façon totalement sécurisée.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2027/01/02/on-a-fait-le-tour-de-bar-le-duc-au-lendemain-du-passage-de-la-tempete-eric",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "lat": 48.9722,
+      "lng": 5.3565,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-ab154e80c6de",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "🎥 En vidéo. $content.TitleNoTags",
+      "summary": "En 2024, William Hyerle lançait sa pépinière arboricole bio à Brianny. Fort déjà d’une centaine d’espèces à son actif, le jeune professionnel espère lancer prochainement une nouvelle variété : les arbres à salade. Une espèce originale qu’il cultive déjà un peu et qu’il aimerait développer au vu des atouts qu’elle affiche.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/videos/engage-pour-l-ecologie-il-cultive-des-arbres-a-salade-3f8z3zk",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.366,
+      "lng": 4.966,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-142213034a6e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Eric : \"Jusqu’à deux mètres d’eau\" : près d'Agen, des bâtiments inondés et des habitants évacués, du jamais-vu dans cette commune du Lot-et-Garonne - ladepeche.fr",
+      "summary": "Tempête Eric : \"Jusqu’à deux mètres d’eau\" : près d'Agen, des bâtiments inondés et des habitants évacués, du jamais-vu dans cette commune du Lot-et-Garonne ladepeche.fr",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOZ3pjc0doS0tQZWhMbTcxZXRMc3ptR05lcEU5YV8xbllUb0JtUHYzRDBvUWxGN21OU1RqMkJFR203dW56NEJGYUJLbGZ2Q2ctT3drUVZpc1VyV0Z2QUlTNE1JeGgxS1R5SHFYd3VZX2pKS1IzSXFGMG5fWV9lWmVMV0E5a2dVX0ZwTjB2WlNlcVp6SlV3SzkwQjItYUpDMXY1OGEtTnZhR3R3ODJjbW1rQ2ZfOU5ZWUNBQVdpcWhxNmtSU0Q3Si1Ec2NxV2ZWWnN1Tk5zdHNJcDlwaERRc0lLNHpXSS0xNWxlcGNIX0FLUkx4TmFhbFZtc3A3SDlLWlhOTmExTU5uOElRTmwyU19EU29RS19ISE4xbFlZMU5nSnFPUzJD?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.844,
+      "lng": -0.5475,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
