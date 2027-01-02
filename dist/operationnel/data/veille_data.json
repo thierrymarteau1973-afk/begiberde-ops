@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:37:42Z",
+  "generated_at": "2027-01-02T09:30:32Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -7,21 +7,21 @@
     {
       "id": "osint-6df8cb3addc8",
       "category": "atteintes",
-      "title": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
-      "title_fr": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "title": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
+      "title_fr": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
       "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "summary_fr": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
-      "lat": 44.8464,
-      "lng": -0.5505,
+      "lat": 44.0264,
+      "lng": 5.2035,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -105,8 +105,8 @@
       "category": "atteintes",
       "title": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
       "title_fr": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
-      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessés depuis vendredi, et 200 ont été évacuées.",
-      "summary_fr": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessés depuis vendredi, et 200 ont été évacuées.",
+      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées.",
+      "summary_fr": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Libération — Environnement",
@@ -741,6 +741,70 @@
       ]
     },
     {
+      "id": "osint-137e1379685a",
+      "category": "atteintes",
+      "title": "Incendie dans un immeuble : une femme enceinte et quatre enfants hospitalisés, 13 résidents évacués par les pompiers",
+      "title_fr": "Incendie dans un immeuble : une femme enceinte et quatre enfants hospitalisés, 13 résidents évacués par les pompiers",
+      "summary": "Un incendie s'est déclaré tôt, ce samedi 2 janvier 2027, dans un immeuble du centre-ville de Béziers dans l'Hérault. Les pompiers ont évacué treize personnes, dont six ont été hospitalisées par mesure de précaution. Parmi elles, une femme enceinte et quatre enfants. Une cinquantaine de pompiers a été mobilisée pour éteindre les flammes.",
+      "summary_fr": "Un incendie s'est déclaré tôt, ce samedi 2 janvier 2027, dans un immeuble du centre-ville de Béziers dans l'Hérault. Les pompiers ont évacué treize personnes, dont six ont été hospitalisées par mesure de précaution. Parmi elles, une femme enceinte et quatre enfants. Une cinquantaine de pompiers a été mobilisée pour éteindre les flammes.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/beziers/incendie-dans-un-immeuble-une-femme-enceinte-et-quatre-enfants-hospitalises-13-residents-evacues-par-les-pompiers-3474317.html",
+      "lat": 43.5848,
+      "lng": 3.391,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Hérault (34)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0b19e0588494",
+      "category": "atteintes",
+      "title": "Jura. Tempête Eric : encore 22 900 foyers privés d’électricité",
+      "title_fr": "Jura. Tempête Eric : encore 22 900 foyers privés d’électricité",
+      "summary": "Avec des rafales dépassant les 100 km/h, la tempête Eric a bel et bien frappé le Jura vendredi 1er janvier. Les pompiers jurassiens ont réalisé plus de 200 interventions. Ce samedi matin, près de 23 000 foyers sont encore privés d’électricité.",
+      "summary_fr": "Avec des rafales dépassant les 100 km/h, la tempête Eric a bel et bien frappé le Jura vendredi 1er janvier. Les pompiers jurassiens ont réalisé plus de 200 interventions. Ce samedi matin, près de 23 000 foyers sont encore privés d’électricité.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-encore-22-900-foyers-prives-d-electricite",
+      "lat": 46.7206,
+      "lng": 5.7085,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e073ffab1923",
       "category": "atteintes",
       "title": "Dole. Cinq points de collecte pour déposer vos sapins de Noël",
@@ -933,10 +997,42 @@
       ]
     },
     {
+      "id": "osint-42aae4d42613",
+      "category": "atteintes",
+      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une femme de 25 ans trouvée vivante à l’intérieur",
+      "title_fr": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une femme de 25 ans trouvée vivante à l’intérieur",
+      "summary": "10:14Une trentaine de sapeurs-pompiers mobilisés, l'opération de désincarcération en coursCe sont les chiens de l’équipe cynotechnique du Sdis de l’Isère qui ont détecté la voiture ensevelie et son occupante, une cinquantaine de mètres sous la route du col du Sabot, après un appel au numéro d'urgence 18/112 à 6 h 33.",
+      "summary_fr": "10:14Une trentaine de sapeurs-pompiers mobilisés, l'opération de désincarcération en coursCe sont les chiens de l’équipe cynotechnique du Sdis de l’Isère qui ont détecté la voiture ensevelie et son occupante, une cinquantaine de mètres sous la route du col du Sabot, après un appel au numéro d'urgence 18/112 à 6 h 33.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
+      "lat": 45.239,
+      "lng": 5.546,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-92702731798f",
       "category": "atteintes",
-      "title": "Météo. Tempête Eric en Pays de Savoie : de nombreuses interventions, plusieurs routes fermées... Suivez l'évolution de la situation",
-      "title_fr": "Météo. Tempête Eric en Pays de Savoie : de nombreuses interventions, plusieurs routes fermées... Suivez l'évolution de la situation",
+      "title": "Météo. Tempête Eric en Pays de Savoie : 16 900 foyers toujours privés d’électricité et plusieurs routes fermées",
+      "title_fr": "Météo. Tempête Eric en Pays de Savoie : 16 900 foyers toujours privés d’électricité et plusieurs routes fermées",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "summary_fr": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "lang": "fr",
@@ -965,23 +1061,23 @@
       ]
     },
     {
-      "id": "osint-42aae4d42613",
+      "id": "osint-a0f9a6b98c1c",
       "category": "atteintes",
-      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
-      "title_fr": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
-      "summary": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
-      "summary_fr": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
+      "title": "Météo. Tempête Éric dans les Alpes du Sud : la descente des stations s'annonce chaotique en raison d'un cumul de neige important, le risque avalanche est élevé",
+      "title_fr": "Météo. Tempête Éric dans les Alpes du Sud : la descente des stations s'annonce chaotique en raison d'un cumul de neige important, le risque avalanche est élevé",
+      "summary": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 4/5, le col du Lautaret a été fermé. Suivez la situation en direct.",
+      "summary_fr": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 4/5, le col du Lautaret a été fermé. Suivez la situation en direct.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
-      "lat": 45.239,
-      "lng": 5.546,
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-la-descente-des-stations-s-annonce-chaotique-en-raison-d-un-cumul-de-neige-important-le-risque-avalanche-est-eleve",
+      "lat": 44.6796,
+      "lng": 6.248,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1142,6 +1238,38 @@
         "pays": "France",
         "region": "Pays de la Loire",
         "departement": "Loire-Atlantique (44)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9dcb8bcf72f6",
+      "category": "atteintes",
+      "title": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? - Le Mag du Chat",
+      "title_fr": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? - Le Mag du Chat",
+      "summary": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? Le Mag du Chat",
+      "summary_fr": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? Le Mag du Chat",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Mag du Chat (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaTEtdTJIQ3lRZ1NUOG5QWnhjM3JHNVVpUTZWWHROVnVSMmtjOUNLWFpDbmNrcElpTUFVWTN0cUNZR2RFMHg2OFppNWlnQU9NaGxhcFgxVlhpTVRKSk9zTkh3TjNnakFFZ3ZzNktDbjdrR0VMd1RRWF9WeE9QWUhIZmdGb2p1MlpURGx1bUhwbS00RjZrTHhpMlRpZzl0QVFCeEg1UzVNMTFKOWhRbmVCTUNXZmtmaTg2T1JxMU15UUxCUUpBeDBLRUtR?oc=5",
+      "lat": 46.615,
+      "lng": 1.803,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1447,8 +1575,8 @@
     {
       "id": "osint-357040177009",
       "category": "atteintes",
-      "title": "« Je n'ai pas osé lui dire au revoir » : Nelly et Fanny, l'amitié contre la fabrique des cancers",
-      "title_fr": "« Je n'ai pas osé lui dire au revoir » : Nelly et Fanny, l'amitié contre la fabrique des cancers",
+      "title": "« Je n'ai pas osé lui dire au revoir » : l'amitié contre la fabrique des cancers",
+      "title_fr": "« Je n'ai pas osé lui dire au revoir » : l'amitié contre la fabrique des cancers",
       "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
       "summary_fr": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
       "lang": "fr",
@@ -2245,38 +2373,6 @@
       ]
     },
     {
-      "id": "osint-805416c7c647",
-      "category": "atteintes",
-      "title": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde - Bourse Direct",
-      "title_fr": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde - Bourse Direct",
-      "summary": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde Bourse Direct",
-      "summary_fr": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde Bourse Direct",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Bourse Direct (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRnpydE82RUllaDNjYXlLNzZaNmhKWnNkdUxXdTBTYjVwOVRBUjVacWt4VDBBdWhzTjdqWjV0bkk3NjlrMUR1NlZ1RVFkTEZ3YTVuZm8zT0IzZXQyMm14czhwRWF0cXpkdHdHSkIxNUszYnBUa0xLd09yeDAtczAtSUR3ZzBqa0c1eXBMUkhyS2t4Y3hUQlN3bF9kbTdtS2tFSkVNY1cwdDA3dWJabWxYSXQtcktmU1BQTEZvTzAzUFprRG5rNmRrVGYybGxMZGZYSFByR2JKa2lNR0c2eVh3V2ktcngxU0k?oc=5",
-      "lat": 44.8056,
-      "lng": -0.5745,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-647ffc5615b9",
       "category": "atteintes",
       "title": "Pluie-inondation : voici les 2 départements placés en vigilance rouge et les 5 en alerte orange ce samedi - CNews",
@@ -2311,13 +2407,13 @@
     {
       "id": "osint-d64aa8a5ea1c",
       "category": "atteintes",
-      "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - Franceinfo",
-      "title_fr": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - Franceinfo",
-      "summary": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret Franceinfo",
-      "summary_fr": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret Franceinfo",
+      "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - franceinfo",
+      "title_fr": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - franceinfo",
+      "summary": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret franceinfo",
+      "summary_fr": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret franceinfo",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "Franceinfo (OSINT)",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdjV1ZGJSLWR1N2U1eERHWHlFVDJzTkFwTnE3RjdVWHJZRExmNEJRWEZjVnczTGV4TUxfZS1pbG1nNmVYQnJQQVNnSXNDdmZaVkxINi14ZHlSc09UclFxN1lDakZJNnJ6dURjU0hETEJ1WkI5ckJ4aUNvQm0xM3dTQVFUUXhSQ2Y4RDYyYTMzZ1dyakZyeDh1V3JBTWMzRmZ6TEpSRmRZVEdURGFGQVUxZEs2Y3RKenZ1NkRCbERTbldycERSUy1CWDI4YjU3YkVtZkpnS3NGWkZMemxpUVJhd1BTLTdXMGRZRVpyZFMwb3dBakhnbmJ0bDZMMFZuaUdwQ1VJQkt2M3BEZU45cVF1WHBGQVByMmtqQWFuU25iaWRadW05dzFMR2hrdVRQTVplWTRJOUhKMUxLdHdjMGdLY2J2QzBfdHZEcXlzcVlUZklnODdU?oc=5",
       "lat": 46.623,
       "lng": 1.898,
@@ -2917,38 +3013,6 @@
       ]
     },
     {
-      "id": "osint-71d2ce235385",
-      "category": "atteintes",
-      "title": "Yssingeaux. Une seconde vie pour les sapins, transformés en compost ou en paillage",
-      "title_fr": "Yssingeaux. Une seconde vie pour les sapins, transformés en compost ou en paillage",
-      "summary": "Les décorations retrouvent leurs cartons et les sapins quittent les salons. À Yssingeaux, une benne de collecte de sapin est mise à disposition place de la Victoire jusqu’au 5 janvier pour valoriser les arbres naturels.",
-      "summary_fr": "Les décorations retrouvent leurs cartons et les sapins quittent les salons. À Yssingeaux, une benne de collecte de sapin est mise à disposition place de la Victoire jusqu’au 5 janvier pour valoriser les arbres naturels.",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
-      "url": "https://www.leprogres.fr/environnement/2027/01/01/une-seconde-vie-pour-les-sapins-transformes-en-compost-ou-en-paillage",
-      "lat": 45.752,
-      "lng": 4.84,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Rhône (69)"
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "leprogres-env",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-c25726553489",
       "category": "atteintes",
       "title": "Isère. Après la tempête Éric : vers un samedi noir sur les routes et en montagne ?",
@@ -3141,7 +3205,7 @@
       ]
     },
     {
-      "id": "osint-5287f2c4bff1",
+      "id": "osint-e08ece470238",
       "category": "atteintes",
       "title": "Transports. Tempête Éric : le trafic ferroviaire fortement perturbé (et ce n'est pas fini), l'aérien et la route touchés aussi",
       "title_fr": "Transports. Tempête Éric : le trafic ferroviaire fortement perturbé (et ce n'est pas fini), l'aérien et la route touchés aussi",
@@ -3149,15 +3213,15 @@
       "summary_fr": "C'était attendu : avec des vents dépassant 100 km/h sur une large partie du pays, le trafic ferroviaire a été très perturbé ce premier jour de l'année. Tout ne sera pas revenu à la normale ce week-end, pour les retours de vacances.",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/transport/2027/01/01/tempete-eric-le-trafic-ferroviaire-fortement-perturbe-(et-ce-n-est-pas-fini)-l-aerien-et-la-route-touches-aussi",
-      "lat": 45.14,
-      "lng": 5.749,
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/transport/2027/01/01/tempete-eric-le-trafic-ferroviaire-fortement-perturbe-(et-ce-n-est-pas-fini)-l-aerien-et-la-route-touches-aussi",
+      "lat": 48.593,
+      "lng": 7.742,
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -3167,7 +3231,7 @@
         "label": "Presse / OSINT recoupé"
       },
       "tags": [
-        "ledauphine-env",
+        "dna-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -4581,38 +4645,6 @@
       ]
     },
     {
-      "id": "osint-ddc4a7a8066b",
-      "category": "atteintes",
-      "title": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne - MCE TV",
-      "title_fr": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne - MCE TV",
-      "summary": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne MCE TV",
-      "summary_fr": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne MCE TV",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "MCE TV (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjJWS1hMYTJlUGtCWW0yYXZSdVdYSWhrUXhBc280eFJxTmk2NzlzLUw3R3RTamZSNEFOQnROWmtsdEdpZTFJY2hhbGZUUm9aZ3R4blNxU3ZKdHhobkFLV0hQR090WnlEcEZvcmZOVUhIYmhQUk1Cb3RfZ1BxRllzZE1nTEVoSHV6?oc=5",
-      "lat": 44.0084,
-      "lng": 5.151,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigicrues-fr",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-1702fca90166",
       "category": "atteintes",
       "title": "Feux de forêt 2026 : le bilan record de l'ONF en France - Presse Agence",
@@ -4741,6 +4773,38 @@
       ]
     },
     {
+      "id": "osint-bb9bb22727f8",
+      "category": "initiatives",
+      "title": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
+      "title_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
+      "summary": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
+      "summary_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "LPO Normandie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vakh0U3VRS2RiT19tTGVRSVVLSjIyRjFZQnpZX1pSbFpTelFLVXRZOW5kdU1EQkFSS1o1LThlWTBqU0V2d2dXN0p4cXQtY1pLSG1tSXFFSTV1RVB6ZlE?oc=5",
+      "lat": 45.894,
+      "lng": -1.055,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente-Maritime (17)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lpo-fne-aspas",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-1e9958ba5f72",
       "category": "initiatives",
       "title": "Untitled - LPO Champagne-Ardenne",
@@ -4770,6 +4834,134 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-d16378af9096",
+      "category": "initiatives",
+      "title": "Forêt domaniale du Val Daluis - Office national des forêts",
+      "title_fr": "Forêt domaniale du Val Daluis - Office national des forêts",
+      "summary": "Forêt domaniale du Val Daluis Office national des forêts",
+      "summary_fr": "Forêt domaniale du Val Daluis Office national des forêts",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUhGUWstUGhiUFZ2cDBOdGVCN1BHRlVPV1oxeVB4V0sycGpPc0o4WTVoOFRrZS11enkzcVgxN1VJQkUwTU9zdzBzNjJXcWw5d0o0NFVUcllrWHJZUnlwNXJNWnFtMDlmbkdBUlBxSlJNNUtTbVdkemM1T0hnWXU5aW5xVEp5V0VGZ2syd0JMT1FFTGxXbEJVUzJHOGoyckI0WUg5MU9vSEg3WXFEYlphU2p1UXBQWFJGZVdsSnRBY0R6b1U?oc=5",
+      "lat": 48.84,
+      "lng": 2.472,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "domain": "flore",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-805416c7c647",
+      "category": "atteintes",
+      "title": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde - Bourse Direct",
+      "title_fr": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde - Bourse Direct",
+      "summary": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde Bourse Direct",
+      "summary_fr": "La tempête Éric balaie la France, vigilance rouge pluie-inondation pour Landes et Gironde Bourse Direct",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Bourse Direct (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRnpydE82RUllaDNjYXlLNzZaNmhKWnNkdUxXdTBTYjVwOVRBUjVacWt4VDBBdWhzTjdqWjV0bkk3NjlrMUR1NlZ1RVFkTEZ3YTVuZm8zT0IzZXQyMm14czhwRWF0cXpkdHdHSkIxNUszYnBUa0xLd09yeDAtczAtSUR3ZzBqa0c1eXBMUkhyS2t4Y3hUQlN3bF9kbTdtS2tFSkVNY1cwdDA3dWJabWxYSXQtcktmU1BQTEZvTzAzUFprRG5rNmRrVGYybGxMZGZYSFByR2JKa2lNR0c2eVh3V2ktcngxU0k?oc=5",
+      "lat": 44.8056,
+      "lng": -0.5745,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-71d2ce235385",
+      "category": "atteintes",
+      "title": "Yssingeaux. Une seconde vie pour les sapins, transformés en compost ou en paillage",
+      "title_fr": "Yssingeaux. Une seconde vie pour les sapins, transformés en compost ou en paillage",
+      "summary": "Les décorations retrouvent leurs cartons et les sapins quittent les salons. À Yssingeaux, une benne de collecte de sapin est mise à disposition place de la Victoire jusqu’au 5 janvier pour valoriser les arbres naturels.",
+      "summary_fr": "Les décorations retrouvent leurs cartons et les sapins quittent les salons. À Yssingeaux, une benne de collecte de sapin est mise à disposition place de la Victoire jusqu’au 5 janvier pour valoriser les arbres naturels.",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/01/une-seconde-vie-pour-les-sapins-transformes-en-compost-ou-en-paillage",
+      "lat": 45.752,
+      "lng": 4.84,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-ddc4a7a8066b",
+      "category": "atteintes",
+      "title": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne - MCE TV",
+      "title_fr": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne - MCE TV",
+      "summary": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne MCE TV",
+      "summary_fr": "Tempête Éric : 68 départements en vigilance orange, des rafales à 134 km/h relevées en Bretagne MCE TV",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "MCE TV (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjJWS1hMYTJlUGtCWW0yYXZSdVdYSWhrUXhBc280eFJxTmk2NzlzLUw3R3RTamZSNEFOQnROWmtsdEdpZTFJY2hhbGZUUm9aZ3R4blNxU3ZKdHhobkFLV0hQR090WnlEcEZvcmZOVUhIYmhQUk1Cb3RfZ1BxRllzZE1nTEVoSHV6?oc=5",
+      "lat": 44.0084,
+      "lng": 5.151,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -4834,38 +5026,6 @@
         "guardian-env",
         "atteintes",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bb9bb22727f8",
-      "category": "initiatives",
-      "title": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
-      "title_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
-      "summary": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
-      "summary_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "LPO Normandie (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vakh0U3VRS2RiT19tTGVRSVVLSjIyRjFZQnpZX1pSbFpTelFLVXRZOW5kdU1EQkFSS1o1LThlWTBqU0V2d2dXN0p4cXQtY1pLSG1tSXFFSTV1RVB6ZlE?oc=5",
-      "lat": 45.894,
-      "lng": -1.055,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Charente-Maritime (17)"
-      },
-      "domain": "faune",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lpo-fne-aspas",
-        "initiatives",
-        "faune"
       ]
     },
     {
@@ -8933,38 +9093,6 @@
       ]
     },
     {
-      "id": "osint-ea856adad4f7",
-      "category": "atteintes",
-      "title": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
-      "title_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
-      "summary": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
-      "summary_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1NEdmlHdUlpSUdPaTJlbFF3SXg5OWlySk9FcnV2VEtGRWxkLVpIYmxHdmQ1Njc4d1dKVGhhR3ZuV1NyeTVOOUx4YlUwcWV3akJLRkk0Q05HMmVfVzhCVEUwRGh1QjRKZ1VlR1J1NWFMSHllUnRVa1RsZXBEdDhudWQ3TFRqYVBzQlA2dlpTTHpndHktQTNUMGpoX0pTYURmdTQzQQ?oc=5",
-      "lat": 46.607,
-      "lng": 1.953,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-99a99f6b9f6a",
       "category": "atteintes",
       "title": "Risque bactériologique : jusqu’au 31 décembre 2027, ni baignade, ni animaux sur l’unique plage de Saint-Brieuc - Ouest-France",
@@ -9637,6 +9765,38 @@
       ]
     },
     {
+      "id": "osint-8837e378474e",
+      "category": "atteintes",
+      "title": "L’Helpe mineure placée en vigilance jaune « crues » - CANAL FM",
+      "title_fr": "L’Helpe mineure placée en vigilance jaune « crues » - CANAL FM",
+      "summary": "L’Helpe mineure placée en vigilance jaune « crues » CANAL FM",
+      "summary_fr": "L’Helpe mineure placée en vigilance jaune « crues » CANAL FM",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "CANAL FM (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9maUxuV1YyaENkTXJTVnVIZVdqRVoybFJZdkcwRF8zblNWWmxpdXN2SU1URVIyZXdLdUttNDl0WWJjdU9kaF9rVmJNeW9PWUc5WHhfcmRURzhSbEtnYnBfc1dyQ1FudkFoYktVd0lIY2JySFZQem1QMF9B?oc=5",
+      "lat": 46.547,
+      "lng": 1.838,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-9daa065c5fef",
       "category": "atteintes",
       "title": "Diaporama. Canicule, vigilance contre les feux de forêt et chantiers : retour sur l’actualité de juillet, août et septembre 2026 dans le secteur de Haguenau - Les Dernières Nouvelles d'Alsace",
@@ -10178,6 +10338,38 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-ea856adad4f7",
+      "category": "atteintes",
+      "title": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
+      "title_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus - ladepeche.fr",
+      "summary": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
+      "summary_fr": "Lorp-Sentaraille. Anaïs Dupuy décorée de la médaille du travail Or plus ladepeche.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNS1NEdmlHdUlpSUdPaTJlbFF3SXg5OWlySk9FcnV2VEtGRWxkLVpIYmxHdmQ1Njc4d1dKVGhhR3ZuV1NyeTVOOUx4YlUwcWV3akJLRkk0Q05HMmVfVzhCVEUwRGh1QjRKZ1VlR1J1NWFMSHllUnRVa1RsZXBEdDhudWQ3TFRqYVBzQlA2dlpTTHpndHktQTNUMGpoX0pTYURmdTQzQQ?oc=5",
+      "lat": 46.607,
+      "lng": 1.953,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -14629,38 +14821,6 @@
       ]
     },
     {
-      "id": "osint-55f80eec2b12",
-      "category": "atteintes",
-      "title": "Migrants : une unité de police anti-taxi-boat déployée en Normandie pour lutter contre les traversée illégales",
-      "title_fr": "Migrants : une unité de police anti-taxi-boat déployée en Normandie pour lutter contre les traversée illégales",
-      "summary": "La France va créer une unité de police, basée en Normandie, pour intercepter en mer les « taxi-boats ». Objectif : empêcher les passeurs de déplacer les traversées de migrants vers l’ouest. L'officialisation a été faite par le ministère de l'Intérieur britannique depuis Londres, ce mercredi 30 décembre 2026.",
-      "summary_fr": "La France va créer une unité de police, basée en Normandie, pour intercepter en mer les « taxi-boats ». Objectif : empêcher les passeurs de déplacer les traversées de migrants vers l’ouest. L'officialisation a été faite par le ministère de l'Intérieur britannique depuis Londres, ce mercredi 30 décembre 2026.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "France 3 — Normandie & Hauts-de-France",
-      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/migrants-une-unite-de-police-anti-taxi-boat-deployee-en-normandie-pour-lutter-contre-les-traversee-illegales-3473327.html",
-      "lat": 53.53,
-      "lng": -2.644,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-normandie-hdf",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-b1f82878e103",
       "category": "atteintes",
       "title": "« On a de quoi être fiers » : la loi anti-déforestation de l’Union européenne entre partiellement en vigueur ce mercredi - Ouest-France",
@@ -14833,6 +14993,38 @@
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPNUxFazZFQnhiejBWREVnRnU5TF9mUzUwMlVjU3lPMFlCdy0tRDVMV21LWXR0bVlZaWZKX0I0T1BNbG1VOHRiT0ZvWU1IeTY5OFd0ZTBmQ01uanJkeGZFMjM3aTdtRGVIcEhlWjVhY09uR1NEQ0JkMFVtOVE3WVZwM1ZzNU91dzRxVU41a1paNFpKNGl3dUVyaW9DUjlCcDdjNVA1OHFsN0N3SzEwbUVOQ3c2NFRFM0NMYkpPZjMwa0tueGQ0LTlLemtWaGdZVFRPZHFFeWQydTViWlJVM3ROb1diUjJaZUd2MmMyRTJ3?oc=5",
       "lat": -12.8054,
       "lng": 45.175,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-abc74c6df17f",
+      "category": "atteintes",
+      "title": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées - Outremers360",
+      "title_fr": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées - Outremers360",
+      "summary": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées Outremers360",
+      "summary_fr": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées Outremers360",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Outremers360 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNN3k0N2NZQVYtUG1mUnZPTDJWcmkzWHNYeDhiQU1rQU9lQ19zemVndVJjVmpiZkRxT3E5V0hQM2R6SU5LTm1NZVRQTGpJVWtnUVBrSU5oX3JuM2xyeWptRi00MlRyb3lXZmpFS1BoOG5Vb2tNR0VrOThKM0wxTHBlM3NleHRQbm80QnlzdkU0cnJTMW92am5Ia3FzU0pMWW5NSTdIZU1FWTdtM0dEVVVqRFNDZDBhZlhsVTdyNDhYaWRfbDlhOWxoa0NYU3pZcFBHSXZSdjVTajlNN3M0TVA5a1I4anhzYzhyTm1mTGJZWkx1a2s1cndoNnlzNFBkdUdBQW96YUpuYw?oc=5",
+      "lat": -12.8498,
+      "lng": 45.1705,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15429,6 +15621,38 @@
       ]
     },
     {
+      "id": "osint-55f80eec2b12",
+      "category": "atteintes",
+      "title": "Migrants : une unité de police anti-taxi-boat déployée en Normandie pour lutter contre les traversée illégales",
+      "title_fr": "Migrants : une unité de police anti-taxi-boat déployée en Normandie pour lutter contre les traversée illégales",
+      "summary": "La France va créer une unité de police, basée en Normandie, pour intercepter en mer les « taxi-boats ». Objectif : empêcher les passeurs de déplacer les traversées de migrants vers l’ouest. L'officialisation a été faite par le ministère de l'Intérieur britannique depuis Londres, ce mercredi 30 décembre 2026.",
+      "summary_fr": "La France va créer une unité de police, basée en Normandie, pour intercepter en mer les « taxi-boats ». Objectif : empêcher les passeurs de déplacer les traversées de migrants vers l’ouest. L'officialisation a été faite par le ministère de l'Intérieur britannique depuis Londres, ce mercredi 30 décembre 2026.",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/migrants-une-unite-de-police-anti-taxi-boat-deployee-en-normandie-pour-lutter-contre-les-traversee-illegales-3473327.html",
+      "lat": 53.53,
+      "lng": -2.644,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-83298c505850",
       "category": "fakenews",
       "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
@@ -15778,230 +16002,6 @@
         "gnews-biodiversite-fr",
         "atteintes",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-a1f32cd52426",
-      "category": "atteintes",
-      "title": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "title_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube - France 3 Régions",
-      "summary": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "summary_fr": "Sécheresse : l'état de catastrophe naturelle reconnu pour 28 communes des Ardennes et de l'Aube France 3 Régions",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "France 3 Régions (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQd2R2Q0hrNkc5NzJMRU1iandHcGYtUEhCSFBDa2dNWE5JQlVVQWZBTm5MY3oxb2R0REVkLWRIZ0hFQ050Q19QcVp3T1F1aHdpQXR2REQwUkdLUDJjMkNSNEFsY2FydGZpWmxfZmszN3BVVjh3S05xXzAtVTRZOTI2QmFKRW1xcE4yT3lYQmRHaHY1N05QWnpmcENLSHd0d1B0YkdhVkhibjlULVdFNklCb2N4VU14VlBvSDZhS2gySUxFaEdYOXZZdFFHS3NMR29HWVZ4OHg3RTdkcW5aWkR3YUNTaXhDSF9ibUFzOTRsT3RCNm9KU2c?oc=5",
-      "lat": 49.6006,
-      "lng": 4.6605,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Ardennes (08)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-0da2cc8cfc65",
-      "category": "atteintes",
-      "title": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
-      "title_fr": "Après des années de labeur, le règlement européen anti-déforestation entre en vigueur : «Une formidable avancée pour les forêts et les populations autochtones»",
-      "summary": "Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés.",
-      "summary_fr": "Ce texte pionnier, qui interdit l’importation de cacao, de café ou d’huile de palme issus de terres déforestées, pourrait permettre de protéger chaque année plus de 200 000 hectares boisés.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Libération — Environnement",
-      "url": "https://www.liberation.fr/environnement/biodiversite/apres-des-annees-de-labeur-le-reglement-europeen-anti-deforestation-entre-en-vigueur-une-formidable-avancee-pour-les-forets-et-les-populations-autochtones-20261230_XVMVBJLS5FB5LOAHWVYRKCFTZM/",
-      "lat": 48.834,
-      "lng": 2.36,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "liberation-env",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
-      "id": "osint-e509e2afa5d8",
-      "category": "atteintes",
-      "title": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
-      "title_fr": "\"Au lieu d'expulser des gens, expulsons un peu de pins\" : la colère des sinistrés des incendies, interdits de reconstruire leur maison sur leur terrain",
-      "summary": "Cinq mois après l’incendie dévastateur de Saumos en Gironde, dix habitants de Lanton ont reçu une mauvaise nouvelle : leur maison, désormais située en zone rouge, ne pourra pas être reconstruite sur place. Réunis en collectif, ces sinistrés expriment leur incompréhension, alors que la mairie a peut-être la solution.",
-      "summary_fr": "Cinq mois après l’incendie dévastateur de Saumos en Gironde, dix habitants de Lanton ont reçu une mauvaise nouvelle : leur maison, désormais située en zone rouge, ne pourra pas être reconstruite sur place. Réunis en collectif, ces sinistrés expriment leur incompréhension, alors que la mairie a peut-être la solution.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "France 3 — Nouvelle-Aquitaine",
-      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/au-lieu-d-expulser-des-gens-expulsons-un-peu-de-pins-la-colere-des-sinistres-des-incendies-interdits-de-reconstruire-leur-maison-sur-leur-terrain-3473342.html",
-      "lat": 44.82,
-      "lng": -0.5625,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "fr3-nouvelle-aquitaine",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-79d4b3df6d5f",
-      "category": "atteintes",
-      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "title_fr": "Powerful storm pummels California, flooding streets and submerging vehicles",
-      "summary": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-      "summary_fr": "Forecasters warn that heavy rain, strong winds and mountain snow could continue into the new year, disrupting travel and celebrations.",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
-      "lat": 51.526,
-      "lng": -0.173,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-b07d769724ad",
-      "category": "atteintes",
-      "title": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise - ladepeche.fr",
-      "title_fr": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise - ladepeche.fr",
-      "summary": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise ladepeche.fr",
-      "summary_fr": "\"Ça a monté un peu, mais sans plus\" : les restrictions à la consommation d'eau potable sont levées dans ce village ariégeois, mais la situation reste contrastée et la vigilance reste de mise ladepeche.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "ladepeche.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxONVdRR2FwV2huM2w1REN3SHFwSWRXekVfQTN5eUV5OXRlUTdLcFhIMzBZOGRrd1BmWmpSay1tVkhVZ0NZa2VaUUx5TEEtdlg0Z3ltQ3NhcnoyUXBHVHFRd3VvRHE5azkzd2Z3TGtob1BhYnFJejlhUVYyb3RYWmYzRTRWNm1ZWkVzUWl2Y3NkVWVyakVpU2wxQW5xQ0RzM25fRkNoNXNEVXgxWUhfUG9WRXQ3TE9FZXdFaXlrSmtrWnB2djU0VGZ2dXFfZnJkbFZGVGlaeHJjTUZVQmNVWndadjRuZGFDMEJjUVQzbEIwNnRIVl8wT1YzcVYtaU1odFo1dHo0Ry1WMTlnZDgyY1lBNGhSQ1VjRHZqMnBz?oc=5",
-      "lat": 46.663,
-      "lng": 1.798,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-e812dd7e115d",
-      "category": "atteintes",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "title_fr": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "summary_fr": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "lang": "en",
-      "date": "2026-12-30",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "lat": 51.53,
-      "lng": -0.063,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "bbc-sci-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5d8e7e117f36",
-      "category": "atteintes",
-      "title": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? - Ouest-France",
-      "title_fr": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? - Ouest-France",
-      "summary": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? Ouest-France",
-      "summary_fr": "QUIZ. Pollution, municipales, mobilisation lycéenne… Avez-vous bien suivi l’actualité de l’année 2026 de La Roche-sur-Yon ? Ouest-France",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Ouest-France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNTk5nSGxreHRyUnRIbmo5YVJTMHpSSnVxRHFmRUhibGJFRV80RHVGUVZGSVNrQ0FWNjNhVEtORmlmc2wzcEtXVFFhX3JPUUdOTUxHOG5TaEg0ZU9wajk1dnFfNGpVT3NwdEdMZ2Z3aWFPTGw2aGNtenNoWDlmZVdYSlN5SkNoOVM2dHBFd0NjSlM0RkdUZW02LU80ZDk0LVduX0hTb3ppdGtlMURvQk83SEZsTHVlVlNoY1hkaUZlT0Ywd3ptbHlteXpLWm1CZ050eTgzVHdLNG5uNnJDMm4zS2NjX3k3dU9GLVE0VWkxR29LMFpFMENfZWpSVjcxeGd6cXp1SWU4RWducG1sWGctb0d5bFhrWTBNU0o5OTc2NTluZ28xR3pLTE1ELUR4NFhOaVNYUG5YR1BnY0F1Wm92aVV3?oc=5",
-      "lat": 46.675,
-      "lng": -1.298,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Pays de la Loire",
-        "departement": "Vendée (85)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
       ]
     }
   ]

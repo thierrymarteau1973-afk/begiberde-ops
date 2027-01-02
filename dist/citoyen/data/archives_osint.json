@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:37:42Z",
+  "generated_at": "2027-01-02T09:30:32Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -848,7 +848,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "« Je n'ai pas osé lui dire au revoir » : Nelly et Fanny, l'amitié contre la fabrique des cancers",
+      "title": "« Je n'ai pas osé lui dire au revoir » : l'amitié contre la fabrique des cancers",
       "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
       "source": "Reporterre — Le média de l'écologie",
       "url": "https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers",
@@ -872,18 +872,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "title": "EN DIRECT, tempête Eric : 13 départements restent en vigilance orange ; 350 000 foyers encore privés d’électricité",
       "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
       },
-      "lat": 44.8464,
-      "lng": -0.5505,
+      "lat": 44.0264,
+      "lng": 5.2035,
       "tags": [
         "lemonde-planete",
         "atteintes",
@@ -897,7 +897,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-02",
       "title": "Tempête Eric : 13 départements toujours en vigilance orange ce samedi, des routes coupées et des évacués en Gironde",
-      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessés depuis vendredi, et 200 ont été évacuées.",
+      "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins cinq personnes ont été blessées depuis vendredi, et 200 ont été évacuées.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-13-departements-toujours-en-vigilance-orange-ce-samedi-des-routes-coupees-et-des-evacues-en-gironde-20270102_X5ERW2OODZAZ3PNLLCYYQQQVFQ/",
       "geo": {
@@ -944,8 +944,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
-      "summary": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
+      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une femme de 25 ans trouvée vivante à l’intérieur",
+      "summary": "10:14Une trentaine de sapeurs-pompiers mobilisés, l'opération de désincarcération en coursCe sont les chiens de l’équipe cynotechnique du Sdis de l’Isère qui ont détecté la voiture ensevelie et son occupante, une cinquantaine de mètres sous la route du col du Sabot, après un appel au numéro d'urgence 18/112 à 6 h 33.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
       "geo": {
@@ -968,7 +968,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric en Pays de Savoie : de nombreuses interventions, plusieurs routes fermées... Suivez l'évolution de la situation",
+      "title": "Météo. Tempête Eric en Pays de Savoie : 16 900 foyers toujours privés d’électricité et plusieurs routes fermées",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-en-pays-de-savoie-de-nombreuses-interventions-plusieurs-routes-fermees-suivez-l-evolution-de-la-situation",
@@ -1102,6 +1102,102 @@
       "lng": -0.57,
       "tags": [
         "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-137e1379685a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Incendie dans un immeuble : une femme enceinte et quatre enfants hospitalisés, 13 résidents évacués par les pompiers",
+      "summary": "Un incendie s'est déclaré tôt, ce samedi 2 janvier 2027, dans un immeuble du centre-ville de Béziers dans l'Hérault. Les pompiers ont évacué treize personnes, dont six ont été hospitalisées par mesure de précaution. Parmi elles, une femme enceinte et quatre enfants. Une cinquantaine de pompiers a été mobilisée pour éteindre les flammes.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/beziers/incendie-dans-un-immeuble-une-femme-enceinte-et-quatre-enfants-hospitalises-13-residents-evacues-par-les-pompiers-3474317.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Hérault (34)"
+      },
+      "lat": 43.5848,
+      "lng": 3.391,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0b19e0588494",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Jura. Tempête Eric : encore 22 900 foyers privés d’électricité",
+      "summary": "Avec des rafales dépassant les 100 km/h, la tempête Eric a bel et bien frappé le Jura vendredi 1er janvier. Les pompiers jurassiens ont réalisé plus de 200 interventions. Ce samedi matin, près de 23 000 foyers sont encore privés d’électricité.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-encore-22-900-foyers-prives-d-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7206,
+      "lng": 5.7085,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a0f9a6b98c1c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Météo. Tempête Éric dans les Alpes du Sud : la descente des stations s'annonce chaotique en raison d'un cumul de neige important, le risque avalanche est élevé",
+      "summary": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 4/5, le col du Lautaret a été fermé. Suivez la situation en direct.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-la-descente-des-stations-s-annonce-chaotique-en-raison-d-un-cumul-de-neige-important-le-risque-avalanche-est-eleve",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6796,
+      "lng": 6.248,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9dcb8bcf72f6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? - Le Mag du Chat",
+      "summary": "Pourquoi mon chat réclame-t-il davantage à manger lorsque les températures baissent ? Le Mag du Chat",
+      "source": "Le Mag du Chat (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaTEtdTJIQ3lRZ1NUOG5QWnhjM3JHNVVpUTZWWHROVnVSMmtjOUNLWFpDbmNrcElpTUFVWTN0cUNZR2RFMHg2OFppNWlnQU9NaGxhcFgxVlhpTVRKSk9zTkh3TjNnakFFZ3ZzNktDbjdrR0VMd1RRWF9WeE9QWUhIZmdGb2p1MlpURGx1bUhwbS00RjZrTHhpMlRpZzl0QVFCeEg1UzVNMTFKOWhRbmVCTUNXZmtmaTg2T1JxMU15UUxCUUpBeDBLRUtR?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.615,
+      "lng": 1.803,
+      "tags": [
+        "gnews-pqr-ouest-sud",
         "atteintes",
         "ecosystemes"
       ]
@@ -4304,9 +4400,9 @@
       "visibility": "citoyen",
       "domain": "flore",
       "date": "2027-01-01",
-      "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - Franceinfo",
-      "summary": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret Franceinfo",
-      "source": "Franceinfo (OSINT)",
+      "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - franceinfo",
+      "summary": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret franceinfo",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOdjV1ZGJSLWR1N2U1eERHWHlFVDJzTkFwTnE3RjdVWHJZRExmNEJRWEZjVnczTGV4TUxfZS1pbG1nNmVYQnJQQVNnSXNDdmZaVkxINi14ZHlSc09UclFxN1lDakZJNnJ6dURjU0hETEJ1WkI5ckJ4aUNvQm0xM3dTQVFUUXhSQ2Y4RDYyYTMzZ1dyakZyeDh1V3JBTWMzRmZ6TEpSRmRZVEdURGFGQVUxZEs2Y3RKenZ1NkRCbERTbldycERSUy1CWDI4YjU3YkVtZkpnS3NGWkZMemxpUVJhd1BTLTdXMGRZRVpyZFMwb3dBakhnbmJ0bDZMMFZuaUdwQ1VJQkt2M3BEZU45cVF1WHBGQVByMmtqQWFuU25iaWRadW05dzFMR2hrdVRQTVplWTRJOUhKMUxLdHdjMGdLY2J2QzBfdHZEcXlzcVlUZklnODdU?oc=5",
       "geo": {
         "continent": "Europe",
@@ -5424,6 +5520,54 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-e08ece470238",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Transports. Tempête Éric : le trafic ferroviaire fortement perturbé (et ce n'est pas fini), l'aérien et la route touchés aussi",
+      "summary": "C'était attendu : avec des vents dépassant 100 km/h sur une large partie du pays, le trafic ferroviaire a été très perturbé ce premier jour de l'année. Tout ne sera pas revenu à la normale ce week-end, pour les retours de vacances.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/transport/2027/01/01/tempete-eric-le-trafic-ferroviaire-fortement-perturbe-(et-ce-n-est-pas-fini)-l-aerien-et-la-route-touches-aussi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.593,
+      "lng": 7.742,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d16378af9096",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-01",
+      "title": "Forêt domaniale du Val Daluis - Office national des forêts",
+      "summary": "Forêt domaniale du Val Daluis Office national des forêts",
+      "source": "Office national des forêts (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTUhGUWstUGhiUFZ2cDBOdGVCN1BHRlVPV1oxeVB4V0sycGpPc0o4WTVoOFRrZS11enkzcVgxN1VJQkUwTU9zdzBzNjJXcWw5d0o0NFVUcllrWHJZUnlwNXJNWnFtMDlmbkdBUlBxSlJNNUtTbVdkemM1T0hnWXU5aW5xVEp5V0VGZ2syd0JMT1FFTGxXbEJVUzJHOGoyckI0WUg5MU9vSEg3WXFEYlphU2p1UXBQWFJGZVdsSnRBY0R6b1U?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Val-de-Marne (94)"
+      },
+      "lat": 48.84,
+      "lng": 2.472,
+      "tags": [
+        "onf-forets",
+        "initiatives",
+        "flore"
       ]
     },
     {
@@ -10899,6 +11043,30 @@
       ]
     },
     {
+      "id": "osint-8837e378474e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "L’Helpe mineure placée en vigilance jaune « crues » - CANAL FM",
+      "summary": "L’Helpe mineure placée en vigilance jaune « crues » CANAL FM",
+      "source": "CANAL FM (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9maUxuV1YyaENkTXJTVnVIZVdqRVoybFJZdkcwRF8zblNWWmxpdXN2SU1URVIyZXdLdUttNDl0WWJjdU9kaF9rVmJNeW9PWUc5WHhfcmRURzhSbEtnYnBfc1dyQ1FudkFoYktVd0lIY2JySFZQem1QMF9B?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.547,
+      "lng": 1.838,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-71844db3f827",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -15503,6 +15671,30 @@
       "tags": [
         "gnews-fakenews-climat",
         "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-abc74c6df17f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées - Outremers360",
+      "summary": "Mayotte : Deux ans après Chido, 20 000 noix de cocos polynésiennes réceptionnées à Coconi pour redonner vie aux plantations sinistrées Outremers360",
+      "source": "Outremers360 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNN3k0N2NZQVYtUG1mUnZPTDJWcmkzWHNYeDhiQU1rQU9lQ19zemVndVJjVmpiZkRxT3E5V0hQM2R6SU5LTm1NZVRQTGpJVWtnUVBrSU5oX3JuM2xyeWptRi00MlRyb3lXZmpFS1BoOG5Vb2tNR0VrOThKM0wxTHBlM3NleHRQbm80QnlzdkU0cnJTMW92am5Ia3FzU0pMWW5NSTdIZU1FWTdtM0dEVVVqRFNDZDBhZlhsVTdyNDhYaWRfbDlhOWxoa0NYU3pZcFBHSXZSdjVTajlNN3M0TVA5a1I4anhzYzhyTm1mTGJZWkx1a2s1cndoNnlzNFBkdUdBQW96YUpuYw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "lat": -12.8498,
+      "lng": 45.1705,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
         "ecosystemes"
       ]
     },
