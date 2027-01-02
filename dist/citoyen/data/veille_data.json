@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:52:43Z",
+  "generated_at": "2027-01-02T02:40:51Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -6053,6 +6053,38 @@
       ]
     },
     {
+      "id": "osint-972211e59811",
+      "category": "initiatives",
+      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
+      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Ministère de la Transition écologique (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
+      "lat": 48.936,
+      "lng": 2.437,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-etat-france",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-a70a03335ec8",
       "category": "atteintes",
       "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
@@ -8005,6 +8037,198 @@
       ]
     },
     {
+      "id": "osint-fb05769dc04f",
+      "category": "fakenews",
+      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
+      "title_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
+      "summary": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
+      "summary_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
+      "lat": 48.932,
+      "lng": 2.272,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-93460e085503",
+      "category": "fakenews",
+      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "title_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "summary_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLU5Fc3Q4cXZlN0Jyb1lYdHhXRDR5NnFQV0M2eFZjbldRTktCd2p2aVVxMm9BZlA5a0lGbUVZbWh4enFMZXU5SDdzOE9TMndnSjl0NFlST0E2d0FsQlJFUjZnLVBnY24yRHVRYXVIYTVZcmVMbmJUWi1wcUhKYk0ySHdlRllZWGZQd2NYTXFaYW5MNUdYT2pzc0VSQ1R2bDJfa01lSDg0NEpvbVdhR2ZkTks3bU1iWmxwR29ZUzJOeHQ5c0x4ckRXZlFNdURsMm4tSExRdGtGMk1HYVY1Z0hLVEJvSVd3VzdkVTA1MEx4NDFIVHNKMlRDNFlidw?oc=5",
+      "lat": 44.0048,
+      "lng": 5.1975,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ef1ea04f7cce",
+      "category": "fakenews",
+      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "title_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "summary_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
+      "lat": 43.9964,
+      "lng": 5.1675,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8f766071ed37",
+      "category": "fakenews",
+      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
+      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Reporterre, le média de l'écologie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
+      "lat": 48.936,
+      "lng": 2.417,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a98063e7ad69",
+      "category": "fakenews",
+      "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "title_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
+      "summary": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "summary_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Le HuffPost (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
+      "lat": 39.618,
+      "lng": -98.633,
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-db2cf83301f7",
+      "category": "fakenews",
+      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
+      "title_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
+      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
+      "summary_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "Franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
+      "lat": 48.86,
+      "lng": 2.452,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-8b10112c0a8c",
       "category": "atteintes",
       "title": "Derniers vœux d'Emmanuel Macron : qui aurait pu prédire une telle inaction climatique ?",
@@ -8321,38 +8545,6 @@
       "tags": [
         "reporterre",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-972211e59811",
-      "category": "initiatives",
-      "title": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "title_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 - Ministère de la Transition écologique",
-      "summary": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "summary_fr": "Bison futé - Prévisions nationales de circulation pour la période du jeudi 31 décembre 2026 au dimanche 3 janvier 2027 Ministère de la Transition écologique",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Ministère de la Transition écologique (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMzVqYzNCNzJObGpoUVVNV3NzWjlId2JTU1NLNXNmUUowcnkwSlBvMlZ1Z1pPU0RQS0NiZnBFNXFyQWNlUkhoSERjME03RjQ0ZlNzWFlVN1lYS040dHRucWlfRlVBUklJRnJtUWVZbzdnd0JkajlwR0lpenFMQ3NsUjF2VzJVejlPRE5zNENEeFY5cGd2WjZSSEM2eElaRTJDTDVGdkVrNjhZMm92Q1dUWE1MQjk3UWxtNDBUMjAtQ3haLTQ?oc=5",
-      "lat": 48.936,
-      "lng": 2.437,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "positif",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-etat-france",
-        "initiatives",
         "ecosystemes"
       ]
     },
@@ -8705,198 +8897,6 @@
       "tags": [
         "bbc-sci-env",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-fb05769dc04f",
-      "category": "fakenews",
-      "title": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
-      "title_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » - Le Monde.fr",
-      "summary": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
-      "summary_fr": "Fin du mandat d’Antonio Guterres à l’ONU : « Certains pays ne veulent plus d’un secrétaire général aussi offensif sur la question du climat » Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxOVURqYWNZdTdKUUJvclV1M21jdjM1RDdWR3hyUWppVWZiV0xLX2Q0S3F1eEZMekZmdUVlYXpOcWlrQ0prM2F3SnZhV0lKaUxxSHFMaEZoY2JaQ09IUmd1WmZGeWk4aWpVSWowdG9qOVZ2Ml9TamRCVjZxTERLeHlNSlFkWHQ4cXhGX2V4X1NUVVdzVkFzakE5eE9CcXZZVGRJLW1wV1ZHUUJkODM2N0VobWUwRU85c0phSURKbHpRbnE4aEFzY25PRVZ3UnNhMlZCbjJyZF9NdUZoVGE0aXVkVDN4NVQtTk9lWmp6YTJjMmc5eUVTQThoZHJiblVkRng1RElOY1FucGRxRnlOU3JIU2M2VzRpbENWdkQ3QV9qWURGcTVObTZENWlUcw?oc=5",
-      "lat": 48.932,
-      "lng": 2.272,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-93460e085503",
-      "category": "fakenews",
-      "title": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "title_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "summary": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "summary_fr": "Tempête Eric : six départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOLU5Fc3Q4cXZlN0Jyb1lYdHhXRDR5NnFQV0M2eFZjbldRTktCd2p2aVVxMm9BZlA5a0lGbUVZbWh4enFMZXU5SDdzOE9TMndnSjl0NFlST0E2d0FsQlJFUjZnLVBnY24yRHVRYXVIYTVZcmVMbmJUWi1wcUhKYk0ySHdlRllZWGZQd2NYTXFaYW5MNUdYT2pzc0VSQ1R2bDJfa01lSDg0NEpvbVdhR2ZkTks3bU1iWmxwR29ZUzJOeHQ5c0x4ckRXZlFNdURsMm4tSExRdGtGMk1HYVY1Z0hLVEJvSVd3VzdkVTA1MEx4NDFIVHNKMlRDNFlidw?oc=5",
-      "lat": 44.0048,
-      "lng": 5.1975,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-ef1ea04f7cce",
-      "category": "fakenews",
-      "title": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "title_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
-      "summary": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "summary_fr": "Tempête Eric : 56 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRUNieE1tanpQdEhwQkhYLXg1eW5LTnJTTU5kcDF2akttdThTM2swY2l3SENZM0ZWd3RMbXA1UlRyWnFJRXBOTmFTd05mQUNTZzFfdElkQmtiNkpKWlFiVGl4V2tPYTNLdGNvSDdZNDgwTExyZjh1XzZXdkNLMUJNSmEzcUNWbE1MUlF0R2ZZRmd2Wl80Z2t4ZzBBY3lXSjlxekdEbGNlU0pBcWVjdDRHVFdoTzIwZkVSZEM0RkpDT1kycjQyTW9GUnVzX0hjV2JKZG5hRWJSNmoyS0dRTmFxbVhDUDZ1dWxJX2Q5M0w5aGdfWm5pcHRDcWFxdW0wMUQwcS0w?oc=5",
-      "lat": 43.9964,
-      "lng": 5.1675,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-8f766071ed37",
-      "category": "fakenews",
-      "title": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "title_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister - Reporterre, le média de l'écologie",
-      "summary": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "summary_fr": "Christophe Cassou, climatologue : « Nous sommes attaqués parce que notre message dérange, mais il faut résister Reporterre, le média de l'écologie",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Reporterre, le média de l'écologie (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV196WFJvVEtXeFBDLXliUmZQZ3JBUmNtbHBycDF2QjJyOHRjVzZfUkp1Ry1US2NkX2wzdWtsaFNZVGVKZkI2bV95b3pOMTMtcURGVWxPalBIbEgzYU1VWUtNbk1fN3ZUVk1UZWpfRlRwWXZGRXk4andRZFR3VXR2QkhzZ2gzeHM3OVBvWWhtQkJTU0Uxa2NpVExYMUp3eC15WXpYRnh2T2QwaXFJbkNaeg?oc=5",
-      "lat": 48.936,
-      "lng": 2.417,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-a98063e7ad69",
-      "category": "fakenews",
-      "title": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
-      "title_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique - Le HuffPost",
-      "summary": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
-      "summary_fr": "Donald Trump confie la représentation des États-Unis à l’ONU à l’homme qui pilote sa politique climatosceptique Le HuffPost",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Le HuffPost (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPaGJRQ0ZTMDJqOVhGVHFobGpUdE5LRXk3VUhUVkdwbE01WGJxTlh3NHlHMHBJeHlUdXRBcjJKY05LaG85bzd2dVh2QVR5V0NCbzVlMjhiQjg3RnI2eU8xOElmU2swWG1mZnZsaTJuUUp6MlFGVk5pSjF4OEtBUnFVN1FKbHlZdUlQS1BFbVV2ZGZRVEJyYk9wRFBINVZoOEhDcnZqYkxTOUZwUUM2RWtNODJXVEhHVmg5U2dnWTF0ci0yaFlKODdRT0NQb2xMRHRPYl9IZFZmY2FxUUxabjBnYUVlUWRpUkVucGNnMEVuNWVDcDgtR2NrN0RSdHJRWVlSTllTS0dR?oc=5",
-      "lat": 39.618,
-      "lng": -98.633,
-      "geo": {
-        "continent": "Amérique du Nord",
-        "pays": "États-Unis",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-db2cf83301f7",
-      "category": "fakenews",
-      "title": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
-      "title_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat - Franceinfo",
-      "summary": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
-      "summary_fr": "Le syndicat national des énergies renouvelables se dit \"estomaqué\" par la résiliation anticipée de contrats des producteurs d'énergie solaire avec l’Etat Franceinfo",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "Franceinfo (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNQmZpZEhkLVEzTEFoalk3aFRjcWpEeWI2M29hdUxPd3p3ekpZYWtfRVhBRWJmQlpSNEFoUXRPdkZoa3k3d3o2S2VjZFFoeW5TNDgzdkh2MnZmaHI2Z3M4SThlOVhLQ2FLbkg5c0NodmNXVnc0bUR6SVRCTG5LUDF0X1NSaEVVWmY3MVNwVjlmTUxidkw5Zy1JcTYxQ1lSM1Z0TEVBbjRFR2VnVm93ZTRRNWUwOENtcnZtOEp1dlllanBUZ0E5MVJkc2ZFalNhdmFzamRJUXlZOXFkSGd2UnZjSklBbkk3S2hHbUgtUkprUktIaGxvdTUyQmxwSk1SaGI0ZDVnV0JBdHpmRlRUYjFiNnpxeXhFTlhyRV90TTZLNTJ0RTFjdnpvOThZS2N5R3FEZ3Z1bHQ5MA?oc=5",
-      "lat": 48.86,
-      "lng": 2.452,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
@@ -12453,6 +12453,70 @@
       ]
     },
     {
+      "id": "osint-c5a6bf938036",
+      "category": "atteintes",
+      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
+      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Humanité (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
+      "lat": 50.79,
+      "lng": 4.277,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5f5bc3ba0f16",
+      "category": "atteintes",
+      "title": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
+      "title_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
+      "summary": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
+      "summary_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "laclepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUNtMkhhYXBEUFBnZFJ4eTFpYjNzLTRpaUVVUlhpQ2o3TTlTZzlVaEp6dzUtdXR2b2NPLUhTQjJSNU9ST0ZkNkxhZUNwVG9MYklZTHNXdDBIeGQ5YVFvYzFsbkNSaWFKdXZZb01UY29MdmxWSTRNVTd5Yl9GQV9JN25SMXl4Q2lydW5ZaVlaYw?oc=5",
+      "lat": 50.802,
+      "lng": 4.342,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Belgique",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-europe-onu",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-e17d123a386f",
       "category": "atteintes",
       "title": "Gruyère de Floride ou munster du Texas : la France remontée contre une loi des Etats-Unis sur la libre appellation des fromages",
@@ -13573,6 +13637,102 @@
       ]
     },
     {
+      "id": "osint-0cec8c207ef2",
+      "category": "fakenews",
+      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
+      "title_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
+      "summary": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
+      "summary_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUl9teGw1SXZ5NG1Vd0RzVkU4dWc1V3oxM3JZT1piNFlxTENaRFQxZ0lzUXh3MVdTdVVuVTBfNlh1MFZpLWppeG5LTE41bVJUa0tNa1JmdnRDbExBak9RNUtRRnY0LUVLVzE3dl8wTlFaZENwN2tOUE1SVGs2MzJyX29Ed0g5MWxkVkpVYVpZN3l2MnZoWGE3QXZTeHpoMVE1NWUtWGZoUGFBdVNGemZGOF9Fc2dmWjk0NTlZbXdkRFZWZVNicWstWV94NzFsallXeXh2MQ?oc=5",
+      "lat": 48.78,
+      "lng": 2.322,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0da9b7de1b70",
+      "category": "fakenews",
+      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
+      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "Radio France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
+      "lat": -9.295,
+      "lng": -74.889,
+      "geo": {
+        "continent": "Amérique du Sud",
+        "pays": "Pérou",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-83298c505850",
+      "category": "fakenews",
+      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
+      "lat": 48.804,
+      "lng": 2.377,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-d8175f17d24b",
       "category": "initiatives",
       "title": "Montagne : enneigement contrasté, de nouvelles chutes attendues - meteo france",
@@ -13634,70 +13794,6 @@
         "inst-recherche-publique",
         "initiatives",
         "faune"
-      ]
-    },
-    {
-      "id": "osint-c5a6bf938036",
-      "category": "atteintes",
-      "title": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "title_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne - L'Humanité",
-      "summary": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "summary_fr": "Climat : qui est Malak Al Nory, la discrète clé de voûte de la stratégie d’obstruction saoudienne L'Humanité",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Humanité (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZjF3S3dPT0tjNHFmR3F0Z3pIaVJ4dW1PX0MzN0ZuS1ZEclhyekZRSnplYkNCOVYwR09icXJJbXpkNE1ORlJCVVVTdm1PMm5teTFzWGhrVzFOY0hBczhhYUw1Z1pZWVU3WVV4MFoxNlVWc2VvOFVqcWl1aTQ4eDdYZlBUUVVFUDR0c0hzWjEwUkRwZFlTamVVS3pNNlliZERvNTJTN2dOdDM2dWRqLWtyTXNEN2dxOXhUTjdYcWVTUDJoMkw2ck80QWQ1a0VQYkpKdXc?oc=5",
-      "lat": 50.79,
-      "lng": 4.277,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-5f5bc3ba0f16",
-      "category": "atteintes",
-      "title": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
-      "title_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre - laclepublique.fr",
-      "summary": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
-      "summary_fr": "Méthane : voir les fuites depuis l’espace, les arrêter sur Terre laclepublique.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "laclepublique.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQUNtMkhhYXBEUFBnZFJ4eTFpYjNzLTRpaUVVUlhpQ2o3TTlTZzlVaEp6dzUtdXR2b2NPLUhTQjJSNU9ST0ZkNkxhZUNwVG9MYklZTHNXdDBIeGQ5YVFvYzFsbkNSaWFKdXZZb01UY29MdmxWSTRNVTd5Yl9GQV9JN25SMXl4Q2lydW5ZaVlaYw?oc=5",
-      "lat": 50.802,
-      "lng": 4.342,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Belgique",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "inst-europe-onu",
-        "atteintes",
-        "ecosystemes"
       ]
     },
     {
@@ -13985,102 +14081,6 @@
       "tags": [
         "gnews-drom-com",
         "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0cec8c207ef2",
-      "category": "fakenews",
-      "title": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
-      "title_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette - Le Monde.fr",
-      "summary": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
-      "summary_fr": "Climat et biodiversité : 10 films et podcasts à savourer sous la couette Le Monde.fr",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUl9teGw1SXZ5NG1Vd0RzVkU4dWc1V3oxM3JZT1piNFlxTENaRFQxZ0lzUXh3MVdTdVVuVTBfNlh1MFZpLWppeG5LTE41bVJUa0tNa1JmdnRDbExBak9RNUtRRnY0LUVLVzE3dl8wTlFaZENwN2tOUE1SVGs2MzJyX29Ed0g5MWxkVkpVYVpZN3l2MnZoWGE3QXZTeHpoMVE1NWUtWGZoUGFBdVNGemZGOF9Fc2dmWjk0NTlZbXdkRFZWZVNicWstWV94NzFsallXeXh2MQ?oc=5",
-      "lat": 48.78,
-      "lng": 2.322,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "lemonde-decodeurs",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-0da9b7de1b70",
-      "category": "fakenews",
-      "title": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "title_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? - Radio France",
-      "summary": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "summary_fr": "Vrai ou faux. Max, le chiot Chow-chow du Vatican, a-t-il vraiment été offert au pape lors de son voyage au Pérou ? Radio France",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Radio France (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQ2xwc09acnNpdHhJcXcwckRFLW1vaDNxTk5LZ0ZwUmYwUjB6NVNyOUlPZ1N6MjczSHpLSDlwZm95UUExWURfNF9UOEgtZWwxNk1MX2dpbEFiZ1hhcHQ4T0NyaktTX1drUzR0RkJfaUFsUDBfWEVsMmFMWHVhQ29Ob2NSVWhiVzFsVVpRNzJab2lvOE1CTldrMGF6bXE5VTE1VHIxemhZU0tVYUh0Y21OeTRGbHpmUQ?oc=5",
-      "lat": -9.295,
-      "lng": -74.889,
-      "geo": {
-        "continent": "Amérique du Sud",
-        "pays": "Pérou",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-83298c505850",
-      "category": "fakenews",
-      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "L'Hémicycle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
-      "lat": 48.804,
-      "lng": 2.377,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "desinfo",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-fakenews-climat",
-        "fakenews",
         "ecosystemes"
       ]
     },
