@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T11:26:30Z",
+  "generated_at": "2027-01-02T12:37:06Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -968,7 +968,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric en Pays de Savoie : 16 900 foyers toujours privés d’électricité, des dizaines de naufragés et une circulation dense en Tarentaise et en Maurienne",
+      "title": "Météo. Tempête Eric en Pays de Savoie : une circulation dense en Tarentaise et un accident dans la descente des Belleville, 11 600 foyers toujours privés d’électricité...",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-en-pays-de-savoie-de-nombreuses-interventions-plusieurs-routes-fermees-suivez-l-evolution-de-la-situation",
@@ -1160,7 +1160,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Éric dans les Alpes du Sud : la station de Serre Chevalier est fermée, un accident blesse quatre enfants sur l'A51",
+      "title": "Météo. Tempête Éric dans les Alpes du Sud : 176 naufragés de la route hébergés à Gap, un risque d'avalanche maximal",
       "summary": "La tempête Eric est arrivée dans les Hautes-Alpes vendredi 1er janvier et les conséquences sont déjà énormes. Le cumul de neige est important, le risque d'avalanche s'élève à 5, le col du Lautaret a été fermé. Suivez la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-la-descente-des-stations-s-annonce-chaotique-en-raison-d-un-cumul-de-neige-important-le-risque-avalanche-est-eleve",
@@ -1304,7 +1304,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Loire. Après le passage de la tempête Eric, un nouveau phénomène climatique touche le département",
+      "title": "Météo. Au lendemain du passage de la tempête Eric, un nouveau phénomène climatique touche la Loire",
       "summary": "Comme annoncé, il neige sur les hauteurs du département de la Loire ce samedi 2 janvier. Entre 5 et 7 centimètres d’or blanc ont été relevés dans le Pilat.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/02/apres-le-passage-de-la-tempete-eric-un-nouveau-phenomene-climatique-touche-le-departement",
@@ -1798,6 +1798,246 @@
       "lng": 6.249,
       "tags": [
         "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-e134e65e8382",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne en passant par le Grand Est, encore 290 000 foyers privés d’électricité à la mi-journée",
+      "summary": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 44.0252,
+      "lng": 5.184,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d239ee7fff1d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "\"L'épisode n'est pas terminé\" : un mort, des centaines d'évacués et des routes coupées après les inondations en Gironde et dans le Sud-Ouest",
+      "summary": "Après le passage de la tempête Éric en Nouvelle-Aquitaine, de fortes inondations frappent la Gironde, où les secours ont réalisé des centaines d'interventions et déplorent le décès d'une personne à son domicile. Si la vigilance pluie est progressivement levée ce samedi midi, la préfecture appelle à la plus grande prudence face aux cours d'eau saturés et aux ",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/l-episode-n-est-pas-termine-un-mort-des-centaines-d-evacues-et-des-routes-coupees-apres-les-inondations-en-gironde-et-dans-le-sud-ouest-3474356.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8032,
+      "lng": -0.606,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-98d40b60db62",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Météo. Après les rafales, les flocons blanchissent la Haute-Loire",
+      "summary": "Le vent a laissé place à la pluie et la neige dans la nuit de vendredi à samedi 2 janvier. Jusqu’à 20 centimètres sont tombés aux Estables. Les températures resteront hivernales tout le week-end avec des routes à surveiller.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/apres-les-rafales-les-flocons-blanchissent-le-departement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Loire (43)"
+      },
+      "lat": 45.1352,
+      "lng": 3.791,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0a766928d456",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Cervens. 2027 sera la fin du ramassage en porte-à-porte des déchets ménagers",
+      "summary": "Projets sur la commune, nouveautés, élections présidentielles : à quelques encablures de ses vœux adressés à la population, le maire Gil Thomas nous a accordé un entretien.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/politique/2027/01/02/2027-sera-la-fin-du-ramassage-en-porte-a-porte-des-dechets-menagers",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.12,
+      "lng": 5.629,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-acc9136d408a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Drôme. Tempête Éric : 1 600 foyers privés d’électricité dans la Drôme samedi matin",
+      "summary": "Après le passage de la tempête Eric, 1600 foyers étaient privés d’électricité dans la Drôme, samedi 2 janvier matin.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-1-600-foyers-prives-d-electricite-dans-la-drome-samedi-matin",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Drôme (26)"
+      },
+      "lat": 44.6804,
+      "lng": 5.1785,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-82cb02206ff6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Isère. « On a appelé les gens à se restreindre » : après la tempête Éric, des foyers privés d’eau et d’électricité",
+      "summary": "La municipalité a lancé un mouvement pour venir en aide aux habitants, en distribuant notamment des bouteilles d’eau.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/on-a-appele-les-gens-a-se-restreindre-apres-la-tempete-eric-des-foyers-prives-d-eau-et-d-electricite-a-ville-sous-anjou",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2402,
+      "lng": 5.591,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-2922de86d8a6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Ambilly. Inscriptions à l’Amap Les Paniers des trois jardins dès le 4 janvier",
+      "summary": "Les inscriptions aux paniers du premier trimestre 2027 de l’Amap Les Paniers des trois jardins auront lieu dès le lundi 4 janvier de 18 h à 19 h.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/inscriptions-a-l-amap-les-paniers-des-trois-jardins-des-le-4-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.116,
+      "lng": 5.809,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-29fb8cc3d3a3",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Meuse. La tempête Éric fait envoler une partie du toit d’un hôtel-restaurant, ses chambres toutes neuves menacées",
+      "summary": "Il aurait dû inaugurer son espace hôtellerie, avec des chambres toutes neuves, en chantier depuis un an. Mais voilà, la tempête Éric en a décidé autrement. D’importantes rafales ont impacté la toiture de l’auberge L’Orée du Bois, qui a failli s’envoler entièrement. Une chaîne de solidarité s’est constituée.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/la-tempete-eric-fait-envoler-une-partie-du-toit-d-un-hotel-restaurant-ses-chambres-toutes-neuves-menacees",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meuse (55)"
+      },
+      "lat": 48.983,
+      "lng": 5.358,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-f945ee09bae4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Fortes pluies : la Guadeloupe en vigilance jaune ce samedi - guadeloupe.franceantilles.fr",
+      "summary": "Fortes pluies : la Guadeloupe en vigilance jaune ce samedi guadeloupe.franceantilles.fr",
+      "source": "guadeloupe.franceantilles.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxON3ZNQWNWUGJnbnQ3Vk00VmtGU0VFR3kwSzd2V3JIMkxzRjFvYkl2bWRyZ1o0dzJvN0x2Q19zbGw4ckFKeVVIbW1pSDBaTVd4UHVBLXBIY3BEMFNjVmY4eTJLSDZpR1IyNmhkRmhKRDdOeFpDZnM3Szloa1pJanJvRWI1eUMtd3ppd1ZNM2lSWTRmdEJUTHZpVFNCRVFKUnRIYlZKMlBnSGU4cVpEUk9HWmRGcm00NF9mcGs0Z2Yxd0NsSURzaVFxcEdPX1FTZw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Guadeloupe (DOM)",
+        "departement": "Guadeloupe (971)"
+      },
+      "lat": 16.2392,
+      "lng": -61.5785,
+      "tags": [
+        "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c017f0af2839",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "En plein mois de janvier, un incendie de forêt inhabituel contraint près de 200 habitants à évacuer en Espagne - Actu.fr",
+      "summary": "En plein mois de janvier, un incendie de forêt inhabituel contraint près de 200 habitants à évacuer en Espagne Actu.fr",
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZmQtUng3MC1aaFZITmUzTDhNSnltUmY1bEwtMVByeTZSV0d6OUNxQWY2WDZmMWZBRDlGUXNydktEZDFDSVA4TzR1NTdNck84X2pWQWY1U2w3Wi0tQ2dCdjVLbjdqcE5IeFRqV09pV0JWbVM4TUNSQnNjWjA3UkJackt0RFRieXhlZVJuZFIwSnM5ZHJfWDBrS2FZTnFFRWhwN2k0WDlBRHFkNC10MHBUMWw5YTY5dWZ5TFJhWnByUGUwMzN0Z0tuOHZFQkhnLVlSZ2pxcVB2VEtkb2U0Nmc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Espagne",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 40.701,
+      "lng": -3.649,
+      "tags": [
+        "vigie-incendies-fr",
         "atteintes",
         "flore"
       ]
@@ -6234,6 +6474,30 @@
         "onf-forets",
         "initiatives",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-430bd54d42b7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Météo. Tempête Éric : 17 départements en vigilance orange, deux toujours en alerte rouge, cinq blessés",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi : 19 départements restent placés en vigilance ce vendredi soir pour vents violents, pluie-inondation, neige-verglas ou avalanches.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9892,
+      "lng": 5.202,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
@@ -11851,6 +12115,30 @@
       "lng": 8.497,
       "tags": [
         "lemonde-decodeurs",
+        "fakenews",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6b1b88f39cf5",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Qui est Lee Zeldin, choisi par Trump comme ambassadeur à l'ONU par intérim ? - blue News",
+      "summary": "Qui est Lee Zeldin, choisi par Trump comme ambassadeur à l'ONU par intérim ? blue News",
+      "source": "blue News (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUkVad2FHcVNhNmNpZU9DdkltQjJDTXRndnFIUFpteTNydEtZcjVXWlRnWEtvNGxLZTU3MHhieFRXS3RVQ0JXdnFBS0tWTmc3ZTJxZEZERndVYnFDVC04T2FjTF9EaHJCckwzbVViTk1fbGx6bmkyM2ZpOWVlc0RFTzVoeXFBQXo0Z3dYVnR5aXJLai0yMGM2bnhhSnQyc0pVSWREV0JmdE5XM0Q5Nmc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.904,
+      "lng": 2.252,
+      "tags": [
+        "gnews-fakenews-climat",
         "fakenews",
         "ecosystemes"
       ]
