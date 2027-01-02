@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:28:02Z",
+  "generated_at": "2027-01-02T00:43:04Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -7,7 +7,7 @@
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "ecosystemes",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Sur les plateaux de fête, l’araignée a mis KO le tourteau",
       "summary": "Sur les plateaux de fête, l’araignée a mis KO le tourteau",
       "source": "Le Parisien — Environnement",
@@ -31,7 +31,7 @@
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "flore",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "La loi anti-déforestation de l’UE, qui interdit la vente de café, cacao ou soja provenant de terres déboisées, entre en vigueur",
       "summary": "La loi anti-déforestation de l’UE, qui interdit la vente de café, cacao ou soja provenant de terres déboisées, entre en vigueur",
       "source": "Le Parisien — Environnement",
@@ -55,7 +55,7 @@
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "ecosystemes",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "« Le bulot est sans doute en train de disparaître définitivement » : dans la Manche, la détresse de pêcheurs normands",
       "summary": "« Le bulot est sans doute en train de disparaître définitivement » : dans la Manche, la détresse de pêcheurs normands",
       "source": "Le Parisien — Environnement",
@@ -79,7 +79,7 @@
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "ecosystemes",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "« La sensibilisation passe par le portefeuille » : un Youtubeur fait voler son drone dans le Vercors… et reçoit une amende salée",
       "summary": "« La sensibilisation passe par le portefeuille » : un Youtubeur fait voler son drone dans le Vercors… et reçoit une amende salée",
       "source": "Le Parisien — Environnement",
@@ -103,7 +103,7 @@
       "category": "atteintes",
       "visibility": "citoyen",
       "domain": "ecosystemes",
-      "date": "2027-01-01",
+      "date": "2027-01-02",
       "title": "Jusqu’à 100 euros d’amende par jour : contre les incendies, cette commune du Var traque par drone les maisons qui ne sont pas débroussaillées",
       "summary": "Jusqu’à 100 euros d’amende par jour : contre les incendies, cette commune du Var traque par drone les maisons qui ne sont pas débroussaillées",
       "source": "Le Parisien — Environnement",
@@ -116,6 +116,270 @@
       },
       "lat": 43.4278,
       "lng": 6.25,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-abc2268975b9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
+      "summary": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.764,
+      "lng": 2.265,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-55b816671fa6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "2026, année la plus ensoleillée jamais enregistrée en France : découvrez combien d’heures le soleil a brillé dans votre ville",
+      "summary": "2026, année la plus ensoleillée jamais enregistrée en France : découvrez combien d’heures le soleil a brillé dans votre ville",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/meteo/2026-annee-la-plus-ensoleillee-jamais-enregistree-en-france-decouvrez-combien-dheures-le-soleil-a-brille-dans-votre-ville-30-12-2026-I36H7FK5HRBDZOTQRQGBTLAXJE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.832,
+      "lng": 2.28,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d6fc85628f37",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Sécheresse de l’été 2026 : un fonds d’allégement des charges désormais ouvert pour les agriculteurs",
+      "summary": "Sécheresse de l’été 2026 : un fonds d’allégement des charges désormais ouvert pour les agriculteurs",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/economie/secheresse-de-lete-2026-un-fonds-dallegement-des-charges-desormais-ouvert-pour-les-agriculteurs-30-12-2026-ORMIYPQW6RCO3AMWCKEZE3JNTY.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.904,
+      "lng": 2.215,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f148b973b292",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "« Quatre mille captages d’eau fermés depuis 1980 à cause des pesticides » : pourquoi l’État met la pression sur les agriculteurs",
+      "summary": "« Quatre mille captages d’eau fermés depuis 1980 à cause des pesticides » : pourquoi l’État met la pression sur les agriculteurs",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/environnement/quatre-mille-captages-deau-fermes-depuis-1980-a-cause-des-pesticides-pourquoi-letat-met-la-pression-sur-les-agriculteurs-31-12-2026-BASC3BGIABELXBFOKNEB3W7K2Y.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.784,
+      "lng": 2.275,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fe218900a384",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
+      "summary": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/haute-garonne-31/ne-pas-faire-partie-de-la-generation-qui-sait-quil-y-a-un-probleme-mais-qui-nagit-pas-face-au-manque-deau-la-haute-garonne-envisage-de-nouvelles-retenues-31-12-2026-LJ3UTBNDZREPJCDZTZSX4YYT7Y.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Haute-Garonne (31)"
+      },
+      "lat": 43.3434,
+      "lng": 1.179,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cd5759e5ca54",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
+      "summary": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/charente-maritime-17/decouvert-dans-la-seugne-ce-poisson-au-look-de-pokemon-affole-la-federation-de-peche-de-charente-maritime-31-12-2026-QB6R5HWJHJDGTAT7KZUPX3V4CE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente (16)"
+      },
+      "lat": 45.7,
+      "lng": 0.226,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d69f6c49e91b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
+      "summary": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/tempete-eric-le-trafic-des-trains-et-des-rer-sera-perturbe-en-ile-de-france-ce-vendredi-1er-janvier-31-12-2026-CXL5TTNRIVC4JMA7WOZ5MLUMVY.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.88,
+      "lng": 2.24,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9264cb7f242b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
+      "summary": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/meteo/tempete-eric-et-chutes-de-neige-nos-conseils-pour-rentrer-sereinement-de-vos-vacances-ce-week-end-01-01-2027-YFSBS2SVLVFBZHOUO6YNBXV4HA.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.78,
+      "lng": 2.37,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-cb8b5e54331b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
+      "summary": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/culture-loisirs/livres/lavenir-peut-encore-etre-rieur-le-cri-dalarme-de-francois-sarano-lhomme-qui-murmure-a-loreille-des-cachalots-01-01-2027-WJU3CUDMWFGN3HXZOH5NKNJBFE.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.828,
+      "lng": 2.38,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-7738487ffe14",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "source": "BBC News — Science & Environment (International)",
+      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.515,
+      "lng": -2.338,
+      "tags": [
+        "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-230f7cee2e0f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Éric : vent, pluie… Pourquoi une si grande partie du pays est touchée",
+      "summary": "Tempête Éric : vent, pluie… Pourquoi une si grande partie du pays est touchée",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/meteo/tempete-eric-vent-pluie-pourquoi-une-si-grande-partie-du-pays-est-touchee-01-01-2027-5S4YS6VZ6FGX3PG53BAYLX25CU.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.868,
+      "lng": 2.32,
       "tags": [
         "leparisien-env",
         "atteintes",
@@ -188,174 +452,6 @@
       },
       "lat": 48.8,
       "lng": 2.255,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-abc2268975b9",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
-      "summary": "Tempête Éric : la liste des TER supprimés par la SNCF dans certaines régions le 1er janvier",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/environnement/climat/tempete-eric-la-liste-des-ter-supprimes-par-la-sncf-dans-certaines-regions-le-1er-janvier-30-12-2026-4JVUQHRZBZDARC74PENAUSCXVE.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.764,
-      "lng": 2.265,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-55b816671fa6",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "2026, année la plus ensoleillée jamais enregistrée en France : découvrez combien d’heures le soleil a brillé dans votre ville",
-      "summary": "2026, année la plus ensoleillée jamais enregistrée en France : découvrez combien d’heures le soleil a brillé dans votre ville",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/meteo/2026-annee-la-plus-ensoleillee-jamais-enregistree-en-france-decouvrez-combien-dheures-le-soleil-a-brille-dans-votre-ville-30-12-2026-I36H7FK5HRBDZOTQRQGBTLAXJE.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.832,
-      "lng": 2.28,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-d6fc85628f37",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Sécheresse de l’été 2026 : un fonds d’allégement des charges désormais ouvert pour les agriculteurs",
-      "summary": "Sécheresse de l’été 2026 : un fonds d’allégement des charges désormais ouvert pour les agriculteurs",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/economie/secheresse-de-lete-2026-un-fonds-dallegement-des-charges-desormais-ouvert-pour-les-agriculteurs-30-12-2026-ORMIYPQW6RCO3AMWCKEZE3JNTY.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.904,
-      "lng": 2.215,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-f148b973b292",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "« Quatre mille captages d’eau fermés depuis 1980 à cause des pesticides » : pourquoi l’État met la pression sur les agriculteurs",
-      "summary": "« Quatre mille captages d’eau fermés depuis 1980 à cause des pesticides » : pourquoi l’État met la pression sur les agriculteurs",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/environnement/quatre-mille-captages-deau-fermes-depuis-1980-a-cause-des-pesticides-pourquoi-letat-met-la-pression-sur-les-agriculteurs-31-12-2026-BASC3BGIABELXBFOKNEB3W7K2Y.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.784,
-      "lng": 2.275,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-fe218900a384",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
-      "summary": "« Ne pas faire partie de la génération qui sait qu’il y a un problème, mais qui n’agit pas » : face au manque d’eau, la Haute-Garonne envisage de nouvelles retenues",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/haute-garonne-31/ne-pas-faire-partie-de-la-generation-qui-sait-quil-y-a-un-probleme-mais-qui-nagit-pas-face-au-manque-deau-la-haute-garonne-envisage-de-nouvelles-retenues-31-12-2026-LJ3UTBNDZREPJCDZTZSX4YYT7Y.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Occitanie",
-        "departement": "Haute-Garonne (31)"
-      },
-      "lat": 43.3434,
-      "lng": 1.179,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-cd5759e5ca54",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "faune",
-      "date": "2027-01-01",
-      "title": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
-      "summary": "Découvert dans la Seugne, ce poisson au look de Pokémon affole la Fédération de pêche de Charente-Maritime",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/charente-maritime-17/decouvert-dans-la-seugne-ce-poisson-au-look-de-pokemon-affole-la-federation-de-peche-de-charente-maritime-31-12-2026-QB6R5HWJHJDGTAT7KZUPX3V4CE.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Charente (16)"
-      },
-      "lat": 45.7,
-      "lng": 0.226,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-d69f6c49e91b",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
-      "summary": "Tempête Éric : le trafic des trains et des RER sera perturbé en Île-de-France ce vendredi 1er janvier",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/info-paris-ile-de-france-oise/transports/tempete-eric-le-trafic-des-trains-et-des-rer-sera-perturbe-en-ile-de-france-ce-vendredi-1er-janvier-31-12-2026-CXL5TTNRIVC4JMA7WOZ5MLUMVY.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.88,
-      "lng": 2.24,
       "tags": [
         "leparisien-env",
         "atteintes",
@@ -1293,30 +1389,6 @@
       ]
     },
     {
-      "id": "osint-9264cb7f242b",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
-      "summary": "Tempête Éric et chutes de neige : nos conseils pour rentrer sereinement de vos vacances ce week-end",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/meteo/tempete-eric-et-chutes-de-neige-nos-conseils-pour-rentrer-sereinement-de-vos-vacances-ce-week-end-01-01-2027-YFSBS2SVLVFBZHOUO6YNBXV4HA.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.78,
-      "lng": 2.37,
-      "tags": [
-        "leparisien-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-f640f0cfda33",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -1480,30 +1552,6 @@
       "lng": -0.5985,
       "tags": [
         "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-cb8b5e54331b",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
-      "summary": "« L’avenir peut encore être rieur » : le cri d’alarme de François Sarano, l’homme qui murmure à l’oreille des cachalots",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/culture-loisirs/livres/lavenir-peut-encore-etre-rieur-le-cri-dalarme-de-francois-sarano-lhomme-qui-murmure-a-loreille-des-cachalots-01-01-2027-WJU3CUDMWFGN3HXZOH5NKNJBFE.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.828,
-      "lng": 2.38,
-      "tags": [
-        "leparisien-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1888,30 +1936,6 @@
       "lng": -0.167,
       "tags": [
         "guardian-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-7738487ffe14",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Storm Eric brings snow and ice for parts of the UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
-      "source": "BBC News — Science & Environment (International)",
-      "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "lat": 53.515,
-      "lng": -2.338,
-      "tags": [
-        "bbc-sci-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -2464,30 +2488,6 @@
       "lng": -0.582,
       "tags": [
         "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-230f7cee2e0f",
-      "category": "atteintes",
-      "visibility": "citoyen",
-      "domain": "ecosystemes",
-      "date": "2027-01-01",
-      "title": "Tempête Éric : vent, pluie… Pourquoi une si grande partie du pays est touchée",
-      "summary": "Tempête Éric : vent, pluie… Pourquoi une si grande partie du pays est touchée",
-      "source": "Le Parisien — Environnement",
-      "url": "https://www.leparisien.fr/meteo/tempete-eric-vent-pluie-pourquoi-une-si-grande-partie-du-pays-est-touchee-01-01-2027-5S4YS6VZ6FGX3PG53BAYLX25CU.php",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.868,
-      "lng": 2.32,
-      "tags": [
-        "leparisien-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -10052,6 +10052,30 @@
       "tags": [
         "bienpublic-env",
         "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-af4d449bcb7f",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires - Actu-Environnement",
+      "summary": "Le Conseil constitutionnel censure l'Iricc mais valide la fin des contrats solaires Actu-Environnement",
+      "source": "Actu-Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelU3MmZyQlVsTUtrdE42NlNEWWEtRnRrNXdCSXdvby1FdGNRNEhnYXpHY09xYmNrRndaVEtkOFdGeldQU05GVklZYmFyWVM0akFnV0xDd1hzYU5CVXBWWlpNRnJNeDhxQ1ZRRDJQSmVmUEUtN0lneWZ3VklPZGQxOFdTYlpWeldSZ0hJNG5KS3Nucnh0TUNhTi1ZeW8xcG5WV3dNb0kyNWVhN2wtVkNyaTh3?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.83,
+      "lng": 2.444,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
         "ecosystemes"
       ]
     },

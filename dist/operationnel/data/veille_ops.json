@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T23:28:02Z",
+  "generated_at": "2027-01-02T00:43:04Z",
   "edition": "operationnel",
   "retention_days": 15,
   "classification": "DIFFUSION RESTREINTE — ÉDITION OPÉRATIONNELLE UNIQUEMENT (FORCES DE L'ORDRE & MODÉRATEUR)",
@@ -1605,6 +1605,47 @@
       }
     },
     {
+      "id": "osint-4635d6539683",
+      "category": "activisme",
+      "title": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "title_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
+      "summary": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "summary_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
+      "lang": "fr",
+      "date": "2026-12-19",
+      "source": "lanouvellerepublique.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcE81Mmx3c05QbUkwZnF2MzZyWXFmZDJCOHlpOUpWR1pkbkJ4Q3FoVFd6R19rY2ZDc0p3TkxWU3JoX3VGUnVxV0YwNEFKeURtaHQ3RTBMWGIzSGlpZ2Y3X2pkblNrZVBuRS1TbWhlVWs5TnpjUl8tcmpwcjJPZTVFX2hrVjhDMWlFWTJjRnZaXzE4LXdIZFpIcFdjcjRWQlNnd1hpMjJmUS1jMldVYk00d3Y4ZVNHbkM5SUdkNzhwcEpVME9Sb1hqQWNPelYtT0s5bE9fTHlzcVJvTVQ4a2pqSXVMcmZ1dVdkMU9Ic05xTEZRM1hB?oc=5",
+      "lat": 46.587,
+      "lng": 1.878,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "gnews-ops-industriel",
+        "activisme",
+        "ecosystemes"
+      ],
+      "tactical_type": "action_directe",
+      "modus_operandi": {
+        "vecteur": "Action / dégradation signalée (presse ouverte)",
+        "cible": "Infrastructure / site environnemental",
+        "creneau": "Voir article source",
+        "revendication": "Source ouverte",
+        "recurrence": "Suivi OSINT 15 jours",
+        "criticite": 3
+      }
+    },
+    {
       "id": "osint-5f854d94fd97",
       "category": "activisme",
       "title": "Incendie maîtrisé dans un site industriel de Safran classé Seveso en Alsace - France 24",
@@ -1786,47 +1827,6 @@
         "pays": "France",
         "region": "Grand Est",
         "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-industriel",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-4635d6539683",
-      "category": "activisme",
-      "title": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
-      "title_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé - lanouvellerepublique.fr",
-      "summary": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
-      "summary_fr": "Alsace : un incendie se déclenche dans un site industriel de Safran classé Seveso seuil haut, le feu maîtrisé lanouvellerepublique.fr",
-      "lang": "fr",
-      "date": "2026-12-19",
-      "source": "lanouvellerepublique.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNcE81Mmx3c05QbUkwZnF2MzZyWXFmZDJCOHlpOUpWR1pkbkJ4Q3FoVFd6R19rY2ZDc0p3TkxWU3JoX3VGUnVxV0YwNEFKeURtaHQ3RTBMWGIzSGlpZ2Y3X2pkblNrZVBuRS1TbWhlVWs5TnpjUl8tcmpwcjJPZTVFX2hrVjhDMWlFWTJjRnZaXzE4LXdIZFpIcFdjcjRWQlNnd1hpMjJmUS1jMldVYk00d3Y4ZVNHbkM5SUdkNzhwcEpVME9Sb1hqQWNPelYtT0s5bE9fTHlzcVJvTVQ4a2pqSXVMcmZ1dVdkMU9Ic05xTEZRM1hB?oc=5",
-      "lat": 46.587,
-      "lng": 1.878,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -2044,129 +2044,6 @@
         "gnews-ops-industriel",
         "activisme",
         "ecosystemes"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-7c194c0b0550",
-      "category": "activisme",
-      "title": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche - Courrier picard",
-      "title_fr": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche - Courrier picard",
-      "summary": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche Courrier picard",
-      "summary_fr": "Le sabotage d’un pylône haute tension dans le Compiégnois revendiqué sur un site d’extrême gauche Courrier picard",
-      "lang": "fr",
-      "date": "2026-12-17",
-      "source": "Courrier picard (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaW5kLThCZzgtUURoMkhfclFHZWxtbUVPcUJlWVY1U2JUX1V0U0JDRHVmLW1hcDV5OS1MSGFzTFkwenFVU1UtbW9MWXVmQlByR3dVcjFLLWNJT2dUSW5QQnVlQlRBai1lZzFyT1lqdWpHeUNwNVlJeVFSVVd4YVhaNWFXY0l1RGxxN1pBVDJpd2wyRG5YOXYxT284YWJ0ZkdzbEROS21EMmdhSjFOLXRmbDJHRGNIRUFNUkdTSjJYRE1wM3dzVFR1am96YkZ1YmFkX3U3Tg?oc=5",
-      "lat": 46.591,
-      "lng": 1.798,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-ops-sabotages",
-        "activisme",
-        "ecosystemes"
-      ],
-      "tactical_type": "sabotage",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 4
-      }
-    },
-    {
-      "id": "osint-b6e66ba62116",
-      "category": "activisme",
-      "title": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder - RFI",
-      "title_fr": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder - RFI",
-      "summary": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder RFI",
-      "summary_fr": "Trafic d'espèces sauvages: plus de 60 000 spécimens et produits dérivés saisis lors de l'opération «Thunder RFI",
-      "lang": "fr",
-      "date": "2026-12-17",
-      "source": "RFI (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPNWhYcDB2NklHZGtEYWJtcm5RcUFxRDZOUDZaUFJHRF9RYzZKR0VkN1BwR3FUMG94YkpqNkozcFE3dDR4aFBWTHNqdmRQMThmVDdJV2pXNEhOTUFJcGlXMHNoTlhTU0tRTzZMN285WG1vMXBqRW4tUm4zaEdJc1Z2MV8tU0pheUE0UDVnNjJ3M1p6TlotaC1xemVELVF1bWxFOTVoNlhqWXRudWk3TGhBUDExS25Ub1JBRS1uVVpyUWJpUlB4aUMyckRUVXM3RV9abEo2azBmaG5zb2MyY29pLUZ1NmdhZ1A2Y25nTnBFSTdzS3pGangxZ3p0WWZxWEtwSXhEU2ZR?oc=5",
-      "lat": 46.583,
-      "lng": 1.803,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-penal-env",
-        "activisme",
-        "faune"
-      ],
-      "tactical_type": "action_directe",
-      "modus_operandi": {
-        "vecteur": "Action / dégradation signalée (presse ouverte)",
-        "cible": "Infrastructure / site environnemental",
-        "creneau": "Voir article source",
-        "revendication": "Source ouverte",
-        "recurrence": "Suivi OSINT 15 jours",
-        "criticite": 3
-      }
-    },
-    {
-      "id": "osint-9f0267790baa",
-      "category": "activisme",
-      "title": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces - Yahoo Actualités",
-      "title_fr": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces - Yahoo Actualités",
-      "summary": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces Yahoo Actualités",
-      "summary_fr": "Opération Thunder 2026 : plus de 60 000 spécimens saisis contre le trafic d’espèces Yahoo Actualités",
-      "lang": "fr",
-      "date": "2026-12-17",
-      "source": "Yahoo Actualités (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWks2SEtzNlBQNTRuNVBYb3JMSUxXbmlOMHAxZXFGSkpFQWg1dWFfN0lJYjRPZjhKWERIUS1QRlpwaktSckNjellZRDZVU0dqVU1ua1FwQnZRSEoxX3NUaTBiZExDMGhXMWpjeTRNU0M3TnM3eUY5OGV1ZzlVc2JOeg?oc=5",
-      "lat": 46.531,
-      "lng": 1.788,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "gnews-ops-penal-env",
-        "activisme",
-        "faune"
       ],
       "tactical_type": "action_directe",
       "modus_operandi": {
