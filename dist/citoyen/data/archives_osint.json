@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:40:01Z",
+  "generated_at": "2027-01-02T04:40:41Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -406,6 +406,78 @@
       "lng": -0.098,
       "tags": [
         "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bb4fce7fb39d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Dans le Gard, les riverains de l’ancien site chimique Solvay inquiets pour leur santé : « C’est un empoisonnement généralisé »",
+      "summary": "Santé publique France a confirmé l’existence d’un cluster de tumeurs du cerveau dans les communes de Salindres et Rousson. Des habitants réclament une étude de biosurveillance.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/article/2027/01/02/dans-le-gard-les-riverains-de-l-ancien-site-chimique-solvay-inquiets-pour-leur-sante-c-est-un-empoisonnement-generalise_6827445_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Gard (30)"
+      },
+      "lat": 43.9726,
+      "lng": 4.192,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1a2eca5c590a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Humour. Le dessin du jour. 2027 : « Merci Eric ! »",
+      "summary": "Cela s'appelle débuter l'année sur les chapeaux de roues... Ou avec un grand coup de vent. La tempête Eric rappelle à ceux qui ont la chance de ne pas sortir pour aller travailler, qu'il fait bon chez soi. A voir, si Eric donnera le ton de l'année 2027.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/actualite/2027/01/02/le-dessin-du-jour-2027-merci-eric",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.644,
+      "lng": 6.154,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-880444edce5f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Activité cyclonique : une menace potentielle pour la Nouvelle-Calédonie à partir de jeudi - Outre-mer La 1ère",
+      "summary": "Activité cyclonique : une menace potentielle pour la Nouvelle-Calédonie à partir de jeudi Outre-mer La 1ère",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRm9WeEM1VUF6SHN0M09uZVg2X2p6bTNvNVVRSmVfMjQ2dThOblRqTDd4dXBuOG1YZ0JyVHZwd1hMYmkyVWZ6eGRFSHNGUzVzcW4xNG53YWk2WjFvTHNXU2lTeVdEek0yVGdBNTNQMERlRENJaHh1cEtmRVZKOWZVMEN3aVRQZUF6cjVEMUxYWWIyMVVnUklRZ2xRMGxOMFhpZjcxVkxvc1g5TzdYbS00S3Q3RVNIWVQyN3dNd21BOThrYkVyNFlraHJSVWUwNF9pQWxHelVNZkhEOXY1c1NwSw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Outre-mer — Collectivités (COM / TOM)",
+        "departement": "Nouvelle-Calédonie (988)"
+      },
+      "lat": -21.2704,
+      "lng": 165.459,
+      "tags": [
+        "gnews-drom-com",
         "atteintes",
         "ecosystemes"
       ]
@@ -4608,6 +4680,54 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-08f8c968983c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "PORTRAIT. Diplômée dans l'environnement, elle ouvre un café qui stimule la créativité - ladepeche.fr",
+      "summary": "PORTRAIT. Diplômée dans l'environnement, elle ouvre un café qui stimule la créativité ladepeche.fr",
+      "source": "ladepeche.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObE5yMnVzbHIzTjBoWFphQ0prMGxfVmE0NDU2NjFBbXZVZjFOTVdGV1d6bXRQT0R4MGd6bFBORFZDVEJoaWhoeHd2N3ZHbnVjSnVuOHFhekJfaU14XzNJbnNlanhfSW1FQkdKOXd4VTBWRXFfbi1VZG5sa28wUGY0eVhjekQzMTUwaW9rcWsteFJOeWROUUFJVG8tcHpfSWQ4RHU2ZElmS0VmRF9UVHJqMWszdlVMbWpTSEI0Y2U0bjNfbl8tUlpnRG9Ibw?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.603,
+      "lng": 1.963,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-87fb5c03a053",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Tempête Éric : la Vienne placée en vigilance jaune aux crues - ici.fr",
+      "summary": "Tempête Éric : la Vienne placée en vigilance jaune aux crues ici.fr",
+      "source": "ici.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2tKSG84LTNER2FtVmZFVnEyLVM2REJfWnkyb2x4Y2pLS1NkUHVoTTh4NGNscnhkT2htNzNKaHhiX2pGd09DMHNyRXUxQnRTVWFTczdQcmJQaVBnZFdNN19pZGRPVzJJZFBRbGMtV01xS2FqY010eTVuNkVJV3hrUVFHc29MZ3hQYzhPUkIydVU5UFJSZlFLRDNiWmZCZ3pVMFU5VGl3Y3ktMmZIMHNRNmpNTng?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2414,
+      "lng": 5.603,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
       ]
     },
     {
