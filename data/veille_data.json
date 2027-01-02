@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:47:01Z",
+  "generated_at": "2027-01-02T08:37:42Z",
   "edition": "citoyen",
   "retention_days": 15,
   "source_policy": "100% OSINT — Flux quotidiens réels (purge automatique > 15 jours). Aucune position temps réel des forces de l'ordre ou des secours.",
@@ -7,10 +7,10 @@
     {
       "id": "osint-6df8cb3addc8",
       "category": "atteintes",
-      "title": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
-      "title_fr": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
-      "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
-      "summary_fr": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
+      "title": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "title_fr": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
+      "summary_fr": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "lang": "fr",
       "date": "2027-01-02",
       "source": "Le Monde — Planète",
@@ -677,6 +677,38 @@
       ]
     },
     {
+      "id": "osint-38a63f07d00c",
+      "category": "atteintes",
+      "title": "Les Australiens ont tant misé sur le solaire que certains foyers ont trois heures d'électricité gratuite par jour",
+      "title_fr": "Les Australiens ont tant misé sur le solaire que certains foyers ont trois heures d'électricité gratuite par jour",
+      "summary": "Et si l'abondance d'énergie solaire permettait de ne plus payer son électricité à certains moments de la journée ? En Australie, un nouveau dispositif gouvernemental entend tirer parti du succès des énergies renouvelables. Mais derrière cette promesse particulièrement séduisante se cachent...",
+      "summary_fr": "Et si l'abondance d'énergie solaire permettait de ne plus payer son électricité à certains moments de la journée ? En Australie, un nouveau dispositif gouvernemental entend tirer parti du succès des énergies renouvelables. Mais derrière cette promesse particulièrement séduisante se cachent...",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/tech/actualites/panneaux-solaires-australiens-ont-tant-mise-solaire-certains-foyers-ont-trois-heures-electricite-gratuite-jour-g6r7-140485/#xtor%3DRSS-8",
+      "lat": -25.514,
+      "lng": 133.415,
+      "geo": {
+        "continent": "Océanie",
+        "pays": "Australie",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-261fa433c21b",
       "category": "atteintes",
       "title": "En juin, quatre étudiants suisses posent 200 m² de laine de mouton sur un glacier : trois mois plus tard, elle a protégé la glace aussi bien qu’une bâche synthétique",
@@ -901,38 +933,6 @@
       ]
     },
     {
-      "id": "osint-42aae4d42613",
-      "category": "atteintes",
-      "title": "Isère. Vaujany : une avalanche coupe la RD 43, une voiture possiblement emportée par la coulée",
-      "title_fr": "Isère. Vaujany : une avalanche coupe la RD 43, une voiture possiblement emportée par la coulée",
-      "summary": "Vers 6h30 ce samedi matin, les autorités ont été alertées qu’une avalanche était survenue un peu plus tôt dans la matinée en Oisans, barrant la route départementale 43 à l’entrée de la commune de Vaujany.",
-      "summary_fr": "Vers 6h30 ce samedi matin, les autorités ont été alertées qu’une avalanche était survenue un peu plus tôt dans la matinée en Oisans, barrant la route départementale 43 à l’entrée de la commune de Vaujany.",
-      "lang": "fr",
-      "date": "2027-01-02",
-      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
-      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
-      "lat": 45.239,
-      "lng": 5.546,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Auvergne-Rhône-Alpes",
-        "departement": "Isère (38)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "ledauphine-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-92702731798f",
       "category": "atteintes",
       "title": "Météo. Tempête Eric en Pays de Savoie : de nombreuses interventions, plusieurs routes fermées... Suivez l'évolution de la situation",
@@ -950,6 +950,38 @@
         "pays": "France",
         "region": "Auvergne-Rhône-Alpes",
         "departement": "Savoie (73)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-42aae4d42613",
+      "category": "atteintes",
+      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
+      "title_fr": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
+      "summary": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
+      "summary_fr": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
+      "lat": 45.239,
+      "lng": 5.546,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -1093,6 +1125,38 @@
       ]
     },
     {
+      "id": "osint-0f81b516db1b",
+      "category": "atteintes",
+      "title": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique - Ouest-France",
+      "title_fr": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique - Ouest-France",
+      "summary": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique Ouest-France",
+      "summary_fr": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique Ouest-France",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdGxuU1Z4VUdWWTlzcnVRZDV5ZWZFdldLSERpNXE4RlJSLTg1RXNCbERDQjNXNFh2MnRnTVlyUFg0Q3hOTHhBMy1MN2w4WDViVkhJdndOUDFMZ1Vpak15aVVVVTJhSDc5UFVzV0hiMFRjUHY5SHIwb1hocWNEWjNaN2UwSEl2Y0dfZnpBOW82YTc5MTJ2cEZWV3ZqXzR1NmRId2pXaG0zTnRIRWVHSXZoeGRfeW9FRlZiQy1Oa2wxanNxQzNnWUZXeXp1Z290b1QxYk52TnljNGtfXzlZM3UzXzhCRExDQU5ELU1ReXFKd1VuYmI0Y1lCVDZCRXM4UFhsbXZ1VE1WT3RoU1NvVGkzNXljdVhYbE1QajRSSjZ6WkRySGZmcGRsbnU1R3VUN0l6VlNHYUdMLURKd3gyMGItS3ZpenZyMG5BQUhvUHRkclNzOFU?oc=5",
+      "lat": 47.3394,
+      "lng": -1.6715,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Pays de la Loire",
+        "departement": "Loire-Atlantique (44)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
       "id": "osint-880444edce5f",
       "category": "atteintes",
       "title": "Activité cyclonique : une menace potentielle pour la Nouvelle-Calédonie à partir de jeudi - Outre-mer La 1ère",
@@ -1120,6 +1184,38 @@
       },
       "tags": [
         "gnews-drom-com",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-263ba36b656e",
+      "category": "atteintes",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "title_fr": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN ",
+      "summary_fr": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN ",
+      "lang": "en",
+      "date": "2027-01-02",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "lat": 51.575,
+      "lng": -0.092,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "guardian-env",
         "atteintes",
         "ecosystemes"
       ]
@@ -1238,6 +1334,38 @@
         "pays": "France",
         "region": "Provence-Alpes-Côte d'Azur",
         "departement": "Vaucluse (84)"
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b27d3af1bb1f",
+      "category": "atteintes",
+      "title": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés - Europe 1",
+      "title_fr": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés - Europe 1",
+      "summary": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés Europe 1",
+      "summary_fr": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés Europe 1",
+      "lang": "fr",
+      "date": "2027-01-02",
+      "source": "Europe 1 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVd5Yjh2a3JET2FZR0trVWYwenFqaVd5ZVhPcWFTWlYwajdrWFNLRnVoS3dYOGNfbTB4cXlHbzhOdnliMld0NTVuWmFNYWlnU3pNQk90VnptWlNOaGNldFRya0NkNGhLWS0yMTV0S20xbUxSY2hyLWFud3E1ZEhJZDMyR0doa2VZQnYyc19CQ1lnWjE1QXhCZmdtdWdLaGFtN0dpQThMUi1ONkdz?oc=5",
+      "lat": 44.8332,
+      "lng": -0.57,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
       "domain": "ecosystemes",
       "severity": "moyenne",
@@ -2181,38 +2309,6 @@
       ]
     },
     {
-      "id": "osint-2b2df24fd8a9",
-      "category": "atteintes",
-      "title": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
-      "title_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
-      "summary": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
-      "summary_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
-      "lang": "fr",
-      "date": "2027-01-01",
-      "source": "Actu.fr (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHVWUkl2Q1Q3RzRBc0FwajItbEFYRG5yNU1SakFtcVpzOUtRaGN3NjNid1FiWmNpcEhIdkVENldWWklmMXZxeTF4dVN3T21JZ1ZlZG9MQzRzVHcxS09wMVdyVWdKSG93d0dYZmhWOTc0T3g1Smx4WnVZQUpwV0VQR2hKcW5GcjRLQnFsUDRpcW1JQUMtbmZYUGhYTUlPMVMtdV9DV3BBbW5WV3A2ZmRsV01pRjFYc2E5MWs4UmdQVkdIUWRyTjJuNXBycHlpUmRObS1qeGlqdVVrYU84Y3FtOG5kb0RpQ2hHWlRyWm93SmhrUXVHamVqT0F3?oc=5",
-      "lat": 44.8428,
-      "lng": -0.6015,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Nouvelle-Aquitaine",
-        "departement": "Gironde (33)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-d64aa8a5ea1c",
       "category": "atteintes",
       "title": "Avec la tempête Eric, les risques d'inondation sont \"d'autant plus importants que notre forêt a brûlé\", souligne le maire de Lège-Cap-Ferret - Franceinfo",
@@ -2247,13 +2343,13 @@
     {
       "id": "osint-48a6c71c6c87",
       "category": "atteintes",
-      "title": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - Franceinfo",
-      "title_fr": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - Franceinfo",
-      "summary": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter Franceinfo",
-      "summary_fr": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter Franceinfo",
+      "title": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - franceinfo",
+      "title_fr": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - franceinfo",
+      "summary": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter franceinfo",
+      "summary_fr": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter franceinfo",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "Franceinfo (OSINT)",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNN01VV2I2aEtYb253WFEzdVZpa0ZXWXh2OVNCMkZwRDRyRXRoamZDRXJMUHpkLWF5VGVqUEFnNHY1aUp4RUotM1pYR3NuZmpqdnJXMkIyM1RLQmp0ZlpISFpUcjJrVzhMNFBaWlRxb2FOQzUwNEF1dmhCVURNZjI4c1JTeENISWxMaEZQd3puX0VfU2F5WVRvVVBydDhpRTNfWEJjVDRxd2FCN1c0akIyVWVYQjFYeUVfcXdDeUlvRWI2TWdETDRpLWc0Rnh1Rlh6VGxwMDhHeEUtMmF1aGdIZjVRejVWRzVLZFBoZVdPUzRFbnlSOGNidWQtR0pNSjdGZzN0UmFPd29FT0lSTVZlbHNIRWcxYjlna2ExNlgwRVZWcDI0bFBfeVlGaTZIby1mX28wRVB3?oc=5",
       "lat": 46.579,
       "lng": 1.853,
@@ -3653,38 +3749,6 @@
       ]
     },
     {
-      "id": "osint-d0e38f1ff57b",
-      "category": "atteintes",
-      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
-      "title_fr": "EVs cause electricity use in Great Britain to climb for third year in a row",
-      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last ye",
-      "summary_fr": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last ye",
-      "lang": "en",
-      "date": "2027-01-01",
-      "source": "The Guardian — Environment (International)",
-      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
-      "lat": 53.515,
-      "lng": -2.698,
-      "geo": {
-        "continent": "Europe",
-        "pays": "Royaume-Uni",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "guardian-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
       "id": "osint-8e9b762bee31",
       "category": "atteintes",
       "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
@@ -4677,18 +4741,18 @@
       ]
     },
     {
-      "id": "osint-bb9bb22727f8",
+      "id": "osint-1e9958ba5f72",
       "category": "initiatives",
-      "title": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
-      "title_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
-      "summary": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
-      "summary_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
+      "title": "Untitled - LPO Champagne-Ardenne",
+      "title_fr": "Untitled - LPO Champagne-Ardenne",
+      "summary": "Untitled LPO Champagne-Ardenne",
+      "summary_fr": "Untitled LPO Champagne-Ardenne",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "LPO Normandie (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vakh0U3VRS2RiT19tTGVRSVVLSjIyRjFZQnpZX1pSbFpTelFLVXRZOW5kdU1EQkFSS1o1LThlWTBqU0V2d2dXN0p4cXQtY1pLSG1tSXFFSTV1RVB6ZlE?oc=5",
-      "lat": 45.894,
-      "lng": -1.055,
+      "source": "LPO Champagne-Ardenne (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEEyTFlod3VqSDE4bC1uT0J1UWpEdjFsc2J1anNaR1F1VWdTR01jSEF6TmZmaE85VE5pbjlIU0RSMThkdFlsTXNmb3U3Sm5iMU5DSHhDOW1VMEE4NGxLWUhxMDN3eEIwZW4tYTBrQk8yelJlejRaWWdwbkpRbzhXQWJPQnhBX1JncXBPVDNtQlNEdmdkSDN4Mg?oc=5",
+      "lat": 46.014,
+      "lng": -0.99,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -4709,18 +4773,82 @@
       ]
     },
     {
-      "id": "osint-1e9958ba5f72",
-      "category": "initiatives",
-      "title": "Untitled - LPO Champagne-Ardenne",
-      "title_fr": "Untitled - LPO Champagne-Ardenne",
-      "summary": "Untitled LPO Champagne-Ardenne",
-      "summary_fr": "Untitled LPO Champagne-Ardenne",
+      "id": "osint-2b2df24fd8a9",
+      "category": "atteintes",
+      "title": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
+      "title_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 - Actu.fr",
+      "summary": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
+      "summary_fr": "Tempête Éric : la Gironde passe en vigilance rouge, Météo France annonce un épisode jamais vu depuis 2020 Actu.fr",
       "lang": "fr",
       "date": "2027-01-01",
-      "source": "LPO Champagne-Ardenne (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEEyTFlod3VqSDE4bC1uT0J1UWpEdjFsc2J1anNaR1F1VWdTR01jSEF6TmZmaE85VE5pbjlIU0RSMThkdFlsTXNmb3U3Sm5iMU5DSHhDOW1VMEE4NGxLWUhxMDN3eEIwZW4tYTBrQk8yelJlejRaWWdwbkpRbzhXQWJPQnhBX1JncXBPVDNtQlNEdmdkSDN4Mg?oc=5",
-      "lat": 46.014,
-      "lng": -0.99,
+      "source": "Actu.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOcHVWUkl2Q1Q3RzRBc0FwajItbEFYRG5yNU1SakFtcVpzOUtRaGN3NjNid1FiWmNpcEhIdkVENldWWklmMXZxeTF4dVN3T21JZ1ZlZG9MQzRzVHcxS09wMVdyVWdKSG93d0dYZmhWOTc0T3g1Smx4WnVZQUpwV0VQR2hKcW5GcjRLQnFsUDRpcW1JQUMtbmZYUGhYTUlPMVMtdV9DV3BBbW5WV3A2ZmRsV01pRjFYc2E5MWs4UmdQVkdIUWRyTjJuNXBycHlpUmRObS1qeGlqdVVrYU84Y3FtOG5kb0RpQ2hHWlRyWm93SmhrUXVHamVqT0F3?oc=5",
+      "lat": 44.8428,
+      "lng": -0.6015,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d0e38f1ff57b",
+      "category": "atteintes",
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "title_fr": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "summary": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last ye",
+      "summary_fr": "Growing appetite for AI and air conditioning also behind rising power consumption, says Carbon Brief Decades of falling electricity use have come to an end in Great Britain after the growing popularity of electric vehicles caused power consumption to climb in 2026 for the third year in a row. Consumption climbed by 1.5% in England, Scotland and Wales last ye",
+      "lang": "en",
+      "date": "2027-01-01",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "lat": 53.515,
+      "lng": -2.698,
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "ecosystemes",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-bb9bb22727f8",
+      "category": "initiatives",
+      "title": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
+      "title_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité - LPO Normandie",
+      "summary": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
+      "summary_fr": "Archives des formation - Page 17 sur 17 - LPO Normandie - Agir pour la biodiversité LPO Normandie",
+      "lang": "fr",
+      "date": "2027-01-01",
+      "source": "LPO Normandie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Vakh0U3VRS2RiT19tTGVRSVVLSjIyRjFZQnpZX1pSbFpTelFLVXRZOW5kdU1EQkFSS1o1LThlWTBqU0V2d2dXN0p4cXQtY1pLSG1tSXFFSTV1RVB6ZlE?oc=5",
+      "lat": 45.894,
+      "lng": -1.055,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -7045,6 +7173,38 @@
       ]
     },
     {
+      "id": "osint-f448e4af60a2",
+      "category": "initiatives",
+      "title": "Applications Mobiles - meteo france",
+      "title_fr": "Applications Mobiles - meteo france",
+      "summary": "Applications Mobiles meteo france",
+      "summary_fr": "Applications Mobiles meteo france",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "meteo france (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbHFmdFlnTEM4WnpETkZGbkgwYnN3ZWhLODE0NHdLcXNOUFpNR1lvR1VTTDlsNGl5a0JlRVRXYVJrVDdhZHF6N1owdUZLSHZneGVLWk1ZVQ?oc=5",
+      "lat": 48.814,
+      "lng": 2.361,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "faune",
+      "severity": "positif",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-a70a03335ec8",
       "category": "atteintes",
       "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation",
@@ -7921,6 +8081,38 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbDBNLWtDUHp5amdsT25nLVZmN1RiMzkyREJMUzZRRmdfcVNENmNMajgxZ2oxNDRNUzNici1UZ25oN2JfWEhEVjJCdDdWVVp6NnVPWk9oRmlCRUVyYXVUd2RoLVl4bDhaSGxJTjdHbVptaDR1aW1uLTRGUjBDWWlwQ1BGZEh5cWNsaWM3MDNDRVl3Y3NSbVQtS0s4LVNSSmNZOTRac2l1MzROUVhkUnNSU1VQRXV4UF9JZW5tWG41dG45SE4wWGNRWkRNR1QwQQ?oc=5",
       "lat": 44.0204,
       "lng": 5.2005,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "domain": "faune",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-bfa0d6216624",
+      "category": "atteintes",
+      "title": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi - CNews",
+      "title_fr": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi - CNews",
+      "summary": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi CNews",
+      "summary_fr": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi CNews",
+      "lang": "fr",
+      "date": "2026-12-31",
+      "source": "CNews (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1NnRHQySVQ4ZEQ2emZFYm9Ta0ZwSGUxcnVCVGk5U1pObXR0VkI1Q0t6OEY2T3ZneWRHdHFibXh2M05pZ1RFSXplVWNwOWQ3dktDN1laZkdwaWtVYlljUzhKQzRFbktCSWxZZVpkZ3JlOTB0WXRyYmFmWldLT2pvVE1aWkVlc055bVlveFF5M3ItTnAxQnFWT2tnM05hSDdSNTZXdlhlT3JLelFFSi1RcHRwWmJLRVZxSC1j?oc=5",
+      "lat": 44.0204,
+      "lng": 5.1615,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -10018,38 +10210,6 @@
         "actu-environnement",
         "initiatives",
         "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-bfa0d6216624",
-      "category": "atteintes",
-      "title": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi - CNews",
-      "title_fr": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi - CNews",
-      "summary": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi CNews",
-      "summary_fr": "Pluie-inondation : voici les 6 départements placés en vigilance orange ce vendredi CNews",
-      "lang": "fr",
-      "date": "2026-12-31",
-      "source": "CNews (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY1NnRHQySVQ4ZEQ2emZFYm9Ta0ZwSGUxcnVCVGk5U1pObXR0VkI1Q0t6OEY2T3ZneWRHdHFibXh2M05pZ1RFSXplVWNwOWQ3dktDN1laZkdwaWtVYlljUzhKQzRFbktCSWxZZVpkZ3JlOTB0WXRyYmFmWldLT2pvVE1aWkVlc055bVlveFF5M3ItTnAxQnFWT2tnM05hSDdSNTZXdlhlT3JLelFFSi1RcHRwWmJLRVZxSC1j?oc=5",
-      "lat": 44.0204,
-      "lng": 5.1615,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Provence-Alpes-Côte d'Azur",
-        "departement": "Vaucluse (84)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "gnews-biodiversite-fr",
-        "atteintes",
-        "faune"
       ]
     },
     {
@@ -15013,18 +15173,18 @@
       ]
     },
     {
-      "id": "osint-83298c505850",
+      "id": "osint-1cc50719e9c0",
       "category": "fakenews",
-      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
-      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
-      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "title": "Immigration : les propositions des candidats à la présidentielle 2027 - L'Hémicycle",
+      "title_fr": "Immigration : les propositions des candidats à la présidentielle 2027 - L'Hémicycle",
+      "summary": "Immigration : les propositions des candidats à la présidentielle 2027 L'Hémicycle",
+      "summary_fr": "Immigration : les propositions des candidats à la présidentielle 2027 L'Hémicycle",
       "lang": "fr",
       "date": "2026-12-30",
       "source": "L'Hémicycle (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
-      "lat": 48.804,
-      "lng": 2.377,
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aTklSb0FwbVBFQXpwckF3bTQzekNVRHNyR2R4enBVNHgyaUZNdnJVZEJ3a2hMR25OUkwtYUpLclBSeXZQU1hlNkI2V2VtQ3Yyc1Z3?oc=5",
+      "lat": 48.812,
+      "lng": 2.332,
       "geo": {
         "continent": "Europe",
         "pays": "France",
@@ -15141,6 +15301,38 @@
       ]
     },
     {
+      "id": "osint-cb34759f042a",
+      "category": "atteintes",
+      "title": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos - La Voix du Nord",
+      "title_fr": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos - La Voix du Nord",
+      "summary": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos La Voix du Nord",
+      "summary_fr": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos La Voix du Nord",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "La Voix du Nord (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2NMbk1qLVhCeXZTNzdwYWxndjBSZ2FUbWdzS1VmQ2VVWnJacVQ5ay1ndkJlMDJlSC1hcFpmR2UzdE9FNmt4bTZSTmVXVVo2LWE1OHRwOWkzZVFEaWR4d0k4ZG83N0tfMkpuR0ljV1FWZWRnY1k3R2VIalQyeHFna2Y2RDIyNXpXc1BBUDdaWElhVTcyZTU3cVB1cEltMzZaNnlhRDdndDNrSkhHc0RxUHdNbHpIdjVLXzFtb1cyWDZDSko4Wmk4RVNxN3dDeVR4?oc=5",
+      "lat": 43.968,
+      "lng": 2.57,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "",
+        "departement": ""
+      },
+      "domain": "flore",
+      "severity": "moyenne",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "A",
+        "label": "Institutionnel / Scientifique"
+      },
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
       "id": "osint-71b9fb5fc4a0",
       "category": "atteintes",
       "title": "Delhi, asphyxiée par la pollution, amorce une petite révolution dans ses transports - magazine GEO",
@@ -15234,6 +15426,38 @@
         "lpo-fne-aspas",
         "initiatives",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-83298c505850",
+      "category": "fakenews",
+      "title": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "title_fr": "Natacha Polony 2027 presidential race: platform, polls and news - L'Hémicycle",
+      "summary": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "summary_fr": "Natacha Polony 2027 presidential race: platform, polls and news L'Hémicycle",
+      "lang": "fr",
+      "date": "2026-12-30",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zLUNXN0JaYkZXZkwwMVRqd3k5Uk91NC1NWmlPUHlvdzRKMVRWNUg4TzRPRDN2T3VZdV9HNGhxNXlLUEVUeWxXbFZrTmM3YjVJVHJ5b3d4SENDcHNVcnhv?oc=5",
+      "lat": 48.804,
+      "lng": 2.377,
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "domain": "ecosystemes",
+      "severity": "desinfo",
+      "priority_watch": false,
+      "source_reliability": {
+        "grade": "B",
+        "label": "Presse / OSINT recoupé"
+      },
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
       ]
     },
     {
@@ -15717,38 +15941,6 @@
       ]
     },
     {
-      "id": "osint-cb34759f042a",
-      "category": "atteintes",
-      "title": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos - La Voix du Nord",
-      "title_fr": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos - La Voix du Nord",
-      "summary": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos La Voix du Nord",
-      "summary_fr": "Feux de forêt, contestation lycéenne, Iran, Népal… L’année 2026 résumée en 10 photos La Voix du Nord",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "La Voix du Nord (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOY2NMbk1qLVhCeXZTNzdwYWxndjBSZ2FUbWdzS1VmQ2VVWnJacVQ5ay1ndkJlMDJlSC1hcFpmR2UzdE9FNmt4bTZSTmVXVVo2LWE1OHRwOWkzZVFEaWR4d0k4ZG83N0tfMkpuR0ljV1FWZWRnY1k3R2VIalQyeHFna2Y2RDIyNXpXc1BBUDdaWElhVTcyZTU3cVB1cEltMzZaNnlhRDdndDNrSkhHc0RxUHdNbHpIdjVLXzFtb1cyWDZDSko4Wmk4RVNxN3dDeVR4?oc=5",
-      "lat": 43.968,
-      "lng": 2.57,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "",
-        "departement": ""
-      },
-      "domain": "flore",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "A",
-        "label": "Institutionnel / Scientifique"
-      },
-      "tags": [
-        "vigie-incendies-fr",
-        "atteintes",
-        "flore"
-      ]
-    },
-    {
       "id": "osint-e812dd7e115d",
       "category": "atteintes",
       "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
@@ -15808,198 +16000,6 @@
       },
       "tags": [
         "gnews-pqr-ouest-sud",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-61a71dffb67f",
-      "category": "atteintes",
-      "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "title_fr": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-      "summary": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes.",
-      "summary_fr": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-      "lat": 48.792,
-      "lng": 2.337,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-61bd7878e25a",
-      "category": "atteintes",
-      "title": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
-      "title_fr": "« Nos liens millénaires avec les animaux ont modelé notre biologie comme nos sociétés »",
-      "summary": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de médecins, vétérinaires et écologues.",
-      "summary_fr": "Penser ensemble les santés humaine, animale et des écosystèmes implique des arbitrages qui doivent engager les populations concernées. En France, les instances qui permettraient d’avoir ces débats n’existent pas, déplore un collectif de médecins, vétérinaires et écologues.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/idees/article/2026/12/30/nos-liens-millenaires-avec-les-animaux-ont-modele-notre-biologie-comme-nos-societes_6826627_3232.html",
-      "lat": 48.796,
-      "lng": 2.272,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "faune",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "faune"
-      ]
-    },
-    {
-      "id": "osint-bbdc78a03d77",
-      "category": "atteintes",
-      "title": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
-      "title_fr": "L’Egypte accélère dans les énergies renouvelables, poussée par la succession de crises au Moyen-Orient",
-      "summary": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
-      "summary_fr": "La capacité installée de production d’énergie renouvelable du pays approche les 11 gigawatts en cette fin d’année 2026. L’Egypte dispose d’un potentiel exceptionnel dont les contraintes sont peu à peu levées.",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Le Monde — Planète",
-      "url": "https://www.lemonde.fr/economie/article/2026/12/30/l-egypte-accelere-dans-les-energies-renouvelables-poussee-par-la-succession-de-crises-au-moyen-orient_6826596_3234.html",
-      "lat": 48.824,
-      "lng": 2.427,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "lemonde-planete",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-395be9cd7749",
-      "category": "atteintes",
-      "title": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison - Les Dernières Nouvelles d'Alsace",
-      "title_fr": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison - Les Dernières Nouvelles d'Alsace",
-      "summary": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison Les Dernières Nouvelles d'Alsace",
-      "summary_fr": "Centre-Alsace. Météo du 30 décembre 2026 : journée nuageuse marquée par des températures douces pour la saison Les Dernières Nouvelles d'Alsace",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNEZYbjdBcnpyWDFlbWxESUc3SVotSGFjOFRwalpBNVI4cnFrb25aRWVtdDhYLVJaVHpfektpTzRzVVVqY2xqM2NtTUdaNWYzQnZEcEI0MHlCdUpPTWlzbHU5TjA5RkZnc0hmQlM0U3VIWVpHQzdmOFQxOHFzbS1KbklpNGp1b2pzeVpGOXhadlhueUZvUDZEY1ozb0xuQzltb2JLcGlNYnotMnRTQlNyOTE1aFFVcHVrZFVydDRtMUlTSm1GX0tQdkF4T2xYdF92aG5V?oc=5",
-      "lat": 48.553,
-      "lng": 7.727,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-d54c3d2d9025",
-      "category": "atteintes",
-      "title": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments - Les Dernières Nouvelles d'Alsace",
-      "title_fr": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments - Les Dernières Nouvelles d'Alsace",
-      "summary": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments Les Dernières Nouvelles d'Alsace",
-      "summary_fr": "Alsace Bossue. Élodie Martini a découvert le retour de la loutre sur le secteur en suivant ses excréments Les Dernières Nouvelles d'Alsace",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEJHSG5YOVFvUk85eXF6aE9hbzJlU3RxaWd0VkZYeE90MHZZcXlYMUZHS2tWYnAxLUxRb2pJQkFCbFBHUUVMMzNZN0M0Wmx1VFdUMmVXVHV4VVlGbHdFd2FfeEMxcnZsU0lFYlc4SkF3eE1IbnFxc3RmLS1SZGtKSFVCNEZOcmc4d0loekFHT2tJSEhYVFc5U0t1WGpLT0sxVzdVeEdncEl3ZUstVUVObzVEdzFIX1h6eUJRTEdROA?oc=5",
-      "lat": 48.529,
-      "lng": 7.737,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
-        "atteintes",
-        "ecosystemes"
-      ]
-    },
-    {
-      "id": "osint-eea428ab4986",
-      "category": "atteintes",
-      "title": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg - Les Dernières Nouvelles d'Alsace",
-      "title_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg - Les Dernières Nouvelles d'Alsace",
-      "summary": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg Les Dernières Nouvelles d'Alsace",
-      "summary_fr": "Diaporama. Les temps forts de l’année 2026 en photos dans le secteur de Wissembourg Les Dernières Nouvelles d'Alsace",
-      "lang": "fr",
-      "date": "2026-12-30",
-      "source": "Les Dernières Nouvelles d'Alsace (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaEFPaHNLQWhBRC1uWE1rUkxlTEY1NlhRb1hLX18wWTFLa1RURUdKaWlkV1QwakxXbG9xVGttSVNTWV8wOUUtRmx3MjJ1VVdMbE93ZFNDY2xJR1R5VjlvVExXLWhZb1B5cU1pNHVPQzZ2S1FZRGIwa3dQdUJDNGhNR3ZKN2J6UlJMeGN6Y1V0YUhPT3plcUktWnA4RHBnNzJvZnRLajAtWEtTTXdicjNnQV9fa3pMUEU?oc=5",
-      "lat": 48.513,
-      "lng": 7.847,
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Grand Est",
-        "departement": "Bas-Rhin (67)"
-      },
-      "domain": "ecosystemes",
-      "severity": "moyenne",
-      "priority_watch": false,
-      "source_reliability": {
-        "grade": "B",
-        "label": "Presse / OSINT recoupé"
-      },
-      "tags": [
-        "dna-env",
         "atteintes",
         "ecosystemes"
       ]

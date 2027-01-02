@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:47:01Z",
+  "generated_at": "2027-01-02T08:37:42Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -872,8 +872,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "EN DIRECT, tempête Eric : Météo France annonce la fin de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en orange",
-      "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés... La France a commencé l’année 2027 chahutée par la tempête Éric.",
+      "title": "EN DIRECT, tempête Eric : Météo-France annonce la levée de la vigilance rouge en Gironde et dans les Landes ; 13 départements restent en vigilance orange",
+      "summary": "Cinq blessés, routes et courant coupés, trains annulés ou retardés… La France a commencé l’année 2027 chahutée par la tempête Eric.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-vigilance-rouge-dans-les-landes-et-en-gironde-cinq-blesses-recenses-550-000-foyers-prives-d-electricite-en-france_6827295_3244.html",
       "geo": {
@@ -944,8 +944,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Isère. Vaujany : une avalanche coupe la RD 43, une voiture possiblement emportée par la coulée",
-      "summary": "Vers 6h30 ce samedi matin, les autorités ont été alertées qu’une avalanche était survenue un peu plus tôt dans la matinée en Oisans, barrant la route départementale 43 à l’entrée de la commune de Vaujany.",
+      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une personne trouvée vivante à l’intérieur",
+      "summary": "08:54Une voiture emportée par l'avalanche : une personne vivante retrouvée à l'intérieurL’information selon laquelle une voiture a été emportée par l’avalanche qui a coupé la RD 43, ce samedi au petit matin à l’entrée de Vaujany en Oisans, vient d’être confirmée.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
       "geo": {
@@ -1006,6 +1006,102 @@
       "lng": -0.053,
       "tags": [
         "bbc-sci-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-38a63f07d00c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Les Australiens ont tant misé sur le solaire que certains foyers ont trois heures d'électricité gratuite par jour",
+      "summary": "Et si l'abondance d'énergie solaire permettait de ne plus payer son électricité à certains moments de la journée ? En Australie, un nouveau dispositif gouvernemental entend tirer parti du succès des énergies renouvelables. Mais derrière cette promesse particulièrement séduisante se cachent...",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/tech/actualites/panneaux-solaires-australiens-ont-tant-mise-solaire-certains-foyers-ont-trois-heures-electricite-gratuite-jour-g6r7-140485/#xtor%3DRSS-8",
+      "geo": {
+        "continent": "Océanie",
+        "pays": "Australie",
+        "region": "",
+        "departement": ""
+      },
+      "lat": -25.514,
+      "lng": 133.415,
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0f81b516db1b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique - Ouest-France",
+      "summary": "Maisons fissurées en raison de la sécheresse : l’état de catastrophe naturelle est reconnu dans cette commune de Loire-Atlantique Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQdGxuU1Z4VUdWWTlzcnVRZDV5ZWZFdldLSERpNXE4RlJSLTg1RXNCbERDQjNXNFh2MnRnTVlyUFg0Q3hOTHhBMy1MN2w4WDViVkhJdndOUDFMZ1Vpak15aVVVVTJhSDc5UFVzV0hiMFRjUHY5SHIwb1hocWNEWjNaN2UwSEl2Y0dfZnpBOW82YTc5MTJ2cEZWV3ZqXzR1NmRId2pXaG0zTnRIRWVHSXZoeGRfeW9FRlZiQy1Oa2wxanNxQzNnWUZXeXp1Z290b1QxYk52TnljNGtfXzlZM3UzXzhCRExDQU5ELU1ReXFKd1VuYmI0Y1lCVDZCRXM4UFhsbXZ1VE1WT3RoU1NvVGkzNXljdVhYbE1QajRSSjZ6WkRySGZmcGRsbnU1R3VUN0l6VlNHYUdMLURKd3gyMGItS3ZpenZyMG5BQUhvUHRkclNzOFU?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Pays de la Loire",
+        "departement": "Loire-Atlantique (44)"
+      },
+      "lat": 47.3394,
+      "lng": -1.6715,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-263ba36b656e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Rich countries holding up global treaty to tax oil and gas profits, Greenpeace says",
+      "summary": "UN framework aims to generate billions of dollars a year for poor and vulnerable communities hit by the climate crisis A global tax treaty that could force fossil fuel companies to pay for their damage to the climate is being held up by rows over existing tax arrangements among leading countries, the Guardian has learned. If talks are successful, the new UN ",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 51.575,
+      "lng": -0.092,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-b27d3af1bb1f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés - Europe 1",
+      "summary": "Tempête Éric : vigilance rouge dans les Landes et en Gironde, cinq blessés Europe 1",
+      "source": "Europe 1 (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLVd5Yjh2a3JET2FZR0trVWYwenFqaVd5ZVhPcWFTWlYwajdrWFNLRnVoS3dYOGNfbTB4cXlHbzhOdnliMld0NTVuWmFNYWlnU3pNQk90VnptWlNOaGNldFRya0NkNGhLWS0yMTV0S20xbUxSY2hyLWFud3E1ZEhJZDMyR0doa2VZQnYyc19CQ1lnWjE1QXhCZmdtdWdLaGFtN0dpQThMUi1ONkdz?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8332,
+      "lng": -0.57,
+      "tags": [
+        "vigicrues-fr",
         "atteintes",
         "ecosystemes"
       ]
@@ -5162,9 +5258,9 @@
       "visibility": "citoyen",
       "domain": "faune",
       "date": "2027-01-01",
-      "title": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - Franceinfo",
-      "summary": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter Franceinfo",
-      "source": "Franceinfo (OSINT)",
+      "title": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter - franceinfo",
+      "summary": "\"On a rehaussé tout ce qu'on a pu\" : d'importantes inondations dans le Sud-Ouest, l'eau continue de monter franceinfo",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNN01VV2I2aEtYb253WFEzdVZpa0ZXWXh2OVNCMkZwRDRyRXRoamZDRXJMUHpkLWF5VGVqUEFnNHY1aUp4RUotM1pYR3NuZmpqdnJXMkIyM1RLQmp0ZlpISFpUcjJrVzhMNFBaWlRxb2FOQzUwNEF1dmhCVURNZjI4c1JTeENISWxMaEZQd3puX0VfU2F5WVRvVVBydDhpRTNfWEJjVDRxd2FCN1c0akIyVWVYQjFYeUVfcXdDeUlvRWI2TWdETDRpLWc0Rnh1Rlh6VGxwMDhHeEUtMmF1aGdIZjVRejVWRzVLZFBoZVdPUzRFbnlSOGNidWQtR0pNSjdGZzN0UmFPd29FT0lSTVZlbHNIRWcxYjlna2ExNlgwRVZWcDI0bFBfeVlGaTZIby1mX28wRVB3?oc=5",
       "geo": {
         "continent": "Europe",
@@ -10944,6 +11040,30 @@
       ]
     },
     {
+      "id": "osint-f448e4af60a2",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Applications Mobiles - meteo france",
+      "summary": "Applications Mobiles meteo france",
+      "source": "meteo france (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbHFmdFlnTEM4WnpETkZGbkgwYnN3ZWhLODE0NHdLcXNOUFpNR1lvR1VTTDlsNGl5a0JlRVRXYVJrVDdhZHF6N1owdUZLSHZneGVLWk1ZVQ?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.814,
+      "lng": 2.361,
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
       "id": "osint-71844db3f827",
       "category": "atteintes",
       "visibility": "citoyen",
@@ -15756,6 +15876,30 @@
         "gnews-biodiversite-fr",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-1cc50719e9c0",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-30",
+      "title": "Immigration : les propositions des candidats à la présidentielle 2027 - L'Hémicycle",
+      "summary": "Immigration : les propositions des candidats à la présidentielle 2027 L'Hémicycle",
+      "source": "L'Hémicycle (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aTklSb0FwbVBFQXpwckF3bTQzekNVRHNyR2R4enBVNHgyaUZNdnJVZEJ3a2hMR25OUkwtYUpLclBSeXZQU1hlNkI2V2VtQ3Yyc1Z3?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.812,
+      "lng": 2.332,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
       ]
     },
     {
@@ -22332,30 +22476,6 @@
       ]
     },
     {
-      "id": "osint-f448e4af60a2",
-      "category": "initiatives",
-      "visibility": "citoyen",
-      "domain": "faune",
-      "date": "2026-12-24",
-      "title": "Applications Mobiles - meteo france",
-      "summary": "Applications Mobiles meteo france",
-      "source": "meteo france (OSINT)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PbHFmdFlnTEM4WnpETkZGbkgwYnN3ZWhLODE0NHdLcXNOUFpNR1lvR1VTTDlsNGl5a0JlRVRXYVJrVDdhZHF6N1owdUZLSHZneGVLWk1ZVQ?oc=5",
-      "geo": {
-        "continent": "Europe",
-        "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
-      },
-      "lat": 48.814,
-      "lng": 2.361,
-      "tags": [
-        "inst-recherche-publique",
-        "initiatives",
-        "faune"
-      ]
-    },
-    {
       "id": "osint-4b85a773f4cd",
       "category": "initiatives",
       "visibility": "citoyen",
@@ -25898,9 +26018,9 @@
         "criticite": 3
       },
       "date": "2026-12-19",
-      "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - Franceinfo",
-      "summary": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés Franceinfo",
-      "source": "Franceinfo (OSINT)",
+      "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés - franceinfo",
+      "summary": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés franceinfo",
+      "source": "franceinfo (OSINT)",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTnZEQkdqVXUzS3hxR3FPb2l4aUw4V3RWSUwyOThMVTlwUmNVbnBxc1hHQmtPMUxJRy01SHRRb2RqWVplMXBYNGpaWndVajdvbFNMSnBVUU1oVnRTWmtqbzNQN1U5dUdQcmNib09IQkN0cjRiMmpvNmxFT1QwSFJNRnBuZEc3ZWt6QWdVQlVLMkk1Qms3N3E2Ri1aS3pucGJkSTdzUmJSMFZOZUl3TEZhYV9rUmx2SE1kNzdVMVc4SGNhRHVWM1NIVEdia1llQmhIYTY1RVAyVHl2NTJraG5WZnJKbVNQYlQy?oc=5",
       "geo": {
         "continent": "Europe",
