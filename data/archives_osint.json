@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T15:27:55Z",
+  "generated_at": "2027-01-02T16:29:46Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -848,8 +848,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "« Ta colère, faut que tu en fasses un truc » : unies contre la fabrique des cancers",
-      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
+      "title": "« Ta colère, faut que tu en fasses un truc » : ensemble, elles s'attaquent aux causes des cancers",
+      "summary": "Des histoires d'amour et d'amitié se sont épanouies grâce à des luttes écologistes. Aujourd'hui, le récit bouleversant de Fanny, qui s'est battue avec son amie Nelly pour qu'un registre national des cancers soit enfin créé en France. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'association Jeune & Rose, qui réun",
       "source": "Reporterre — Le média de l'écologie",
       "url": "https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers",
       "geo": {
@@ -896,7 +896,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Tempête Eric : une personne est morte et une autre est portée disparue, alors que 13 départements sont toujours en vigilance orange",
+      "title": "Tempête Eric : deux personnes sont mortes et une autre est portée disparue, alors que 13 départements sont toujours en vigilance orange",
       "summary": "D’importantes précipitations sont tombées cette nuit sur le sud-ouest de la France. Au moins huit personnes ont été blessées depuis vendredi, et 200 ont été évacuées en Gironde.",
       "source": "Libération — Environnement",
       "url": "https://www.liberation.fr/environnement/climat/tempete-eric-13-departements-toujours-en-vigilance-orange-ce-samedi-des-routes-coupees-et-des-evacues-en-gironde-20270102_X5ERW2OODZAZ3PNLLCYYQQQVFQ/",
@@ -2496,6 +2496,582 @@
         "estrepublicain-env",
         "atteintes",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e39aeb0970c2",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "En Hongrie, les producteurs de paprika à la peine",
+      "summary": "Victimes des changements climatiques, de l’augmentation drastique du coût des intrants et des importations, les producteurs hongrois de ce condiment délaissent une culture traditionnelle devenue peu rentable.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/en-hongrie-les-producteurs-de-paprika-a-la-peine_6827495_3234.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.908,
+      "lng": 2.287,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-27e46edb3b99",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "EN DIRECT, tempête Eric : un homme retrouvé mort noyé dans le Lot-et-Garonne ; la circulation des trains toujours perturbée dans le Sud-Ouest et le Grand-Est",
+      "summary": "Les départements alpins, de leur côté, restent placés samedi en vigilance orange neige-verglas et avalanches jusqu’à minuit, selon le dernier bulletin de Météo-France.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-la-circulation-des-trains-toujours-perturbee-dans-le-sud-ouest-et-le-grand-est_6827295_3244.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8296,
+      "lng": -0.5655,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-99a508003b54",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "« Je peux passer une heure sur la plage sans voir un oiseau… » : vers la disparition du goéland et de la mouette en Normandie ?",
+      "summary": "« Je peux passer une heure sur la plage sans voir un oiseau… » : vers la disparition du goéland et de la mouette en Normandie ?",
+      "source": "Le Parisien — Environnement",
+      "url": "https://www.leparisien.fr/manche-50/je-peux-passer-une-heure-sur-la-plage-sans-voir-un-oiseau-vers-la-disparition-du-goeland-et-de-la-mouette-en-normandie-02-01-2027-7TNSHNM2U5A7PPIJERLALNOHUU.php",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.916,
+      "lng": 2.265,
+      "tags": [
+        "leparisien-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-2258d8433aaf",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Maternité évacuée, amphis submergés et recherches menacées : après de fortes inondations à Bordeaux, le CHU Pellegrin fait face à une situation critique sans précédent",
+      "summary": "Touché par de violentes inondations et une panne électrique majeure ce 2 janvier, le CHU Pellegrin de Bordeaux a dû réorganiser son service gynécologique et obstétrique, déplacer 24 nouveau-nés et fermer l'accès à sa maternité. Alors que l'eau a submergé une dizaine d’amphithéâtres sur le campus de médecine voisin, la direction hospitalière et les chercheurs",
+      "source": "France 3 — Nouvelle-Aquitaine",
+      "url": "https://france3-regions.franceinfo.fr/nouvelle-aquitaine/gironde/bordeaux/maternite-evacuee-amphis-submerges-et-recherches-menacees-apres-de-fortes-inondations-a-bordeaux-le-chu-pellegrin-fait-face-a-une-situation-critique-sans-precedent-3474470.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8212,
+      "lng": -0.5925,
+      "tags": [
+        "fr3-nouvelle-aquitaine",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-865d29bded73",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "\"C'est génial de commencer l'année comme ça\" : à Lomener, 173 baigneurs plongent dans une eau à 10 °C",
+      "summary": "Malgré le passage de la tempête Eric, les amateurs de baignade en eau froide n'ont pas renoncé à leur rendez-vous du Nouvel An. A Lomener (Morbihan), 173 participants ont plongé dans une mer à dix degrés, ce samedi 2 janvier.",
+      "source": "France 3 — Bretagne & Pays de la Loire",
+      "url": "https://france3-regions.franceinfo.fr/bretagne/morbihan/lorient/c-est-genial-de-commencer-l-annee-comme-ca-a-lomener-173-baigneurs-plongent-dans-une-eau-a-10-c-3474374.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Morbihan (56)"
+      },
+      "lat": 47.8424,
+      "lng": -2.8295,
+      "tags": [
+        "fr3-bretagne-pdl",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d7cbe8001481",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Eaux de Normandie victime d’une cyberattaque : les services en ligne temporairement suspendus",
+      "summary": "Les services numériques d’Eaux de Normandie sont temporairement indisponibles depuis une cyberattaque, survenue le 22 décembre 2026. La distribution d’eau potable et le fonctionnement des installations d’assainissement ne sont pas affectés.",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/eaux-de-normandie-victime-d-une-cyberattaque-les-services-en-ligne-temporairement-suspendus-3474509.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "lat": 49.395,
+      "lng": 1.069,
+      "tags": [
+        "fr3-normandie-hdf",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-74d83780e97e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Lot-et-Garonne. Tempête Éric : un homme de 67 ans retrouvé mort noyé, un automobiliste porté disparu",
+      "summary": "Dans le Lot-et-Garonne, un sexagénaire ans a été retrouvé mort noyé ce samedi dans un fossé rempli d'eau. Et des recherches sont en cours pour retrouver une personne portée disparue ailleurs dans le département.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-un-homme-de-67-ans-retrouve-mort-noye-un-automobiliste-porte-disparu",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
+      },
+      "lat": 44.8308,
+      "lng": -0.588,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-165ec3c14ec8",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Dole. Les arbres déracinés pendant la tempête à Dole ce vendredi 1er janvier",
+      "summary": "La tempête Eric a sévi sur le territoire Jurassien et notamment dans le Jura à Dole, quelques arbres ont été déracinés, aux Bains et sur le parking derrière la résidence du Val d’Amour.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/les-arbres-deracines-pendant-la-tempete-a-dole-ce-vendredi-1er-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7398,
+      "lng": 5.6785,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-d7a43d523414",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Loire. Après le passage de la tempête Éric, 700 foyers toujours privés d’électricité dans le département",
+      "summary": "Vendredi 1er janvier, les sapeurs-pompiers de la Loire ont procédé à 14 interventions en raison, notamment, de chutes d’arbres sur des habitations, mais aussi à cause d’objets menaçant de tomber.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/apres-le-passage-de-la-tempete-eric-700-foyers-toujours-prives-d-electricite-dans-le-departement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.708,
+      "lng": 4.83,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-3f6ee83b363c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Alpes du Sud. « Les gens sont arrivés, certains à 5 heures du matin » : les rescapés de la route racontent leur nuit",
+      "summary": "En raison d’importantes chutes de neige, la circulation était difficile dans les Alpes du Sud. 176 naufragés de la route ont été accueillis par la municipalité de Gap au campus des Trois Fontaines dans la nuit de vendredi 1er et samedi 2 janvier 2027.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/les-gens-sont-arrives-certains-a-5-heures-du-matin-les-rescapes-de-la-route-racontent-leur-nuit",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.676,
+      "lng": 6.2375,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a0e9c0b93687",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Isère. « On est impacté par la neige de tous côtés en Oisans » : le point sur une situation « compliquée, qui évolue de minute en minute »",
+      "summary": "La tempête Éric a provoqué la chute de nombreux arbres et obstacles sur les routes de l’Isère et les chutes de neige imposent des mesures de sécurité. Si l'Oisans concentre la majorité des difficultés, d'autres territoires sont touchés.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/isere-on-est-impacte-par-la-neige-de-tous-cotes-en-oisans-le-point-sur-une-situation-compliquee-qui-evolue-de-minute-en-minute",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2774,
+      "lng": 5.6,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-9516fe06f96d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Isère. Tempête Éric : le village d'Annoisin-Chatelans privé d’électricité le 1er janvier, la RD 52i coupée puis rouverte",
+      "summary": "Le passage de la tempête Éric et des rafales de vent violent ont causé d’importants dégâts ce vendredi 1er janvier en fin d’après-midi sur le secteur de Crémieu et d’Annoisin-Chatelans.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/intemperies-la-rd-52i-coupee-et-le-village-prive-d-electricite-le-1er-janvier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2474,
+      "lng": 5.5865,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f166f5a65191",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Faucigny-Glières. Sapins de Noël : 19 points de dépôt sur le territoire",
+      "summary": "Jusqu’au 31 janvier, la CCFG met à disposition des habitants 19 points de collecte de sapins de Noël répartis sur les sept communes du territoire.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/sapins-de-noel-19-points-de-depot-sur-le-territoire",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.14,
+      "lng": 5.714,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-211c0f6f7d16",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Isère. Voiture emportée par une avalanche dans le massif de l’Oisans : son occupante est hors de danger, la circulation était interdite",
+      "summary": "La coulée de neige s’est produite au petit matin de ce samedi 2 janvier à l’entrée du hameau de Vaujany, à un endroit où les avalanches sont fréquentes et où la circulation était alors interdite précisément en raison de ce risque.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/isere-vaujany-une-voiture-emportee-par-une-avalanche-dans-le-massif-de-l-oisans-son-occupante-retrouvee-vivante",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2834,
+      "lng": 5.564,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-df11ba3c17ab",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "En images. Tempête Eric : Bayard sous la neige, 30 cm dans le centre-ville de Gap",
+      "summary": "Après le passage de la tempête Eric, la neige a recouvert les Hautes-Alpes. À Gap, jusqu’à 30 cm sont tombés dans le centre-ville, tandis que le secteur du col Bayard a également été recouvert d’un épais manteau blanc. Retour en images sur cet épisode neigeux.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-bayard-sous-la-neige-30-cm-dans-le-centre-ville-de-gap",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6424,
+      "lng": 6.281,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fe7d9c129680",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Région d’Obernai-Molsheim. Tempête Eric : beaucoup de chutes d’arbres, un trampoline sur l’autoroute",
+      "summary": "La tempête Eric, qui a balayé le pays ce vendredi 1er janvier, n’a pas épargné l’Alsace. Si les dégâts sont relativement limités dans le secteur d’Obernai-Molsheim, les pompiers sont tout de même intervenus à plusieurs reprises. À Obernai, des rafales jusqu’à 90 km/h ont été enregistrées. Elles ont atteint 111 km/h au Champ du Feu.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/02/tempete-eric-beaucoup-de-chutes-d-arbres-un-trampoline-sur-l-autoroute",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.541,
+      "lng": 7.852,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-19d8fe179df5",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Thur et Doller. Entre chutes d’arbres et retour de la neige, un 1er janvier intense",
+      "summary": "La tempête Éric a secoué les vallées de Thur et Doller mais, heureusement, sans faire de blessé. Au lendemain de son passage, élus, agents et techniciens s’affairaient pour faire le bilan des dégâts.",
+      "source": "DNA — Environnement (Grand Est / Alsace)",
+      "url": "https://www.dna.fr/environnement/2027/01/02/entre-chutes-d-arbres-et-retour-de-la-neige-un-1er-janvier-intense",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Bas-Rhin (67)"
+      },
+      "lat": 48.505,
+      "lng": 7.682,
+      "tags": [
+        "dna-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-308b76df2c92",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Belfort. Tempête Eric : des dégâts sur des toitures au centre-ville",
+      "summary": "La tempête Eric a laissé des traces sur les toitures du centre-ville de Belfort, vendredi soir.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-des-toitures-se-sont-envolees-au-centre-ville",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Territoire de Belfort (90)"
+      },
+      "lat": 47.6536,
+      "lng": 6.9335,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-26fc7d3cd225",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "La Neuvelle-lès-Lure. Tempête Éric : le maire et un conseiller municipal ont tronçonné des arbres couchés sur la route",
+      "summary": "La soirée du 1er janvier a été mouvementée dans de nombreuses communes traversées par la tempête Éric. Exemple à La Neuvelle-lès-Lure, où le maire et un conseiller municipal ont dû sortir la tronçonneuse et le tracteur pour dégager la route de Montessaux.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-les-elus-tronconnent-les-arbres-couches-sur-la-route-par-la-tempete",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.644,
+      "lng": 6.284,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-cba9f14337ad",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Blénod-lès-Toul. Sécheresse : l’état de catastrophe naturelle reconnu du 1er janvier au 31 décembre 2026",
+      "summary": "Par arrêté interministériel du 18 décembre 2026, publié au Journal officiel du 24 décembre, la commune de Blénod-lès-Toul a été reconnue en état de catastrophe naturelle au titre des mouvements de terrain différentiels consécutifs à la sécheresse et à la réhydratation des sols, pour la période du 1er janvier au 31 décembre 2026.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/secheresse-l-etat-de-catastrophe-naturelle-reconnu-du-1er-janvier-au-31-decembre-2026",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.7848,
+      "lng": 6.1395,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0899385b3c2b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Soirans. Valorisation paysagère : le village plusieurs fois distingué",
+      "summary": "La commune de Soirans a récemment été triplement distinguée pour son engagement dans la mise en valeur paysagère de son territoire. Des reconnaissances qui viennent récompenser l’investissement des plus grands comme des plus jeunes.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2027/01/02/valorisation-paysagere-le-village-plusieurs-fois-distingue",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.298,
+      "lng": 5.056,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-9eba01e3680e",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Climate denial thinktank advising Reform UK on environment policy",
+      "summary": "Nigel Farage addressed Christmas gathering of Heartland UK which until last month was led by his friend Lois Perry A climate denial thinktank with close ties to the Trump administration is advising Reform UK at the highest level on environmental policies, the Guardian can reveal. Nigel Farage, the Reform leader, addressed the Heartland Institute at its first",
+      "source": "The Guardian — Environment (International)",
+      "url": "https://www.theguardian.com/politics/2027/jan/02/climate-denial-thinktank-heartland-reform-uk-nigel-farage",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Royaume-Uni",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 53.77,
+      "lng": -2.518,
+      "tags": [
+        "guardian-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-c021eebb4de1",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Scientists finally found the ocean’s missing plastic, and it’s worse than we thought",
+      "summary": "Scientists have discovered an estimated 27 million tons of nanoplastics in the North Atlantic Ocean, potentially solving one of the biggest mysteries surrounding global plastic pollution. These nearly invisible particles could permeate entire marine food chains, with consequences that remain largely unknown.",
+      "source": "ScienceDaily — Environmental Issues (International)",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261221234548.htm",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 39.164,
+      "lng": -77.242,
+      "tags": [
+        "sciencedaily-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-875b9ec0fac2",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Espagne : un incendie de forêt entraîne des évacuations dans le Sud - Le Figaro",
+      "summary": "Espagne : un incendie de forêt entraîne des évacuations dans le Sud Le Figaro",
+      "source": "Le Figaro (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOemxHc3BxdjFMbWp3MzhTM01Kc1ZFcFlhRWZSWVIwQ3NFbXpXUXNZVmRSTXNSbG5GdHU2UUI1YXZrUWZqSmpiQWZCUmltOERLR0VWRzF6MFBha3cwWEEyYmxpekEtZlo3eTVlR3J3R2wtbkpLMDhOOWh6NlEyS25OWGhFaWJ0VEsyNWs4QXhtVGNhbHQtbWJQTXV0SkZZTER5YnRfZkl6aVkwSk1uT1Flc3l3?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Espagne",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 40.611,
+      "lng": -3.667,
+      "tags": [
+        "vigie-incendies-fr",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -12621,6 +13197,54 @@
         "gnews-fakenews-climat",
         "fakenews",
         "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-ef44f5a5adc7",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "Gestion des témoins de connexion - meteo france",
+      "summary": "Gestion des témoins de connexion meteo france",
+      "source": "meteo france (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EQ0ZKUzAwRjA2bER1Wm5zRERXVk1YOXgzOW1BVUZkWVJpTE9xM21KYmFhSHJmZ3pRaDVXNnZVQkFESDQzY01RUGJPMm1KUDlsNlM4bkdKcjhkRkhQU090NmxLX3RGOG8?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.822,
+      "lng": 2.451,
+      "tags": [
+        "inst-recherche-publique",
+        "initiatives",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-b18c8119cf66",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation - Le Monde.fr",
+      "summary": "La tempête Eric va balayer une grande partie de la France, 63 départements placés en vigilance orange vendredi pour vent ou pluie-inondation Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPenVqSTdGUzdKbnhYb1U0U3d3OTg1dEJaOXNvdC0xZmV4OUhSWTVmcS00UTA5VmYyLWNob0NmeG8zWDFWYkhMM0lQX3JUQWlZZG1rVXVOZHQzRHVzTXg5ZkNidG9KbU5yYXp1b25vejJWNUhkSWZSZUQwc2lmVnFfZmN1dUZYa3hoLWVNUUVGUndFYnVGV3FhZ0ZWRHQyNkJFLXNjYUsxcEtiMngxVDV4WGdqX0w5YUpzbmVfS3otOTgydzV4dFhZMzVGdENxYy12a2llMkxBNmxSaDhnM3hwZC1GQjF0ZllUMVFFMXVzbHN6T1dKUWd5R0pMd0lVek9JbG4tWHBRaW5uZlR2TmVqaUNHTlhaLVlIN2lLMGlqR05aclhBZGl4bEltVW1KRXZk?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9952,
+      "lng": 5.1525,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
       ]
     },
     {
