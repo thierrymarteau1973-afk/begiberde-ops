@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T12:37:06Z",
+  "generated_at": "2027-01-02T13:41:08Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -968,7 +968,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric en Pays de Savoie : une circulation dense en Tarentaise et un accident dans la descente des Belleville, 11 600 foyers toujours privés d’électricité...",
+      "title": "Météo. Tempête Eric en Pays de Savoie : circulation dense en Tarentaise, accident dans la descente des Belleville, 11 600 foyers toujours privés d’électricité...",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-en-pays-de-savoie-de-nombreuses-interventions-plusieurs-routes-fermees-suivez-l-evolution-de-la-situation",
@@ -1808,7 +1808,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne en passant par le Grand Est, encore 290 000 foyers privés d’électricité à la mi-journée",
+      "title": "EN DIRECT, tempête Eric : de la Normandie à l’Auvergne, en passant par le Grand-Est, 290 000 foyers toujours privés d’électricité à la mi-journée",
       "summary": "Treize départements étaient encore en vigilance orange samedi matin en raison de la tempête qui balaie la France depuis vingt-quatre heures.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/02/en-direct-tempete-eric-de-la-normandie-a-l-auvergne-en-passant-par-le-grand-est-encore-290-000-foyers-prives-d-electricite-a-la-mi-journee_6827295_3244.html",
@@ -1904,8 +1904,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Drôme. Tempête Éric : 1 600 foyers privés d’électricité dans la Drôme samedi matin",
-      "summary": "Après le passage de la tempête Eric, 1600 foyers étaient privés d’électricité dans la Drôme, samedi 2 janvier matin.",
+      "title": "Météo. Tempête Éric : 1 600 foyers privés d’électricité dans la Drôme samedi matin, des dégâts matériels dans le nord du département",
+      "summary": "Après le passage de la tempête Éric, 1600 foyers étaient privés d’électricité dans la Drôme, samedi 2 janvier matin.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-1-600-foyers-prives-d-electricite-dans-la-drome-samedi-matin",
       "geo": {
@@ -2040,6 +2040,198 @@
         "vigie-incendies-fr",
         "atteintes",
         "flore"
+      ]
+    },
+    {
+      "id": "osint-4eb597642319",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Dans la Sarthe, le chantier d’un supercalculateur d’IA contesté par des militants environnementaux",
+      "summary": "La construction de ce centre de calcul haute densité de la société française Eclairion, lancée en juillet, se poursuit à Bessé-sur-Braye, au sud-est du Mans. Engagé dans une action en justice, un collectif alerte sur les dangers liés notamment à la consommation d’eau.",
+      "source": "Le Monde — Planète",
+      "url": "https://www.lemonde.fr/economie/article/2027/01/02/dans-la-sarthe-le-chantier-d-un-supercalculateur-d-ia-conteste-par-des-militants-environnementaux_6827483_3234.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Pays de la Loire",
+        "departement": "Sarthe (72)"
+      },
+      "lat": 48.0048,
+      "lng": 0.2475,
+      "tags": [
+        "lemonde-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f30de5f93ecc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Incendie mortel : une personne âgée décède dans l'incendie de son habitation",
+      "summary": "Cet incendie s'est déclaré dans la matinée, ce samedi 2 janvier 2027, dans une grande maison, à Maureilhan, à l’ouest de Béziers, dans l’Hérault. Les pompiers ont découvert le corps d'une personne sans vie dans l'un des appartements. Deux familles vont être relogées.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/herault/beziers/incendie-mortel-une-personne-agee-decede-dans-l-incendie-de-son-habitation-3474434.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Occitanie",
+        "departement": "Hérault (34)"
+      },
+      "lat": 43.5968,
+      "lng": 3.3835,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5ccdfbb54b70",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Droisy. Tempête Éric : une alimentation de secours pour préserver l’alimentation d’eau du réservoir du mont des Princes",
+      "summary": "Une coupure d’électricité, toujours en cours à l’heure où nous écrivons ses lignes, est survenue ce 1er janvier vers 16heures sur le secteur de Crempigny-Bonneguête et perturbe le fonctionnement du réservoir d’eau potable du Mont des Princes. La colonne de secours a été mise en route en début de matinée.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-une-alimentation-de-secours-pour-preserver-l-alimentation-d-eau-du-reservoir-du-mont-des-princes",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.14,
+      "lng": 5.684,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d9f765e0f9cc",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Annemasse. Une dizaine d’arbres plantés dans le quartier du Livron",
+      "summary": "Des nouveaux arbres ont été plantés il y a quelques jours, dans l’espace vert du quartier du Livron par les agents des espaces verts, des élus et des citoyens.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/une-dizaine-d-arbres-plantes-dans-le-quartier-du-livron",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.116,
+      "lng": 5.659,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "flore"
+      ]
+    },
+    {
+      "id": "osint-0adfb437ef79",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "La Tour-du-Pin. Un poteau électrique risque de s’effondrer, un quartier menacé de coupure d’électricité",
+      "summary": "Un poteau menace de s’effondrer, route du Bessay, après le passage de la tempête Eric, vendredi 1er janvier. Une situation qui pourrait entrainer une coupure d’électricité pour les habitants du quartier.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/un-poteau-electrique-menace-de-s-effondrer-un-quartier-menace-de-coupure-d-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.144,
+      "lng": 5.634,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-43a304d98a11",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Laneuvelotte. Jean-Christophe Vignon ramasse les déchets pour préserver la nature",
+      "summary": "Sensible depuis toujours aux questions environnementales, Jean-Christophe Vignon, habitant de Laneuvelotte, a entrepris depuis près de trois mois de débarrasser les abords du village des déchets qui les défigurent. Une démarche citoyenne destinée aussi à éveiller les consciences.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/jean-christophe-vignon-eco-citoyen",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.676,
+      "lng": 6.254,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1fb2c0810a23",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Météo. De la neige pour la rentrée ce lundi : à quoi s’attendre en Côte-d’Or ?",
+      "summary": "Un petit épisode neigeux est attendu en Côte-d’Or ce lundi 4 décembre, avec 1 à 3 centimètres de neige au sol.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/environnement/2027/01/02/de-la-neige-pour-la-rentree-ce-lundi-a-quoi-s-attendre-en-cote-d-or",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.302,
+      "lng": 4.976,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-d1ca3ba0536e",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Ces Bleus-là font encore trembler la planète : voici l’équipe de France des ennemis de l’écologie - Reporterre, le média de l'écologie",
+      "summary": "Ces Bleus-là font encore trembler la planète : voici l’équipe de France des ennemis de l’écologie Reporterre, le média de l'écologie",
+      "source": "Reporterre, le média de l'écologie (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTkhBYUxPYnRScW9OQUdscFZxazd1aXdITUJtNHZXWXphamU4T1U3SFBvUG9aajlvdjllQnhnV2lKY1c3TThsZjdOMlFBSnhDZXdUWmVYSnR4MllObk1tM2VCYkNXQVJNLVNhSWZXNENXazJsVU9EN3hzT3pIVE4taUQybnVfM0pqMno3b3FyWjRmTFVIaGdEQjA0TGd0Ym1kc3dJLVdKdHJiVEx2RGc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.916,
+      "lng": 2.432,
+      "tags": [
+        "gnews-fakenews-climat",
+        "fakenews",
+        "ecosystemes"
       ]
     },
     {
@@ -6496,6 +6688,30 @@
       "lng": 5.202,
       "tags": [
         "dna-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-8bcf2470cc0c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "Face à la \"psychose\", l'Agence régionale de Santé rappelle ses recommandations sur la potabilité de l'eau à Mayotte - Outre-mer La 1ère",
+      "summary": "Face à la \"psychose\", l'Agence régionale de Santé rappelle ses recommandations sur la potabilité de l'eau à Mayotte Outre-mer La 1ère",
+      "source": "Outre-mer La 1ère (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNS0x0TUNjOU5WRVBBVFRfSk9WYk9iVVo2V05ibkFBSVU1b0xWR0x6aHBPU2U0ZFZpcFJoa3g4OFR6Y2xNdFhHZU10dW4xNGgyQ19vZ2NTYk5abkY0cnlmUXdqWVBYZUN1Z1BLcXZvYThsbjJUTjBKUy1idVFkOXh2SmdaNTZxWW9OMnRiTHJJeHZFVUNMX1R1endXVldRbEtyR2tJbWgyN0p1TlFMX0VKLU1TRFZSYjU1X29SdkkxVGdBcjU0dDJ4c3hkWnFYWEIxbTkyZTRER2tpZkVzSDkyVW82aFBYTlEwYzdNc2RqcEhZN3Nf?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Mayotte (DOM)",
+        "departement": "Mayotte (976)"
+      },
+      "lat": -12.8246,
+      "lng": 45.169,
+      "tags": [
+        "gnews-drom-com",
         "atteintes",
         "ecosystemes"
       ]
