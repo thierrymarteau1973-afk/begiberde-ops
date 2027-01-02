@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:29:22Z",
+  "generated_at": "2027-01-02T15:27:55Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -968,7 +968,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Météo. Tempête Eric en Pays de Savoie : circulation dense en Tarentaise, accident dans la descente des Belleville, 11 600 foyers toujours privés d’électricité...",
+      "title": "Météo. Tempête Eric en Pays de Savoie : Moûtiers-Val Thorens, c'est 2h30 minimum",
       "summary": "Arrivée hier, la tempête Éric a laissé de nombreux dégâts derrière elle en Savoie et en Haute-Savoie. Entre fortes rafales de vent et pluies intenses, les interventions des secours se sont multipliées dans la soirée. Ce matin, plusieurs routes sont encore fermées. Suivez l’évolution de la situation en direct.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/02/tempete-eric-en-pays-de-savoie-de-nombreuses-interventions-plusieurs-routes-fermees-suivez-l-evolution-de-la-situation",
@@ -1593,7 +1593,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-02",
       "title": "Isère. Une avalanche emporte une voiture, sa conductrice survit miraculeusement",
-      "summary": "Après les fortes chutes de neige, une avalanche a traversé samedi matin la route menant à la station de Vaujany, rapporte Le Dauphiné Libéré. Une voiture a été emportée sur une cinquantaine de mètres.",
+      "summary": "Après les fortes chutes de neige, une avalanche a traversé samedi matin la route menant à la station de Vaujany (Isère), rapporte Le Dauphiné Libéré. Une voiture a été emportée sur une cinquantaine de mètres.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/02/une-avalanche-emporte-une-voiture-sa-conductrice-survit-miraculeusement",
       "geo": {
@@ -2193,7 +2193,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-02",
       "title": "Météo. De la neige pour la rentrée ce lundi : à quoi s’attendre en Côte-d’Or ?",
-      "summary": "Un petit épisode neigeux est attendu en Côte-d’Or pour la rentrée scolaire, lundi 4 décembre. On fait le point.",
+      "summary": "Un petit épisode neigeux est attendu en Côte-d’Or pour la rentrée scolaire, lundi 4 janvier. On fait le point.",
       "source": "Le Bien Public — Environnement (Bourgogne)",
       "url": "https://www.bienpublic.com/environnement/2027/01/02/de-la-neige-pour-la-rentree-ce-lundi-a-quoi-s-attendre-en-cote-d-or",
       "geo": {
@@ -2324,6 +2324,174 @@
       },
       "lat": 48.64,
       "lng": 6.169,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-0d14f483b068",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "En images : Habitations détruites, voitures inondées… La Californie passe le Nouvel An en pleine tempête",
+      "summary": "La Californie commence l’année sous des pluies torrentielles, provoquées par une puissante tempête alimentée par El Niño qui engendre inondations, glissements de terrain et tornades autour de Los Angeles",
+      "source": "20 Minutes — Planète",
+      "url": "https://www.20minutes.fr/planete/diaporama-4273073-images-habitations-detruites-voitures-inondees-californie-passe-nouvel-an-pleine-tempete?at_medium=display&at_campaign=149",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 39.588,
+      "lng": -98.255,
+      "tags": [
+        "20min-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-fbe632ff5309",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "« La nature et la biodiversité ont pris cher » : la faune sauvage sérieusement éprouvée par les canicules de 2026 - Ouest-France",
+      "summary": "« La nature et la biodiversité ont pris cher » : la faune sauvage sérieusement éprouvée par les canicules de 2026 Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdzExWFlzQ2MzX2F6T2todUlPdm5ZSDU3b0RVNFAwWVZxbFBiZVNSNkZ0aXl4SGNoeGpna21wd1ZtZmQ2Q2xMWDV1UnBxYjM3VkljajNQMEMweFF3NmxMNDJCOFRrUnJOdGZ2Y3NpNThKQXB1WlhIQWttZmtTY2s0cERoZGc5NEVrQ0JTN2Y1WUplX3ZoeXktSm5fcEVXME9EM2hGQUFDNmJNLWJaTXJyS0IxRGhLa1p0U0xPbzZQVnU5MlJRNzRSNzZPSGlKYVVnUWQtbnZKM3pwdDJjeHVPb3FhbVJZMkVPTVFJaFY5ZW5VOTNodkRYeV9ieEZxMjVLRWRvSmtQMlZ2X2ExN292ZTZXV2xzNHFfSTVEVjNBVXZkWFlkZWc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Centre-Val de Loire",
+        "departement": "Cher (18)"
+      },
+      "lat": 47.0554,
+      "lng": 2.503,
+      "tags": [
+        "gnews-biodiversite-fr",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-877306727845",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Ain. Tempête Eric : les équipes d’Enedis à pied d’œuvre, des secteurs encore sans électricité",
+      "summary": "Frappé d’Est en Ouest et du Nord au Sud, le département se remet progressivement des dégâts et autres coupures d’électricité provoquées par la tempête Eric.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2027/01/02/tempete-eric-les-equipes-d-enedis-a-pied-d-oeuvre-des-secteurs-encore-sans-electricite",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.117,
+      "lng": 5.373,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-5389fd24f6d0",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Ain. Un samedi rouge dans le sens des retours : circulation difficile sur les routes du département",
+      "summary": "La détérioration des conditions climatiques sur les stations alpines a précipité le retour des vacanciers ce samedi. Et densifié la circulation sur les axes autoroutiers comme secondaire.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/un-samedi-rouge-dans-le-sens-des-retours-circulation-difficile-sur-les-routes-du-departement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Ain (01)"
+      },
+      "lat": 46.1038,
+      "lng": 5.3415,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a2648e893479",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "Isère. Les aquarophiles grenoblois inquiets pour l’avenir de leur passion : « Il ne faut pas mettre tout le monde dans le même panier »",
+      "summary": "Frédéric Salmeron, vice-président de la Fédération française d’aquariophilie et membre de l’Association aquariophile de la région grenobloise, basée à Eybens, est préoccupé par les projets législatifs et associatifs contre l’élevage de poissons d’aquarium. Entretien.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/societe/2027/01/02/isere-grenoble-les-aquarophiles-grenoblois-inquiets-pour-l-avenir-de-leur-passion-il-ne-faut-pas-mettre-tout-le-monde-dans-le-meme-panier",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.257,
+      "lng": 5.573,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-d96b433c5787",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Météo. Tempête Eric : toujours 41 700 foyers privés d’électricité en Franche-Comté",
+      "summary": "Au soir du passage de la tempête Eric, ce vendredi, 82 000 foyers francs-comtois s’étaient retrouvés privés d’électricité. La situation s’est améliorée ce samedi en milieu de journée, même si le courant n’est toujours pas revenu pour 41 700 d’entre eux à midi.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-toujours-41-700-foyers-prives-d-electricite-en-franche-comte",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.748,
+      "lng": 6.149,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-54c2fb0b1d6b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Bazeilles-sur-Othain. L’année 2026 marque l’aboutissement des travaux sur le réseau d’eau potable",
+      "summary": "L’année 2026 a été marquée par l’achèvement des travaux de rénovation du réseau d’eau potable de Bazeilles-sur-Othain.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2027/01/02/l-annee-2026-marque-l-aboutissement-des-travaux-sur-le-reseau-d-eau-potable",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.624,
+      "lng": 6.209,
       "tags": [
         "estrepublicain-env",
         "atteintes",
@@ -2528,7 +2696,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "title": "Rose Bowl halted for first time as tornado and heavy rain slam LA",
       "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
@@ -4568,18 +4736,18 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT Tempête Eric : 52.000 foyers privés d’électricité…",
-      "summary": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Suivez avec nous la situation…",
+      "title": "Tempête Eric : Cinq blessés dont deux graves dans la Manche, en Gironde et dans la Marne",
+      "summary": "La tempête Eric balaye la France ce vendredi 1er janvier. Vents violents, pluies et inondations sont au programme. Revivez avec nous la situation",
       "source": "20 Minutes — Planète",
       "url": "https://www.20minutes.fr/societe/4273009-20270101-direct-tempete-eric-deja-venst-plus-120-km-h-ouessant-pire-venir?at_medium=display&at_campaign=149",
       "geo": {
         "continent": "Europe",
         "pays": "France",
-        "region": "Île-de-France",
-        "departement": "Paris (75)"
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Gironde (33)"
       },
-      "lat": 48.882,
-      "lng": 2.325,
+      "lat": 44.8296,
+      "lng": -0.5775,
       "tags": [
         "20min-planete",
         "atteintes",
