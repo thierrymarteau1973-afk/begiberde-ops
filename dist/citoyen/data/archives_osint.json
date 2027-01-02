@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T10:28:55Z",
+  "generated_at": "2027-01-02T11:26:30Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -944,8 +944,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une femme de 25 ans trouvée vivante à l’intérieur",
-      "summary": "10:14Une trentaine de sapeurs-pompiers mobilisés, l'opération de désincarcération en coursCe sont les chiens de l’équipe cynotechnique du Sdis de l’Isère qui ont détecté la voiture ensevelie et son occupante, une cinquantaine de mètres sous la route du col du Sabot, après un appel au numéro d'urgence 18/112 à 6 h 33.",
+      "title": "Isère. Une avalanche coupe la route de Vaujany et emporte une voiture : une femme de 22 ans trouvée vivante à l’intérieur",
+      "summary": "12:18Un couloir particulièrement exposé au risque de couléesL’avalanche a suivi le couloir de la Drayre, situé juste avant l’entrée du hameau principal de Vaujany.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/faits-divers-justice/2027/01/02/vaujany-une-avalanche-coupe-la-rd-43-une-voiture-possiblement-emportee-par-la-coulee",
       "geo": {
@@ -1136,7 +1136,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-02",
-      "title": "Jura. Tempête Eric : encore 22 900 foyers privés d’électricité",
+      "title": "Jura. Tempête Eric : encore 22 900 foyers privés d’électricité dans le département",
       "summary": "Avec des rafales dépassant les 100 km/h, la tempête Eric a bel et bien frappé le Jura vendredi 1er janvier. Les pompiers jurassiens ont réalisé plus de 200 interventions. Ce samedi matin, près de 23 000 foyers sont encore privés d’électricité.",
       "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
       "url": "https://www.leprogres.fr/environnement/2027/01/02/tempete-eric-encore-22-900-foyers-prives-d-electricite",
@@ -1449,7 +1449,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-02",
       "title": "Meurthe-et-Moselle. Tempête Éric : des rafales à 104 km/h, 44 interventions de pompiers, 3 300 foyers privés d’électricité dans le bilan (provisoire)",
-      "summary": "Les intempéries, qui se sont poursuivis dans la nuit de vendredi à samedi, ont surtout provoqué des coupures de courant, de fortes perturbations ferroviaires et des chutes de branches sur les routes. Aucun blessé grave n’est à déplorer.",
+      "summary": "Les intempéries, qui se sont poursuivies dans la nuit de vendredi à samedi, ont surtout provoqué des coupures de courant, de fortes perturbations ferroviaires et des chutes de branches sur les routes. Aucun blessé grave n’est à déplorer.",
       "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
       "url": "https://www.estrepublicain.fr/environnement/2027/01/02/tempete-eric-des-rafales-a-104-km-h-44-interventions-de-pompiers-3-300-foyers-prives-d-electricite-dans-le-bilan-(provisoire)",
       "geo": {
@@ -1584,6 +1584,222 @@
         "geo-env",
         "atteintes",
         "faune"
+      ]
+    },
+    {
+      "id": "osint-9333a01bf52c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Isère. Une avalanche emporte une voiture, sa conductrice survit miraculeusement",
+      "summary": "Après les fortes chutes de neige, une avalanche a traversé samedi matin la route menant à la station de Vaujany, rapporte Le Dauphiné Libéré. Une voiture a été emportée sur une cinquantaine de mètres.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/faits-divers-justice/2027/01/02/une-avalanche-emporte-une-voiture-sa-conductrice-survit-miraculeusement",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Isère (38)"
+      },
+      "lat": 45.2606,
+      "lng": 5.585,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-79c738649bd4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Rhône. Nuits tropicales, record d’ensoleillement… 2026 a battu des records météorologiques",
+      "summary": "L’année 2026 s’en va mais 2027 devrait lui ressembler sur le plan météorologique, peut-être même en pire ! Entre canicule, ensoleillement et hausse des températures, le département a vécu une année marquée par la chaleur.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/nuits-tropicales-record-d-ensoleillement-2026-a-battu-des-records-meteorologiques",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Rhône (69)"
+      },
+      "lat": 45.8712,
+      "lng": 4.6155,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-f355d71a8ea9",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Jura. « Ma main ne tenait plus que par un tendon » : 56 ans plus tard, il revient sur un accident du travail qui a marqué sa vie",
+      "summary": "À 74 ans, ce Catharus brise le silence, pour la première fois, sur un accident qui a marqué sa vie. De cette épreuve surmontée à sa carrière professionnelle dans la finance au sein de la capitale, il a aujourd’hui retrouvé son Jura natal pour s’adonner à sa passion. L’observation des mésanges mais surtout la fabrication de refuges pour ces dernières.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2027/01/02/ma-main-ne-tenait-plus-que-par-un-tendon-56-ans-apres-il-faconne-le-bois",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7518,
+      "lng": 5.6965,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-1a462f253a0a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Haute-Loire. Ce qui vous attend en 2027 : la remise en eau complète du barrage de Lavalette est prévue fin mars 2027",
+      "summary": "Après presque deux ans de travaux (le changement de trois vannes de crue et la rénovation de la quatrième), l’édifice verra sa capacité doubler pour arriver à 41 millions de mètres cubes d’eau.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/economie/2026/12/31/la-remise-en-eau-complete-du-barrage-de-lavalette-est-prevue-fin-mars",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Haute-Loire (43)"
+      },
+      "lat": 45.116,
+      "lng": 3.8135,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6b45493049e7",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Montagne. « Le vent et la neige, c’est le cocktail pour créer de l’instabilité » : le hors-piste très fortement déconseillé en Pays de Savoie",
+      "summary": "Entre fortes chutes de neige et rafales de vent, les conditions météorologiques compliquent la situation en montagne.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/le-vent-et-la-neige-c-est-le-cocktail-pour-creer-de-l-instabilite-le-hors-piste-tres-fortement-deconseille-dans-les-stations-des-pays-de-savoie",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Auvergne-Rhône-Alpes",
+        "departement": "Savoie (73)"
+      },
+      "lat": 45.495,
+      "lng": 6.413,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-94013ba1ff09",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Hautes-Alpes. Neige : à Gap, 176 naufragés de la route accueillis au campus des Trois fontaines dans la nuit de vendredi à samedi",
+      "summary": "La municipalité de Gap à ouvert le campus des Trois fontaines à 176 usagers de la route en difficulté en raison des chutes de neige survenues entre vendredi 1er et samedi 2 janvier.",
+      "source": "Le Dauphiné Libéré — Environnement (Alpes)",
+      "url": "https://www.ledauphine.com/environnement/2027/01/02/neige-a-gap-176-naufrages-de-la-route-accueillis-au-campus-des-trois-fontaines-dans-la-nuit-de-vendredi-a-samedi",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Hautes-Alpes (05)"
+      },
+      "lat": 44.6772,
+      "lng": 6.275,
+      "tags": [
+        "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e90bbf2b072d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Vaivre-et-Montoille. Enfouissement de déchets dangereux : Suez achète 10 000 euros un terrain pour espérer s’étendre",
+      "summary": "À Vaivre-et-Montoille, Suez propose 10 000 € à la commune pour acquérir une parcelle stratégique, dans le cadre de son projet d’extension du site d’enfouissement.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/economie/2027/01/02/enfouissement-de-dechets-dangereux-suez-achete-10-000-euros-un-terrain-pour-esperer-s-etendre",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.764,
+      "lng": 6.154,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-088ff8f9689f",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "Photos. L'élégant vanneau huppé, un oiseau qui a disparu de notre région",
+      "summary": "Cela faisait très longtemps que le photographe Dominique Delfino n'avais plus photographié de vanneau huppé. La découverte, dans le Finistère nord, d'un important rassemblement de près de 400 individus dans une prairie en bordure de route lui a donné l'occasion de réaliser quelques clichés.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/l-elegant-vanneau-huppe-un-oiseau-qui-a-disparu-de-notre-region",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bretagne",
+        "departement": "Finistère (29)"
+      },
+      "lat": 48.2526,
+      "lng": -4.0455,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-349e8b04d838",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "flore",
+      "date": "2027-01-02",
+      "title": "Secteur de Pont-à-Mousson. Tempête Eric : la RD 44 coupée entre Custines et Nomeny après la chute de plusieurs arbres",
+      "summary": "La tempête qui a balayé le territoire en ce jour de l’An n’a pas épargné la commune de Belleau.",
+      "source": "L'Est Républicain — Environnement (Lorraine / Franche-Comté)",
+      "url": "https://www.estrepublicain.fr/environnement/2027/01/02/intemperies-la-rd-44-coupee-entre-custines-et-nomeny-apres-la-chute-de-plusieurs-arbres",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Meurthe-et-Moselle (54)"
+      },
+      "lat": 48.696,
+      "lng": 6.249,
+      "tags": [
+        "estrepublicain-env",
+        "atteintes",
+        "flore"
       ]
     },
     {
@@ -2816,8 +3032,8 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "Météo. Tempête Éric : déjà des vents à 130km/h, 68 départements désormais en vigilance orange",
-      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, doit traverser la France ce vendredi. 68 départements sont placés en vigilance orange. Suivez l'évolution de la situation en direct.",
+      "title": "Météo. Tempête Éric : 17 départements en vigilance orange, deux toujours en alerte rouge, cinq blessés",
+      "summary": "La tempête Éric, accompagnée de vents violents et de fortes précipitations, balaye la France ce vendredi : 19 départements restent placés en vigilance ce vendredi soir pour vents violents, pluie-inondation, neige-verglas ou avalanches.",
       "source": "Le Dauphiné Libéré — Environnement (Alpes)",
       "url": "https://www.ledauphine.com/environnement/2027/01/01/tempete-eric-63-departements-en-vigilance-orange-ce-vendredi-suivez-l-evolution-de-la-situation",
       "geo": {
@@ -11447,6 +11663,30 @@
       "tags": [
         "vigicrues-fr",
         "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-974bfdccda71",
+      "category": "fakenews",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre » - Le Monde.fr",
+      "summary": "Un an après le tragique incendie de Crans-Montana, la station suisse tente de réparer son image : « Nous n’oublions rien, mais nous ne pouvons pas arrêter de vivre » Le Monde.fr",
+      "source": "Le Monde.fr (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPUDFvSFZGMi1RMzh1LXRaY0loaGR1OGtXaGlRY2x3eGpGWnh5dUhiS2ZSYzlzM1JvdUVDSWZmLUx2N05KWXNZc3RqMVVKU0FKMlNUc0Z5ckVZTlN4UlFPNDFZa1o0cko1cjVoTUkzemFpNWVPZHZxdjhKemJ6aHQyRkkxdS14U2hlc1A3NUlvVXEzdERVQzhIQ0pJMHRhUWxfRkQzWWRraDlNNFRwb2hwQ2JJNmpFTXJyV0Nub0pLbVFUQmtvMkN3ZVh1UmlJUkhrSUxnbGFGakxVZmpndDRrZHF6TUYtcnFPYVU3T3VUaGg0OEV5WnJhVnZYb3J6T2ZZckVWU3g5VWczNGpVUnZSbE01Wnkya3pZck92ZVZPaXpsOTY5R0JWY2c5bWZRMk5BaEFLLXR6LThQOF9VV0w2M0tFZDZCd2tsTGdSc3FSQkc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "Suisse",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 46.533,
+      "lng": 8.497,
+      "tags": [
+        "lemonde-decodeurs",
+        "fakenews",
         "ecosystemes"
       ]
     },
