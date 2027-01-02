@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T05:36:59Z",
+  "generated_at": "2027-01-02T06:44:00Z",
   "retention_policy": "Historique OSINT réel (cartes actives purgées tous les 15 jours)",
   "records": [
     {
@@ -345,7 +345,7 @@
       "domain": "ecosystemes",
       "date": "2027-01-02",
       "title": "Storm Eric brings snow and ice for parts of the UK",
-      "summary": "New ice warnings are issued and the Cheltenham New Year's Day meet was cancelled as snow, wind and rain cause disruption.",
+      "summary": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office said.",
       "source": "BBC News — Science & Environment (International)",
       "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
       "geo": {
@@ -646,6 +646,222 @@
       "lng": 6.071,
       "tags": [
         "estrepublicain-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-22d6f22d6d17",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Alimentation, transports, climat : un an après sa prise de fonction, Zohran Mamdani a-t-il changé New York ?",
+      "summary": "Il y a un an, le socialiste devenait maire de New York. Accès à l’alimentation, bus gratuits, réduction des émissions carbone et résilience climatique : Vert dresse un premier bilan.",
+      "source": "Vert — Média Écologie",
+      "url": "https://vert.eco/international/alimentation-transports-climat-un-an-apres-sa-prise-de-fonction-zohran-mamdani-a-t-il-change-new-york/",
+      "geo": {
+        "continent": "Amérique du Nord",
+        "pays": "États-Unis",
+        "region": "",
+        "departement": ""
+      },
+      "lat": 39.888,
+      "lng": -98.669,
+      "tags": [
+        "vert-eco",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-261fa433c21b",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "En juin, quatre étudiants suisses posent 200 m² de laine de mouton sur un glacier : trois mois plus tard, elle a protégé la glace aussi bien qu’une bâche synthétique",
+      "summary": "Une couverture en laine posée sur un glacier. L’expérience est surprenante. Mais derrière cette drôle d’idée, des chercheurs suisses explorent une alternative inattendue aux bâches utilisées classiquement en montagne. Et il y a une bonne raison de s’y intéresser.",
+      "source": "Futura — Planète & Sciences",
+      "url": "https://www.futura-sciences.com/planete/actualites/glacier-etudiants-suisses-posent-laine-mouton-glacier-trois-mois-plus-tard-elle-protege-glace-aussi-bien-quune-bache-synthetique-prf21-140330/#xtor%3DRSS-8",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Var (83)"
+      },
+      "lat": 43.485,
+      "lng": 6.803,
+      "tags": [
+        "futura-planete",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e073ffab1923",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Dole. Cinq points de collecte pour déposer vos sapins de Noël",
+      "summary": "Cette année encore, la Ville de Dole met à disposition cinq points de collecte pour les sapins usagés depuis le samedi 26 décembre.",
+      "source": "Le Progrès — Environnement (Auvergne-Rhône-Alpes)",
+      "url": "https://www.leprogres.fr/environnement/2027/01/02/cinq-points-de-collecte-pour-deposer-vos-sapins-de-noel",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Jura (39)"
+      },
+      "lat": 46.7338,
+      "lng": 5.7265,
+      "tags": [
+        "leprogres-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-e70860ccce4c",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "Côte-d’Or. Chasse le dimanche : dans cette ville, il faudra s’arrêter à 13 heures sur les terres communales",
+      "summary": "Lors du dernier conseil municipal de 2026, les élus ont validé le renouvellement du bail de chasse avec la société beaunoise présidée par Norbert Bruchon. Une signature pour neuf ans à partir du 1er janvier 2027 qui s’assortit d’une nouvelle mesure : l’interdiction de chasser sur les terres concernées le dimanche après 13 heures.",
+      "source": "Le Bien Public — Environnement (Bourgogne)",
+      "url": "https://www.bienpublic.com/culture-loisirs/2027/01/02/chasse-le-dimanche-il-faudra-s-arreter-a-13-heures-sur-les-terres-communales",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Bourgogne-Franche-Comté",
+        "departement": "Côte-d'Or (21)"
+      },
+      "lat": 47.266,
+      "lng": 5.001,
+      "tags": [
+        "bienpublic-env",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-14900c929d6a",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2027-01-02",
+      "title": "« La nature et la biodiversité ont pris cher » : la faune sauvage sérieusement éprouvée par les canicules de 2026 - Ouest-France",
+      "summary": "« La nature et la biodiversité ont pris cher » : la faune sauvage sérieusement éprouvée par les canicules de 2026 Ouest-France",
+      "source": "Ouest-France (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdzExWFlzQ2MzX2F6T2todUlPdm5ZSDU3b0RVNFAwWVZxbFBiZVNSNkZ0aXl4SGNoeGpna21wd1ZtZmQ2Q2xMWDV1UnBxYjM3VkljajNQMEMweFF3NmxMNDJCOFRrUnJOdGZ2Y3NpNThKQXB1WlhIQWttZmtTY2s0cERoZGc5NEVrQ0JTN2Y1WUplX3ZoeXktSm5fcEVXME9EM2hGQUFDNmJNLWJaTXJyS0IxRGhLa1p0U0xPbzZQVnU5MlJRNzRSNzZPSGlKYVVnUWQtbnZKM3pwdDJjeHVPb3FhbVJZMkVPTVFJaFY5ZW5VOTNodkRYeV9ieEZxMjVLRWRvSmtQMlZ2X2ExN292ZTZXV2xzNHFfSTVEVjNBVXZkWFlkZWc?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Centre-Val de Loire",
+        "departement": "Cher (18)"
+      },
+      "lat": 47.0422,
+      "lng": 2.479,
+      "tags": [
+        "gnews-pqr-ouest-sud",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-36ac7bfaa0ec",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Alerte vigilance orange crues et inondation : prudence recommandée dans 3 départements ce 02 janvier 2027 - Franceinfo",
+      "summary": "Alerte vigilance orange crues et inondation : prudence recommandée dans 3 départements ce 02 janvier 2027 Franceinfo",
+      "source": "Franceinfo (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQcmhScjh0d1FqUGJQejJMS1Jnbzk2U25SbktBSDFZa0tkRml4N1VMc19handhT2ZXdWRTUXdla1lVdV9rSjVpX2FkZHpWc2xDbl9LcTZwb1ZxLVBOSXJ2MjhLMWU5cFFUOG5keG5KU2hiZEhFUkFJeGhEcGJCbkt3YWZwTUZOSEZNYi1MdzE4cGFsQW9jX3JZV2dIV0RkZ2JNWURRdmZpaGxsUUc1YTBiUWFRU3JGV2pjUng1c2lLTy1WVVg1QmJXamtCRi1oajgtR0hINlpYeDFIN1FHMmRvVUZ5ZTBXcnhMS0duN3JEVWlYQk03UHpCX05iLXRiWjFNeFlVeXdFSEkzUHMtamFORXZldlhXM3lSLUE?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Vaucluse (84)"
+      },
+      "lat": 43.9976,
+      "lng": 5.205,
+      "tags": [
+        "vigicrues-fr",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-dfef0a3fa41d",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "L'amitié, une « ressource contre le désastre ». Quatre livres pour explorer cette utopie concrète",
+      "summary": "Le récit d'une rencontre inattendue dans le Cotentin, une enquête sur la puissance de l'amitié ou un plaidoyer pour en faire une question politique : notre sélection de livres sur ce sentiment émancipateur qui fascine de plus en plus. Voici venue la nouvelle année. La fête est terminée, mais pourquoi ne pas décider de la poursuivre, avec les ami · es, au fil",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/L-amitie-une-ressource-contre-le-desastre-Quatre-livres-pour-explorer-cette-utopie",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.836,
+      "lng": 2.437,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a08bd881a7ef",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "Vivre à 15° C sans avoir froid : comment ces habitants parviennent à réduire leur facture énergétique",
+      "summary": "Plutôt que de réchauffer l'air de manière souvent inefficace, des volontaires se sont mis en quête d'une sobriété choisie plus que subie. Balzac (Charente), reportage Quelques bûches craquent dans sa cheminée à foyer ouvert. Un luxe que Dominique Lorent ne s'offre que lorsqu'il reçoit des invités. L'atmosphère devient plus chaleureuse autour de la table bass",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Vivre-a-15o-C-sans-avoir-froid-comment-ces-habitants-parviennent-a-reduire-leur-facture",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Nouvelle-Aquitaine",
+        "departement": "Charente (16)"
+      },
+      "lat": 45.7252,
+      "lng": 0.2305,
+      "tags": [
+        "reporterre",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-357040177009",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-02",
+      "title": "« Je n'ai pas osé lui dire au revoir » : Nelly et Fanny, l'amitié contre la fabrique des cancers",
+      "summary": "Reporterre raconte des histoires d'amour et d'amitié qui se sont épanouies grâce à des luttes écologistes. Aujourd'hui, Fanny, qui s'est battue avec Nelly pour qu'un registre national des cancers soit enfin créé en France, jusqu'à la mort de cette dernière. Fanny — La première fois qu'on s'est vues, c'était en mars 2023, lors de la convention de l'associatio",
+      "source": "Reporterre — Le média de l'écologie",
+      "url": "https://reporterre.net/Je-n-ai-pas-ose-lui-dire-au-revoir-Nelly-et-Fanny-l-amitie-contre-la-fabrique-des-cancers",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.916,
+      "lng": 2.367,
+      "tags": [
+        "reporterre",
         "atteintes",
         "ecosystemes"
       ]
@@ -4688,7 +4904,7 @@
       "visibility": "citoyen",
       "domain": "ecosystemes",
       "date": "2027-01-01",
-      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France, le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
+      "title": "EN DIRECT, tempête Eric : 550 000 foyers privés d’électricité en France ; le gouvernement appelle à « la plus grande prudence » dans les départements touchés",
       "summary": "Dix-sept départements sont placés en vigilance orange, voire rouge pour les Landes et la Gironde. Les vents forts sur les Alpes vont augmenter le risque d’avalanches.",
       "source": "Le Monde — Planète",
       "url": "https://www.lemonde.fr/planete/live/2027/01/01/en-direct-tempete-eric-550-000-foyers-prives-d-electricite-en-france-le-gouvernement-appelle-a-la-plus-grande-prudence-dans-les-departements-touches_6827295_3244.html",
@@ -4918,6 +5134,30 @@
       "lng": 5.749,
       "tags": [
         "ledauphine-env",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-6ba5a40e0cde",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2027-01-01",
+      "title": "VIDÉO. L'aguignette, cette tradition normande qui \"marque le jour de l’an, pour souhaiter la belle année\"",
+      "summary": "Le premier jour de l’année est marqué par la présence dans les vitrines de certaines boulangeries de l’aguignette, une pâte feuilletée nature ou fourrée à la crème d’amande que l'on s'offre pour se souhaiter de bons vœux.",
+      "source": "France 3 — Normandie & Hauts-de-France",
+      "url": "https://france3-regions.franceinfo.fr/normandie/seine-maritime/rouen/video-l-aguignette-cette-tradition-normande-qui-marque-le-jour-de-l-an-pour-souhaiter-la-belle-annee-3474245.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Normandie",
+        "departement": "Seine-Maritime (76)"
+      },
+      "lat": 49.363,
+      "lng": 1.044,
+      "tags": [
+        "fr3-normandie-hdf",
         "atteintes",
         "ecosystemes"
       ]
@@ -10294,6 +10534,78 @@
       "lng": -0.7675,
       "tags": [
         "fr3-bretagne-pdl",
+        "atteintes",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-426fdb292289",
+      "category": "initiatives",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Loi de finances 2027 : ce qui a été voté en matière d'environnement - Actu-Environnement",
+      "summary": "Loi de finances 2027 : ce qui a été voté en matière d'environnement Actu-Environnement",
+      "source": "Actu-Environnement (OSINT)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9qT1BjTmsybFJETUlBTEc2UUlPalR1YUVDNXh3RUZncWhjMk84OTQyWVp4N3hyOTBhMy1lREF1OTZUZUhkTUFvY3FLaGZHYTlaQnhwdnRaMjVLNDktMlR0LVJPcjJWbEdRUGFuQmZxN3RkNUtYVDRsNg?oc=5",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Île-de-France",
+        "departement": "Paris (75)"
+      },
+      "lat": 48.914,
+      "lng": 2.274,
+      "tags": [
+        "actu-environnement",
+        "initiatives",
+        "ecosystemes"
+      ]
+    },
+    {
+      "id": "osint-a15b42a493f6",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "faune",
+      "date": "2026-12-31",
+      "title": "\"Ma démarche locale paie\", ce photographe passionné d'animaux décroche un prix international, il met en valeur la faune de son département natal grâce à des clichés insolites",
+      "summary": "Pas besoin de parcourir des milliers de kilomètres pour photographier des espèces extraordinaires. Dans les Pyrénées-Orientales, Nicolas Périаut en fait la démonstration. Passionné de nature et de photographie animalière, il vient de décrocher un premier prix lors du prestigieux concours international de Montier-en-Der en Haute-Marne.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/pyrenees-orientales/perpignan/ma-demarche-locale-paie-ce-photographe-passionne-d-animaux-decroche-un-prix-international-il-met-en-valeur-la-faune-de-son-departement-natal-grace-a-des-cliches-insolites-3462656.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Grand Est",
+        "departement": "Marne (51)"
+      },
+      "lat": 48.9718,
+      "lng": 4.226,
+      "tags": [
+        "fr3-occitanie",
+        "atteintes",
+        "faune"
+      ]
+    },
+    {
+      "id": "osint-32842ca747d4",
+      "category": "atteintes",
+      "visibility": "citoyen",
+      "domain": "ecosystemes",
+      "date": "2026-12-31",
+      "title": "Il y a 200 ans, les vins de Camargue étaient incontournables, aujourd'hui une poignée de vignerons veulent redorer leur blason et retrouver un marché",
+      "summary": "On connaît la Camargue pour son riz mais beaucoup moins pour son vin. Et pourtant, à la fin du XIXe siècle, il abreuvait toutes les tables françaises. Une gloire vite oubliée. Certains mas, comme celui du Conservatoire du littoral aux Saintes-Maries-de-la-Mer, gardent précieusement ses vestiges du passé.",
+      "source": "France 3 — Occitanie",
+      "url": "https://france3-regions.franceinfo.fr/occitanie/gard/nimes/il-y-a-200-ans-les-vins-de-camargue-etaient-incontournables-aujourd-hui-une-poignee-de-vignerons-veulent-redorer-leur-blason-et-retrouver-un-marche-3463685.html",
+      "geo": {
+        "continent": "Europe",
+        "pays": "France",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "departement": "Bouches-du-Rhône (13)"
+      },
+      "lat": 43.5538,
+      "lng": 5.06,
+      "tags": [
+        "fr3-occitanie",
         "atteintes",
         "ecosystemes"
       ]
